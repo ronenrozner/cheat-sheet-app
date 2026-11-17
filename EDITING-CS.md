@@ -1,14 +1,3 @@
----
-title: Editing Cheat Sheets
-intro: How to write and format the .md files in source-sheets/ so they render correctly in the app.
-tags:
-  - authoring
-  - markdown
-  - formatting
-categories:
-  - Authoring
----
-
 # Editing Cheat Sheets
 
 This doc describes how the source sheets in `source-sheets/` are written and how they render in the
