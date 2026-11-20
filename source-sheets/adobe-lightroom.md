@@ -26,7 +26,6 @@ tags:
 | `Ctrl` `0-9`              | Open/close right panels, Library and Develop modules, top to bottom       |
 | `Ctrl` `1-7`              | Open/close right panels, Slideshow, Print, and Web modules, top to bottom |
 
-
 ### Navigating modules
 
 | Shortcut                  | Action                     |
@@ -38,7 +37,6 @@ tags:
 | `Ctrl` `Alt` `5`          | Go to Web module           |
 | `Ctrl` `Alt` `Left/Right` | Go back/go forward         |
 | `Ctrl` `Alt` `Up`         | Go back to previous module |
-
 
 ### Using a secondary window
 
@@ -54,7 +52,6 @@ tags:
 | `Shift` `F11`                | Enter full-screen mode (requires second monitor) |
 | `Shift` `\`                  | Show/hide Filter bar                             |
 | `Ctrl` `Shift` `+/-`         | Zoom in/out                                      |
-
 
 ### Working in the Develop module
 
@@ -124,7 +121,6 @@ tags:
 | `Ctrl` `Alt` `N`             | Create a new preset folder                                                            |
 | `Ctrl` `J`                   | Open Develop view options                                                             |
 
-
 ### Changing view and screen modes
 
 | Shortcut           | Action                                             |
@@ -142,7 +138,6 @@ tags:
 | `Ctrl` `Alt` `F`   | Go to Normal screen mode                           |
 | `I`                | Cycle info overlay                                 |
 | `Ctrl` `I`         | Show/hide info overlay                             |
-
 
 ### Managing photos and catalogs
 
@@ -171,7 +166,6 @@ tags:
 | `Ctrl` `Alt` `Shift` `,`         | Open plug-in manager                                                                   |
 | `Ctrl` `P`                       | Print selected photo                                                                   |
 | `Ctrl` `Shift` `P`               | Open Page Setup dialog box                                                             |
-
 
 ### Comparing photos in the Library module
 
@@ -213,7 +207,6 @@ tags:
 | `Shift` `[`              | Move up in stack                                      |
 | `Shift` `]`              | Move down in stack                                    |
 
-
 ### Rating and filtering photos
 
 | Shortcut                        | Action                                      |
@@ -235,13 +228,12 @@ tags:
 | `U`                             | Unflag photo                                |
 | `Shift` `U`                     | Unflag photo and go to next photo           |
 | `Ctrl` `Up/Down`                | Increase/decrease flag status               |
-| <code>\`</code>                 | Cycle flag settings                         |
+| `' (back quote)`                | Cycle flag settings                         |
 | `Ctrl` `Alt` `R`                | Refine photos                               |
 | `\`                             | Show/hide Library Filter bar                |
 | `Shift` `(click filter labels)` | Open multiple filters in the Filter bar     |
 | `Shift` `L`                     | Toggle filters on/off                       |
 | `Ctrl` `F`                      | Find photo in the Library module            |
-
 
 ### Working with collections
 
@@ -254,7 +246,6 @@ tags:
 | `Ctrl` `Alt` `B`         | Save Quick Collection                         |
 | `Ctrl` `Shift` `B`       | Clear Quick Collection                        |
 | `Ctrl` `Alt` `Shift` `B` | Set as target collection                      |
-
 
 ### Working with metadata and keywords in the Library module
 
@@ -270,7 +261,6 @@ tags:
 | `Alt` `Shift` `0`          | Cycle backward through keyword sets                |
 | `Ctrl` `Alt` `Shift` `C/V` | Copy/paste metadata                                |
 | `Ctrl` `S`                 | Save metadata to file                              |
-
 
 ### Working in the Slideshow module
 
@@ -292,7 +282,6 @@ tags:
 | `Ctrl` `N`         | Create a new slide show template        |
 | `Ctrl` `Shift` `N` | Create a new slide show template folder |
 | `Ctrl` `S`         | Save slide show settings                |
-
 
 ### Working in the Print module
 
@@ -319,7 +308,6 @@ tags:
 | `Ctrl` `Shift` `N`       | Create a new print template folder   |
 | `Ctrl` `S`               | Save print settings                  |
 
-
 ### Working in the Web module
 
 | Shortcut           | Action                                   |
@@ -332,7 +320,6 @@ tags:
 | `Ctrl` `Shift` `N` | Create a new web gallery template folder |
 | `Ctrl` `S`         | Save web gallery settings                |
 
-
 ### Using help
 
 | Shortcut         | Action                           |
@@ -341,7 +328,6 @@ tags:
 | `(click)`        | Hide current module shortcuts    |
 | `Ctrl` `Alt` `/` | Go to current module Help        |
 | `F1`             | Open Community Help              |
-
 
 ## Also see
 

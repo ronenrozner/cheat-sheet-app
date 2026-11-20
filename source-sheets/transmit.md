@@ -18,7 +18,6 @@ tags:
 | `Cmd` `Q`       | Quit Transmit              |
 | `Cmd` `Opt` `Q` | Quit and close all windows |
 
-
 ### File Menu
 
 | Shortcut          | Action                      |
@@ -40,7 +39,6 @@ tags:
 | `Cmd` `Y`         | Quick look at selected-file |
 | `Cmd` `P`         | Print...                    |
 
-
 ### Edit Menu
 
 | Shortcut          | Action                    |
@@ -54,7 +52,6 @@ tags:
 | `Cmd` `J`         | Jump to selection         |
 | `Cmd` `:`         | Show spelling and grammar |
 | `Cmd` `;`         | Check spelling            |
-
 
 ### View Menu
 
@@ -74,7 +71,6 @@ tags:
 | `Cmd` `Opt` `Left`  | Focus on local        |
 | `Cmd` `Opt` `Right` | Focus on remote       |
 
-
 ### Go Menu
 
 | Shortcut          | Action                        |
@@ -87,7 +83,6 @@ tags:
 | `Cmd` `Shift` `L` | Link folder navigation        |
 | `Cmd` `K`         | Connect to last used protocol |
 
-
 ### Transfer Menu
 
 | Shortcut                | Action                                |
@@ -96,7 +91,6 @@ tags:
 | `Cmd` `Opt` `Shift` `R` | Transfer selected items without rules |
 | `Cmd` `.`               | Cancel                                |
 
-
 ### Servers Menu
 
 | Shortcut          | Action             |
@@ -104,7 +98,6 @@ tags:
 | `Cmd` `Shift` `A` | Add new server     |
 | `Cmd` `Shift` `F` | Show quick connect |
 | `Cmd` `Shift` `I` | Edit server        |
-
 
 ### Window Menu
 
@@ -116,7 +109,6 @@ tags:
 | `Ctrl` `Shift` `Tab` | Select previous tab |
 | `Cmd` `Ctrl` `T`     | Transcript          |
 | `Cmd` `Opt` `I`      | Show inspector      |
-
 
 ## Also see
 

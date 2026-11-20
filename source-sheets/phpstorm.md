@@ -40,7 +40,6 @@ tags:
 | `Ctrl` `F4`                | Close active editor tab                           |
 | `Ctrl` `Shift` `V`         | Paste from history                                |
 
-
 ### Debugging
 
 | Shortcut            | Action              |
@@ -53,7 +52,6 @@ tags:
 | `Ctrl` `F8`         | Toggle breakpoint   |
 | `Ctrl` `Shift` `F8` | View breakpoints    |
 
-
 ### Running
 
 | Shortcut             | Action                                |
@@ -62,7 +60,6 @@ tags:
 | `Shift` `F9`         | Debug                                 |
 | `Ctrl` `Shift` `F10` | Run context configuration from editor |
 | `Ctrl` `Shift` `X`   | Run command line                      |
-
 
 ### Search/Replace
 
@@ -73,7 +70,6 @@ tags:
 | `Shift` `F3`         | Find previous        |
 | `Ctrl` `Shift` `F/R` | Find/Replace in path |
 
-
 ### Usage Search
 
 | Shortcut            | Action                   |
@@ -82,7 +78,6 @@ tags:
 | `Ctrl` `F7`         | Find usages in file      |
 | `Ctrl` `Shift` `F7` | Highlight usages in file |
 | `Ctrl` `Alt` `F7`   | Show usages              |
-
 
 ### Navigation
 
@@ -109,7 +104,6 @@ tags:
 | `Shift` `F2`               | Previous highlighted error                |
 | `F4`                       | Edit/view source                          |
 
-
 ### Refactoring
 
 | Shortcut                 | Action                                           |
@@ -121,7 +115,6 @@ tags:
 | `Ctrl` `Alt` `M/V/F/C`   | Extract Method/Variable/Field/Constant           |
 | `Ctrl` `Alt` `Shift` `T` | Refactor This (shows all available refactorings) |
 
-
 ### VCS/Local History
 
 | Shortcut              | Action                  |
@@ -130,7 +123,6 @@ tags:
 | `Ctrl` `K`            | Commit project to VCS   |
 | `Ctrl` `T`            | Update project from VCS |
 | `Alt` `Shift` `C`     | View recent changes     |
-
 
 ### General
 
@@ -146,7 +138,6 @@ tags:
 | `Ctrl` `Alt` `S`     | Open Settings dialog                      |
 | `Ctrl` `Tab`         | Switch between tabs and tool window       |
 
-
 ### Live Templates/Snippets
 
 | Shortcut   | Action                                         |
@@ -161,13 +152,11 @@ tags:
 | `pubf`     | public function                                |
 | `rqr/rqro` | 'require'/'require_once' statement             |
 
-
 ### Misc
 
 | Shortcut           | Action      |
 | ------------------ | ----------- |
 | `Ctrl` `Shift` `A` | Find Action |
-
 
 ## Also see
 

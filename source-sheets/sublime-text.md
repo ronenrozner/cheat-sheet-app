@@ -38,7 +38,6 @@ tags:
 | `Alt` `.`              | Close current HTML tag                                                    |
 | `Alt` `Q`              | Hard wrap line to ruler column setting                                    |
 
-
 ### Navigation
 
 | Shortcut   | Action                    |
@@ -48,7 +47,6 @@ tags:
 | `Ctrl` `;` | Goto word in current file |
 | `Ctrl` `G` | Goto line in current file |
 
-
 ### General
 
 | Shortcut                 | Action                   |
@@ -57,7 +55,6 @@ tags:
 | `Ctrl` `K, B`            | Toggle sidebar           |
 | `Ctrl` `Shift` `Alt` `P` | Show scope in status bar |
 
-
 ### Find/Replace
 
 | Shortcut           | Action        |
@@ -65,7 +62,6 @@ tags:
 | `Ctrl` `F`         | Find          |
 | `Ctrl` `H`         | Replace       |
 | `Ctrl` `Shift` `F` | Find in files |
-
 
 ### Split window
 
@@ -80,7 +76,6 @@ tags:
 | `Ctrl` `1-4`         | Jump to group where number is 1-4                |
 | `Ctrl` `Shift` `1-4` | Move file to specified group where number is 1-4 |
 
-
 ### Bookmarks
 
 | Shortcut            | Action            |
@@ -90,14 +85,12 @@ tags:
 | `Shift` `F2`        | Previous bookmark |
 | `Ctrl` `Shift` `F2` | Clear bookmarks   |
 
-
 ### Text manipulation
 
 | Shortcut      | Action                 |
 | ------------- | ---------------------- |
 | `Ctrl` `K, U` | Transform to uppercase |
 | `Ctrl` `K, L` | Transform to lowercase |
-
 
 ## Also see
 

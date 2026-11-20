@@ -32,7 +32,7 @@ tags:
 | `tasklist` | Displays all currently running tasks including services.    |
 | `taskkill` | Ends one or more tasks or processes.                        |
 
-## Manage files:
+## Manage files
 
 ### File
 

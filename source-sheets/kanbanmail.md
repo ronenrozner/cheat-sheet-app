@@ -14,7 +14,6 @@ tags:
 | ---------- | ----------------- |
 | `Ctrl` `\` | Toggle split view |
 
-
 ### Board
 
 | Shortcut   | Action                                       |
@@ -24,7 +23,6 @@ tags:
 | `/`        | Focus the search bar                         |
 | `Esc`      | Clear search, if it's on                     |
 | `1-5`      | Select the first thread in column \<number\> |
-
 
 ### Email
 
@@ -47,7 +45,6 @@ tags:
 | `Esc`       | Close thread viewer, if open             |
 | `Esc`       | Clear selected threads                   |
 
-
 ### Composer
 
 | Shortcut       | Action         |
@@ -55,7 +52,6 @@ tags:
 | `Ctrl` `Enter` | Send email     |
 | `Ctrl` `S`     | Save as draft  |
 | `Esc`          | Close composer |
-
 
 ### Editor
 
@@ -65,7 +61,6 @@ tags:
 | `Ctrl` `I` | Italic        |
 | `Ctrl` `U` | Underline     |
 | `Ctrl` `K` | Add hyperlink |
-
 
 ## Also see
 

@@ -52,7 +52,6 @@ String site = "cheatsheets.zip";
 | `char`    | 2 byte | \\u0000 | 0 ^to^ 65535        |
 | `boolean` | _N/A_  | false   | true / false        |
 
-
 ### Strings
 
 ```java
@@ -371,7 +370,6 @@ Arrays.toString(chars);
 - <a data-tooltip="Decrement operator; decrements a value by 1">--</a>
 - <a data-tooltip="Logical complement operator; inverts the value of a boolean">!</a>
 
-
 ---
 
 - <a data-tooltip="Equal to">==</a>
@@ -381,18 +379,15 @@ Arrays.toString(chars);
 - <a data-tooltip="Less than"><</a>
 - <a data-tooltip="Less than or equal to"><=</a>
 
-
 ---
 
 - <a data-tooltip="Conditional-AND">&&</a>
 - <a data-tooltip="Conditional-OR">||</a>
 - [?:](#ternary-operator){data-tooltip="Ternary (shorthand for if-then-else statement)"}
 
-
 ---
 
 - <a data-tooltip="Compares an object to a specified type">instanceof</a>
-
 
 ---
 
@@ -403,7 +398,6 @@ Arrays.toString(chars);
 - <a data-tooltip="Bitwise AND">&</a>
 - <a data-tooltip="Bitwise exclusive OR">^</a>
 - <a data-tooltip="Bitwise inclusive OR">|</a>
-
 
 ### If else
 
@@ -563,7 +557,6 @@ for (int i = 0; i < 5; i++) {
 | [LinkedBlockingDeque](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/LinkedBlockingDeque.html)     | Deque       | Y       | _N_    | Y           | Y         | _N_                |
 | [PriorityBlockingQueue](https://docs.oracle.com/javase/8/docs/api/java/util/concurrent/PriorityBlockingQueue.html) | Queue       | Y       | _N_    | Y           | Y         | _N_                |
 
-
 ### ArrayList
 
 ```java
@@ -669,7 +662,6 @@ System.out.println(a.pop());
 | no modifier | Y     | Y       | _N_      | _N_   |
 | private     | Y     | _N_     | _N_      | _N_   |
 
-
 ### Regular expressions
 
 ```java
@@ -754,7 +746,6 @@ multi-line comment!
 - `native`
 - `super`
 - `while`
-
 
 ### Math methods
 

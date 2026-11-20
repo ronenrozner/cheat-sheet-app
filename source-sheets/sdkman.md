@@ -9,36 +9,36 @@ tags:
 
 ## Getting Started
 
-### Installing SDKMAN!
+### Installing SDKMAN
 
 Download SDKMAN!
 
 ```shell script
-$ curl -s "https://get.sdkman.io" | bash
+curl -s "https://get.sdkman.io" | bash
 ```
 
 Install SDKMAN!
 
 ```shell script
-$ source "$HOME/.sdkman/bin/sdkman-init.sh"
+source "$HOME/.sdkman/bin/sdkman-init.sh"
 ```
 
 Check the version
 
 ```shell script
-$ sdk version
+sdk version
 ```
 
 Update
 
 ```shell script
-$ sdk update
+sdk update
 ```
 
 Help
 
 ```shell script
-$ sdk help
+sdk help
 ```
 
 ### Installing and managing candidates
@@ -46,53 +46,53 @@ $ sdk help
 List all candidates
 
 ```shell script
-$ sdk list
+sdk list
 ```
 
 List versions of a candidate
 
 ```shell script
-$ sdk list <candidate>
+sdk list <candidate>
 ```
 
 Install a candidate with the latest version
 
 ```shell script
-$ sdk install <candidate>
+sdk install <candidate>
 ```
 
 Install a candidate with specific version
 
 ```shell script
-$ sdk install <candidate> <version>
+sdk install <candidate> <version>
 ```
 
 Temporarily switch between versions
 
 ```shell script
-$ sdk use <candidate> <version>
+sdk use <candidate> <version>
 ```
 
 Permanently switch to version
 
 ```shell script
-$ sdk default <candidate> <version>
+sdk default <candidate> <version>
 ```
 
 Display specific candidate version in use
 
 ```shell script
-$ sdk current <candidate>
+sdk current <candidate>
 ```
 
 Display all candidates versions in use
 
 ```shell script
-$ sdk current
+sdk current
 ```
 
 Remove a candidate
 
 ```shell script
-$ sdk uninstall <candidate> <version>
+sdk uninstall <candidate> <version>
 ```

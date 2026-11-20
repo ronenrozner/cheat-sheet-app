@@ -31,7 +31,6 @@ tags:
 | `Ctrl` `Shift` `V`      | Paste and go            |
 | `Ctrl` `M`              | Minimize                |
 
-
 ### View
 
 | Shortcut            | Action              |
@@ -51,7 +50,6 @@ tags:
 | `Ctrl` `Alt` `L`    | Downloads panel     |
 | `Ctrl` `Alt` `N`    | Notes panel         |
 | `Ctrl` `Alt` `Y`    | History panel       |
-
 
 ### Tab
 
@@ -73,7 +71,6 @@ tags:
 | `Ctrl` `F7`           | Tile to grid             |
 | `Ctrl` `F6`           | Untile tabs              |
 | `Ctrl` `Alt` `I`      | Load images              |
-
 
 ### Page
 
@@ -99,7 +96,6 @@ tags:
 | `Shift` `Up`       | Spatial navigation up      |
 | `Shift` `Right`    | Spatial navigation right   |
 | `Shift` `Down`     | Spatial navigation down    |
-
 
 ## Also see
 

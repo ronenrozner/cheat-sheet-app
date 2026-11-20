@@ -254,8 +254,8 @@ See also: [Type](https://developer.mozilla.org/en-US/docs/Web/CSS/Type_selectors
 | `div.classname` | Div with certain classname            |
 | `div#idname`    | Div with certain ID                   |
 | `div p`         | Paragraphs inside divs                |
-| `div > p`       | All p tags  
-_one level deep in div_ |
+| `div > p`       | All p tags                            |
+|_one level deep in div_ |                                |
 | `div + p`       | P tags immediately after div          |
 | `div ~ p`       | P tags preceded by div                |
 
@@ -265,27 +265,27 @@ See also: [Adjacent](https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_s
 
 ### Attribute selectors
 
-|                      |                                    |
-| -------------------- | ---------------------------------- | ---------------------------- |
-| `a[target]`          | With a target attribute |
-| `a[target="_blank"]` | Open in new tab                    |
-| `a[href^="/index"]`  | Starts with /index      |
-| `[class              | ="chair"]`                         | Starts with chair |
-| `[class*="chair"]`   | containing chair        |
-| `[title~="chair"]`   | Contains the word chair |
-| `a[href$=".doc"]`    | Ends with .doc          |
-| `[type="button"]`    | Specified type                     |
+\|                      |                                    |
+\| -------------------- | ---------------------------------- | ---------------------------- |
+\| `a[target]`          | With a target attribute |
+\| `a[target="_blank"]` | Open in new tab                    |
+\| `a[href^="/index"]`  | Starts with /index      |
+\| `[class              | ="chair"]`                         | Starts with chair |
+\| `[class*="chair"]`   | containing chair        |
+\| `[title~="chair"]`   | Contains the word chair |
+\| `a[href$=".doc"]`    | Ends with .doc          |
+\| `[type="button"]`    | Specified type                     |
 
 See also: [Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
 
 ### User action pseudo classes
 
-|              |                         |
+| | |
 | ------------ | ----------------------- |
-| `a:link    ` | Link in normal state    |
-| `a:active  ` | Link in clicked state   |
-| `a:hover   ` | Link with mouse over it |
-| `a:visited ` | Visited link            |
+| `a:link` | Link in normal state |
+| `a:active` | Link in clicked state |
+| `a:hover` | Link with mouse over it |
+| `a:visited` | Visited link |
 
 ### Pseudo classes
 
@@ -341,18 +341,17 @@ See also: [Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS
 
 ### Properties
 
-| Property          | Description     |
-| ----------------- | --------------- |
-| `font-family:`    | \<font> <fontN> |
-| `font-size:`      | \<size>         |
-| `letter-spacing:` | \<size>         |
-| `line-height:`    | \<number>       |
-
-| `font-weight:` | \<number> / bold / normal | | `font-style:` | italic / normal | | `text-decoration:` | underline /
-none |
-
-| `text-align:` | left / right  
-center / justify | | `text-transform:` | capitalize / uppercase / lowercase |
+| Property           | Description                                                              |
+| ------------------ | ------------------------------------------------------------------------ |
+| `font-family:`     | Specifies the font family.                                               |
+| `font-size:`       | Specifies the font size and the line-height.                             |
+| `letter-spacing:`  | Increases or decreases the space between characters in a text.           |
+| `line-height:`     | Specifies the height of a line.                                          |
+| `font-weight:`     | sets how thick or thin characters in text should be displayed.           |
+| `font-style:`      | specifies the font style for a text.                                     |
+| `text-decoration:` | property specifies the decoration added to text.                         |
+| `text-align:`      | specifies the horizontal alignment of text in an element.                |
+| `text-transform:`  | controls the capitalization of text.     |
 
 See also: [Font](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
 
@@ -454,7 +453,7 @@ color: currentcolor; /* keyword */
 | ------------- | ------------- |
 | `background:` | _(Shorthand)_ |
 
-| `background-color:` | See: [Colors](#css-colors) | | `background-image:` | url(...) | | `background-position:` |
+\| `background-color:` | See: [Colors](#css-colors) | | `background-image:` | url(...) | | `background-position:` |
 left/center/right  
 top/center/bottom | | `background-size:` | cover X Y | | `background-clip:` |
 border-box  
@@ -580,7 +579,6 @@ See also: [Overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
 | `animation-direction:`       | normal / reverse / alternate / alternate-reverse       |
 | `animation-fill-mode:`       | none / forwards / backwards / both / initial / inherit |
 | `animation-play-state:`      | normal / reverse / alternate / alternate-reverse       |
-
 
 See also: [Animation](https://developer.mozilla.org/en-US/docs/Web/CSS/animation)
 
@@ -869,7 +867,7 @@ CSS syntax:
 
 CSS syntax:
 
-- grid-row-start: auto|row-line;  
+- grid-row-start: auto|row-line;
 
 - grid-row-end: auto|row-line|span n;
 
@@ -1022,7 +1020,7 @@ li::before {
 }
 ```
 
-## Css 3 tricks
+## CSS 3 tricks
 
 ### Scrollbar smooth
 
@@ -1334,7 +1332,7 @@ main {
 
 ## Also see
 
-- [frontendmasters.com ](https://frontendmasters.com/blog/what-you-need-to-know-about-modern-css-spring-2024-edition/)
+- [frontendmasters.com](https://frontendmasters.com/blog/what-you-need-to-know-about-modern-css-spring-2024-edition/)
 - [CSS selectors cheatsheet](https://frontend30.com/css-selectors-cheatsheet/) _(frontend30.com)_
 - [MDN: Using CSS flexbox](https://developer.mozilla.org/en-US/docs/Web/Guide/CSS/Flexible_boxes)
 - [Ultimate flexbox cheatsheet](http://www.sketchingwithcss.com/samplechapter/cheatsheet.html)

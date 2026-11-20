@@ -17,7 +17,6 @@ tags:
 | `Ctrl` `Shift` `O` | Open SQL file         |
 | `Ctrl` `,`         | Open Preferences      |
 
-
 ### Workspace
 
 | Shortcut               | Action                         |
@@ -48,7 +47,6 @@ tags:
 | `Ctrl` `(click)`       | Open item in new tab           |
 | `Tab`                  | Move focus while editing       |
 
-
 ### Table Data
 
 | Shortcut         | Action                              |
@@ -58,7 +56,6 @@ tags:
 | `Ctrl` `V`       | Paste rows                          |
 | `Ctrl` `Alt` `I` | Insert a new row                    |
 | `Tab`            | Move focus while editing            |
-
 
 ## Also see
 

@@ -6,7 +6,7 @@ tags:
   - virtual
 ---
 
-## HCL Syntax:
+## HCL Syntax
 
 ```
 (Block Name)  (Resource Type)  (Resource Name)
@@ -404,7 +404,7 @@ terraform plan -refresh-only # Updates statefile to accept changes made manually
 
 ### Destroy
 
-Destroy (deletes) Terraform managed infra. Same as `terraform apply -destroy `
+Destroy (deletes) Terraform managed infra. Same as `terraform apply -destroy`
 
 ```sh
 terraform destroy [options]

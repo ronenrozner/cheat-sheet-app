@@ -24,13 +24,13 @@ class Hello {
 Creates a project directory for new console application
 
 ```cs
-$ dotnet new console
+dotnet new console
 ```
 
 Lists all the applications templates
 
 ```cs
-$ dotnet new list
+dotnet new list
 ```
 
 Compiling and running (make sure you are in the project directory)
@@ -69,7 +69,6 @@ var bo = false;
 | `char`    | 2 bytes          | 0 ^to^ 65535              |
 | `bool`    | 1 bit            | true / false              |
 | `string`  | 2 bytes per char | _N/A_                     |
-
 
 ### Comments
 
@@ -190,7 +189,6 @@ Console.WriteLine(name); // => John Doe
 | Trim()     | Removes all instances of specific characters from trailing and leading characters. Defaults to removing leading and trailing spaces. |
 | Split()    | Removes the provided character and creates an array out of the remaining characters on either side.                                  |
 
-
 ### Verbatim strings
 
 ```cs{.wrap}
@@ -218,4 +216,3 @@ lengthOfString.Contains("How"); // => true
 | Common Language Runtime (CLR) | Primarily locates, loads, and managed .NET objects. The CLR also handles memory management, application hosting, coordination of threads, performing security checks, and other low-level details. |
 | Managed code                  | Code that compiles and runs on .NET runtime. C#/F#/VB are examples.                                                                                                                                |
 | Unmanaged code                | Code that compiles straight to machine code and cannot be directly hosted by the .NET runtime. Contains no free memory management, garbage collection, etc. DLLs created from C/C++ are examples.  |
-

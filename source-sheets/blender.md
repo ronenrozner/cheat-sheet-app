@@ -6,9 +6,7 @@ tags:
   - 
 ---
 
-## Keyboard Shortcuts
-
-### Universal
+## Universal
 
 | Shortcut            | Action                                                                                                                        |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
@@ -53,8 +51,7 @@ tags:
 | `Ctrl` `Z`          | Undo                                                                                                                          |
 | `Ctrl` `Shift` `Z`  | Redo                                                                                                                          |
 
-
-### Object Mode
+## Object Mode
 
 | Shortcut                | Action                                                                                                                                                |
 | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -63,8 +60,8 @@ tags:
 | `Shift` `PgUp`          | Add to selection the next object key                                                                                                                  |
 | `PgDn`                  | Select the previous object key, if more than one is selected the selection is shifted up cyclically                                                   |
 | `Shift` `PgDn`          | Adds to selection the previous object key                                                                                                             |
-| <code>\`</code>         | Select all layers                                                                                                                                     |
-| `Shift` <code>\`</code> | Revert to the previous layer setting                                                                                                                  |
+| `\`                     | Select all layers                                                                                                                                     |
+| `Shift` `\`             | Revert to the previous layer setting                                                                                                                  |
 | `Tab`                   | Start or stop edit mode                                                                                                                               |
 | `A`                     | Selects or deselects all                                                                                                                              |
 | `Ctrl` `A`              | Apply size and rotation                                                                                                                               |
@@ -117,8 +114,7 @@ tags:
 | `Shift` `Z`             | Toggles shaded mode on or off                                                                                                                         |
 | `Alt` `Z`               | Toggles textured mode on or off                                                                                                                       |
 
-
-### Edit Mode - General
+## Edit Mode - General
 
 | Shortcut     | Action                                                                                             |
 | ------------ | -------------------------------------------------------------------------------------------------- |
@@ -138,8 +134,7 @@ tags:
 | `W`          | Displays specials popup menu                                                                       |
 | `Shift` `W`  | Warp, selected vertices can be bent into curves with this option                                   |
 
-
-### Edit Mode - Mesh
+## Edit Mode - Mesh
 
 | Shortcut           | Action                                                                                                                  |
 | ------------------ | ----------------------------------------------------------------------------------------------------------------------- |
@@ -174,8 +169,7 @@ tags:
 | `X`                | Erase selected                                                                                                          |
 | `Y`                | Split, this command splits the selected part of a mesh without deleting faces                                           |
 
-
-### Edit Mode - Curve
+## Edit Mode - Curve
 
 | Shortcut    | Action                                                                                 |
 | ----------- | -------------------------------------------------------------------------------------- |
@@ -194,8 +188,7 @@ tags:
 | `W`         | The special menu for curves appears                                                    |
 | `X`         | Erase selected                                                                         |
 
-
-### Edit Mode - Surface
+## Edit Mode - Surface
 
 | Shortcut    | Action                                                                                 |
 | ----------- | -------------------------------------------------------------------------------------- |
@@ -209,8 +202,7 @@ tags:
 | `W`         | The special menu for surfaces appears                                                  |
 | `X`         | Erase selected                                                                         |
 
-
-### Edit Mode - Font
+## Edit Mode - Font
 
 | Shortcut        | Action                                        |
 | --------------- | --------------------------------------------- |
@@ -225,8 +217,7 @@ tags:
 | `Alt` `U`       | Reload original data                          |
 | `Alt` `V`       | Paste text                                    |
 
-
-### VertexPaint
+## VertexPaint
 
 | Shortcut    | Action                                                                      |
 | ----------- | --------------------------------------------------------------------------- |
@@ -234,8 +225,7 @@ tags:
 | `U`         | Undo, press twice redos the undone                                          |
 | `W`         | Shared vertexcol, the colors of all faces that share vertices are blended   |
 
-
-### UV Editor
+## UV Editor
 
 | Shortcut  | Action                                                                                        |
 | --------- | --------------------------------------------------------------------------------------------- |
@@ -243,8 +233,7 @@ tags:
 | `P`       | Pin selected vertices, they will stay in place on the UV editor when executing an LSCM unwrap |
 | `Alt` `P` | Un-pin selected vertices                                                                      |
 
-
-### FaceSelect
+## FaceSelect
 
 | Shortcut | Action                                                                                                       |
 | -------- | ------------------------------------------------------------------------------------------------------------ |
@@ -253,7 +242,6 @@ tags:
 | `L`      | Select linked UVs                                                                                            |
 | `R`      | Calls a menu allowing to rotate the UV coordinates or the vertex col                                         |
 | `U`      | Calls the UV Calculation menu                                                                                |
-
 
 ## Also see
 

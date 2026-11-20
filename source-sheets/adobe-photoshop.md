@@ -28,7 +28,6 @@ tags:
 | `Alt`              | Change cancel to reset                                         |
 | `Ctrl` `F`         | Invoke the search experience                                   |
 
-
 ### Use function keys
 
 | Shortcut     | Action                  |
@@ -46,7 +45,6 @@ tags:
 | `Shift` `F5` | Fill                    |
 | `Shift` `F6` | Feather selection       |
 | `Shift` `F7` | Inverse selection       |
-
 
 ### Select tools
 
@@ -85,7 +83,6 @@ tags:
 | `Shift` `,` | First brush                                                                                     |
 | `Shift` `.` | Last brush                                                                                      |
 
-
 ### View images
 
 | Shortcut             | Action                                                                                   |
@@ -107,7 +104,6 @@ tags:
 | `End`                | Move view to lower-right corner                                                          |
 | `\`                  | Toggle layer mask on/off as rubylith (layer mask must be selected)                       |
 
-
 ### Use Puppet Warp
 
 | Shortcut   | Action                   |
@@ -117,7 +113,6 @@ tags:
 | `Ctrl` `A` | Select all pins          |
 | `Ctrl` `D` | Deselect all pins        |
 | `H`        | Temporarily hide pins    |
-
 
 ### Use Refine Edge
 
@@ -131,7 +126,6 @@ tags:
 | `J`              | Toggle radius preview on and off                        |
 | `Shift` `E`      | Toggle between Refine Radius and Erase Refinement tools |
 
-
 ### Use the Filter Gallery
 
 | Shortcut           | Action                          |
@@ -142,7 +136,6 @@ tags:
 | `Ctrl` `Z`         | Undo/Redo                       |
 | `Ctrl` `Shift` `Z` | Step forward                    |
 | `Ctrl` `Alt` `Z`   | Step backward                   |
-
 
 ### Use the Liquify filter
 
@@ -162,7 +155,6 @@ tags:
 | `Tab`          | Cycle through controls on right from top                         |
 | `Shift` `Tab`  | Cycle through controls on right from bottom                      |
 | `Alt`          | Change cancel to reset                                           |
-
 
 ### Use Vanishing Point
 
@@ -184,7 +176,6 @@ tags:
 | `Ctrl` `Alt` `T`   | Create floating selection from the current selection |
 | `Alt` `Shift`      | Constrain selection to a 15 degree rotation          |
 | `Backspace`        | Delete last node while creating plane                |
-
 
 ### Use the Camera Raw dialog box
 
@@ -245,7 +236,6 @@ tags:
 | `Ctrl` `K`               | Camera Raw preferences                                                                             |
 | `Ctrl` `Alt`             | Delete Adobe Camera Raw preferences (on open)                                                      |
 
-
 ### Use the Black-and-White dialog box
 
 | Shortcut                 | Action                                  |
@@ -253,7 +243,6 @@ tags:
 | `Ctrl` `Shift` `Alt` `B` | Open the Black-and-White dialog box     |
 | `Up/Down`                | Increase/decrease selected value by 1%  |
 | `Shift` `Up/Down`        | Increase/decrease selected value by 10% |
-
 
 ### Use Curves
 
@@ -267,7 +256,6 @@ tags:
 | `Arrows`         | Move the selected point 1 pixel        |
 | `Shift` `Arrows` | Move the selected point 10 pixels      |
 
-
 ### Transform selections, selection borders, and paths
 
 | Shortcut                 | Action                              |
@@ -280,14 +268,12 @@ tags:
 | `Ctrl` `Alt` `T`         | Free transform with duplicate data  |
 | `Ctrl` `Shift` `Alt` `T` | Transform again with duplicate data |
 
-
 ### Edit paths
 
 | Shortcut | Action                                                                                                                  |
 | -------- | ----------------------------------------------------------------------------------------------------------------------- |
 | `Ctrl`   | Switch from path selection, pen, add anchor point, delete anchor point, or convert point tools to direct selection tool |
 | `Alt`    | Switch from pen tool to freeform pen tool to convert point tool when pointer is over anchor or direction point          |
-
 
 ### Use for painting
 
@@ -303,7 +289,6 @@ tags:
 | `Ctrl` `Alt` `Backspace` | Fill from history                                    |
 | `Shift` `Backspace`      | Displays fill dialog box                             |
 | `/`                      | Lock transparent pixels on/off                       |
-
 
 ### Use for blending modes
 
@@ -337,7 +322,6 @@ tags:
 | `Shift` `Alt` `Y` | Luminosity                                                                    |
 | `Shift` `Alt` `N` | Set blending mode to Threshold for bitmap images, Normal for all other images |
 
-
 ### Format type
 
 | Shortcut                 | Action                                                             |
@@ -356,7 +340,6 @@ tags:
 | `Shift` `Alt` `Up/Down`  | Decrease or increase baseline shift 2 points or pixels             |
 | `Alt` `Left/Right`       | Decrease or increase kerning/tracking 20/1000 ems                  |
 
-
 ### Use panels
 
 | Shortcut          | Action                                                  |
@@ -366,7 +349,6 @@ tags:
 | `Shift` `Tab`     | Show/Hide all panels except the toolbox and options bar |
 | `Enter`           | Highlight options bar (select tool first)               |
 | `Shift` `Up/Down` | Increase/decrease selected values by 10                 |
-
 
 ### Use adjustment layers
 
@@ -378,7 +360,6 @@ tags:
 | `Alt` `2`   | Choose composite channel for adjustment |
 | `Backspace` | Delete adjustment layer                 |
 
-
 ### Use the Brush panel
 
 | Shortcut          | Action                                 |
@@ -388,7 +369,6 @@ tags:
 | `Caps Lock`       | Display precise cross hair for brushes |
 | `Shift` `Alt` `P` | Toggle airbrush option                 |
 
-
 ### Use the Clone Source panel
 
 | Shortcut                 | Action                                       |
@@ -397,7 +377,6 @@ tags:
 | `Alt` `Shift` `(arrows)` | Nudge Clone Source                           |
 | `Alt` `Shift` `</>`      | Rotate Clone Source                          |
 | `Alt` `Shift` `[/]`      | Scale (increase or reduce size) Clone Source |
-
 
 ### Use the Layers panel
 
@@ -421,7 +400,6 @@ tags:
 | `Ctrl` `Shift` `[/]`     | Move layer to bottom or top                                     |
 | `/`                      | Toggle lock transparency for target layer, or last applied lock |
 | `\`                      | Toggle rubylith mode for layer mask on/off                      |
-
 
 ## Also see
 

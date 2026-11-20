@@ -21,6 +21,7 @@ model.evaluate(x_test, y_test)                      # model evaluation
 ## Tensors { .cols-1 }
 
 ### Basic Operations
+
 ```
 a = tf.constant(5) + tf.constant(3)      # tf.constant is an immutable tensor storing the fixed value
 a.numpy()                                # This will return the value, which is 8
@@ -84,6 +85,7 @@ try:
 ## Deep Learning Models { .cols-1 }
 
 ### Creating Models
+
 ```
 tf.keras.Sequential                                # stack layers in a way that the computation
                                                    # will be performed sequentially
@@ -149,6 +151,7 @@ model.fit(..., callbacks=[callback], ....)                          # update lr 
 ```
 
 ### Saving and Loading Models
+
 ```
 tf.keras.models.clone_model(...)         # Clone a Functional or Sequential Model instance.
 tf.keras.models.load_model(...)          # Loads a model saved via model.save().

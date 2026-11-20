@@ -45,7 +45,6 @@ tags:
 | `Alt` `U`              | Make word uppercase                                  |
 | `Alt` `Backspace`      | Delete backwards from the cursor                     |
 
-
 ## Also see
 
 - [Keyboard shortcuts for PuTTy](http://rizwanansari.net/putty-shell-keyboard-shortcuts/) _(rizwanansari.net)_

@@ -50,7 +50,6 @@ tags:
 | `Ctrl` `Shift` `-`   | Collapse all                                    |
 | `Ctrl` `F4`          | Close active editor tab                         |
 
-
 ### General
 
 | shortcut             | description                    |
@@ -64,7 +63,6 @@ tags:
 | `Ctrl` <kbd>\`</kbd> | Quick switch current scheme    |
 | `Ctrl` `Alt` `S`     | Open Settings dialog           |
 | `Ctrl` `Tab`         | Switch between tool and tabs   |
-
 
 ### Navigation
 
@@ -103,7 +101,6 @@ tags:
 | `Ctrl` `0...9`                 | Go to numbered bookmark                   |
 | `Shift` `F11`                  | Show bookmarks                            |
 
-
 ### Multiple carets and selections
 
 | shortcut               | description                        |
@@ -113,7 +110,6 @@ tags:
 | `Alt` `J`              | Select next occurrence             |
 | `Alt` `Shift` `J`      | Unselect occurrence                |
 | `Esc`                  | Unselect all occurrences or carets |
-
 
 ### Debugging
 
@@ -129,7 +125,6 @@ tags:
 | `Ctrl` `F8`         | Toggle breakpoint   |
 | `Ctrl` `Shift` `F8` | View breakpoints    |
 
-
 ### Running
 
 | shortcut             | description                           |
@@ -142,7 +137,6 @@ tags:
 | `Alt` `Shift` `R`    | Rerun tests                           |
 | `Alt` `F11`          | Run Gulp/Grunt/npm tasks              |
 
-
 ### Usage Search
 
 | shortcut            | description              |
@@ -152,7 +146,6 @@ tags:
 | `Ctrl` `Shift` `F7` | Highlight usages in file |
 | `Ctrl` `Alt` `F7`   | Show usages              |
 
-
 ### VCS/Local History
 
 | shortcut            | description             |
@@ -161,7 +154,6 @@ tags:
 | `Ctrl` `K`          | Commit project to VCS   |
 | `Ctrl` `T`          | Update project from VCS |
 | `Alt` `Shift` `C`   | View recent changes     |
-
 
 ### Search/Replace
 
@@ -173,7 +165,6 @@ tags:
 | `Ctrl` `Shift` `F` | Find in path    |
 | `Ctrl` `R`         | Replace         |
 | `Ctrl` `Shift` `R` | Replace in path |
-
 
 ### Refactoring
 
@@ -189,4 +180,3 @@ tags:
 | `Ctrl` `Alt` `V`        | Extract Variable          |
 | `Ctrl` `Alt` `C`        | Extract Constant          |
 | `Ctrl` `Alt` `P`        | Extract Parameter         |
-

@@ -17,7 +17,6 @@ tags:
 | `H`      | Opens and focuses on a user, issue, or pull request hovercard |
 | `Esc`    | When focused on above, closes hovercard                       |
 
-
 ### Repositories
 
 | Shortcut | Action                      |
@@ -27,7 +26,6 @@ tags:
 | `G` `P`  | Go to the Pull requests tab |
 | `G` `B`  | Go to the Projects tab      |
 | `G` `W`  | Go to the Wiki tab          |
-
 
 ### Source code editing
 
@@ -42,7 +40,6 @@ tags:
 | `Ctrl` `Z`         | Undo                           |
 | `Ctrl` `Y`         | Redo                           |
 
-
 ### Source code browsing
 
 | Shortcut | Action                             |
@@ -53,7 +50,6 @@ tags:
 | `Y`      | Expand a URL to its canonical form |
 | `I`      | Show or hide comments on diffs     |
 | `B`      | Open blame view                    |
-
 
 ### Comments
 
@@ -68,7 +64,6 @@ tags:
 | `Ctrl` `G`         | Inserts a suggestions                                                        |
 | `R`                | Quote the selected text in your reply                                        |
 
-
 ### Issue and pull request lists
 
 | Shortcut   | Action                                                      |
@@ -81,7 +76,6 @@ tags:
 | `A`        | Filter by or edit assignee                                  |
 | `O`        | Open issue                                                  |
 
-
 ### Issues and pull requests
 
 | Shortcut | Action             |
@@ -90,7 +84,6 @@ tags:
 | `M`      | Set a milestone    |
 | `L`      | Apply a label      |
 | `A`      | Set an assignee    |
-
 
 ### Changes in pull requests
 
@@ -102,7 +95,6 @@ tags:
 | `K`                    | Move selection up in the list                                                          |
 | `Ctrl` `Shift` `Enter` | Add a single comment on a pull request diff                                            |
 | `Alt` `(click)`        | Toggle between collapsing and expanding all outdated review comments in a pull request |
-
 
 ### Project boards
 
@@ -131,14 +123,12 @@ tags:
 | `Ctrl` `Right/L`         | Move card to the bottom of the rightmost column    |
 | `Ctrl` `Shift` `Right/L` | Move card to the top of the rightmost column       |
 
-
 ### Notifications
 
 | Shortcut    | Action       |
 | ----------- | ------------ |
 | `E/L/Y`     | Mark as read |
 | `Shift` `M` | Mute thread  |
-
 
 ### Network graph
 
@@ -152,7 +142,6 @@ tags:
 | `Shift` `Right/L` | Scroll all the way right |
 | `Shift` `Up/K`    | Scroll all the way up    |
 | `Shift` `Down/J`  | Scroll all the way down  |
-
 
 ## Also see
 

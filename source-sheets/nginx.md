@@ -7,20 +7,25 @@ intro: nginx quick reference cheat sheet
 ### Install & Service
 
 - **Ubuntu/Debian**
+
 ```shell script
-  $ sudo apt update && sudo apt install -y nginx
+  sudo apt update && sudo apt install -y nginx
   ```
+
 - **RHEL/CentOS**
+
 ```shell script
-  $ sudo yum install -y epel-release nginx && sudo systemctl enable --now nginx
+  sudo yum install -y epel-release nginx && sudo systemctl enable --now nginx
   ```
+
 - **Service**
+
 ```shell script
-  $ sudo systemctl status nginx
-  $ sudo systemctl reload nginx
-  $ sudo systemctl restart nginx
-  $ sudo nginx -t   # test config
-  $ nginx -V        # built modules
+  sudo systemctl status nginx
+  sudo systemctl reload nginx
+  sudo systemctl restart nginx
+  sudo nginx -t   # test config
+  nginx -V        # built modules
   ```
 
 ### Key Paths
@@ -163,9 +168,9 @@ add_header Permissions-Policy "geolocation=(), microphone=(), camera=()" always;
 ### Let’s Encrypt (Certbot)
 
 ```shell script
-$ sudo apt install -y certbot python3-certbot-nginx
-$ sudo certbot --nginx -d example.com -d www.example.com
-$ sudo systemctl list-timers | grep certbot   # auto-renew
+sudo apt install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d example.com -d www.example.com
+sudo systemctl list-timers | grep certbot   # auto-renew
 ```
 
 ## Reverse Proxy
@@ -429,9 +434,9 @@ location /healthz { access_log off; }
 ### Debugging
 
 ```shell script
-$ sudo nginx -t
-$ sudo nginx -s reload
-$ tail -f /var/log/nginx/error.log
+sudo nginx -t
+sudo nginx -s reload
+tail -f /var/log/nginx/error.log
 ```
 
 ## Upstreams & LB
@@ -444,7 +449,6 @@ $ tail -f /var/log/nginx/error.log
 | `least_conn`  | least connections       |
 | `ip_hash`     | sticky by client IP     |
 | `hash key`    | hash by custom key      |
-
 
 ### Example Upstream
 
@@ -476,7 +480,6 @@ proxy_next_upstream_tries 3;
 | `$http_user_agent`    | User‑Agent                   |
 | `$request_method`     | GET/POST/...                 |
 
-
 ### Paths & Files
 
 | Variable                 | Description            |
@@ -487,15 +490,13 @@ proxy_next_upstream_tries 3;
 | `$uri`                  | Normalized URI         |
 | `$args`                 | Raw query string       |
 
-
 ### Upstream
 
-| Variable                    | Description        |
+| Variable | Description |
 | -------------------------- | ------------------ |
-| `$upstream_addr`           | Upstream server(s) |
-| `$upstream_status`         | Upstream status    |
-| `$upstream_response_time`  | Time from upstream |
-
+| `$upstream_addr` | Upstream server(s) |
+| `$upstream_status` | Upstream status |
+| `$upstream_response_time` | Time from upstream |
 
 ## Stream (TCP/UDP)
 
@@ -573,4 +574,3 @@ proxy_set_header X-Real-IP $remote_addr;
 proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
 proxy_set_header X-Forwarded-Proto $scheme;
 ```
-

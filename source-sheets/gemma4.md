@@ -9,9 +9,7 @@ tags:
   - ai
 ---
 
-## Getting Started
-
-### Quick Start
+## Quick Start
 
 ```python
 from transformers import AutoProcessor, AutoModelForCausalLM
@@ -51,7 +49,7 @@ result = processor.parse_response(response)
 # result["response"] → final answer shown to user
 ```
 
-### Introduction
+## Introduction
 
 - [Docs](https://ai.google.dev/gemma/docs/core) _(ai.google.dev)_
 - [Model Card](https://ai.google.dev/gemma/docs/core/model_card_4) _(ai.google.dev)_
@@ -60,10 +58,10 @@ result = processor.parse_response(response)
 
 Released 2026-03-31 · Apache 2.0 · Built from Gemini 3 research · 140+ languages
 
-### Install
+## Installation
 
 ```bash
-$ pip install -U transformers torch accelerate
+pip install -U transformers torch accelerate
 ```
 
 All models: `google/<model-id>` on HuggingFace
@@ -75,7 +73,7 @@ All models: `google/<model-id>` on HuggingFace
 | 31B     | `gemma-4-31b-it`     |
 | 26B A4B | `gemma-4-26b-a4b-it` |
 
-### Sampling Params
+## Sampling Params
 
 | Parameter     | Value  |
 | ------------- | ------ |
@@ -83,8 +81,7 @@ All models: `google/<model-id>` on HuggingFace
 | `top_p`       | `0.95` |
 | `top_k`       | `64`   |
 
-
-### Best Practices
+## Best Practices
 
 - Place images/audio **before** text in any prompt
 - Multi-turn: omit thought blocks from conversation history
@@ -102,38 +99,37 @@ All models: `google/<model-id>` on HuggingFace
 | 31B     | Dense     | 30.7B           | 30.7B        | 60     | 256K    | Text+Image       |
 | 26B A4B | MoE       | 25.2B           | 3.8B         | 30     | 256K    | Text+Image       |
 
-
 Sliding window: 512 tokens (E2B/E4B) · 1024 tokens (31B/26B) · Vocab: 262K (all models)
 
-### Architecture Features
+## Architecture Features
 
-#### Hybrid Attention
+### Hybrid Attention
 
 - **Local** layers: sliding window (512 or 1024 tokens)
 - **Global** layers: full context, interleaved with local
 - Final layer is always a global attention layer
 
-#### PLE — Edge Models (E2B/E4B)
+### PLE — Edge Models (E2B/E4B)
 
 - Per-Layer Embeddings: each decoder layer has its own small embedding table
 - Large static tables use fast lookups — not dense matrix multiply
 - Effective compute parameters ≪ total loaded parameters
 - Enables inference under 1.5 GB VRAM (with 4-bit quantization)
 
-#### p-RoPE & Shared KV Cache
+### p-RoPE & Shared KV Cache
 
 - Proportional RoPE (p-RoPE) on global layers for long-range coherence
 - Shared KV Cache across global layers reduces peak memory usage
 - Supports stable 256K context without performance degradation
 
-#### MoE — 26B A4B
+### MoE — 26B A4B
 
 - 128 total experts + 1 always-active shared expert
 - 8 experts activated per token at inference time
 - Speed similar to a 4B dense model, quality near 30B
 - Vision encoder: ~550M params (same as 31B)
 
-### Memory Requirements
+## Memory Requirements
 
 | Model   | BF16 (16-bit) | 8-bit   | 4-bit   |
 | ------- | ------------- | ------- | ------- |
@@ -142,10 +138,9 @@ Sliding window: 512 tokens (E2B/E4B) · 1024 tokens (31B/26B) · Vocab: 262K (al
 | 31B     | 58.3 GB       | 30.4 GB | 17.4 GB |
 | 26B A4B | 48 GB         | 25 GB   | 15.6 GB |
 
-
 Base weights only — add VRAM for KV cache.
 
-### Pick a Model
+## Pick a Model
 
 | Available VRAM  | Recommended |
 | --------------- | ----------- |
@@ -173,7 +168,6 @@ Base weights only — add VRAM for KV cache.
 | HLE no tools         | 19.5% | 8.7%    | —     | —     | —           |
 | HLE with search      | 26.5% | 17.2%   | —     | —     | —           |
 
-
 All results for instruction-tuned models with thinking mode enabled.
 
 ### Vision Benchmarks
@@ -185,7 +179,6 @@ All results for instruction-tuned models with thinking mode enabled.
 | MedXPertQA MM | 61.3% | 58.1%   | 28.7% | 23.5% |
 | OmniDocBench↓ | 0.131 | 0.149   | 0.181 | 0.290 |
 
-
 OmniDocBench = document edit distance (lower is better).
 
 ### Long Context
@@ -194,8 +187,7 @@ OmniDocBench = document edit distance (lower is better).
 | ------------ | ----- | ------- | ----- | ----- |
 | MRCR v2 128K | 66.4% | 44.1%   | 25.4% | 19.1% |
 
-
-#### Arena AI (LMSYS ELO)
+### Arena AI (LMSYS ELO)
 
 | Model           | ELO  | Open Rank |
 | --------------- | ---- | --------- |
@@ -232,9 +224,9 @@ result = processor.parse_response(response)
 # result["response"] → final answer
 ```
 
-#### Thinking output structure
+### Thinking output structure
 
-```
+```prompt
 <|channel>thought
 [Internal step-by-step reasoning — hidden from user]
 <channel|>
@@ -245,7 +237,7 @@ result = processor.parse_response(response)
 
 For 31B/26B A4B with `enable_thinking=False`, empty tags still emitted:
 
-```
+```prompt
 <|channel>thought
 <channel|>
 [Final answer]
@@ -262,7 +254,6 @@ E2B/E4B variants skip empty tags entirely when disabled.
 | `<channel\|>`          | Close thought block              |
 | `<\|turn>`             | Open conversation turn           |
 | `<turn\|>`             | Close conversation turn          |
-
 
 ### Multi-turn Rules
 
@@ -309,14 +300,14 @@ Vision encoder: ~150M params (E2B/E4B) · ~550M params (31B/26B)
 
 #### ASR prompt
 
-```
+```prompt
 Transcribe the following speech in
 {LANGUAGE} into {LANGUAGE} text.
 ```
 
-#### Translation prompt
+### Translation prompt
 
-```
+```prompt
 Transcribe in {SRC_LANG}, then
 translate to {TARGET_LANG}.
 ```
@@ -361,7 +352,7 @@ content = [
 ### HuggingFace
 
 ```bash
-$ pip install -U transformers accelerate
+pip install -U transformers accelerate
 ```
 
 #### BF16 (default)
@@ -397,10 +388,10 @@ model = AutoModelForCausalLM.from_pretrained(
 ### Ollama
 
 ```bash
-$ ollama pull gemma4           # 31B (default)
-$ ollama pull gemma4:e4b       # edge 4B variant
-$ ollama pull gemma4:e2b       # edge 2B variant
-$ ollama run  gemma4           # interactive chat
+ollama pull gemma4           # 31B (default)
+ollama pull gemma4:e4b       # edge 4B variant
+ollama pull gemma4:e2b       # edge 2B variant
+ollama run  gemma4           # interactive chat
 ```
 
 #### Custom GGUF (Modelfile)
@@ -411,8 +402,8 @@ SYSTEM "You are a coding assistant."
 ```
 
 ```bash
-$ ollama create mygemma -f Modelfile
-$ ollama run mygemma
+ollama create mygemma -f Modelfile
+ollama run mygemma
 ```
 
 ### vLLM Server
@@ -437,7 +428,6 @@ OpenAI-compatible API at `http://localhost:8000/v1`
 | Cloud Run  | Serverless GPU     |
 | GKE + vLLM | Auto-scale         |
 
-
 ### Edge & Mobile
 
 | Runtime          | Best For          |
@@ -447,7 +437,6 @@ OpenAI-compatible API at `http://localhost:8000/v1`
 | AI Edge Gallery  | On-device eval    |
 | LM Studio        | Desktop GUI       |
 | llama.cpp        | CPU/GPU hybrid    |
-
 
 ## Fine-Tuning
 
@@ -509,7 +498,6 @@ For **26B A4B** — full fine-tune breaks expert routing:
 | Chat template    | ShareGPT or OpenAI format     |
 | RL reward        | Verifiable final answer       |
 
-
 ### Vision Fine-tune Tips
 
 1. **Freeze vision first** — `finetune_vision_layers=False`
@@ -532,17 +520,16 @@ For **26B A4B** — full fine-tune breaks expert routing:
 | DataGemma     | Factual data    | Grounded via Google Data Commons    |
 | FunctionGemma | Tool calling    | Low-resource function call parsing  |
 
+## Ecosystem
 
-### Ecosystem
-
-**Libraries & Frameworks**
+### Libraries & Frameworks
 
 - ADK (Agent Development Kit)
 - JAX Gemma Library (`google-deepmind/gemma`)
 - Gemma Cookbook (`google-gemma/gemma-cookbook`)
 - `google/adk-samples` starter agents
 
-**Community Variants**
+### Community Variants
 
 - 100K+ community fine-tuned derivatives
 - RecurrentGemma (Griffin architecture)

@@ -42,7 +42,6 @@ tags:
 | `X`         | Swap colors      |
 | `D`         | Default colors   |
 
-
 ### File
 
 | Shortcut         | Action                      |
@@ -55,7 +54,6 @@ tags:
 | `Ctrl` `S`       | Save image                  |
 | `Ctrl` `S`       | Save image under a new name |
 | `Ctrl` `Q`       | Quit                        |
-
 
 ### Dialogs
 
@@ -80,7 +78,6 @@ tags:
 | `Alt` `Home`        | Home folder                         |
 | `Esc`               | Close dialog                        |
 
-
 ### View
 
 | Shortcut           | Action                |
@@ -98,7 +95,6 @@ tags:
 | `Ctrl` `Shift` `R` | Toggle rulers         |
 | `Ctrl` `Shift` `T` | Toggle guides         |
 
-
 ### Layers
 
 | Shortcut   | Action                 |
@@ -109,7 +105,6 @@ tags:
 | `End`      | Select the last layer  |
 | `Ctrl` `M` | Merge visible layers   |
 | `Ctrl` `H` | Anchor layer           |
-
 
 ### Edit
 
@@ -130,7 +125,6 @@ tags:
 | `Ctrl` `.`         | Fill with background color |
 | `Ctrl` `;`         | Fill with pattern          |
 
-
 ### Selections
 
 | Shortcut           | Action            |
@@ -142,14 +136,12 @@ tags:
 | `Ctrl` `Shift` `L` | Float selection   |
 | `Shift` `V`        | Path to selection |
 
-
 ### Plug-Ins
 
 | Shortcut           | Action              |
 | ------------------ | ------------------- |
 | `Ctrl` `F`         | Repeat last plug-in |
 | `Ctrl` `Shift` `F` | Reshow last plug-in |
-
 
 ### Help
 
@@ -158,7 +150,6 @@ tags:
 | `F1`         | Help         |
 | `Shift` `F1` | Context help |
 
-
 ## Also see
 
-- [Keyboard shortcuts for GIMP](https://www.gimpusers.com/gimp/hotkeys) _(www.gimpusers.com)_
+- [Keyboard shortcuts for GIMP](https://www.gimpusers.com/gimp/hotkeys) _(<www.gimpusers.com>)_

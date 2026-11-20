@@ -25,7 +25,6 @@ tags:
 | `Up`               | Edit your last comment, you must be in a blank text field below a thread |
 | `Ctrl` `Shift` `P` | Toggle markdown preview when editing text in a text field                |
 
-
 ### Project
 
 | Shortcut | Action                                                |
@@ -49,7 +48,6 @@ tags:
 | `G` `S`  | Go to the project snippets list                       |
 | `G` `W`  | Go to the project wiki, if enabled                    |
 
-
 ### Issues and Merge Requests
 
 | Shortcut | Action                                                             |
@@ -64,7 +62,6 @@ tags:
 | `]`      | Move to next file, merge requests only                             |
 | `[`      | Move to previous file, merge requests only                         |
 
-
 ### Project Files
 
 | Shortcut | Action                                                      |
@@ -75,14 +72,12 @@ tags:
 | `Esc`    | Go back to file list screen, only while searching for files |
 | `Y`      | Go to file permalink, only while viewing a file             |
 
-
 ### Web IDE
 
 | Shortcut       | Action                                              |
 | -------------- | --------------------------------------------------- |
 | `Ctrl` `P`     | Search for, and then open, another file for editing |
 | `Ctrl` `Enter` | Commit, when editing the commit message             |
-
 
 ### Repository Graph
 
@@ -95,13 +90,11 @@ tags:
 | `Shift` `Up`   | Scroll to top    |
 | `Shift` `Down` | Scroll to bottom |
 
-
 ### Wiki Pages
 
 | Shortcut | Action         |
 | -------- | -------------- |
 | `E`      | Edit wiki page |
-
 
 ### Filtered Search
 
@@ -110,7 +103,6 @@ tags:
 | `Ctrl` `Backspace` | Clear entire search filter |
 | `Alt` `Backspace`  | Clear one token at a time  |
 
-
 ### Epics
 
 | Shortcut | Action                                                             |
@@ -118,7 +110,6 @@ tags:
 | `R`      | Start writing a comment, if any text is selected it will be quoted |
 | `E`      | Edit description                                                   |
 | `L`      | Change a label                                                     |
-
 
 ## Also see
 

@@ -12,15 +12,15 @@ tags:
 ### Usage
 
 ```shell script
-$ find [path...] [options] [expression]
+find [path...] [options] [expression]
 ```
 
 Wildcard
 
 ```shell script
-$ find . -name "*.txt"
-$ find . -name "2020*.csv"
-$ find . -name "json_*"
+find . -name "*.txt"
+find . -name "2020*.csv"
+find . -name "json_*"
 ```
 
 ---
@@ -40,7 +40,6 @@ $ find . -name "json_*"
 | `-regex`    | find /var -regex '.\*/tmp/.\*[0-9]\*.file' | Using Regex with find. See [regex](/regex)  |
 | `-maxdepth` | find . -maxdepth 1 -name "a.txt"           | In the current directory and subdirectories |
 | `-mindepth` | find / -mindepth 3 -maxdepth 5 -name pass  | Between sub-directory level 2 and 4         |
-
 
 ### Type
 
@@ -71,25 +70,25 @@ $ find . -name "json_*"
 Find all bigger than 10MB files
 
 ```shell script
-$ find / -size +10M
+find / -size +10M
 ```
 
 Find all smaller than 10MB files
 
 ```shell script
-$ find / -size -10M
+find / -size -10M
 ```
 
 Find all files that are exactly 10M
 
 ```shell script
-$ find / -size 10M
+find / -size 10M
 ```
 
 Find Size between 100MB and 1GB
 
 ```shell script
-$ find / -size +100M -size -1G
+find / -size +100M -size -1G
 ```
 
 The `+` and `-` prefixes signify greater than and less than, as usual.
@@ -99,37 +98,37 @@ The `+` and `-` prefixes signify greater than and less than, as usual.
 Find files using name in current directory
 
 ```shell script
-$ find . -name tecmint.txt
+find . -name tecmint.txt
 ```
 
 Find files under home directory
 
 ```shell script
-$ find /home -name tecmint.txt
+find /home -name tecmint.txt
 ```
 
 Find files using name and ignoring case
 
 ```shell script
-$ find /home -iname tecmint.txt
+find /home -iname tecmint.txt
 ```
 
 Find directories using name
 
 ```shell script
-$ find / -type d -name tecmint
+find / -type d -name tecmint
 ```
 
 Find php files using name
 
 ```shell script
-$ find . -type f -name tecmint.php
+find . -type f -name tecmint.php
 ```
 
 Find all php files in directory
 
 ```shell script
-$ find . -type f -name "*.php"
+find . -type f -name "*.php"
 ```
 
 ### Permissions
@@ -137,37 +136,37 @@ $ find . -type f -name "*.php"
 Find the files whose permissions are 777.
 
 ```shell script
-$ find . -type f -perm 0777 -print
+find . -type f -perm 0777 -print
 ```
 
 Find the files without permission 777.
 
 ```shell script
-$ find / -type f ! -perm 777
+find / -type f ! -perm 777
 ```
 
 Find SUID set files.
 
 ```shell script
-$ find / -perm /u=s
+find / -perm /u=s
 ```
 
 Find SGID set files.
 
 ```shell script
-$ find / -perm /g=s
+find / -perm /g=s
 ```
 
 Find Read Only files.
 
 ```shell script
-$ find / -perm /u=r
+find / -perm /u=r
 ```
 
 Find Executable files.
 
 ```shell script
-$ find / -perm /a=x
+find / -perm /a=x
 ```
 
 ### Owners and Groups
@@ -175,31 +174,31 @@ $ find / -perm /a=x
 Find single file based on user
 
 ```shell script
-$ find / -user root -name tecmint.txt
+find / -user root -name tecmint.txt
 ```
 
 Find all files based on user
 
 ```shell script
-$ find /home -user tecmint
+find /home -user tecmint
 ```
 
 Find all files based on group
 
 ```shell script
-$ find /home -group developer
+find /home -group developer
 ```
 
 Find particular files of user
 
 ```shell script
-$ find /home -user tecmint -iname "*.txt"
+find /home -user tecmint -iname "*.txt"
 ```
 
 ### Multiple filenames
 
 ```shell script
-$ find . -type f \( -name "*.sh" -o -name "*.txt" \)
+find . -type f \( -name "*.sh" -o -name "*.txt" \)
 ```
 
 Find files with `.sh` and `.txt` extensions
@@ -207,7 +206,7 @@ Find files with `.sh` and `.txt` extensions
 ### Multiple dirs
 
 ```shell script
-$ find /opt /usr /var -name foo.scala -type f
+find /opt /usr /var -name foo.scala -type f
 ```
 
 Find files with multiple dirs
@@ -215,13 +214,13 @@ Find files with multiple dirs
 ### Empty
 
 ```shell script
-$ find . -type d -empty
+find . -type d -empty
 ```
 
 Delete all empty files in a directory
 
 ```shell script
-$ find . -type f -empty -delete
+find . -type f -empty -delete
 ```
 
 ## Find Date and Time
@@ -256,37 +255,37 @@ $ find . -type f -empty -delete
 Find last 50 days modified files
 
 ```shell script
-$ find / -mtime 50
+find / -mtime 50
 ```
 
 find last 50 days accessed files
 
 ```shell script
-$ find / -atime 50
+find / -atime 50
 ```
 
 find last 50-100 days modified files
 
 ```shell script
-$ find / -mtime +50 –mtime -100
+find / -mtime +50 –mtime -100
 ```
 
 find changed files in last 1 hour
 
 ```shell script
-$ find / -cmin -60
+find / -cmin -60
 ```
 
 find modified files in last 1 hour
 
 ```shell script
-$ find / -mmin -60
+find / -mmin -60
 ```
 
 find accessed files in last 1 hour
 
 ```shell script
-$ find / -amin -60
+find / -amin -60
 ```
 
 ## Find and
@@ -296,25 +295,25 @@ $ find / -amin -60
 Find and remove multiple files
 
 ```shell script
-$ find . -type f -name "*.mp3" -exec rm -f {} \;
+find . -type f -name "*.mp3" -exec rm -f {} \;
 ```
 
 Find and remove single file
 
 ```shell script
-$ find . -type f -name "tecmint.txt" -exec rm -f {} \;
+find . -type f -name "tecmint.txt" -exec rm -f {} \;
 ```
 
 Find and delete 100mb files
 
 ```shell script
-$ find / -type f -size +100m -exec rm -f {} \;
+find / -type f -size +100m -exec rm -f {} \;
 ```
 
 Find specific files and delete
 
 ```shell script
-$ find / -type f -name *.mp3 -size +10m -exec rm {} \;
+find / -type f -name *.mp3 -size +10m -exec rm {} \;
 ```
 
 ### Find and replace
@@ -322,13 +321,13 @@ $ find / -type f -name *.mp3 -size +10m -exec rm {} \;
 Find all files and modify the content `const` to `let`
 
 ```shell script
-$ find ./ -type f -exec sed -i 's/const/let/g' {} \;
+find ./ -type f -exec sed -i 's/const/let/g' {} \;
 ```
 
 Find readable and writable files and modify the content `old` to `new`
 
 ```shell script
-$ find ./ -type f -readable -writable -exec sed -i "s/old/new/g" {} \;
+find ./ -type f -readable -writable -exec sed -i "s/old/new/g" {} \;
 ```
 
 See also: [sed cheatsheet](/sed)
@@ -338,19 +337,19 @@ See also: [sed cheatsheet](/sed)
 Find and suffix (added `.bak`)
 
 ```shell script
-$ find . -type f -name 'file*' -exec mv {} {}.bak\;
+find . -type f -name 'file*' -exec mv {} {}.bak\;
 ```
 
 Find and rename extension (`.html` => `.gohtml`)
 
 ```shell script
-$ find ./ -depth -name "*.html" -exec sh -c 'mv "$1" "${1%.html}.gohtml"' _ {} \;
+find ./ -depth -name "*.html" -exec sh -c 'mv "$1" "${1%.html}.gohtml"' _ {} \;
 ```
 
 ### Find and move
 
 ```shell script
-$ find . -name '*.mp3' -exec mv {} /tmp/music \;
+find . -name '*.mp3' -exec mv {} /tmp/music \;
 ```
 
 Find and move it to a specific directory (`/tmp/music`)
@@ -358,7 +357,7 @@ Find and move it to a specific directory (`/tmp/music`)
 ### Find and copy
 
 ```shell script
-$ find . -name '*2020*.xml' -exec cp -r "{}" /tmp/backup \;
+find . -name '*2020*.xml' -exec cp -r "{}" /tmp/backup \;
 ```
 
 Find matching files and copy to a specific directory (`/tmp/backup`)
@@ -368,13 +367,13 @@ Find matching files and copy to a specific directory (`/tmp/backup`)
 Merge all csv files in the download directory into `merged.csv`
 
 ```shell script
-$ find download -type f -iname '*.csv' | xargs cat > merged.csv
+find download -type f -iname '*.csv' | xargs cat > merged.csv
 ```
 
 Merge all sorted csv files in the download directory into `merged.csv`
 
 ```shell script
-$ find download -type f -iname '*.csv' | sort | xargs cat > merged.csv
+find download -type f -iname '*.csv' | sort | xargs cat > merged.csv
 ```
 
 ### Find and sort
@@ -382,13 +381,13 @@ $ find download -type f -iname '*.csv' | sort | xargs cat > merged.csv
 Find and sort in ascending
 
 ```shell script
-$ find . -type f | sort
+find . -type f | sort
 ```
 
 find and sort descending
 
 ```shell script
-$ find . -type f | sort -r
+find . -type f | sort -r
 ```
 
 ### Find and chmod
@@ -396,13 +395,13 @@ $ find . -type f | sort -r
 Find files and set permissions to 644.
 
 ```shell script
-$ find / -type f -perm 0777 -print -exec chmod 644 {} \;
+find / -type f -perm 0777 -print -exec chmod 644 {} \;
 ```
 
 Find directories and set permissions to 755.
 
 ```shell script
-$ find / -type d -perm 777 -print -exec chmod 755 {} \;
+find / -type d -perm 777 -print -exec chmod 755 {} \;
 ```
 
 ### Find and compress
@@ -410,11 +409,11 @@ $ find / -type d -perm 777 -print -exec chmod 755 {} \;
 Find all `.java` files and compress it into `java.tar`
 
 ```shell script
-$ find . -type f -name "*.java" | xargs tar cvf java.tar
+find . -type f -name "*.java" | xargs tar cvf java.tar
 ```
 
 Find all `.csv` files and compress it into `cheatsheets.zip`
 
 ```shell script
-$ find . -type f -name "*.csv" | xargs zip cheatsheets.zip
+find . -type f -name "*.csv" | xargs zip cheatsheets.zip
 ```

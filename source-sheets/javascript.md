@@ -181,7 +181,7 @@ true && false; // false
 1 === '1'; // false
 ```
 
-#### Logical Operator !
+#### Logical Operator
 
 ```javascript
 let lateToWork = true;
@@ -202,7 +202,7 @@ false ?? 'I lose'; //  false
 '' ?? 'Damn it'; //  ''
 ```
 
-#### Optional Chaining ?.
+#### Optional Chaining ?
 
 ```javascript
 const obj = {
@@ -511,7 +511,6 @@ console.log(myArray[1]); // 200
 | `pop`     |     |   ✔    |       |  ✔  |
 | `unshift` |  ✔  |        |   ✔   |     |
 | `shift`   |     |   ✔    |   ✔   |     |
-
 
 ### Array.push()
 

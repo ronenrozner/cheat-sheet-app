@@ -30,9 +30,13 @@ Ensure your web server directs all requests to your application's `public/index.
 ### Windows
 
 - #### Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
+
 - #### Install & enable [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install)
+
 - #### Ensure that Docker Desktop is [configured to use WSL2](https://docs.docker.com/desktop/windows/wsl/)
-- #### In WSL2 terminal:
+
+- #### In WSL2 terminal
+
 ```shell
       $ curl -s https://laravel.build/example-app | bash
       $ cd example-app
@@ -64,9 +68,9 @@ $ ./vendor/bin/sail up
 Installation via [Composer](https://getcomposer.org)
 
 ```bash
-$ composer create-project laravel/laravel example-app
-$ cd example-app
-$ php artisan serve
+composer create-project laravel/laravel example-app
+cd example-app
+php artisan serve
 ```
 
 Access application via `http://localhost`
@@ -1321,7 +1325,7 @@ Strings, numerics, arrays, and files are evaluated like the [size](#sizevalue) r
 Field must have a minimum value.  
 Strings, numerics, arrays, and files are evaluated like the [size](#sizevalue) rule.
 
-#### mimetypes:text/plain,...
+#### mimetypes:text/plain
 
 File must match one of the given MIME types:
 
@@ -1332,7 +1336,7 @@ File must match one of the given MIME types:
 File's contents will be read and the framework will attempt to guess the MIME type, regardless of the client's provided
 MIME type.
 
-#### mimes:foo,bar,...
+#### mimes:foo,bar
 
 Field must have a MIME type corresponding to one of the listed extensions.
 
@@ -1361,11 +1365,11 @@ Field must match the authenticated user's password.
 
 Field must be empty or not present.
 
-#### prohibited_if:anotherfield,value,...
+#### prohibited_if:anotherfield,value
 
 Field must be empty or not present if the _anotherfield_ field is equal to any value.
 
-#### prohibited_unless:anotherfield,value,...
+#### prohibited_unless:anotherfield,value
 
 Field must be empty or not present unless the _anotherfield_ field is equal to any value.
 
@@ -1379,7 +1383,7 @@ A field is considered "empty" if one of the following conditions are true:
 - The value is an empty array or empty `Countable` object.
 - The value is an uploaded file with no path.
 
-#### required_with:foo,bar,...
+#### required_with:foo,bar
 
 Field must be present and not empty, only if any of the other specified fields are present and not empty
 

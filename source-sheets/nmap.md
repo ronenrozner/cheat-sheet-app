@@ -9,8 +9,7 @@ tags:
 
 ## Getting Started
 
-
-### Basic Usage : 
+### Basic Usage
 
 ```bash
 # set your target in etc/hosts
@@ -22,8 +21,7 @@ nmap -p- -T5 target
 namp -p, 80 -T5 -O target 
 ```
 
-
-### Basic Options :
+### Basic Options
 
 | Options                  | Purpose                                   |
 |:-------------------------|:------------------------------------------|
@@ -38,7 +36,7 @@ namp -p, 80 -T5 -O target
 
 ## Nmap Intermediate Options
 
-### Service Detections :
+### Service Detections
 
 | Option                       | Meaning                                  |
 |:-----------------------------|:-----------------------------------------|
@@ -48,7 +46,6 @@ namp -p, 80 -T5 -O target
 | `-O`                         | OS detection                             |
 | `-sV`                        | Service version detection                |
 | `-A`                         | equivalent to `-sV -O -sC --traceroute`  |
-
 
 ### Timing
 
@@ -86,11 +83,10 @@ namp -p, 80 -T5 -O target
 | `-PP -sn`  | **ICMP** | Timestamp Scan    | Gathering device time info (less common)       |
 | `-PM -sn`  | **ICMP** | Address Mask Scan | Determining subnet mask info from hosts        |
 | `-PS -sn`  | **TCP**  | SYN Ping Scan     | Detecting open TCP ports and live hosts        |
-| `-PA -sn ` | **TCP**  | ACK Ping Scan     | Identifying firewall rules and open ports      |
+| `-PA -sn` | **TCP**  | ACK Ping Scan     | Identifying firewall rules and open ports      |
 | `-PU -sn`  | **ICMP** | Ping Scan         | Finding hosts with open UDP services           |
 
-
-##  Investigation Exemple 
+## Investigation Exemple
 
 ### Verbose Os Quick port scan
 
@@ -121,9 +117,8 @@ Nmap done: 1 IP address (1 host up) scanned in 39.94 seconds
 
 # you can then use `nmap -A -p 22, 8009, 8080 target` on discovered ports
 ```
+
 Do not use this tool without consent. For educational purposes, this example is coming from a Try Hack Me [machine](https://tryhackme.com/room/bsidesgtthompson).
-
-
 
 ## Also See
 

@@ -15,19 +15,19 @@ tags:
 The default behavior is to run a new command with a given affinity mask
 
 ```shell
-$ taskset [mask] [command] [arguments]
+taskset [mask] [command] [arguments]
 ```
 
 #### Usage #2
 
 ```shell
-$ taskset -p [pid]
+taskset -p [pid]
 ```
 
 ---
 
 ```shell
-$ taskset -p [mask] [pid]
+taskset -p [mask] [pid]
 ```
 
 You can also retrieve the CPU affinity of an existing task
@@ -41,7 +41,6 @@ You can also retrieve the CPU affinity of an existing task
 | `-p`    | --pid       | Operate on an existing PID and do not launch a new task.                                                                                                 |
 | `-h`    | --help      | Display help text and exit.                                                                                                                              |
 | `-v`    | --version   | Print version and exit.                                                                                                                                  |
-
 
 ## Example
 
@@ -60,7 +59,7 @@ processes in `top` or `htop` tools
 _If you run the above command but get the message `bad usage`, try with PID = 1_
 
 ```shell
-$ taskset -cp 1
+taskset -cp 1
 ```
 
 ### Set CPU Affinity
@@ -74,7 +73,7 @@ $ taskset -cp 14846
 pid 14846's current affinity list: 0-15
 ```
 
-#### Change CPU affinity to 1:
+#### Change CPU affinity to 1
 
 ```shell
 $ taskset -cp 1 14846
@@ -109,13 +108,13 @@ That mean new CPU affinity list is `[5,8,12]`
 You can set affinity by range with other like a specify CPU
 
 ```shell
-$ taskset -cp 1-3,12 14846
+taskset -cp 1-3,12 14846
 ```
 
 Or
 
 ```shell
-$ taskset -cp 1-6:2 14846
+taskset -cp 1-6:2 14846
 ```
 
 The suffix ":N" specifies stride in the range, for example 0-10:3 is interpreted as 0,3,6,9 list.

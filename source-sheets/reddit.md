@@ -21,7 +21,6 @@ tags:
 | `X`         | Open or close expando     |
 | `L`         | Go to post link           |
 
-
 ### Action
 
 | Shortcut       | Action                     |
@@ -35,7 +34,6 @@ tags:
 | `H`            | Hide                       |
 | `Q`            | Open navigation            |
 | `Enter`        | Collapse or expand comment |
-
 
 ## Also see
 

@@ -23,7 +23,6 @@ tags:
 | [`resolvectl`](#resolvectl)           | Resolves domain names using the systemd-resolved service       |
 | [`busctl`](#busctl)                   | Interacts with the D-Bus message bus system                    |
 
-
 ---
 
 ## Utility Commands
@@ -41,7 +40,6 @@ tags:
 | `systemctl poweroff`  | Halt and power off the system.                                     |
 | `systemctl reboot`    | Reboot the system.                                                 |
 
-
 #### systemctl - Service Commands
 
 | Command                       | Description                                  |
@@ -57,7 +55,6 @@ tags:
 | `systemctl unmask <service>`  | Remove mask so it can start again            |
 | `systemctl list-units`        | List active units                            |
 | `systemctl list-unit-files`   | List all unit files and their enabled state  |
-
 
 ### journalctl
 
@@ -76,7 +73,6 @@ tags:
 | `journalctl --disk-usage`  | Show disk usage of journal                |
 | `journalctl --since today` | Show logs since today                     |
 
-
 ### busctl
 
 - Inspect and monitor D-Bus (Desktop Bus) for debugging or introspection.
@@ -88,7 +84,6 @@ tags:
 | `busctl monitor [SERVICE...]`  | Dump live message traffic, Ctrl+C to stop          |
 | `busctl capture [SERVICE...]`  | Capture bus traffic to a pcap file                 |
 | `busctl tree [SERVICE...]`     | Show object tree exported by service(s)            |
-
 
 ### loginctl{#loginctl .col-span-2 .row-span-2}
 
@@ -105,7 +100,6 @@ tags:
 | `loginctl lock-session <ID>`      | Lock the specified session                     |
 | `loginctl unlock-session <ID>`    | Unlock the specified session                   |
 
-
 ### systemd-analyze{#systemd-analyze .col-span-2}
 
 - Analyze system boot performance and unit dependencies.
@@ -116,7 +110,6 @@ tags:
 | `systemd-analyze blame`           | List services ordered by startup time |
 | `systemd-analyze plot > boot.svg` | Generate SVG visual of boot sequence  |
 
-
 ### systemd-cgtop{#systemd-cgtop .col-span-2}
 
 - Real-time monitoring of resource usage by cgroups (CPU, memory, I/O).
@@ -126,7 +119,6 @@ tags:
 | `systemd-cgtop`            | Monitor top cgroups resource usage |
 | `systemd-cgtop -c`         | Sort cgroups by CPU usage          |
 | `systemd-cgtop -d <delay>` | Change refresh delay interval      |
-
 
 ### timedatectl{#timedatectl .col-span-2}
 
@@ -142,7 +134,6 @@ tags:
 | `timedatectl set-ntp true`          | Enable NTP sync                 |
 | `timedatectl set-ntp false`         | Disable NTP sync                |
 
-
 ### resolvectl{#resolvectl .col-span-2}
 
 - Interact with systemd-resolved DNS resolver service.
@@ -155,7 +146,6 @@ tags:
 | `resolvectl domain <interface> <name>` | Set search domain(s) for an interface           |
 | `resolvectl flush-caches`              | Clear the DNS cache managed by systemd-resolved |
 | `resolvectl reset-statistics`          | Reset all DNS resolution statistics             |
-
 
 ### hostnamectl{#hostnamectl .col-span-4}
 
@@ -172,7 +162,6 @@ tags:
 | `hostnamectl set-hostname <NAME> --pretty`    | Set the pretty (user-friendly) hostname          |
 | `hostnamectl set-chassis <TYPE>`              | Set chassis type (e.g., desktop, laptop, server) |
 
-
 #### ↓ Description
 
 ```markdown
@@ -180,7 +169,6 @@ tags:
 - Transient - Temporary hostname set at runtime (often by DHCP or manually). Lost on reboot.
 - Pretty - A user-friendly, display name (can include spaces and special characters).
 ```
-
 
 ### systemd-run{#systemd-run .col-span-4}
 
@@ -193,7 +181,6 @@ tags:
 | `systemd-run -p MemoryMax=100M script.sh`                | Run a memory-hungry task with a memory usage limit |
 | `systemd-run --on-calendar='YYYY-MM-DD HH:MM' script.sh` | Schedule script to run at a specific date and time |
 | `systemd-run -E VAR=value script.sh`                     | Run a script with environment variables set        |
-
 
 #### Types of systemd limits{.col-span-3}
 

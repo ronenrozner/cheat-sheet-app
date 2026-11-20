@@ -35,7 +35,6 @@ tags:
 | `Alt` `B`         | Paint bucket tool - fill material, paint all matching adjacent faces               |
 | `Shift` `B`       | Paint bucket tool - replace material, paint all matching faces in the model        |
 
-
 ### General II
 
 | Shortcut              | Action                                                                                      |
@@ -61,7 +60,6 @@ tags:
 | `(arrows)` `T`        | Tape measure tool - lock direction                                                          |
 | `Z`                   | Zoom tool                                                                                   |
 | `Shift` `Z`           | Zoom tool - combine with click-drag mouse to change field of view                           |
-
 
 ## Also see
 

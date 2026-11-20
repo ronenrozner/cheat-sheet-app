@@ -32,7 +32,7 @@ $ agent --plan "Refactor the payment module"
 #### macOS / Linux / WSL
 
 ```bash{.wrap}
-$ curl https://cursor.com/install -fsS | bash
+curl https://cursor.com/install -fsS | bash
 ```
 
 #### Windows (PowerShell)
@@ -85,7 +85,6 @@ $ agent update
 | `--model <model>`    | Model to use (e.g., `sonnet-4`)       |
 | `--list-models`      | List available models and exit        |
 
-
 ### Worktree & Sandbox
 
 | Flag                    | Description                           |
@@ -97,7 +96,6 @@ $ agent update
 | `--trust`               | Trust workspace without prompting     |
 | `--approve-mcps`        | Auto-approve all MCP servers          |
 
-
 ### Output & Permissions
 
 | Flag                      | Description                             |
@@ -108,7 +106,6 @@ $ agent update
 | `--yolo`                  | Alias for `--force`                     |
 | `--api-key <key>`         | Auth key (or `CURSOR_API_KEY`)          |
 | `-H, --header <h>`        | Custom request header (`Name: Value`)   |
-
 
 ## Commands
 
@@ -137,7 +134,6 @@ $ agent update
 | `agent uninstall-shell-integration` | Remove shell integration                |
 | `agent acp`                         | Start ACP server (JSON-RPC over stdio)  |
 
-
 ### Session Management
 
 ```bash
@@ -157,11 +153,11 @@ $ agent resume
 ### Auth & Account
 
 ```bash
-$ agent login
-$ agent logout
-$ agent status     # or: agent whoami
-$ agent about      # version + account info
-$ agent models     # list available models
+agent login
+agent logout
+agent status     # or: agent whoami
+agent about      # version + account info
+agent models     # list available models
 ```
 
 ## Execution Modes
@@ -171,8 +167,8 @@ $ agent models     # list available models
 Full agentic access — reads files, writes code, runs shell commands, and uses all tools.
 
 ```bash
-$ agent
-$ agent "Fix the bug in auth.ts"
+agent
+agent "Fix the bug in auth.ts"
 ```
 
 Default mode when no `--mode` flag is given.
@@ -182,8 +178,8 @@ Default mode when no `--mode` flag is given.
 Read-only analysis. Proposes a plan without making any edits to the codebase.
 
 ```bash
-$ agent --plan
-$ agent --mode=plan "Refactor auth"
+agent --plan
+agent --mode=plan "Refactor auth"
 ```
 
 Cannot modify files or run commands.
@@ -193,8 +189,8 @@ Cannot modify files or run commands.
 Question & answer style. Explains code, answers questions — no edits, no shell.
 
 ```bash
-$ agent --mode=ask
-$ agent --mode=ask "How does caching work?"
+agent --mode=ask
+agent --mode=ask "How does caching work?"
 ```
 
 Best for understanding code without risk.
@@ -290,7 +286,7 @@ Worktree config in `.cursor/worktrees.json`:
 
 Control what's copied to a new worktree:
 
-```
+```shell
 # .worktreeinclude (glob patterns)
 .env
 .env.local
@@ -323,7 +319,6 @@ Shell controls:
 | `Ctrl+C` | Cancel current shell command |
 | `Ctrl+O` | Expand / view full output    |
 | `Tab`    | Add command to allowlist     |
-
 
 ### Shell Notes
 
@@ -420,7 +415,7 @@ $ agent --api-key "$CURSOR_API_KEY" acp
 
 **Request flow:**
 
-```
+```shell
 initialize
 authenticate (cursor_login)
 session/new  or  session/load
@@ -449,7 +444,6 @@ Cursor extension methods sent over ACP:
 | `cursor/update_todos`   | Notify   | Update todo list state |
 | `cursor/task`           | Notify   | Subagent task status   |
 | `cursor/generate_image` | Notify   | Image generation event |
-
 
 Minimal Node.js client:
 

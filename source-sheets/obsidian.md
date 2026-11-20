@@ -24,7 +24,6 @@ tags:
 | `Ctrl` `E`           | Toggle edit or preview mode |
 | `Ctrl` `,`           | Open settings               |
 
-
 ### Editing
 
 | Shortcut      | Action                          |
@@ -35,7 +34,6 @@ tags:
 | `Ctrl` `]`    | Indent                          |
 | `Ctrl` `[`    | Unindent                        |
 | `Alt` `Enter` | Jump into the selected backlink |
-
 
 ## Also see
 

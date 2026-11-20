@@ -1,6 +1,6 @@
 ---
 title: Emmet
-intro: [Emmet](https://emmet.io/) is a web-developer’s toolkit for boosting HTML & CSS code writing, which allows you to write large HTML code blocks at speed of light using well-known CSS selectors.
+intro: Emmet is a web-developer’s toolkit for boosting HTML & CSS code writing, which allows you to write large HTML code blocks at speed of light using well-known CSS selectors.
 tags:
   - snippets
   - coding
@@ -9,9 +9,7 @@ tags:
   - abbr
 ---
 
-## Emmet Syntax
-
-### Getting started
+## Getting started
 
 Let us start to improve your development to the speed of light.
 
@@ -20,9 +18,11 @@ Let us start to improve your development to the speed of light.
 - [Emmet for Coda](https://emmet.io/download/coda/) _(emmet.io)_
 - [Emmet for Atom](https://github.com/emmetio/emmet-atom#readme) _(github.com)_
 
+## Emmet Syntax
+
 ### Multiplication: \*
 
-<code>ul>li\*5</code>
+`ul>li\*5`
 
 ```html
 <ul>
@@ -172,7 +172,7 @@ Let us start to improve your development to the speed of light.
 
 ### Grouping: ()
 
-<code>div>(header>ul>li\*2>a)+footer>p</code>
+`div>(header>ul>li\*2>a)+footer>p`
 
 ```html
 <div>
@@ -188,7 +188,7 @@ Let us start to improve your development to the speed of light.
 </div>
 ```
 
-<code>(div>dl>(dt+dd)\*4)+footer>p</code>
+`(div>dl>(dt+dd)\*4)+footer>p`
 
 ```html
 <div>
@@ -210,7 +210,7 @@ Let us start to improve your development to the speed of light.
 
 ### Indexing: $
 
-<code>ul>li.item$\*3</code>
+`ul>li.item$\*3`
 
 ```html
 <ul>
@@ -220,7 +220,7 @@ Let us start to improve your development to the speed of light.
 </ul>
 ```
 
-<code>h$[title=item$]{Header $}\*3</code>
+`h$[title=item$]{Header $}\*3`
 
 ```html
 <h1 title="item1">Header 1</h1>
@@ -228,7 +228,7 @@ Let us start to improve your development to the speed of light.
 <h3 title="item3">Header 3</h3>
 ```
 
-<code>ul>li.item$$$\*3</code>
+`ul>li.item$$$\*3`
 
 ```html
 <ul>
@@ -238,7 +238,7 @@ Let us start to improve your development to the speed of light.
 </ul>
 ```
 
-<code>ul>li.item$@-\*3</code>
+`ul>li.item$@-\*3`
 
 ```html
 <ul>
@@ -248,7 +248,7 @@ Let us start to improve your development to the speed of light.
 </ul>
 ```
 
-<code>ul>li.item$@2\*3</code>
+`ul>li.item$@2\*3`
 
 ```html
 <ul>
@@ -260,4 +260,5 @@ Let us start to improve your development to the speed of light.
 
 ## Also see
 
+- [Emmet](https://emmet.io/) _(emmet.io)_
 - [Emmet Cheat sheet](https://docs.emmet.io/cheat-sheet/) _(docs.emmet.io)_

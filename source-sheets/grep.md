@@ -17,19 +17,19 @@ tags:
 Search standard output (i.e. a stream of text)
 
 ```shell script
-$ grep [options] search_string
+grep [options] search_string
 ```
 
 Search for an exact string in file:
 
 ```shell script
-$ grep [options] search_string path/to/file
+grep [options] search_string path/to/file
 ```
 
 Print lines in myfile.txt containing the string "mellon"
 
 ```shell script
-$ grep 'mellon' myfile.txt
+grep 'mellon' myfile.txt
 ```
 
 Wildcards are accepted in filename.
@@ -66,42 +66,42 @@ Please refer to the full version of the regex cheat sheet for more complex requi
 | -               | -                                      |
 | --------------- | -------------------------------------- |
 | .               | Any character.                         |
-| `?            ` | Optional and can only occur once.      |
-| `*            ` | Optional and can occur more than once. |
-| `+            ` | Required and can occur more than once. |
+| `?` | Optional and can only occur once.      |
+| `*` | Optional and can occur more than once. |
+| `+` | Required and can occur more than once. |
 
 ### Quantifiers
 
 | -               | -                                            |
 | --------------- | -------------------------------------------- |
-| `{n}          ` | Previous item appears exactly n times.       |
-| `{n,}         ` | Previous item appears n times or more.       |
-| `{,m}         ` | Previous item appears n times maximum.       |
-| `{n,m}        ` | Previous item appears between n and m times. |
+| `{n}` | Previous item appears exactly n times.       |
+| `{n,}` | Previous item appears n times or more.       |
+| `{,m}` | Previous item appears n times maximum.       |
+| `{n,m}` | Previous item appears between n and m times. |
 
 ### POSIX
 
 | -               | -                                         |
 | --------------- | ----------------------------------------- |
-| `[:alpha:]   `  | Any lower and upper case letter.          |
-| `[:digit:]   `  | Any number.                               |
-| `[:alnum:]   `  | Any lower and upper case letter or digit. |
-| `[:space:]    ` | Any whites­pace.                          |
+| `[:alpha:]`  | Any lower and upper case letter.          |
+| `[:digit:]`  | Any number.                               |
+| `[:alnum:]`  | Any lower and upper case letter or digit. |
+| `[:space:]` | Any whites­pace.                          |
 
 ### Character
 
 | -               | -                                         |
 | --------------- | ----------------------------------------- |
-| `[A-Z­a-z]    ` | Any lower and upper case letter.          |
-| `[0-9]        ` | Any number.                               |
+| `[A-Z­a-z]` | Any lower and upper case letter.          |
+| `[0-9]` | Any number.                               |
 | `[0-9­A-Z­a-z]` | Any lower and upper case letter or digit. |
 
 ### Position
 
 |      |                    |
 | ---- | ------------------ |
-| `^ ` | Beginning of line. |
-| `$ ` | End of line.       |
+| `^` | Beginning of line. |
+| `$` | End of line.       |
 | `^$` | Empty line.        |
 | `\<` | Start of word.     |
 | `\>` | End of word.       |

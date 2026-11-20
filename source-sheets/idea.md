@@ -53,7 +53,6 @@ tags:
 | `Ctrl` `Shift` `-`         | Collapse all                                     |
 | `Ctrl` `F4`                | Close active editor tab                          |
 
-
 ### Usage Search
 
 | shortcut                   | description                     |
@@ -61,7 +60,6 @@ tags:
 | `Alt` `F7` _/_ `Ctrl` `F7` | Find usages/Find usages in file |
 | `Ctrl` `Shift` `F7`        | Highlight usages in file        |
 | `Ctrl` `Alt` `F7`          | Show usages                     |
-
 
 ### Navigation
 
@@ -99,7 +97,6 @@ tags:
 | `Ctrl` `0...9`                  | Go to numbered bookmark                   |
 | `Shift` `F11`                   | Show bookmarks                            |
 
-
 ### Search/Replace
 
 | shortcut           | description               |
@@ -110,7 +107,6 @@ tags:
 | `Ctrl` `R`         | Replace                   |
 | `Ctrl` `Shift` `F` | Find in path              |
 | `Ctrl` `Shift` `R` | Replace in path           |
-
 
 ### Live Templates
 
@@ -125,7 +121,6 @@ tags:
 | `itli`           | Iterate elements of java.util.List                |
 | `psf`            | public static final                               |
 | `thr`            | throw new                                         |
-
 
 ### Refactoring
 
@@ -143,7 +138,6 @@ tags:
 | `Ctrl` `Alt` `C` | Extract Constant  |
 | `Ctrl` `Alt` `P` | Extract Parameter |
 
-
 ### Debugging
 
 | shortcut                      | description              |
@@ -156,7 +150,6 @@ tags:
 | `Ctrl` `F8`                   | Toggle breakpoint        |
 | `Ctrl` `Shift` `F8`           | View breakpoints         |
 
-
 ### Compile and Run
 
 | shortcut                     | description                              |
@@ -167,7 +160,6 @@ tags:
 | `Shift` `F10` _/_ `F9`       | Run/Debug                                |
 | `Ctrl` `Shift` `F10`         | Run context configuration from editor    |
 
-
 ### VCS/Local History
 
 | shortcut            | description           |
@@ -176,7 +168,6 @@ tags:
 | `Ctrl` `T`          | Update from VCS       |
 | `Alt` `Shift` `C`   | View recent changes   |
 | `Alt` <kbd>\`</kbd> | VCS Operations Popup  |
-
 
 ### General
 
@@ -193,4 +184,3 @@ tags:
 | `Ctrl` `Alt` `Shift` `S` | Open Project Structure dialog  |
 | `Ctrl` `Shift` `A`       | Find Action                    |
 | `Ctrl` `Tab`             | Switch between tool and tabs   |
-

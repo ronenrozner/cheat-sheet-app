@@ -28,7 +28,6 @@ tags:
 | `Ctrl` `Shift` `N` | Create a new directory                                                              |
 | `Ctrl` `O`         | Enable directory comparison                                                         |
 
-
 ### General Shortcuts II
 
 | Shortcut      | Action                                                                                |
@@ -48,7 +47,6 @@ tags:
 | `Down`        | Moves down one item in the current view                                               |
 | `Left`        | Nothing in a files view, up on level in a tree view                                   |
 | `Right`       | Down one level in a tree view if there are subfolders, nothing if there are none      |
-
 
 ## Also see
 

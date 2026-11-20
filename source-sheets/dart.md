@@ -143,8 +143,8 @@ print(2 <= 3); //Print: true - Less than or equal to
 
 ```dart
 // !expr inverts the expression (changes false to true, and vice versa)
-// ||	logical OR
-// &&	logical AND
+// || logical OR
+// && logical AND
 bool isOutOfStock = false;
 int quantity = 3;
 if (!isOutOfStock && (quantity == 2 || quantity == 3)) {

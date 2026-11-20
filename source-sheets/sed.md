@@ -15,17 +15,17 @@ tags:
 Syntax
 
 ```shell script
-$ sed [options] command [input-file]
+sed [options] command [input-file]
 ```
 
 With pipeline
 
 ```shell script
-$ cat report.txt | sed 's/Nick/John/g'
+cat report.txt | sed 's/Nick/John/g'
 ```
 
 ```shell script
-$ echo '123abc' | sed 's/[0-9]+//g'
+echo '123abc' | sed 's/[0-9]+//g'
 ```
 
 ### Option Examples
@@ -37,7 +37,6 @@ $ echo '123abc' | sed 's/[0-9]+//g'
 | `-n`   | sed -n '3 p' config.conf                   | Suppress default pattern space printing |
 | `-f`   | sed -f script.sed config.conf              | Execute sed script file                 |
 | `-e`   | sed -e 'command1' -e 'command2' input-file | Execute multiple sed commands           |
-
 
 ### Multiple commands
 
@@ -62,11 +61,11 @@ Use `-f` to execute sed script file
 ### Examples
 
 ```shell script
-$ sed 's/old/new/g' file.txt
-$ sed 's/old/new/g' file.txt > new.txt
+sed 's/old/new/g' file.txt
+sed 's/old/new/g' file.txt > new.txt
 
-$ sed 's/old/new/g' -i file.txt
-$ sed 's/old/new/g' -i.backup file.txt
+sed 's/old/new/g' -i file.txt
+sed 's/old/new/g' -i.backup file.txt
 ```
 
 See: [Sed examples](#sed-examples)
@@ -84,7 +83,6 @@ See: [Sed examples](#sed-examples)
 | `a`     | sed '2 a new-line' input.txt           | Append line after           |
 | `i`     | sed '2 i new-line' input.txt           | Insert line before          |
 
-
 ### Space commands
 
 | Command | Description                                                  |
@@ -101,7 +99,7 @@ See also: [File spacing](#file-spacing)
 ### Flags
 
 ```shell script
-$ sed 's/old/new/[flags]' [input-file]
+sed 's/old/new/[flags]' [input-file]
 ```
 
 ---
@@ -143,43 +141,43 @@ Use `\1`, `\2` in replacement to refer the group |
 Replace all occurrences of a string
 
 ```shell script
-$ sed 's/old/new/g' file.txt
+sed 's/old/new/g' file.txt
 ```
 
 Replace only the nth occurrence of a string
 
 ```shell script
-$ sed 's/old/new/2' file.txt
+sed 's/old/new/2' file.txt
 ```
 
 Replace a string only on the 5th line
 
 ```shell script
-$ sed '5 s/old/new/' file.txt
+sed '5 s/old/new/' file.txt
 ```
 
 Replace "world" with "universe" but only if the line begins with "hello"
 
 ```shell script
-$ sed '/hello/s/world/universe/' file.txt
+sed '/hello/s/world/universe/' file.txt
 ```
 
 Remove "\" from the end of each line
 
 ```shell script
-$ sed 's/\\$//' file.txt
+sed 's/\\$//' file.txt
 ```
 
 Remove all whitespace from beginning of each line
 
 ```shell script
-$ sed 's/^\s*//' file.txt
+sed 's/^\s*//' file.txt
 ```
 
 Remove comments. Even those that are at the end of a line
 
 ```shell script
-$ sed 's/#.*$//' file.txt
+sed 's/#.*$//' file.txt
 ```
 
 ### Search for text
@@ -187,19 +185,19 @@ $ sed 's/#.*$//' file.txt
 Search for a string and only print the lines that were matched
 
 ```shell script
-$ sed -n '/hello/p' file.txt
+sed -n '/hello/p' file.txt
 ```
 
 Case insensitive search
 
 ```shell script
-$ sed -n '/hello/Ip' file.txt
+sed -n '/hello/Ip' file.txt
 ```
 
 Search for a string but only output lines that do not match
 
 ```shell script
-$ sed -n '/hello/!p' file.txt
+sed -n '/hello/!p' file.txt
 ```
 
 ### Appending lines
@@ -207,19 +205,19 @@ $ sed -n '/hello/!p' file.txt
 Append line after line 2
 
 ```shell script
-$ sed '2a Text after line 2' file.txt
+sed '2a Text after line 2' file.txt
 ```
 
 Append line at the end of the file
 
 ```shell script
-$ sed '$a THE END!' file.txt
+sed '$a THE END!' file.txt
 ```
 
 Append line after every 3rd line starting from line 3
 
 ```shell script
-$ sed '3~3a Some text' file.txt
+sed '3~3a Some text' file.txt
 ```
 
 ### Numbering
@@ -227,25 +225,25 @@ $ sed '3~3a Some text' file.txt
 Number line of a file (simple left alignment)
 
 ```shell script
-$ sed = file.txt | sed 'N;s/\n/\t/'
+sed = file.txt | sed 'N;s/\n/\t/'
 ```
 
 Number line of a file (number on left, right-aligned)
 
 ```shell script
-$ sed = file.txt | sed 'N; s/^/   /; s/ *\(.\{6,\}\)\n/\1  /'
+sed = file.txt | sed 'N; s/^/   /; s/ *\(.\{6,\}\)\n/\1  /'
 ```
 
 Number line of file, but only print numbers if line is not blank
 
 ```shell script
-$ sed '/./=' file.txt | sed '/./N; s/\n/ /'
+sed '/./=' file.txt | sed '/./N; s/\n/ /'
 ```
 
 Count lines (emulates "wc -l")
 
 ```shell script
-$ sed -n '$='
+sed -n '$='
 ```
 
 ### Prepending lines
@@ -253,13 +251,13 @@ $ sed -n '$='
 Insert text before line 5
 
 ```shell script
-$ sed '5i line number five' file.txt
+sed '5i line number five' file.txt
 ```
 
 Insert "Example: " before each line that contains "hello"
 
 ```shell script
-$ sed '/hello/i Example: ' file.txt
+sed '/hello/i Example: ' file.txt
 ```
 
 ### Deleting lines
@@ -267,37 +265,37 @@ $ sed '/hello/i Example: ' file.txt
 Delete line 5-7 in file
 
 ```shell script
-$ sed '5,7d' file.txt
+sed '5,7d' file.txt
 ```
 
 Delete every 2nd line starting with line 3
 
 ```shell script
-$ sed '3~2d' file.txt
+sed '3~2d' file.txt
 ```
 
 Delete the last line in file
 
 ```shell script
-$ sed '$d' file.txt
+sed '$d' file.txt
 ```
 
 Delete lines starting with "Hello"
 
 ```shell script
-$ sed '/^Hello/d' file.txt
+sed '/^Hello/d' file.txt
 ```
 
 Delete all empty lines
 
 ```shell script
-$ sed '/^$/d' file.txt
+sed '/^$/d' file.txt
 ```
 
 Delete lines starting with "#"
 
 ```shell script
-$ sed '/^#/d' file.txt
+sed '/^#/d' file.txt
 ```
 
 ### File spacing
@@ -305,43 +303,43 @@ $ sed '/^#/d' file.txt
 Double space
 
 ```shell script
-$ sed G
+sed G
 ```
 
 Delete all blank lines and double space
 
 ```shell script
-$ sed '/^$/d;G'
+sed '/^$/d;G'
 ```
 
 Triple space a file
 
 ```shell script
-$ sed 'G;G'
+sed 'G;G'
 ```
 
 Undo double-spacing
 
 ```shell script
-$ sed 'n;d'
+sed 'n;d'
 ```
 
 Insert a blank line above line which matches "regex"
 
 ```shell script
-$ sed '/regex/{x;p;x;}'
+sed '/regex/{x;p;x;}'
 ```
 
 Insert a blank line below line which matches "regex"
 
 ```shell script
-$ sed '/regex/G'
+sed '/regex/G'
 ```
 
 Insert a blank line around line which matches "regex"
 
 ```shell script
-$ sed '/regex/{x;p;x;G;}'
+sed '/regex/{x;p;x;G;}'
 ```
 
 ## Also see

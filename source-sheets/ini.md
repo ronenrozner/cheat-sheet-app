@@ -123,7 +123,7 @@ foo = bar
 | `\"`     | double quotes                                                                                    |
 | `\0`     | null character                                                                                   |
 | `\a`     | ringtone/alert/sound                                                                             |
-| `\b`     | Backspace, [Bell character] for some applications (https://en.wikipedia.org/wiki/Bell_character) |
+| `\b`     | Backspace, [Bell character] for some applications (<https://en.wikipedia.org/wiki/Bell_character>) |
 | `\t`     | tab character                                                                                    |
 | `\r`     | carriage return                                                                                  |
 | `\n`     | newline                                                                                          |

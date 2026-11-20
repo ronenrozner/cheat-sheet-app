@@ -11,8 +11,8 @@ tags:
 
 ### Have a try
 
-```shell script
-$ awk -F: '{print $1, $NF}' /etc/passwd
+```shell
+awk -F: '{print $1, $NF}' /etc/passwd
 ```
 
 ---
@@ -26,10 +26,9 @@ $ awk -F: '{print $1, $NF}' /etc/passwd
 | `$NF`         | Last field                |
 | `/etc/passwd` | Input data file           |
 
-
 ### Awk program
 
-```
+``` shell
 BEGIN          {<initializations>}
    <pattern 1> {<program actions>}
    <pattern 2> {<program actions>}
@@ -39,7 +38,7 @@ END            {< final actions >}
 
 #### Example
 
-```
+``` shell
 awk '
     BEGIN { print "\n>>>Start" }
     !/(login|shutdown)/ { print NR, $0 }
@@ -63,7 +62,7 @@ $0/NR ▶ │  2   │  google.com      │  25   │
 
 ---
 
-```
+``` shell
 # First and last field
 awk -F: '{print $1,$NF}' /etc/passwd
 
@@ -81,7 +80,7 @@ See: [Variables](#awk-variables)
 
 ### Awk program examples
 
-```
+``` shell
 awk 'BEGIN {print "hello world"}'        # Prints "hello world"
 awk -F: '{print $1}' /etc/passwd         # -F: Specify field separator
 
@@ -97,7 +96,7 @@ awk -F: '{print $1} END { print "-done-"}' /etc/passwd
 
 ### Conditions
 
-```
+``` shell
 awk -F: '$3>30 {print $1}' /etc/passwd
 ```
 
@@ -105,7 +104,7 @@ See: [Conditions](#awk-conditions)
 
 ### Generate 1000 spaces
 
-```
+``` shell
 awk 'BEGIN{
     while (a++ < 1000)
         s=s " ";
@@ -117,7 +116,7 @@ See: [Loops](#awk-loops)
 
 ### Arrays
 
-```
+``` shell
 awk 'BEGIN {
    fruits["mango"] = "yellow";
    fruits["orange"] = "orange"
@@ -131,7 +130,7 @@ See: [Arrays](#awk-arrays)
 
 ### Functions
 
-```
+``` shell
 # => 5
 awk 'BEGIN{print length("hello")}'
 # => HELLO
@@ -152,14 +151,14 @@ See: [Functions](#awk-functions)
 | `$1, $2...$NF` | First, second… last field                           |
 | `NR`           | `N`umber of `R`ecords                               |
 | `NF`           | `N`umber of `F`ields                                |
-| `OFS`          | `O`utput `F`ield `S`eparator   
- _(default " ")_   |
-| `FS`           | input `F`ield `S`eparator   
- _(default " ")_      |
-| `ORS`          | `O`utput `R`ecord `S`eparator   
- _(default "\n")_ |
-| `RS`           | input `R`ecord `S`eparator   
- _(default "\n")_    |
+| `OFS`          | `O`utput `F`ield `S`eparator                        |
+|_(default " ")_ |                                                     |
+| `FS`           | input `F`ield `S`eparator                           |
+|_(default " ")_ |                                                     |
+| `ORS`          | `O`utput `R`ecord `S`eparator                       |
+|_(default "\n")_|                                                     |
+| `RS`           | input `R`ecord `S`eparator                          |
+|_(default "\n")_|                                                     |
 | `FILENAME`     | Name of the file                                    |
 
 ### Expressions
@@ -174,7 +173,7 @@ See: [Functions](#awk-functions)
 | `END{print NR}`     | Total records                      |
 | `BEGIN{print OFMT}` | Output format                      |
 | `{print NR, $0}`    | Line number                        |
-| `{print NR "	" $0}`  | Line number (tab)                  |
+| `{print NR " " $0}` | Line number (tab)                  |
 | `{$1 = NR; print}`  | Replace 1st field with line number |
 | `$NF > 4`           | Last field > 4                     |
 | `NR % 2 == 0`       | Even records                       |
@@ -186,7 +185,7 @@ See: [Functions](#awk-functions)
 
 Print sum and average
 
-```
+``` shell
 awk -F: '{sum += $3}
      END { print sum, sum/NR }
 ' /etc/passwd
@@ -194,7 +193,7 @@ awk -F: '{sum += $3}
 
 Printing parameters
 
-```
+``` shell
 awk 'BEGIN {
     for (i = 1; i < ARGC; i++)
         print ARGV[i] }' a b c
@@ -202,14 +201,14 @@ awk 'BEGIN {
 
 Output field separator as a comma
 
-```
+``` shell
 awk 'BEGIN { FS=":";OFS=","}
     {print $1,$2,$3,$4}' /etc/passwd
 ```
 
 Position of match
 
-```
+``` shell
 awk 'BEGIN {
     if (match("One Two Three", "Tw"))
         print RSTART }'
@@ -217,7 +216,7 @@ awk 'BEGIN {
 
 Length of match
 
-```
+``` shell
 awk 'BEGIN {
     if (match("One Two Three", "re"))
         print RLENGTH }'
@@ -230,12 +229,10 @@ awk 'BEGIN {
 | `ARGC`    | Number or arguments                                       |
 | `ARGV`    | Array of arguments                                        |
 | `FNR`     | `F`ile `N`umber of `R`ecords                              |
-| `OFMT`    | Format for numbers   
- _(default "%.6g")_                |
+| `OFMT`    | Format for numbers _(default "%.6g")_                     |
 | `RSTART`  | Location in the string                                    |
 | `RLENGTH` | Length of match                                           |
-| `SUBSEP`  | Multi-dimensional array separator   
- _(default "\034")_ |
+| `SUBSEP`  | Multi-dimensional array separator _(default "\034")_      |
 | `ARGIND`  | Argument Index                                            |
 
 ### GNU awk only
@@ -250,7 +247,7 @@ awk 'BEGIN {
 
 ### Defining variable
 
-```
+``` shell
 awk -v var1="Hello" -v var2="Wold" '
     END {print var1, var2}
 ' </dev/null
@@ -258,7 +255,7 @@ awk -v var1="Hello" -v var2="Wold" '
 
 #### Use shell variables
 
-```
+``` shell
 awk -v varName="$PWD" '
     END {print varName}' </dev/null
 ```
@@ -302,7 +299,6 @@ awk -v varName="$PWD" '
 - `++`
 - `--`
 
-
 #### Shorthand assignments
 
 - `+=`
@@ -310,7 +306,6 @@ awk -v varName="$PWD" '
 - `*=`
 - `/=`
 - `%=`
-
 
 #### Comparison operators
 
@@ -321,10 +316,9 @@ awk -v varName="$PWD" '
 - `<=`
 - `>=`
 
-
 ### Examples
 
-```
+``` shell
 awk 'BEGIN {
     if ("foo" ~ "^fo+$")
         print "Fooey!";
@@ -333,7 +327,7 @@ awk 'BEGIN {
 
 #### Not match
 
-```
+``` shell
 awk 'BEGIN {
     if ("boo" !~ "^fo+$")
         print "Boo!";
@@ -342,7 +336,7 @@ awk 'BEGIN {
 
 #### if in array
 
-```
+``` shell
 awk 'BEGIN {
     assoc["foo"] = "bar";
     assoc["bar"] = "baz";
@@ -374,7 +368,7 @@ awk 'BEGIN {
 
 ### User defined function
 
-```
+``` shell
 awk '
     # Returns minimum number
     function find_min(num1, num2){
@@ -407,7 +401,7 @@ awk '
 
 ### Array with index
 
-```
+``` shell
 awk 'BEGIN {
     arr[0] = "foo";
     arr[1] = "bar";
@@ -419,7 +413,7 @@ awk 'BEGIN {
 
 ### Array with key
 
-```
+``` shell
 awk 'BEGIN {
     assoc["foo"] = "bar";
     assoc["bar"] = "baz";
@@ -430,7 +424,7 @@ awk 'BEGIN {
 
 ### Array with split
 
-```
+``` shell
 awk 'BEGIN {
     split("foo:bar:baz", arr, ":");
     for (key in arr)
@@ -440,7 +434,7 @@ awk 'BEGIN {
 
 ### Array with asort
 
-```
+``` shell
 awk 'BEGIN {
     arr[0] = 3
     arr[1] = 2
@@ -453,7 +447,7 @@ awk 'BEGIN {
 
 ### Multi-dimensional
 
-```
+``` shell
 awk 'BEGIN {
     multidim[0,0] = "foo";
     multidim[0,1] = "bar";
@@ -464,7 +458,7 @@ awk 'BEGIN {
 
 ### Multi-dimensional iteration
 
-```
+``` shell
 awk 'BEGIN {
     array[1,2]=3;
     array[2,3]=5;
@@ -480,7 +474,7 @@ awk 'BEGIN {
 
 ### if-else statement
 
-```
+``` shell
 awk -v count=2 'BEGIN {
     if (count == 1)
         print "Yes";
@@ -491,7 +485,7 @@ awk -v count=2 'BEGIN {
 
 #### Ternary operator
 
-```
+``` shell
 awk -v count=2 'BEGIN {
     print (count==1) ? "Yes" : "Huh?";
 }'
@@ -499,7 +493,7 @@ awk -v count=2 'BEGIN {
 
 ### Exists
 
-```
+``` shell
 awk 'BEGIN {
     assoc["foo"] = "bar";
     assoc["bar"] = "baz";
@@ -510,7 +504,7 @@ awk 'BEGIN {
 
 #### Not exists
 
-```
+``` shell
 awk 'BEGIN {
     assoc["foo"] = "bar";
     assoc["bar"] = "baz";
@@ -521,7 +515,7 @@ awk 'BEGIN {
 
 ### switch
 
-```
+``` shell
 awk -F: '{
     switch (NR * 2 + 1) {
         case 3:
@@ -545,7 +539,7 @@ awk -F: '{
 
 ### for...i
 
-```
+``` shell
 awk 'BEGIN {
     for (i = 0; i < 10; i++)
         print "i=" i;
@@ -554,7 +548,7 @@ awk 'BEGIN {
 
 #### Powers of two between 1 and 100
 
-```
+``` shell
 awk 'BEGIN {
     for (i = 1; i <= 100; i *= 2)
         print i
@@ -563,7 +557,7 @@ awk 'BEGIN {
 
 ### for...in
 
-```
+``` shell
 awk 'BEGIN {
     assoc["key1"] = "val1"
     assoc["key2"] = "val2"
@@ -574,7 +568,7 @@ awk 'BEGIN {
 
 #### Arguments
 
-```
+``` shell
 awk 'BEGIN {
     for (argnum in ARGV)
         print ARGV[argnum];
@@ -585,7 +579,7 @@ awk 'BEGIN {
 
 #### Reverse records
 
-```
+``` shell
 awk -F: '{ x[NR] = $0 }
     END {
         for (i = NR; i > 0; i--)
@@ -596,7 +590,7 @@ awk -F: '{ x[NR] = $0 }
 
 #### Reverse fields
 
-```
+``` shell
 awk -F: '{
     for (i = NF; i > 0; i--)
         printf("%s ",$i);
@@ -606,7 +600,7 @@ awk -F: '{
 
 #### Sum by record
 
-```
+``` shell
 awk -F: '{
     s=0;
     for (i = 1; i <= NF; i++)
@@ -617,7 +611,7 @@ awk -F: '{
 
 #### Sum whole file
 
-```
+``` shell
 awk -F: '
     {for (i = 1; i <= NF; i++)
         s += $i;
@@ -628,7 +622,7 @@ awk -F: '
 
 ### while
 
-```
+``` shell
 awk 'BEGIN {
     while (a < 10) {
         print "- " " concatenation: " a
@@ -639,7 +633,7 @@ awk 'BEGIN {
 
 #### do...while
 
-```
+``` shell
 awk '{
     i = 1
     do {
@@ -651,7 +645,7 @@ awk '{
 
 ### Break
 
-```
+``` shell
 awk 'BEGIN {
     break_num = 5
     for (i = 0; i < 10; i++) {
@@ -664,7 +658,7 @@ awk 'BEGIN {
 
 ### Continue
 
-```
+``` shell
 awk 'BEGIN {
     for (x = 0; x <= 10; x++) {
         if (x == 5 || x == 6)
@@ -681,7 +675,7 @@ awk 'BEGIN {
 
 #### Right align
 
-```
+``` shell
 awk 'BEGIN{printf "|%10s|\n", "hello"}'
 
 |     hello|
@@ -689,7 +683,7 @@ awk 'BEGIN{printf "|%10s|\n", "hello"}'
 
 #### Left align
 
-```
+``` shell
 awk 'BEGIN{printf "|%-10s|\n", "hello"}'
 
 |hello     |
@@ -708,7 +702,7 @@ awk 'BEGIN{printf "|%-10s|\n", "hello"}'
 
 ### Space
 
-```
+``` shell
 awk -F: '{
     printf "%-10s %s\n", $1, $(NF-1)
 }' /etc/passwd | head -n 3
@@ -716,7 +710,7 @@ awk -F: '{
 
 Outputs
 
-```shell script
+```shell
 root       /root
 bin        /bin
 daemon     /sbin
@@ -724,7 +718,7 @@ daemon     /sbin
 
 ### Header
 
-```
+``` shell
 awk -F: 'BEGIN {
     printf "%-10s %s\n", "User", "Home"
     printf "%-10s %s\n", "----","----"}
@@ -734,7 +728,7 @@ awk -F: 'BEGIN {
 
 Outputs
 
-```
+``` shell
 User       Home
 ----       ----
 root       /root
@@ -759,7 +753,6 @@ daemon     /sbin
 - `+`
 - `?`
 
-
 ### Escape Sequences
 
 | -    | -                   |
@@ -773,7 +766,7 @@ daemon     /sbin
 
 ### Run script
 
-```shell script
+```shell
 $ cat demo.awk
 #!/usr/bin/awk -f
 BEGIN { x = 23 }

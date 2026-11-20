@@ -355,7 +355,6 @@ Value range
 | [parfor](https://www.mathworks.com/help/matlab/ref/parfor.html)                  | Parallel for loop                                                 |
 | [end](https://www.mathworks.com/help/matlab/ref/end.html)                        | Terminate a code block or indicate the maximum array index        |
 
-
 ### Array of strings
 
 | -                                                                 | -                                                      |
@@ -483,7 +482,6 @@ replace
 | [lookAheadBoundary](https://www.mathworks.com/help/matlab/ref/lookaheadboundary.html)       | match the boundary before the specified pattern                           |
 | [lookBehindBoundary](https://www.mathworks.com/help/matlab/ref/lookbehindboundary.html)     | Boundary after matching the specified pattern                             |
 
-
 ### String matching pattern -custom pattern display
 
 | -                                                                             | -                                   |
@@ -557,12 +555,10 @@ replace
 - [cumsum](https://www.mathworks.com/help/matlab/ref/cumsum.html) cumulative sum
 - [movsum](https://www.mathworks.com/help/matlab/ref/movsum.html) moving sum
 
-
 #### Subtraction
 
 - [-](https://www.mathworks.com/help/matlab/ref/minus.html) subtraction
 - [diff](https://www.mathworks.com/help/matlab/ref/diff.html) difference and approximate derivative
-
 
 #### Multiplication
 
@@ -589,7 +585,6 @@ replace
 - [.^](https://www.mathworks.com/help/matlab/ref/power.html) Element-wise exponentiation
 - [^](https://www.mathworks.com/help/matlab/ref/mpower.html) matrix power
 
-
 #### Transpose
 
 | -                                                                               | -                                   |
@@ -603,7 +598,6 @@ replace
 
 - [uminus](https://www.mathworks.com/help/matlab/ref/uminus.html) unary subtraction
 - [uplus](https://www.mathworks.com/help/matlab/ref/uplus.html) unary addition
-
 
 ### Modular division and rounding
 
@@ -718,7 +712,6 @@ set, offset, or compare specific bitfields
 | [setvartype](https://www.mathworks.com/help/matlab/ref/matlab.io.text.delimitedtextimportoptions.setvartype.html)      | Set variable data type                                      |
 | [preview](https://www.mathworks.com/help/matlab/ref/matlab.io.text.delimitedtextimportoptions.preview.html)            | Preview eight lines of data in the file with import options |
 
-
 ### Text files -read and write matrices and arrays
 
 | -                                                                         | -                                              |
@@ -746,7 +739,6 @@ Basic import and export
 | [writetimetable](https://www.mathworks.com/help/matlab/ref/writetimetable.html) | Write timetable to file                |
 | [sheetnames](https://www.mathworks.com/help/matlab/ref/sheetnames.html)         | Get sheetnames from a spreadsheet file |
 
-
 Define import rules
 
 | -                                                                                                                         | -                                                        |
@@ -757,7 +749,6 @@ Define import rules
 | [setvaropts](https://www.mathworks.com/help/matlab/ref/matlab.io.text.delimitedtextimportoptions.setvaropts.html)         | Set variable import options                              |
 | [setvartype](https://www.mathworks.com/help/matlab/ref/matlab.io.text.delimitedtextimportoptions.setvartype.html)         | Set variable data type                                   |
 | [preview](https://www.mathworks.com/help/matlab/ref/matlab.io.text.delimitedtextimportoptions.preview.html)               | Preview eight rows of data in a file with import options |
-
 
 ### Spreadsheet -Reading and writing matrices and arrays
 
@@ -800,7 +791,6 @@ Define import rules
 | [netcdf.inqLibVers](https://www.mathworks.com/help/matlab/ref/netcdf.inqlibvers.html)             | Returns NetCDF library version information                   |
 | [netcdf.setChunkCache](https://www.mathworks.com/help/matlab/ref/netcdf.setchunkcache.html)       | Sets the default chunk cache settings for the NetCDF library |
 | [netcdf.setDefaultFormat](https://www.mathworks.com/help/matlab/ref/netcdf.setdefaultformat.html) | Change the default netCDF file format                        |
-
 
 ### NetCDF library package -file operations
 
@@ -859,7 +849,6 @@ Define import rules
 | [netcdf.putVar](https://www.mathworks.com/help/matlab/ref/netcdf.putvar.html)                     | Writes data to a netCDF variable                          |
 | [netcdf.renameVar](https://www.mathworks.com/help/matlab/ref/netcdf.renamevar.html)               | Change netCDF variable name                               |
 
-
 ### NetCDF library package -properties
 
 | -                                                                                     | -                                           |
@@ -881,14 +870,12 @@ Define import rules
 | [netcdf.inqUserType](https://www.mathworks.com/help/matlab/ref/netcdf.inqusertype.html) | Return information about user-defined type               |
 | [netcdf.inqVlen](https://www.mathworks.com/help/matlab/ref/netcdf.inqvlen.html)         | Return information about user-defined `NC_VLEN` type     |
 
-
 ### NetCDF library package -Utilities
 
 | -                                                                                                 | -                                                       |
 | ------------------------------------------------------------------------------------------------- | :------------------------------------------------------ |
 | [netcdf.getConstant](https://www.mathworks.com/help/matlab/ref/netcdf.getconstant.html)           | returns the value of the named constant                 |
 | [netcdf.getConstantNames](https://www.mathworks.com/help/matlab/ref/netcdf.getconstantnames.html) | returns a list of constants known to the netCDF library |
-
 
 ### Read or write HDF5 files
 
@@ -921,7 +908,6 @@ Define import rules
 | [Reference (H5R)](https://www.mathworks.com/help/matlab/ref/referenceh5r.html)              | HDF5 references                                                  |
 | [Dataspace (H5S)](https://www.mathworks.com/help/matlab/ref/dataspaceh5s.html)              | Dimensionality of dataset                                        |
 | [Datatype (H5T)](https://www.mathworks.com/help/matlab/ref/datatypeh5t.html)                | Datatype of elements in a dataset                                |
-
 
 ### HDF4 Files -Advanced Functions
 
@@ -1173,7 +1159,6 @@ Define import rules
 | [matlab.io.xml.dom.ResourceIdentifierType](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.dom.resourceidentifiertype-class.html) | XML resource identifier type                                |
 | [matlab.io.xml.dom.WriterConfiguration](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.dom.writerconfiguration-class.html)       | XML DOM Writer Options                                      |
 
-
 ### W3C DOM
 
 | -                                                                                                                                       | -                                    |
@@ -1193,7 +1178,6 @@ Define import rules
 | [matlab.io.xml.dom.Text](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.dom.text-class.html)                                   | Text in an XML document              |
 | [matlab.io.xml.dom.TypeInfo](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.dom.typeinfo-class.html)                           | schema type information              |
 
-
 ### XML Transformation
 
 | -                                                                                                                                                         | -                                             |
@@ -1210,7 +1194,6 @@ Define import rules
 | [matlab.io.xml.transform.StylesheetSourceString](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.transform.stylesheetsourcestring-class.html)     | XSL source string for transformation string   |
 | [matlab.io.xml.transform.Tracer](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.transform.tracer-class.html)                                     | Trace execution of stylesheet                 |
 
-
 ### XPath query
 
 | -                                                                                                                                     | -                                                     |
@@ -1219,7 +1202,6 @@ Define import rules
 | [matlab.io.xml.xpath.EvalResultType](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.xpath.evalresulttype-class.html)         | The result type of XPath expression calculation       |
 | [matlab.io.xml.xpath.Evaluator](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.xpath.evaluator-class.html)                   | XPath expression evaluator                            |
 | [matlab.io.xml.xpath.PrefixResolver](https://www.mathworks.com/help/matlab/ref/matlab.io.xml.xpath.prefixresolver-class.html)         | For namespace prefix resolver Abstract base class for |
-
 
 ### JSON format
 
@@ -1299,7 +1281,6 @@ Define import rules
 | [configureTerminator](https://www.mathworks.com/help/matlab/ref/tcpclient.configureterminator.html) | Set terminator for ASCII string communication with remote host via TCP/IP                 |
 | [configureCallback](https://www.mathworks.com/help/matlab/ref/tcpclient.configurecallback.html)     | Set callback function and trigger condition for communication with remote host via TCP/IP |
 
-
 ### TCP/IP communication -read and write
 
 | -                                                                               | -                                                            |
@@ -1310,7 +1291,6 @@ Define import rules
 | [writeline](https://www.mathworks.com/help/matlab/ref/tcpclient.writeline.html) | Write ASCII data line to remote host via TCP/IP              |
 | [flush](https://www.mathworks.com/help/matlab/ref/tcpclient.flush.html)         | Flush buffers for communication with remote hosts via TCP/IP |
 
-
 ### Bluetooth communication -connection and configuration
 
 | -                                                                                                   | -                                                                                     |
@@ -1319,7 +1299,6 @@ Define import rules
 | [bluetooth](https://www.mathworks.com/help/matlab/ref/bluetooth.html)                               | Connect to `Bluetooth` classic device                                                 |
 | [configureTerminator](https://www.mathworks.com/help/matlab/ref/bluetooth.configureterminator.html) | Set terminator for ASCII string communication with `Bluetooth` device                 |
 | [configureCallback](https://www.mathworks.com/help/matlab/ref/bluetooth.configurecallback.html)     | Set callback function and trigger condition for communication with `Bluetooth` device |
-
 
 ### Bluetooth communication -read and write
 
@@ -1330,7 +1309,6 @@ Define import rules
 | [write](https://www.mathworks.com/help/matlab/ref/bluetooth.write.html)         | write data to `Bluetooth` device                    |
 | [writeline](https://www.mathworks.com/help/matlab/ref/bluetooth.writeline.html) | Write ASCII data line to `Bluetooth` device         |
 | [flush](https://www.mathworks.com/help/matlab/ref/bluetooth.flush.html)         | Clear `Bluetooth` device buffer                     |
-
 
 ### Bluetooth Low Energy Communication
 
@@ -1344,7 +1322,6 @@ Define import rules
 | [write](https://www.mathworks.com/help/matlab/ref/matlabshared.blelib.characteristic.write.html)             | Write data to a characteristic or descriptor of a `Bluetooth` low energy peripheral device |
 | [subscribe](https://www.mathworks.com/help/matlab/ref/matlabshared.blelib.characteristic.subscribe.html)     | Subscribe to characteristic notifications or instructions                                  |
 | [unsubscribe](https://www.mathworks.com/help/matlab/ref/matlabshared.blelib.characteristic.unsubscribe.html) | Unsubscribe characteristic notifications and instructions                                  |
-
 
 ### Web Services
 

@@ -20,7 +20,6 @@ tags:
 | `Alt` `Enter` | Save and go to comments (Win 10 only) |
 | `Tab`         | Open full task editor (Win 10 only)   |
 
-
 ### General
 
 | Shortcut       | Action                                   |
@@ -36,7 +35,6 @@ tags:
 | `PgUp`         | Navigate back in 1-pane/2-pane view      |
 | `PgDown`       | Navigate forward in 1-pane/2-pane view   |
 
-
 ### Adding or editing tasks
 
 | Shortcut        | Action                                                                            |
@@ -48,7 +46,6 @@ tags:
 | `Ctrl` `Up`     | Move to the task above the task currently being edited                            |
 | `Ctrl` `Down`   | Move to the task below the task currently being edited                            |
 
-
 ### Creating and completing sub-tasks
 
 | Shortcut             | Action                                               |
@@ -57,7 +54,6 @@ tags:
 | `Ctrl` `Alt` `Left`  | Decrease task indent                                 |
 | `Shift` `(click)`    | Complete a sub-task or recurring task and archive it |
 
-
 ### Sorting tasks inside a project
 
 | Shortcut | Action           |
@@ -65,7 +61,6 @@ tags:
 | `S`      | Sort by date     |
 | `P`      | Sort by priority |
 | `R`      | Sort by assignee |
-
 
 ### Navigation
 
@@ -79,7 +74,6 @@ tags:
 | `Ctrl` `5`         | Labels                             |
 | `Ctrl` `6`         | Filters                            |
 | `Ctrl` `,`         | Settings                           |
-
 
 ## Also see
 

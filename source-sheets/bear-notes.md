@@ -28,7 +28,6 @@ tags:
 | `Shift` `Cmd` `M`    | Marker/Highlighter |
 | `Shift` `Cmd` `V`    | Insert file        |
 
-
 ### Todos
 
 | Shortcut           | Action                  |
@@ -36,7 +35,6 @@ tags:
 | `Shift` `Cmd` `T`  | Toggle Todo             |
 | `Option` `Cmd` `T` | Mark Todo as completed  |
 | `Ctrl` `Cmd` `T`   | Mark Todo as incomplete |
-
 
 ### Structure
 
@@ -47,7 +45,6 @@ tags:
 | `Cmd` `Option` `Up`   | Move line up     |
 | `Cmd` `Option` `Down` | Move line down   |
 
-
 ### Lists
 
 | Shortcut        | Action                       |
@@ -55,7 +52,6 @@ tags:
 | `Tab`           | Shift the list element right |
 | `Shift` `Tab`   | Shift the list element left  |
 | `Shift` `Enter` | End the list                 |
-
 
 ### Dates
 
@@ -66,7 +62,6 @@ tags:
 | `Shift` `Cmd` `9` | Short Form Date (11/07/2017)                  |
 | `Shift` `Cmd` `0` | Hours (11:43)                                 |
 
-
 ### Control
 
 | Shortcut      | Action      |
@@ -75,7 +70,6 @@ tags:
 | `Cmd` `Enter` | End editing |
 | `Cmd` `P`     | Print note  |
 
-
 ### Zoom
 
 | Shortcut  | Action      |
@@ -83,7 +77,6 @@ tags:
 | `Cmd` `+` | Zoom in     |
 | `Cmd` `-` | Zoom out    |
 | `Cmd` `0` | Actual size |
-
 
 ### Navigation
 
@@ -109,7 +102,6 @@ tags:
 | `Option` `Cmd` `Left`     | Navigate back in visualized notes history                             |
 | `Option` `Cmd` `Right`    | Navigate forward in visualized notes history                          |
 
-
 ### Panels and search
 
 | Shortcut           | Action                                     |
@@ -119,14 +111,12 @@ tags:
 | `Option` `Cmd` `F` | Search and replace inside the current note |
 | `Shift` `Cmd` `F`  | Search inside the note list                |
 
-
 ### Saving and importing
 
 | Shortcut          | Action                |
 | ----------------- | --------------------- |
 | `Shift` `Cmd` `S` | Export selected notes |
 | `Shift` `Cmd` `O` | Import notes          |
-
 
 ### Window
 
@@ -138,7 +128,6 @@ tags:
 | `Cmd` `,`        | Show preferences                   |
 | `Ctrl` `Cmd` `F` | Enter fullscreen                   |
 | `Cmd` `\`        | Open main window                   |
-
 
 ## Also see
 

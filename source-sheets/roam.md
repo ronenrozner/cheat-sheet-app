@@ -21,7 +21,6 @@ tags:
 | `Shift` `(click)`  | Open link in sidebar                             |
 | `Ctrl` `B`         | Toggle brackets                                  |
 
-
 ### Lists and Blocks
 
 | Shortcut              | Action                                            |
@@ -51,7 +50,6 @@ tags:
 | `Ctrl` `T`            | Swap all characters on either side of the cursor  |
 | `Ctrl` `C` `Ctrl` `X` | Show avatar of the last user to edit the block    |
 
-
 ### Version Control
 
 | Shortcut           | Action                                                            |
@@ -60,7 +58,6 @@ tags:
 | `Ctrl` `Shift` `.` | Cycle versions to the right                                       |
 | `Ctrl` `Shift` `,` | Cycle versions to the left                                        |
 | `Ctrl` `.`         | Expand all versions, all versions will appear in their own blocks |
-
 
 ### Formatting
 
@@ -76,8 +73,7 @@ tags:
 | `Ctrl` `H`         | Highlight                          |
 | <code>\`</code>    | Create an inline block of code     |
 
-
 ## Also see
 
 - [Keyboard shortcuts for Roam Research](https://www.roamtips.com/home/the-complete-list-of-roam-research-keyboard-shortcuts)
-  _(www.roamtips.com)_
+  _(<www.roamtips.com>)_

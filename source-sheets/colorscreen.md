@@ -33,12 +33,10 @@ tags:
 - [Orange Screen for Creativity](https://colorscreen.co/orange-screen) — energetic orange glow
 - [Pink Screen for Beauty Light](https://colorscreen.co/pink-screen) — soft pink beauty light
 
-
 ### Lighting
 
 - [Meeting Zoom Lighting](https://colorscreen.co/meeting-zoom-lighting) — monitor-as-softbox lighting
 - [Live Streaming Lighting](https://colorscreen.co/live-streaming-lighting) — adjustable softbox screen
-
 
 ### Screen Tests
 
@@ -46,7 +44,6 @@ tags:
 - [Burn-in Fixer & Stuck Pixel Tool](https://colorscreen.co/burn-in-fixer) — reduce image retention
 - [Gradient / Color Banding Test](https://colorscreen.co/gradient-test) — check banding & transitions
 - [Grid Alignment & Projector Calibration](https://colorscreen.co/grid-alignment-test) — alignment / overscan test
-
 
 ### Fake Update Screens (Prank)
 
@@ -63,14 +60,12 @@ tags:
 - [Steam fake update](https://colorscreen.co/fake-update-screen-steam)
 - [Sarcastic fake update](https://colorscreen.co/fake-update-screen-sarcastic)
 
-
 ### Prank Screens
 
 - [Blue Screen of Death (BSOD)](https://colorscreen.co/bsod-prank)
 - [Broken Screen Simulator](https://colorscreen.co/broken-screen-prank)
 - [Hacker Typer](https://colorscreen.co/hacker-typer-prank)
 - [Matrix Rain Code](https://colorscreen.co/matrix-rain-prank)
-
 
 ### Screensavers
 
@@ -79,11 +74,9 @@ tags:
 - [Radar Scan](https://colorscreen.co/radar-screensaver)
 - [White Noise / TV Static](https://colorscreen.co/white-noise-screensaver)
 
-
 ### Clocks & Timers
 
 - [Stopwatch (Lap Timer)](https://colorscreen.co/stopwatch)
 - [Countdown Timer](https://colorscreen.co/countdown-timer)
 - [Pomodoro Timer](https://colorscreen.co/pomodoro-timer)
 - [Flip Clock](https://colorscreen.co/flip-clock-screensaver)
-

@@ -19,8 +19,8 @@ let () =
 #### Compile and Run
 
 ```bash
-$ ocamlc -o hello.byte hello.ml
-$ ./hello.byte
+ocamlc -o hello.byte hello.ml
+./hello.byte
 ```
 
 #### Build and Run with Dune
@@ -40,7 +40,7 @@ See the [dune](https://dune.build/) documentation for more info.
 Install modules with opam
 
 ```bash
-$ opam install hex
+opam install hex
 ```
 
 #### Global Open

@@ -21,7 +21,7 @@ print("Hello cheatsheets.zip");
 PHP run command
 
 ```shell script
-$ php hello.php
+php hello.php
 ```
 
 ### Variables
@@ -265,7 +265,7 @@ $sgl_quotes = '$String';
 # => 'This is a $String.'
 $dbl_quotes = "This is a $sgl_quotes.";
 
-# => a 	 tab character.
+# => a   tab character.
 $escaped   = "a \t tab character.";
 
 # => a slash and a t: \t
@@ -418,7 +418,7 @@ $arr = ["foo" => "bar", "bar" => "foo"];
 
 foreach ( $arr as $key => $value )
 {
-  	echo "key: " . $key . "\n";
+   echo "key: " . $key . "\n";
     echo "val: {$arr[$key]}\n";
 }
 ```
@@ -440,8 +440,8 @@ $result = [...$a, ...$b];
 $array = [1, 2];
 
 function foo(int $a, int $b) {
-	echo $a; # => 1
-  	echo $b; # => 2
+ echo $a; # => 1
+   echo $b; # => 2
 }
 foo(...$array);
 ```
@@ -450,8 +450,8 @@ foo(...$array);
 
 ```php
 function foo($first, ...$other) {
-	var_dump($first); # => a
-  	var_dump($other); # => ['b', 'c']
+ var_dump($first); # => a
+   var_dump($other); # => ['b', 'c']
 }
 foo('a', 'b', 'c' /*, ...*/ );
 // or
@@ -505,7 +505,7 @@ function foo($first, string ...$other){}
 | `xor` | Exclusive or |
 | `!`   | Not          |
 | `&&`  | And          |
-| `     |              | `   | Or  |
+| ` |              | `   | Or  |
 
 ### Arithmetic
 
@@ -529,7 +529,7 @@ $num /= $float;  // Divide and assign the quotient to $num
 | -    | -                  |
 | ---- | ------------------ | ----------------- |
 | `&`  | And                |
-| `    | `                  | Or (inclusive or) |
+| ` | `                  | Or (inclusive or) |
 | `^`  | Xor (exclusive or) |
 | `~`  | Not                |
 | `<<` | Shift left         |
@@ -729,8 +729,8 @@ See: [Nullable types](https://www.php.net/manual/en/migration71.new-features.php
 // Available in PHP 7.1
 function voidFunction(): void
 {
-	echo 'Hello';
-	return;
+ echo 'Hello';
+ return;
 }
 
 voidFunction();  # => Hello
@@ -812,7 +812,7 @@ class Student {
     public function __construct($name) {
         $this->name = $name;
     }
-  	public function print() {
+   public function print() {
         echo "Name: " . $this->name;
     }
 }
@@ -905,9 +905,10 @@ class Cls implements Foo, Bar
 }
 ```
 
-## PHP Trait 
+## PHP Trait
 
 ### Trait declaration & Use case
+
 ```php
 // Declare Trait allows reuse of code
 // across multiple classes for common characteristics or use cases
@@ -915,7 +916,7 @@ class Cls implements Foo, Bar
 <?php
 trait Logger {
     public function log($message) {
-    	$date = new DateTime();
+     $date = new DateTime();
         echo "| ".  $date->format('Y-m-d H:i:s') . " | " . $message;
     }
 }
@@ -977,9 +978,10 @@ $currentStatus = Status::Approved;
 echo getStatusMessage($currentStatus); // Output : Your request has been approved.
 ```
 
-## PHP Date & Time Handling 
+## PHP Date & Time Handling
 
 ### Current date and time
+
 ```php
 // DateTime in PHP handles both date and time
 
@@ -990,8 +992,8 @@ echo $now->format('Y-m-d H:i:s.u');
 // Output ex: 2024-04-27 14:35:22.123456
 ```
 
-
 ### Creating specific date/time objects
+
 ```php
 <?php
 // Create a date object
@@ -1014,6 +1016,7 @@ echo $dt->format('Y-m-d H:i:s');
 ```
 
 ### Converting between date formats
+
 ```php
 <?php
 // Convert a string to a DateTime object
@@ -1029,7 +1032,9 @@ echo $formatted_str;
  
 // Output :  27/04/2024 14:00
 ```
+
 ### Timestamps and Unix time
+
 ```php
 <?php
 // Get current timestamp
@@ -1045,8 +1050,8 @@ echo $dt_from_timestamp->format('Y-m-d H:i:s');
 // Output ex : 2025-06-18 13:33:03
 ```
 
-
 ### Date difference and timedelta
+
 ```php
 <?php
 $date1 = new DateTime('2024-04-27');
@@ -1085,7 +1090,7 @@ try {
 $nullableValue = null;
 
 try {
-	$value = $nullableValue ?? throw new InvalidArgumentException();
+ $value = $nullableValue ?? throw new InvalidArgumentException();
 } catch (InvalidArgumentException) { // Variable is optional
     // Handle my exception
     echo "print me!";
@@ -1168,9 +1173,7 @@ See: [Regex in PHP](/regex#regex-in-php)
 | `$_ENV`      | Contains environment variables                               |
 | `$GLOBALS`   | References all global variables available in the script      |
 
-
 Super Global Variables are built-in variables always available in all scopes.
-
 
 ### Runtime defined Constants
 

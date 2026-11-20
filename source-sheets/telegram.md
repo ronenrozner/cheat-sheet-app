@@ -22,7 +22,6 @@ tags:
 | `Esc`                | Cancel Current Action         |
 | `Ctrl` `O`           | Send File                     |
 
-
 ### Messages
 
 | Shortcut              | Action                              |
@@ -35,14 +34,12 @@ tags:
 | `Ctrl` `(click gif)`  | Send GIF Directly                   |
 | `Ctrl` `(click name)` | Open Bot Profile via Inline Message |
 
-
 ### Search
 
 | Shortcut   | Action               |
 | ---------- | -------------------- |
 | `Ctrl` `F` | Search Selected Chat |
 | `Esc`      | Exit Search          |
-
 
 ### QuickShare Panel
 
@@ -52,7 +49,6 @@ tags:
 | `Enter`        | Select Chat  |
 | `Backspace`    | Remove Chat  |
 | `Ctrl` `Enter` | Send Message |
-
 
 ### Jump to
 
@@ -65,7 +61,6 @@ tags:
 | `Ctrl` `Shift` `Down` | Jump to the next folder         |
 | `Ctrl` `Shift` `Up`   | Jump to the previous folder     |
 
-
 ### Window Related
 
 | Shortcut   | Action                  |
@@ -74,7 +69,6 @@ tags:
 | `Ctrl` `Q` | Quit Telegram           |
 | `Ctrl` `L` | Lock Telegram           |
 | `Ctrl` `M` | Minimize Telegram       |
-
 
 ### Selected Text
 
@@ -87,7 +81,6 @@ tags:
 | `Ctrl` `Shift` `M` | Monospace         |
 | `Ctrl` `Shift` `N` | Null / Plain Text |
 | `Ctrl` `Shift` `X` | Strikethrough     |
-
 
 ## Also see
 

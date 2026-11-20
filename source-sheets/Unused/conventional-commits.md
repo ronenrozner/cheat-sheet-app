@@ -69,7 +69,6 @@ tags:
 | ci       | Changes to Continuous Integration configuration files and scripts (e.g., Travis, CircleCI, Jenkins)              |
 | revert   | Reverts a previously made commit                                                                                 |
 
-
 ## Specification
 
 ### Specification

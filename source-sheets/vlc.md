@@ -41,7 +41,6 @@ tags:
 | `Shift` `M`          | Go to the DVD menu        |
 | `Shift` `O`          | Select previous DVD title |
 
-
 ### General II
 
 | Shortcut          | Action                         |
@@ -75,7 +74,6 @@ tags:
 | `Shift` `D`       | Dump                           |
 | `Z`               | Zoom                           |
 
-
 ### General III
 
 | Shortcut              | Action                           |
@@ -106,7 +104,6 @@ tags:
 | `3`                   | Very short jump length (integer) |
 | `Ctrl` `F1-F10`       | Set playlist bookmark 1-10       |
 | `F1-F10`              | Play playlist bookmark 1-10      |
-
 
 ## Also see
 

@@ -107,7 +107,7 @@ List all the current tapped repositories (taps)
 brew tap
 ```
 
-Tap a formula repository from GitHub using https for tap https://github.com/user/homebrew-repo
+Tap a formula repository from GitHub using https for tap <https://github.com/user/homebrew-repo>
 
 ```bash
 brew tap <user/repo>

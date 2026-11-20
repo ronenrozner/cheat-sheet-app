@@ -10,28 +10,27 @@ tags:
 ### Syntax
 
 ```shell script
-$ chmod [options] <permissions> <file>
+chmod [options] <permissions> <file>
 ```
 
 #### Example
 
 ```shell
-$ chmod 755 foo.txt
-$ chmod +x cheatsheets.py
-$ chmod u-x cheatsheets.py
-$ chmod u=rwx,g=rx,o= cheatsheets.sh
+chmod 755 foo.txt
+chmod +x cheatsheets.py
+chmod u-x cheatsheets.py
+chmod u=rwx,g=rx,o= cheatsheets.sh
 ```
 
 #### Change files and directories recursively
 
 ```shell
-$ chmod -R 755 my_directory
+chmod -R 755 my_directory
 ```
 
 The `chmod` command stands for "change mode"
 
 ### Chmod Generator
-
 
 Chmod Generator allows you to quickly and visually generate permissions in numerical and symbolic.
 
@@ -82,7 +81,6 @@ d  rwx  r-x  r-x
 | `rw-`      | Read and Write          | 110   | 6 (4+2+0) |
 | `rwx`      | Read, Write and Execute | 111   | 7 (4+2+1) |
 
-
 ### Objects
 
 | Who (abbr.) | Meaning            |
@@ -91,7 +89,6 @@ d  rwx  r-x  r-x
 | `g`         | `G`roup            |
 | `o`         | `O`thers           |
 | `a`         | `A`ll, same as ugo |
-
 
 ### Permissions
 
@@ -102,7 +99,6 @@ d  rwx  r-x  r-x
 | `x`          | E`x`ecute     | 1     |
 | `-`          | No permission | 0     |
 
-
 ### File Types
 
 | Abbreviation | File Type       |
@@ -110,7 +106,6 @@ d  rwx  r-x  r-x
 | `d`          | `D`irectory     |
 | `-`          | Regular file    |
 | `l`          | Symbolic `L`ink |
-
 
 ## Chmod Examples
 
@@ -125,25 +120,25 @@ d  rwx  r-x  r-x
 ### chmod 600
 
 ```shell
-$ chmod 600 example.txt
-$ chmod u=rw,g=,o= example.txt
-$ chmod a+rwx,u-x,g-rwx,o-rwx example.txt
+chmod 600 example.txt
+chmod u=rw,g=,o= example.txt
+chmod a+rwx,u-x,g-rwx,o-rwx example.txt
 ```
 
 ### chmod 664
 
 ```shell
-$ chmod 664 example.txt
-$ chmod u=rw,g=rw,o=r example.txt
-$ chmod a+rwx,u-x,g-x,o-wx example.txt
+chmod 664 example.txt
+chmod u=rw,g=rw,o=r example.txt
+chmod a+rwx,u-x,g-x,o-wx example.txt
 ```
 
 ### chmod 777
 
 ```shell
-$ chmod 777 example.txt
-$ chmod u=rwx,g=rwx,o=rwx example.txt
-$ chmod a=rwx example.txt
+chmod 777 example.txt
+chmod u=rwx,g=rwx,o=rwx example.txt
+chmod a=rwx example.txt
 ```
 
 ### Symbolic mode
@@ -151,31 +146,31 @@ $ chmod a=rwx example.txt
 Deny execute permission to everyone.
 
 ```shell
-$ chmod a-x chmodExampleFile.txt
+chmod a-x chmodExampleFile.txt
 ```
 
 Allow read permission to everyone.
 
 ```shell
-$ chmod a+r chmodExampleFile.txt
+chmod a+r chmodExampleFile.txt
 ```
 
 Make a file readable and writable by the group and others.
 
 ```shell
-$ chmod go+rw chmodExampleFile.txt
+chmod go+rw chmodExampleFile.txt
 ```
 
 Make a shell script executable by the user/owner.
 
 ```shell
-$ chmod u+x chmodExampleScript.sh
+chmod u+x chmodExampleScript.sh
 ```
 
 Allow everyone to read, write, and execute the file and turn on the set group-ID.
 
 ```shell
-$ chmod =rwx,g+s chmodExampleScript.sh
+chmod =rwx,g+s chmodExampleScript.sh
 ```
 
 ### Removing Permissions
@@ -183,41 +178,41 @@ $ chmod =rwx,g+s chmodExampleScript.sh
 In order to remove read write permissions given to a file, use the following syntax:
 
 ```shell
-$ chmod o-rw example.txt
+chmod o-rw example.txt
 ```
 
 For our file example.txt, we can remove read write permissions using chmod for group by running the following command:
 
 ```shell
-$ chmod  g-rx example.txt
+chmod  g-rx example.txt
 ```
 
 To remove chmod read write permissions from the group while adding read write permission to public/others, we can use
 the following command:
 
 ```shell
-$ chmod g-rx, o+rx example.txt
+chmod g-rx, o+rx example.txt
 ```
 
 But, if you wish to remove all permissions for group and others, you can do so using the go= instead:
 
 ```shell
-$ chmod go= example.txt
+chmod go= example.txt
 ```
 
 ### Executable
 
 ```shell
-$ chmod +x ~/example.py
-$ chmod u+x ~/example.py
-$ chmod a+x ~/example.py
+chmod +x ~/example.py
+chmod u+x ~/example.py
+chmod a+x ~/example.py
 ```
 
 ### chmod 754
 
 ```shell
-$ chmod 754 foo.sh
-$ chmod u=rwx,g=rx,o=r foo.sh
+chmod 754 foo.sh
+chmod u=rwx,g=rx,o=r foo.sh
 ```
 
 ## Chmod Practices
@@ -225,29 +220,29 @@ $ chmod u=rwx,g=rx,o=r foo.sh
 ### SSH Permissions
 
 ```shell script
-$ chmod 700 ~/.ssh
-$ chmod 600 ~/.ssh/authorized_keys
-$ chmod 600 ~/.ssh/id_rsa
-$ chmod 600 ~/.ssh/id_rsa.pub
-$ chmod 400 /path/to/access_key.pem
+chmod 700 ~/.ssh
+chmod 600 ~/.ssh/authorized_keys
+chmod 600 ~/.ssh/id_rsa
+chmod 600 ~/.ssh/id_rsa.pub
+chmod 400 /path/to/access_key.pem
 ```
 
 ### Web Permissions
 
 ```shell script
-$ chmod -R 644 /var/www/html/
-$ chmod 644 .htaccess
-$ chmod 644 robots.txt
-$ chmod 755 /var/www/uploads/
-$ find /var/www/html -type d -exec chmod 755 {} \;
+chmod -R 644 /var/www/html/
+chmod 644 .htaccess
+chmod 644 robots.txt
+chmod 755 /var/www/uploads/
+find /var/www/html -type d -exec chmod 755 {} \;
 ```
 
 ### Batch Change
 
 ```shell script
-$ chmod -R 644 /your_path
-$ find /path -type d -exec chmod 755 {} \;
-$ find /path -type f -exec chmod 644 {} \;
+chmod -R 644 /your_path
+find /path -type d -exec chmod 755 {} \;
+find /path -type f -exec chmod 644 {} \;
 ```
 
 See: [Command Substitution](https://tldp.org/LDP/abs/html/commandsub.html)

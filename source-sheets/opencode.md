@@ -50,19 +50,19 @@ Tab             # switch agent (Build / Plan / Ask)
 #### Script (recommended)
 
 ```bash
-$ curl -fsSL https://opencode.ai/install | bash
+curl -fsSL https://opencode.ai/install | bash
 ```
 
 #### Node.js
 
 ```bash
-$ npm install -g opencode-ai
+npm install -g opencode-ai
 ```
 
 #### macOS / Linux
 
 ```bash
-$ brew install anomalyco/tap/opencode
+brew install anomalyco/tap/opencode
 ```
 
 #### Windows
@@ -75,7 +75,7 @@ scoop install opencode      # Scoop
 #### Docker
 
 ```bash{.wrap}
-$ docker run -it --rm ghcr.io/anomalyco/opencode
+docker run -it --rm ghcr.io/anomalyco/opencode
 ```
 
 ### Key Concepts
@@ -114,7 +114,6 @@ $ docker run -it --rm ghcr.io/anomalyco/opencode
 | `/thinking` |         | Toggle reasoning blocks       |
 | `/help`     | `<L>h`  | Show help dialog              |
 | `/exit`     | `<L>q`  | Exit (alias: `/quit`, `/q`)   |
-
 
 `<L>` = leader key (default `ctrl+x`)
 
@@ -178,7 +177,6 @@ Add to `~/.zshrc` or `~/.bashrc` to persist.
 | `Tab`        | Cycle agent forward    |
 | `Shift+Tab`  | Cycle agent backward   |
 
-
 ### Scroll Navigation
 
 | Shortcut             | Action           |
@@ -191,7 +189,6 @@ Add to `~/.zshrc` or `~/.bashrc` to persist.
 | `Ctrl+Alt+D`         | Half page down   |
 | `Ctrl+G` / `Home`    | Jump to top      |
 | `Ctrl+Alt+G` / `End` | Jump to bottom   |
-
 
 ### Input Editing
 
@@ -208,7 +205,6 @@ Add to `~/.zshrc` or `~/.bashrc` to persist.
 | `Ctrl+V`       | Paste              |
 | `Return`       | Submit message     |
 | `Shift+Return` | New line in input  |
-
 
 ## CLI Commands
 
@@ -243,7 +239,6 @@ Add to `~/.zshrc` or `~/.bashrc` to persist.
 | `opencode github run`        | Run GitHub agent              |
 | `opencode upgrade [ver]`     | Upgrade to latest / specific  |
 | `opencode uninstall`         | Uninstall opencode            |
-
 
 ### Headless Mode
 
@@ -311,7 +306,6 @@ $ opencode attach http://10.20.30.40:4096
 | `--port`     |       | Port to listen on        |
 | `--hostname` |       | Hostname to listen on    |
 
-
 ### Run Flags
 
 | Flag         | Short | Description           |
@@ -328,7 +322,6 @@ $ opencode attach http://10.20.30.40:4096
 | `--attach`   |       | Attach to server URL  |
 | `--port`     |       | Local server port     |
 
-
 ### Global Flags
 
 | Flag           | Short | Description           |
@@ -337,7 +330,6 @@ $ opencode attach http://10.20.30.40:4096
 | `--version`    | `-v`  | Print version         |
 | `--print-logs` |       | Print logs to stderr  |
 | `--log-level`  |       | DEBUG/INFO/WARN/ERROR |
-
 
 ## Configuration
 
@@ -413,7 +405,6 @@ TUI config at `~/.config/opencode/tui.json`:
 | `.opencode/` | agents/, commands/, plugins/       | 5           |
 | Inline       | `OPENCODE_CONFIG_CONTENT`          | 6 (highest) |
 
-
 Configs **merge** — later sources override conflicting keys only.
 
 ### Variable Substitution
@@ -460,7 +451,6 @@ Configs **merge** — later sources override conflicting keys only.
 | `OPENCODE_DISABLE_CLAUDE_CODE`  | bool   | Disable .claude/ reading          |
 | `OPENCODE_GIT_BASH_PATH`        | string | Git Bash path (Windows)           |
 | `OPENCODE_CLIENT`               | string | Client ID (default: cli)          |
-
 
 ### Experimental Variables
 

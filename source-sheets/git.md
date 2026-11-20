@@ -1,10 +1,8 @@
 ---
 title: Git
 intro: Everyday Git version-control shortcuts and workflow.
-tags: [vcs, github, linux]
-categories: [Keyboard Shortcuts]
----
-
+tagux]
+categoriuts]
 # Git
 
 ## Local Commands
@@ -39,6 +37,7 @@ categories: [Keyboard Shortcuts]
 ```bash
 git restore --staged file.txt
 ```
+
 ### Discard local changes
 
 ```bash

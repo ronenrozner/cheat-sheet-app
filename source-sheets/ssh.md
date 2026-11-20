@@ -15,19 +15,19 @@ tags:
 Connect to a server (default port 22)
 
 ```shell script
-$ ssh root@192.168.1.5
+ssh root@192.168.1.5
 ```
 
 Connect on a specific port
 
 ```shell script
-$ ssh root@192.168.1.5 -p 6222
+ssh root@192.168.1.5 -p 6222
 ```
 
 Connect via pem file (0400 permissions)
 
 ```shell script
-$ ssh -i /path/file.pem root@192.168.1.5
+ssh -i /path/file.pem root@192.168.1.5
 ```
 
 See: [SSH Permissions](/chmod#ssh-permissions)
@@ -37,19 +37,19 @@ See: [SSH Permissions](/chmod#ssh-permissions)
 Executes remote command
 
 ```shell script
-$ ssh root@192.168.1.5 'ls -l'
+ssh root@192.168.1.5 'ls -l'
 ```
 
 Invoke a local script
 
 ```shell script
-$ ssh root@192.168.1.5 bash < script.sh
+ssh root@192.168.1.5 bash < script.sh
 ```
 
 Compresses and downloads from a server
 
 ```shell script
-$ ssh root@192.168.1.5 "tar cvzf - ~/source" > output.tgz
+ssh root@192.168.1.5 "tar cvzf - ~/source" > output.tgz
 ```
 
 ### SCP
@@ -57,37 +57,37 @@ $ ssh root@192.168.1.5 "tar cvzf - ~/source" > output.tgz
 Copies from remote to local
 
 ```shell script
-$ scp user@server:/dir/file.ext dest/
+scp user@server:/dir/file.ext dest/
 ```
 
 Copies between two servers
 
 ```shell script
-$ scp user@server:/file user@server:/dir
+scp user@server:/file user@server:/dir
 ```
 
 Copies from local to remote
 
 ```shell script
-$ scp dest/file.ext user@server:/dir
+scp dest/file.ext user@server:/dir
 ```
 
 Copies a whole folder
 
 ```shell script
-$ scp -r user@server:/dir dest/
+scp -r user@server:/dir dest/
 ```
 
 Copies all files from a folder
 
 ```shell script
-$ scp user@server:/dir/* dest/
+scp user@server:/dir/* dest/
 ```
 
 Copies from a server folder to the current folder
 
 ```shell script
-$ scp user@server:/dir/* .
+scp user@server:/dir/* .
 ```
 
 ### Config location
@@ -125,7 +125,7 @@ Host server1
 Launch by alias
 
 ```shell script
-$ ssh server1
+ssh server1
 ```
 
 See: Full [Config Options](https://linux.die.net/man/5/ssh_config)
@@ -133,35 +133,35 @@ See: Full [Config Options](https://linux.die.net/man/5/ssh_config)
 ### ProxyJump
 
 ```shell script
-$ ssh -J proxy_host1 remote_host2
+ssh -J proxy_host1 remote_host2
 ```
 
 ```shell script
-$ ssh -J user@proxy_host1 user@remote_host2
+ssh -J user@proxy_host1 user@remote_host2
 ```
 
 Multiple jumps
 
 ```shell script
-$ ssh -J user@proxy_host1:port1,user@proxy_host2:port2 user@remote_host3
+ssh -J user@proxy_host1:port1,user@proxy_host2:port2 user@remote_host3
 ```
 
 ### ssh-copy-id
 
 ```shell script
-$ ssh-copy-id user@server
+ssh-copy-id user@server
 ```
 
 Copy to alias server
 
 ```shell script
-$ ssh-copy-id server1
+ssh-copy-id server1
 ```
 
 Copy specific key
 
 ```shell script
-$ ssh-copy-id -i ~/.ssh/id_rsa.pub user@server
+ssh-copy-id -i ~/.ssh/id_rsa.pub user@server
 ```
 
 ## SSH keygen
@@ -169,7 +169,7 @@ $ ssh-copy-id -i ~/.ssh/id_rsa.pub user@server
 ### ssh-keygen
 
 ```shell script
-$ ssh-keygen -t rsa -b 4096 -C "your@mail.com"
+ssh-keygen -t rsa -b 4096 -C "your@mail.com"
 ```
 
 ---
@@ -180,7 +180,6 @@ $ ssh-keygen -t rsa -b 4096 -C "your@mail.com"
 |     | `-b` | The number of bits in the key |
 |     | `-C` | Provides a new comment        |
 
-
 Generate an RSA 4096 bit key with email as a comment, or use [SSH Key Generator](https://sshkeygenerator.com/) online
 
 ### Generate
@@ -188,31 +187,31 @@ Generate an RSA 4096 bit key with email as a comment, or use [SSH Key Generator]
 Generate a key interactively
 
 ```shell script
-$ ssh-keygen
+ssh-keygen
 ```
 
 Specify filename
 
 ```shell script
-$ ssh-keygen -f ~/.ssh/filename
+ssh-keygen -f ~/.ssh/filename
 ```
 
 Generate public key from private key
 
 ```shell script
-$ ssh-keygen -y -f private.key > public.pub
+ssh-keygen -y -f private.key > public.pub
 ```
 
 Change comment
 
 ```shell script
-$ ssh-keygen -c -f ~/.ssh/id_rsa
+ssh-keygen -c -f ~/.ssh/id_rsa
 ```
 
 Change private key passphrase
 
 ```shell script
-$ ssh-keygen -p -f ~/.ssh/id_rsa
+ssh-keygen -p -f ~/.ssh/id_rsa
 ```
 
 ### Key type
@@ -227,13 +226,13 @@ $ ssh-keygen -p -f ~/.ssh/id_rsa
 Search from known_hosts
 
 ```shell script
-$ ssh-keygen -F <ip/hostname>
+ssh-keygen -F <ip/hostname>
 ```
 
 Remove from known_hosts
 
 ```shell script
-$ ssh-keygen -R <ip/hostname>
+ssh-keygen -R <ip/hostname>
 ```
 
 ### Key format
@@ -253,7 +252,6 @@ $ ssh-keygen -R <ip/hostname>
 | `-f`   | Run in background                                      |
 | `-N`   | Do not execute a remote command                        |
 | `-g`   | Allow remote hosts to connect to local forwarded ports |
-
 
 more details on flag above with `man ssh`
 

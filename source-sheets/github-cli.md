@@ -19,14 +19,12 @@ tags:
 | Scoop  | `scoop install gh`               | `scoop update gh`                |
 | Choco  | `choco install gh`               | `choco upgrade gh`               |
 
-
 **Mac OS**
 
 | Tool     | Install                | Upgrade                                        |
 | :------- | :--------------------- | :--------------------------------------------- |
 | Brew     | `brew install gh`      | `brew upgrade gh`                              |
 | MacPorts | `sudo port install gh` | `sudo port selfupdate && sudo port upgrade gh` |
-
 
 **Linux**
 
@@ -70,7 +68,7 @@ Display command options:
 With Github token:
 
 ```shell
-$ gh auth --with-token < token.txt
+gh auth --with-token < token.txt
 ```
 
 ### Repository Management
@@ -140,7 +138,7 @@ $ gh search issues -- -label:bug
 **Example**
 
 ```shell
-$ gh pr status
+gh pr status
 ```
 
 Sample Output:

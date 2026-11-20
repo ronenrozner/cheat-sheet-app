@@ -15,7 +15,6 @@ tags:
 - Indicates the nature and format of a document, file, or assortment of bytes.
 - For file formats or format contents on the Internet
 
-
 ### Multi-format of MIME types
 
 - [Markdown Table](https://tableconvert.com/html-to-markdown?data=https://cheatsheets.zip/mime#TableGenerator)
@@ -41,7 +40,6 @@ tags:
 - [BBCode](https://tableconvert.com/html-to-bbcode?data=https://cheatsheets.zip/mime#TableGenerator)
 - [PDF](https://tableconvert.com/html-to-pdf?data=https://cheatsheets.zip/mime#TableGenerator)
 - [JPEG](https://tableconvert.com/html-to-jpeg?data=https://cheatsheets.zip/mime#TableGenerator)
-
 
 ## Lists of MIME types
 
@@ -120,4 +118,3 @@ tags:
 | \.3g2           | 3GPP2 audio/video container                      | video/3gpp2 audio/3gpp2 if it doesn't contain video                                                                                      |
 | \.7z            | 7\-zip archive                                   | application/x\-7z\-compressed                                                                                                            |
 | \.markdown \.md | Markdown File                                    | text/markdown                                                                                                                            |
-

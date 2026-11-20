@@ -25,7 +25,6 @@ This is a quick cheat sheet to getting started with regular expressions.
 - [Regex in Emacs](/emacs#search) _(cheatsheets.zip)_
 - [Online regex tester](https://regex101.com/) _(regex101.com)_
 
-
 ### Character Classes
 
 | Pattern       | Description                                                                |
@@ -37,7 +36,6 @@ This is a quick cheat sheet to getting started with regular expressions.
 | `[0-9]`       | A digit in the range: 0-9                                       |
 | `[a-zA-Z]`    | A character in the range: a-z or A-Z                 |
 | `[a-zA-Z0-9]` | A character in the range: a-z, A-Z or 0-9 |
-
 
 ### Quantifiers
 
@@ -68,11 +66,10 @@ This is a quick cheat sheet to getting started with regular expressions.
 | `>`     | Not a standard regex meta character (commonly used in HTML). |
 | `.`     | Matches any character except a newline.                      |
 | `(`     | Starts a capturing group.                                    |
-| `       | `                                                            | Acts as a logical OR within a regex pattern. |
+| ` | `                                                            | Acts as a logical OR within a regex pattern. |
 | `$`     | Matches the end of a string.                                 |
 | `\`     | Escapes a meta character, giving it literal meaning.         |
 | `?`     | Matches zero or one of the preceding element.                |
-
 
 Escape these special characters with `\`
 
@@ -238,7 +235,6 @@ result.
 | `[[:<:]]`       | `[\b(?=\w)]`                                       | Start of word                  |
 | `[[:>:]]`       | `[\b(?<=\w)]`                                      | End of word                    |
 
-
 ### Control verb
 
 | -                      | -                     |
@@ -274,14 +270,14 @@ result.
 
 | Pattern        | Matches                                                   |
 | -------------- | :-------------------------------------------------------- |
-| `ring        ` | Match ring springboard etc.         |
-| `.           ` | Match a, 9, + etc.       |
-| `h.o         ` | Match hoo, h2o, h/o etc. |
-| `ring\?      ` | Match ring?                                    |
-| `\(quiet\)   ` | Match (quiet)                                  |
-| `c:\\windows ` | Match c:\windows                               |
+| `ring` | Match ring springboard etc.         |
+| `.` | Match a, 9, + etc.       |
+| `h.o` | Match hoo, h2o, h/o etc. |
+| `ring\?` | Match ring?                                    |
+| `\(quiet\)` | Match (quiet)                                  |
+| `c:\\windows` | Match c:\windows                               |
 
-Use `\` to search for these special characters:   
+Use `\` to search for these special characters:
  `[ \ ^ $ . | ? * + ( ) { }`
 
 ### Alternatives
@@ -311,14 +307,14 @@ In `[ ]` always escape `. \ ]` and sometimes `^ - .`
 
 | Pattern          | Meaning                                               |
 | ---------------- | :---------------------------------------------------- |
-| `\w            ` | "Word" character   
+| `\w` | "Word" character
 _(letter, digit, or underscore)_ |
-| `\d            ` | Digit                                                 |
-| `\s            ` | Whitespace   
+| `\d` | Digit                                                 |
+| `\s` | Whitespace
 _(space, tab, vtab, newline)_          |
-| `\W, \D, or \S ` | Not word, digit, or whitespace                        |
-| `[\D\S]        ` | Means not digit or whitespace, both match             |
-| `[^\d\s]       ` | Disallow digit and whitespace                         |
+| `\W, \D, or \S` | Not word, digit, or whitespace                        |
+| `[\D\S]` | Means not digit or whitespace, both match             |
+| `[^\d\s]` | Disallow digit and whitespace                         |
 
 ### Occurrences
 
@@ -336,7 +332,7 @@ _(space, tab, vtab, newline)_          |
 | ------------------------ | :------------------------------------------------------ |
 | `*  + {n,}`  
 _greedy_  | Match as much as possible                               |
-| `<.+>   `                | Finds 1 big match in \<b>bold\<\/b>          |
+| `<.+>`                | Finds 1 big match in \<b>bold\<\/b>          |
 | `*?  +? {n,}?`  
 _lazy_ | Match as little as possible                             |
 | `<.+?>`                  | Finds 2 matches in \<b>bold\<\/b> |
@@ -345,17 +341,17 @@ _lazy_ | Match as little as possible                             |
 
 | Pattern            | Meaning                                                                                 |
 | ------------------ | :-------------------------------------------------------------------------------------- |
-| `\b              ` | "Word" edge (next to non "word" character)                                              |
-| `\bring          ` | Word starts with "ring", ex ringtone                                         |
-| `ring\b          ` | Word ends with "ring", ex spring                                             |
-| `\b9\b           ` | Match single digit 9, not 19, 91, 99, etc.. |
-| `\b[a-zA-Z]{6}\b ` | Match 6-letter words                                                                    |
-| `\B              ` | Not word edge                                                                           |
-| `\Bring\B        ` | Match springs and wringer                                         |
-| `^\d*$           ` | Entire string must be digits                                                            |
+| `\b` | "Word" edge (next to non "word" character)                                              |
+| `\bring` | Word starts with "ring", ex ringtone                                         |
+| `ring\b` | Word ends with "ring", ex spring                                             |
+| `\b9\b` | Match single digit 9, not 19, 91, 99, etc.. |
+| `\b[a-zA-Z]{6}\b` | Match 6-letter words                                                                    |
+| `\B` | Not word edge                                                                           |
+| `\Bring\B` | Match springs and wringer                                         |
+| `^\d*$` | Entire string must be digits                                                            |
 | `^[a-zA-Z]{4,20}$` | String must have 4-20 letters                                                           |
-| `^[A-Z]          ` | String must begin with capital letter                                                   |
-| `[\.!?"')]$      ` | String must end with terminal puncutation                                               |
+| `^[A-Z]` | String must begin with capital letter                                                   |
+| `[\.!?"')]$` | String must end with terminal puncutation                                               |
 
 ### Modifiers
 
@@ -375,7 +371,7 @@ _lazy_ | Match as little as possible                             |
 | <code>(in\|out)put</code> | Match input or output |
 | `\d{5}(-\d{4})?`          | US zip code _("+ 4" optional)_              |
 
-Parser tries EACH alternative if match fails after group.   
+Parser tries EACH alternative if match fails after group.
  Can lead to catastrophic backtracking.
 
 ### Back references
@@ -390,7 +386,7 @@ Parser tries EACH alternative if match fails after group.
 
 | Pattern                        | Meaning                            |
 | ------------------------------ | :--------------------------------- |
-| <code>on(?:click\|load)</code> | Faster than:   
+| <code>on(?:click\|load)</code> | Faster than:
 `on(click\|load)` |
 
 Use non-capturing or atomic groups when possible
@@ -416,7 +412,7 @@ If alternatives overlap, order longer to shorter.
 | `(?<! )`                | Lookbehind, if you can NOT find behind                                |
 | `\b\w+?(?=ing\b)`       | Match warbling, string, fishing, ... |
 | `\b(?!\w+ing\b)\w+\b`   | Words NOT ending in ing                                    |
-| `(?<=\bpre).*?\b `      | Match pretend, present, prefix, ...  |
+| `(?<=\bpre).*?\b`      | Match pretend, present, prefix, ...  |
 | `\b\w{3}(?<!pre)\w*?\b` | Words NOT starting with pre                                |
 | `\b\w+(?<!ing)\b`       | Match words NOT ending in ing                              |
 
@@ -797,14 +793,14 @@ System.out.println(matches);
 
 | Name               | Description                                                              |
 | ------------------ | :----------------------------------------------------------------------- |
-| `REGEXP          ` | Whether string matches regex                                             |
-| `REGEXP_INSTR()  ` | Starting index of substring matching regex   
+| `REGEXP` | Whether string matches regex                                             |
+| `REGEXP_INSTR()` | Starting index of substring matching regex
 _(NOTE: Only MySQL 8.0+)_ |
-| `REGEXP_LIKE()   ` | Whether string matches regex   
+| `REGEXP_LIKE()` | Whether string matches regex
 _(NOTE: Only MySQL 8.0+)_               |
-| `REGEXP_REPLACE()` | Replace substrings matching regex   
+| `REGEXP_REPLACE()` | Replace substrings matching regex
 _(NOTE: Only MySQL 8.0+)_          |
-| `REGEXP_SUBSTR() ` | Return substring matching regex   
+| `REGEXP_SUBSTR()` | Return substring matching regex
 _(NOTE: Only MySQL 8.0+)_            |
 
 ### REGEXP

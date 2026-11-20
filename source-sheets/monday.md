@@ -17,7 +17,6 @@ tags:
 | `Esc`      | Close Dialogs                             |
 | `Esc`      | Close Search                              |
 
-
 ### Board I
 
 | Shortcut      | Action                   |
@@ -31,7 +30,6 @@ tags:
 | `Enter`       | Edit Cell Content        |
 | `Backspace`   | Clear Cell Content       |
 | `Space`       | Open Column View         |
-
 
 ### Board II
 
@@ -48,7 +46,6 @@ tags:
 | `Ctrl` `L`         | Open Activity Log          |
 | `Ctrl` `(click)`   | Sort Another Column        |
 | `Ctrl` `G`         | Collapse/Expand All Groups |
-
 
 ## Also see
 

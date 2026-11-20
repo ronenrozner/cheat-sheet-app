@@ -17,7 +17,6 @@ tags:
 | `Ctrl` `Shift` `X` | Open Extensions store |
 | `Ctrl` `Q`         | Quit Zed              |
 
-
 ### File
 
 | Shortcut                 | Action             |
@@ -31,7 +30,6 @@ tags:
 | `Ctrl` `Alt` `S`         | Save All           |
 | `Ctrl` `Shift` `W`       | Close Window       |
 
-
 ### Edit
 
 | Shortcut           | Action              |
@@ -43,7 +41,6 @@ tags:
 | `Ctrl` `V`         | Paste               |
 | `Ctrl` `Shift` `F` | Find in project     |
 | `Ctrl` `/`         | Toggle line comment |
-
 
 ### Selection
 
@@ -58,7 +55,6 @@ tags:
 | `Alt` `Up`            | Move line up           |
 | `Alt` `Down`          | Move line down         |
 | `Ctrl` `Shift` `D`    | Duplicate selection    |
-
 
 ### View
 
@@ -80,10 +76,9 @@ tags:
 | `Ctrl` `Shift` `B`        | Outline Panel             |
 | `Ctrl` `Shift` `C`        | Collab Panel              |
 | `Ctrl` `` ` ``            | Terminal Panel            |
-| `Ctrl` ` ~`               | New Terminal Panel        |
+| `Ctrl` `~`                | New Terminal Panel        |
 | `Ctrl` `Shift` `M`        | Diagnostics               |
 | `Ctrl` `Tab`              | Switch Tabs               |
-
 
 ### Go
 
@@ -99,7 +94,6 @@ tags:
 | `Alt` `Shift` `F12` | Find All References     |
 | `F8`                | Next Problem            |
 | `Shift` `F8`        | Previous Problem        |
-
 
 ## Also see
 

@@ -88,7 +88,7 @@ Common library declarations
 ### Standard Logic Types
 
 | Type | Description | Values |
-|------|-------------|---------|
+| ------ | ------------- | --------- |
 | `bit` | Binary bit | '0', '1' |
 | `std_logic` | IEEE standard | '0', '1', 'Z', 'X', 'H', 'L', 'W', 'U', '-' |
 | `boolean` | Boolean type | true, false |

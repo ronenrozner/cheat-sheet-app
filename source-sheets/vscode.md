@@ -20,7 +20,6 @@ tags:
 | `Ctrl` `,`            | User Settings             |
 | `Ctrl` `K` `Ctrl` `S` | Keyboard Shortcuts        |
 
-
 ### Basic Editing
 
 | Shortcut                | Action                             |
@@ -51,7 +50,6 @@ tags:
 | `Shift` `Alt` `A`       | Toggle block comment               |
 | `Alt` `Z`               | Toggle word wrap                   |
 
-
 ### Navigation
 
 | Shortcut             | Action                          |
@@ -67,7 +65,6 @@ tags:
 | `Alt` `Left/Right`   | Go back/forward                 |
 | `Ctrl` `M`           | Toggle Tab moves focus          |
 
-
 ### Search and replace
 
 | Shortcut              | Action                                 |
@@ -80,7 +77,6 @@ tags:
 | `Ctrl` `D`            | Add selection to next Find match       |
 | `Ctrl` `K` `Ctrl` `D` | Move last selection to next Find match |
 | `Alt` `C/R/W`         | Toggle case-sensitive/regex/whole word |
-
 
 ### Multi-cursor and selection
 
@@ -99,7 +95,6 @@ tags:
 | `Ctrl` `Shift` `Alt` `(arrow key)` | Column (box) selection                      |
 | `Ctrl` `Shift` `Alt` `PgUp/PgDown` | Column (box) selection page up/down         |
 
-
 ### Rich languages editing
 
 | Shortcut               | Action                      |
@@ -117,7 +112,6 @@ tags:
 | `Ctrl` `K` `Ctrl` `X`  | Trim trailing whitespace    |
 | `Ctrl` `K` `M`         | Change file language        |
 
-
 ### Editor management
 
 | Shortcut                       | Action                                   |
@@ -130,7 +124,6 @@ tags:
 | `Ctrl` `K` `Ctrl` `Left/Right` | Focus into previous/next editor group    |
 | `Ctrl` `Shift` `PgUp/PgDown`   | Move editor left/right                   |
 | `Ctrl` `K` `Left/Right`        | Move active editor group                 |
-
 
 ### File management
 
@@ -150,7 +143,6 @@ tags:
 | `Ctrl` `K` `P`        | Copy path of active file                |
 | `Ctrl` `K` `R`        | Reveal active file in Explorer          |
 | `Ctrl` `K` `O`        | Show active file in new window/instance |
-
 
 ### Display
 
@@ -172,7 +164,6 @@ tags:
 | `Ctrl` `K` `V`     | Open Markdown preview to the side          |
 | `Ctrl` `K` `Z`     | Zen Mode (Esc Esc to exit)                 |
 
-
 ### Debug
 
 | Shortcut              | Action            |
@@ -184,7 +175,6 @@ tags:
 | `Shift` `F11`         | Step out          |
 | `F10`                 | Step over         |
 | `Ctrl` `K` `Ctrl` `I` | Show hover        |
-
 
 ### Integrated terminal
 
@@ -198,7 +188,6 @@ tags:
 | `Shift` `PgUp/PgDown`          | Scroll page up/down        |
 | `Ctrl` `Home/End`              | Scroll to top/bottom       |
 
-
 ## Keyboard shortcuts for MacOS
 
 ### General
@@ -211,7 +200,6 @@ tags:
 | `⌘W`         | Close window/instance   |
 | `⌘,`         | User Settings           |
 | `⌘K` `⌘S`    | Keyboard Shortcuts      |
-
 
 ### Basic editing
 
@@ -238,7 +226,6 @@ tags:
 | `⇧⌥A`                | Toggle block comment        |
 | `⌥Z`                 | Toggle word wrap            |
 
-
 ### Multi-cursor and selection
 
 | Shortcut          | Action                                      |
@@ -258,7 +245,6 @@ tags:
 | `⇧⌥⌘PgUp`         | Column (box) selection page up              |
 | `⇧⌥⌘PgDn`         | Column (box) selection page down            |
 
-
 ### Search and replace
 
 | Shortcut     | Action                                 |
@@ -269,7 +255,6 @@ tags:
 | `⌥Enter`     | Select all occurrences of Find match   |
 | `⌘D`         | Add selection to next Find match       |
 | `⌘K ⌘D`      | Move last selection to next Find match |
-
 
 ### Rich languages editing
 
@@ -288,7 +273,6 @@ tags:
 | `⌘K ⌘X`      | Trim trailing whitespace    |
 | `⌘K M`       | Change file language        |
 
-
 ### Navigation
 
 | Shortcut     | Action                               |
@@ -303,7 +287,6 @@ tags:
 | `⌃-` / `⌃⇧-` | Go back/forward                      |
 | `⌃⇧M`        | Toggle Tab moves focus               |
 
-
 ### Editor management
 
 | Shortcut            | Action                                |
@@ -315,7 +298,6 @@ tags:
 | `⌘K ⌘←` / `⌘K ⌘→`   | Focus into previous/next editor group |
 | `⌘K ⇧⌘←` / `⌘K ⇧⌘→` | Move editor left/right                |
 | `⌘K ←` / `⌘K →`     | Move active editor group              |
-
 
 ### File management
 
@@ -334,7 +316,6 @@ tags:
 | `⌘K P`           | Copy path of active file                |
 | `⌘K R`           | Reveal active file in Finder            |
 | `⌘K O`           | Show active file in new window/instance |
-
 
 ### Display
 
@@ -356,7 +337,6 @@ tags:
 | `⌘K V`       | Open Markdown preview to the side          |
 | `⌘K Z`       | Zen Mode (Esc Esc to exit)                 |
 
-
 ### Debug
 
 | Shortcut       | Action            |
@@ -368,7 +348,6 @@ tags:
 | `⇧F5`          | Stop              |
 | `⌘K ⌘I`        | Show hover        |
 
-
 ### Integrated terminal
 
 | Shortcut          | Action                   |
@@ -379,7 +358,6 @@ tags:
 | `⌘↑` / `↓`        | Scroll up/down           |
 | `PgUp` / `PgDn`   | Scroll page up/down      |
 | `⌘Home` / `End`   | Scroll to top/bottom     |
-
 
 ## Also see
 

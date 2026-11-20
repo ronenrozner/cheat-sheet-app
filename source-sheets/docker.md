@@ -1,19 +1,17 @@
 ---
 title: Docker
-intro: This is a quick reference cheat sheet for [Docker](https://docs.docker.com/get-started/). And you can find the most common Docker commands here.
+intro: This is a quick reference cheat sheet for Docker. And you can find the most common Docker commands here.
 tags:
   - container
   - virtual
 ---
 
-## Getting Started
+## Getting started
 
-### Getting started
-
-Create and run a container in background
+### Create and run a container in background
 
 ```shell script
-$ docker run -d -p 80:80 docker/getting-started
+docker run -d -p 80:80 docker/getting-started
 ```
 
 ---
@@ -22,11 +20,10 @@ $ docker run -d -p 80:80 docker/getting-started
 - `-p 80:80` - Map port 80 to port 80 in the container
 - `docker/getting-started` - The image to use
 
-
-Create and run a container in foreground
+### Create and run a container in foreground
 
 ```shell script
-$ docker run -it -p 8001:8080 --name my-nginx nginx
+docker run -it -p 8001:8080 --name my-nginx nginx
 ```
 
 ---
@@ -36,15 +33,13 @@ $ docker run -it -p 8001:8080 --name my-nginx nginx
 - `--name my-nginx` - Specify a name
 - `nginx` - The image to use
 
-
-### General commands
+## General commands
 
 | Example                             | Description                                      |
 | ----------------------------------- | ------------------------------------------------ |
 | `docker ps`                         | List running containers                          |
 | `docker ps -a`                      | List all containers                              |
-| `docker ps -s`                      | List running containers  
-_(with CPU / memory)_ |
+| `docker ps -s`                      | List running containers _(with CPU / memory)_    |
 | `docker images`                     | List all images                                  |
 | `docker exec -it <container>  bash` | Connecting to container                          |
 | `docker logs <container>`           | Shows container's console log                    |
@@ -105,7 +100,7 @@ docker create [options] IMAGE
 #### Example
 
 ```shell script
-$ docker create --name my_redis --expose 6379 redis:3.0.2
+docker create --name my_redis --expose 6379 redis:3.0.2
 ```
 
 ### Manipulating
@@ -132,7 +127,7 @@ docker update --cpu-shares 512 -m 300M my-nginx
 
 ### Manipulating
 
-| `Example`                          | Description                     |
+| Example                            | Description                     |
 | ---------------------------------- | ------------------------------- |
 | `docker images`                    | Listing images                  |
 | `docker rmi nginx`                 | Removing an image               |
@@ -147,13 +142,13 @@ docker update --cpu-shares 512 -m 300M my-nginx
 ### Building Images
 
 ```shell script
-$ docker build .
-$ docker build github.com/creack/docker-firefox
-$ docker build - < Dockerfile
-$ docker build - < context.tar.gz
-$ docker build -t eon/my-nginx .
-$ docker build -f myOtherDockerfile .
-$ curl example.com/remote/Dockerfile | docker build -f - .
+docker build .
+docker build github.com/creack/docker-firefox
+docker build - < Dockerfile
+docker build - < context.tar.gz
+docker build -t eon/my-nginx .
+docker build -f myOtherDockerfile .
+curl example.com/remote/Dockerfile | docker build -f - .
 ```
 
 ## Docker Networking
@@ -277,45 +272,45 @@ Remove all volumes not used by at least one container
 | Docker Syntax               | Description                         |
 | --------------------------- | ----------------------------------- |
 | `docker search search_word` | Search docker hub for images.       |
-| `docker pull user/image   ` | Downloads an image from docker hub. |
-| `docker login             ` | Authenticate to docker hub          |
-| `docker push user/image   ` | Uploads an image to docker hub.     |
+| `docker pull user/image`    | Downloads an image from docker hub. |
+| `docker login`              | Authenticate to docker hub          |
+| `docker push user/image`    | Uploads an image to docker hub.     |
 
 ### Registry commands
 
 Login to a Registry
 
 ```shell script
-$ docker login
-$ docker login localhost:8080
+docker login
+docker login localhost:8080
 ```
 
 Logout from a Registry
 
 ```shell script
-$ docker logout
-$ docker logout localhost:8080
+docker logout
+docker logout localhost:8080
 ```
 
 Searching an Image
 
 ```shell script
-$ docker search nginx
-$ docker search nginx --stars=3 --no-trunc busybox
+docker search nginx
+docker search nginx --stars=3 --no-trunc busybox
 ```
 
 Pulling an Image
 
 ```shell script
-$ docker pull nginx
-$ docker pull eon01/nginx localhost:5000/myadmin/nginx
+docker pull nginx
+docker pull eon01/nginx localhost:5000/myadmin/nginx
 ```
 
 Pushing an Image
 
 ```shell script
-$ docker push eon01/nginx
-$ docker push eon01/nginx localhost:5000/myadmin/nginx
+docker push eon01/nginx
+docker push eon01/nginx localhost:5000/myadmin/nginx
 ```
 
 ### Batch clean
@@ -331,11 +326,16 @@ $ docker push eon01/nginx localhost:5000/myadmin/nginx
 Check volumes
 
 ```shell script
-$ docker volume ls
+docker volume ls
 ```
 
 Cleanup unused volumes
 
 ```shell script
-$ docker volume prune
+docker volume prune
 ```
+
+## Also See
+
+- [Docker](https://docs.docker.com/get-started/) _(docker.com)_
+

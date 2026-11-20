@@ -43,7 +43,6 @@ tags:
 | `Ctrl` `G`           | Open previous search                           |
 | `Ctrl` `Shift` `F`   | Toggle full screen view                        |
 
-
 ### All Unreads navigation
 
 | Shortcut                  | Action                                |
@@ -53,7 +52,6 @@ tags:
 | `Left/Right`              | Move between channels                 |
 | `R`                       | Toggle current channel read or unread |
 
-
 ### Switch workspaces
 
 | Shortcut             | Action                         |
@@ -62,7 +60,6 @@ tags:
 | `Ctrl` `Tab`         | Switch to next workspace       |
 | `Ctrl` `[number]`    | Switch to a specific workspace |
 
-
 ### Mark messages read or unread
 
 | Shortcut                  | Action                                             |
@@ -70,7 +67,6 @@ tags:
 | `Esc`                     | Mark all messages in current channel or DM as read |
 | `Shift` `Esc`             | Mark all messages as read                          |
 | `Alt` `(click a message)` | Set a message as your oldest unread message        |
-
 
 ### Message shortcuts
 
@@ -90,7 +86,6 @@ tags:
 | `Ctrl` `Shift` `8` | Turn selected text into a bulleted list  |
 | `Ctrl` `Shift` `Y` | Set or edit your status                  |
 
-
 ### Message autocomplete
 
 | Shortcut             | Action                                                |
@@ -99,14 +94,12 @@ tags:
 | `#[character]` `Tab` | Autocomplete channel beginning with [character]       |
 | `:[character]` `Tab` | Autocomplete emoji beginning with [character]         |
 
-
 ### File and snippets
 
 | Shortcut               | Action               |
 | ---------------------- | -------------------- |
 | `Ctrl` `U`             | Upload a file        |
 | `Ctrl` `Shift` `Enter` | Create a new snippet |
-
 
 ### Call actions
 
@@ -116,7 +109,6 @@ tags:
 | `V`       | Toggle video on and off         |
 | `+/A`     | Show the invite list            |
 | `E` `1-9` | View and select emoji reactions |
-
 
 ## Also see
 

@@ -15,21 +15,21 @@ tags:
 #### npm (recommended)
 
 ```bash
-$ npm install -g @openai/codex
-$ npm install -g @openai/codex@latest   # upgrade
+npm install -g @openai/codex
+npm install -g @openai/codex@latest   # upgrade
 ```
 
 #### Homebrew (macOS)
 
 ```bash
-$ brew install codex
+brew install codex
 ```
 
 #### First run
 
 ```bash
-$ codex                          # launch interactive TUI
-$ codex "Explain this codebase"  # with initial prompt
+codex                          # launch interactive TUI
+codex "Explain this codebase"  # with initial prompt
 ```
 
 On first run you'll be prompted to sign in via ChatGPT or an API key.
@@ -55,7 +55,6 @@ $ codex completion fish | source
 | Linux            | Stable       |
 | Windows (WSL)    | Recommended  |
 | Windows (native) | Experimental |
-
 
 ### Authentication
 
@@ -90,7 +89,6 @@ $ codex logout               # remove credentials
 | `codex cloud`      |           | Experimental | Browse and exec Cloud tasks       |
 | `codex sandbox`    |           | Experimental | Run cmds inside sandbox           |
 | `codex debug`      |           | Experimental | Debugging tools                   |
-
 
 ### Exec (Non-interactive)
 
@@ -140,7 +138,6 @@ $ codex exec resume <SESSION_ID> "Implement"
 | `--remote-auth-token-env` | ENV_VAR         | Bearer token env var for remote WS |
 | `-V, --version`           |                 | Print version                      |
 | `-h, --help`              |                 | Print help                         |
-
 
 ### Usage Examples
 
@@ -248,7 +245,6 @@ Use `/permissions` in the TUI to change modes mid-session.
 | `gpt-5.3-codex`       | ★★★★  | Complex software engineering             |
 | `gpt-5.3-codex-spark` | ★★★★★ | Near-instant iteration (Pro only)        |
 
-
 ### Select a Model
 
 ```bash
@@ -350,7 +346,7 @@ When to add rules:
 
 Reusable workflows packaged as `SKILL.md`:
 
-```
+```codex
 my-skill/
   SKILL.md      ← metadata + instructions
   scripts/      ← optional helper scripts
@@ -400,10 +396,10 @@ $ codex mcp-server
 ### Resume Sessions
 
 ```bash
-$ codex resume           # session picker
-$ codex resume --last    # most recent session
-$ codex resume --all     # across all directories
-$ codex resume <ID> "Continue fixing tests"
+codex resume           # session picker
+codex resume --last    # most recent session
+codex resume --all     # across all directories
+codex resume <ID> "Continue fixing tests"
 ```
 
 Sessions stored at `~/.codex/sessions/`
@@ -411,9 +407,9 @@ Sessions stored at `~/.codex/sessions/`
 ### Fork a Session
 
 ```bash
-$ codex fork             # fork from picker
-$ codex fork --last      # fork most recent
-$ codex fork <SESSION_ID> "New direction"
+codex fork             # fork from picker
+codex fork --last      # fork most recent
+codex fork <SESSION_ID> "New direction"
 ```
 
 Forking preserves the original transcript while starting a new branch.
@@ -462,7 +458,7 @@ $ codex apply <TASK_ID>
 
 ### GitHub Integration
 
-```
+```codex
 # In a PR comment – trigger code review:
 @codex review
 
@@ -482,7 +478,7 @@ Enable in Codex Settings → Code review → your repo. Turn on Automatic review
 
 Offload noisy work to parallel agents to avoid **context pollution** and **context rot**:
 
-```
+```codex
 codex "Review this branch with parallel agents.
 Spawn one for security risks, one for test gaps,
 and one for maintainability. Wait for all three,
@@ -500,7 +496,6 @@ then summarize findings with file references."
 | Main coordinator        | `gpt-5.4`      | medium    |
 | Fast exploration        | `gpt-5.4-mini` | low       |
 | Security / logic review | `gpt-5.4`      | high      |
-
 
 ### Reasoning Effort
 

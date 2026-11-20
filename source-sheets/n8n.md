@@ -60,7 +60,6 @@ services:
 | **Credential** | Stored auth config for a service               |
 | **Expression** | Dynamic value using `{{ }}` syntax             |
 
-
 ## Expressions
 
 ### Syntax Basics
@@ -186,7 +185,6 @@ Check item count:
 | `$workflow.active`     | boolean | Whether the workflow is active    |
 | `$runIndex`            | number  | Loop iteration index (0-based)    |
 | `$itemIndex`           | number  | Current item index in the batch   |
-
 
 ### Date & Time (Luxon)
 
@@ -469,7 +467,6 @@ Combines items from two input branches.
 | Keep Matches        | Inner join — only matching items        |
 | Keep Non-Matches    | Items with no match in the other branch |
 
-
 ### Split in Batches
 
 Process a large item list in chunks to avoid timeouts.
@@ -575,7 +572,6 @@ On any node → **Settings** → **On Error**
 | Stop Workflow             | Default — halts on error               |
 | Continue (regular output) | Passes error info as item to next node |
 | Continue (error output)   | Routes error to a separate branch      |
-
 
 Access error details downstream:
 
@@ -745,7 +741,6 @@ Many API nodes have built-in pagination. For custom HTTP requests:
 | `F2`                | Rename node            |
 | `Esc`               | Deselect / close panel |
 
-
 ### Navigation
 
 | Shortcut           | Action                   |
@@ -757,4 +752,3 @@ Many API nodes have built-in pagination. For custom HTTP requests:
 | `Ctrl` `F`         | Search / find node       |
 | `Tab`              | Open node selector panel |
 | `Space` `+` drag   | Pan the canvas           |
-

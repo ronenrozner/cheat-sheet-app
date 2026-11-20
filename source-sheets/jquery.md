@@ -31,7 +31,7 @@ tags:
 $(selector).methodOrFunction();
 ```
 
-#### Example:
+#### Example
 
 ```javascript
 $('#menu').on('click', function () {
@@ -91,7 +91,6 @@ $('selector1, selector2 ...selectorn');
 - [prev + next](https://api.jquery.com/next-adjacent-selector/){data-tooltip="Selects all next elements matching next that are immediately preceded by a sibling prev."}
 - [prev ~ siblings](https://api.jquery.com/next-siblings-selector/){data-tooltip="Selects all sibling elements that follow after the prev element, have the same parent, and match the filtering siblings selector."}
 
-
 ### Basic Filters
 
 <!-- prettier-ignore -->
@@ -109,7 +108,6 @@ $('selector1, selector2 ...selectorn');
 - [:root](https://api.jquery.com/root-selector/){data-tooltip="Selects the element that is the root of the document."}
 - [:target](https://api.jquery.com/target-selector/){data-tooltip="Selects the target element indicated by the fragment identifier of the document&apos;s URI."}
 
-
 ### Attribute
 
 <!-- prettier-ignore -->
@@ -122,7 +120,6 @@ $('selector1, selector2 ...selectorn');
 - [[name^="value"]](https://api.jquery.com/attribute-starts-with-selector/){data-tooltip="Selects elements that have the specified attribute with a value beginning exactly with a given string."}
 - [[name]](https://api.jquery.com/has-attribute-selector/){data-tooltip="Selects elements that have the specified attribute, with any value. "}
 - [[name="value"][name2="value2"]](https://api.jquery.com/multiple-attribute-selector/){data-tooltip="Matches elements that match all of the specified attribute filters."} {.col-span-2}
-
 
 ### Child Filters
 
@@ -137,7 +134,6 @@ $('selector1, selector2 ...selectorn');
 - [:nth-of-type()](https://api.jquery.com/nth-of-type-selector/){data-tooltip="Selects all elements that are the nth child of their parent in relation to siblings with the same element name."}
 - [:only-child](https://api.jquery.com/only-child-selector/){data-tooltip="Selects all elements that are the only child of their parent."}
 - [:only-of-type()](https://api.jquery.com/only-of-type-selector/){data-tooltip="Selects all elements that have no siblings with the same element name."}
-
 
 ### Forms
 
@@ -157,7 +153,6 @@ $('selector1, selector2 ...selectorn');
 - [:selected](https://api.jquery.com/selected-selector/){data-tooltip="Selects all elements that are selected."}
 - [:submit](https://api.jquery.com/submit-selector/){data-tooltip="Selects all elements of type submit."}
 - [:text](https://api.jquery.com/text-selector/){data-tooltip="Selects all input elements of type text."}
-
 
 ## jQuery Attributes
 
@@ -201,7 +196,6 @@ $('.choice').toggleClass('highlighted');
 - [.removeProp()](https://api.jquery.com/removeProp/){data-tooltip="Remove a property for the set of matched elements."}
 - [.val()](https://api.jquery.com/val/){data-tooltip="Get the current value of the first element in the set of matched elements."}
 
-
 #### Data
 
 <!-- prettier-ignore -->
@@ -210,7 +204,6 @@ $('.choice').toggleClass('highlighted');
 - [jQuery.hasData()](https://api.jquery.com/jQuery.hasData/){data-tooltip="Determine whether an element has any jQuery data associated with it."}
 - [jQuery.removeData()](https://api.jquery.com/jQuery.removeData/){data-tooltip="Remove a previously-stored piece of data."}
 - [.removeData()](https://api.jquery.com/removeData/){data-tooltip="Remove a previously-stored piece of data."}
-
 
 ### CSS
 
@@ -224,7 +217,6 @@ $('.choice').toggleClass('highlighted');
 - [jQuery.cssNumber](https://api.jquery.com/jQuery.cssNumber/){data-tooltip="An object containing all CSS properties that may be used without a unit. The .css() method uses this object to see if it may append px to unitless values."}
 - [jQuery.escapeSelector()](https://api.jquery.com/jQuery.escapeSelector/){data-tooltip="Escapes any character that has a special meaning in a CSS selector."}
 
-
 ### Dimensions
 
 <!-- prettier-ignore -->
@@ -235,7 +227,6 @@ $('.choice').toggleClass('highlighted');
 - [.outerWidth()](https://api.jquery.com/outerWidth/){data-tooltip="Get the current computed outer width (including padding, border, and optionally margin) for the first element in the set of matched elements."}
 - [.width()](https://api.jquery.com/width/){data-tooltip="Get the current computed width for the first element in the set of matched elements."}
 
-
 ### Offset
 
 <!-- prettier-ignore -->
@@ -244,7 +235,6 @@ $('.choice').toggleClass('highlighted');
 - [.position()](https://api.jquery.com/position/){data-tooltip="Get the current coordinates of the first element in the set of matched elements, relative to the offset parent."}
 - [.scrollLeft()](https://api.jquery.com/scrollLeft/){data-tooltip="Get the current horizontal position of the scroll bar for the first element in the set of matched elements."}
 - [.scrollTop()](https://api.jquery.com/scrollTop/){data-tooltip="Get the current vertical position of the scroll bar for the first element in the set of matched elements or set the vertical position of the scroll bar for every matched element."}
-
 
 ## jQuery Manipulation
 
@@ -269,14 +259,12 @@ $('span').wrap('<p></p>');
 <!-- prettier-ignore -->
 - [.clone()](https://api.jquery.com/clone/){data-tooltip="Create a deep copy of the set of matched elements."}
 
-
 ### DOM Insertion, Around
 
 <!-- prettier-ignore -->
 - [.wrap()](https://api.jquery.com/wrap/){data-tooltip="Wrap an HTML structure around each element in the set of matched elements."}
 - [.wrapAll()](https://api.jquery.com/wrapAll/){data-tooltip="Wrap an HTML structure around all elements in the set of matched elements."}
 - [.wrapInner()](https://api.jquery.com/wrapInner/){data-tooltip="Wrap an HTML structure around the content of each element in the set of matched elements."}
-
 
 ### DOM Insertion, Inside
 
@@ -296,7 +284,6 @@ $('span').wrap('<p></p>');
 - [.insertAfter()](https://api.jquery.com/insertAfter/){data-tooltip="Insert every element in the set of matched elements after the target."}
 - [.insertBefore()](https://api.jquery.com/insertBefore/){data-tooltip="Insert every element in the set of matched elements before the target."}
 
-
 ### DOM Removal
 
 <!-- prettier-ignore -->
@@ -305,13 +292,11 @@ $('span').wrap('<p></p>');
 - [.remove()](https://api.jquery.com/remove/){data-tooltip="Remove the set of matched elements from the DOM."}
 - [.unwrap()](https://api.jquery.com/unwrap/){data-tooltip="Remove the parents of the set of matched elements from the DOM, leaving the matched elements in their place."}
 
-
 ### DOM Replacement
 
 <!-- prettier-ignore -->
 - [.replaceAll()](https://api.jquery.com/replaceAll/){data-tooltip="Replace each target element with the set of matched elements."}
 - [.replaceWith()](https://api.jquery.com/replaceWith/){data-tooltip="Replace each element in the set of matched elements with the provided new content and return the set of elements that was removed."}
-
 
 ## jQuery Traversing
 
@@ -328,7 +313,6 @@ $('span').wrap('<p></p>');
 - [.not()](https://api.jquery.com/not/){data-tooltip="Remove elements from the set of matched elements."}
 - [.slice()](https://api.jquery.com/slice/){data-tooltip="Reduce the set of matched elements to a subset specified by a range of indices."}
 
-
 ### Miscellaneous Traversing
 
 <!-- prettier-ignore -->
@@ -338,7 +322,6 @@ $('span').wrap('<p></p>');
 - [.contents()](https://api.jquery.com/contents/){data-tooltip="Get the children of each element in the set of matched elements, including text and comment nodes."}
 - [.each()](https://api.jquery.com/each/){data-tooltip="Iterate over a jQuery object, executing a function for each matched element. "}
 - [.end()](https://api.jquery.com/end/){data-tooltip="End the most recent filtering operation in the current chain and return the set of matched elements to its previous state."}
-
 
 ### Tree Traversal
 
@@ -356,7 +339,6 @@ $('span').wrap('<p></p>');
 - [.prevAll()](https://api.jquery.com/prevAll/){data-tooltip="Get all preceding siblings of each element in the set of matched elements, optionally filtered by a selector."}
 - [.prevUntil()](https://api.jquery.com/prevUntil/){data-tooltip="Get all preceding siblings of each element up to but not including the element matched by the selector, DOM node, or jQuery object."}
 - [.siblings()](https://api.jquery.com/siblings/){data-tooltip="Get the siblings of each element in the set of matched elements, optionally filtered by a selector."}
-
 
 ## jQuery Events
 
@@ -415,7 +397,6 @@ $('p').click(function (event) {
 - [.resize()](https://api.jquery.com/resize/){data-tooltip="Bind an event handler to the resize JavaScript event, or trigger that event on an element."}
 - [.scroll()](https://api.jquery.com/scroll/){data-tooltip="Bind an event handler to the scroll JavaScript event, or trigger that event on an element."}
 
-
 ### Event Object
 
 <!-- prettier-ignore -->
@@ -439,14 +420,12 @@ $('p').click(function (event) {
 - [event.type](https://api.jquery.com/event.type/){data-tooltip="Describes the nature of the event."}
 - [event.which](https://api.jquery.com/event.which/){data-tooltip="For key or mouse events, this property indicates the specific key or button that was pressed."}
 
-
 ### Document Loading
 
 <!-- prettier-ignore -->
 - [.load()](https://api.jquery.com/load-event/){data-tooltip="Bind an event handler to the load JavaScript event."}
 - [.ready()](https://api.jquery.com/ready/){data-tooltip="Specify a function to execute when the DOM is fully loaded."}
 - [.unload()](https://api.jquery.com/unload/){data-tooltip="Bind an event handler to the unload JavaScript event."}
-
 
 ### Event Handler Attachment
 
@@ -463,7 +442,6 @@ $('p').click(function (event) {
 - [.unbind()](https://api.jquery.com/unbind/){data-tooltip="Remove a previously-attached event handler from the elements."}
 - [.undelegate()](https://api.jquery.com/undelegate/){data-tooltip="Remove a handler from the event for all elements which match the current selector, based upon a specific set of root elements."}
 
-
 ### Form Events
 
 <!-- prettier-ignore -->
@@ -474,7 +452,6 @@ $('p').click(function (event) {
 - [.focusout()](https://api.jquery.com/focusout/){data-tooltip="Bind an event handler to the focusout JavaScript event."}
 - [.select()](https://api.jquery.com/select/){data-tooltip="Bind an event handler to the select JavaScript event, or trigger that event on an element."}
 - [.submit()](https://api.jquery.com/submit/){data-tooltip="Bind an event handler to the submit JavaScript event, or trigger that event on an element."}
-
 
 ### Keyboard Events
 
@@ -498,7 +475,6 @@ $('p').click(function (event) {
 - [.mouseover()](https://api.jquery.com/mouseover/){data-tooltip="Bind an event handler to the mouseover JavaScript event, or trigger that event on an element."}
 - [.mouseup()](https://api.jquery.com/mouseup/){data-tooltip="Bind an event handler to the mouseup JavaScript event, or trigger that event on an element."}
 - [.toggle()](https://api.jquery.com/toggle-event/){data-tooltip="Bind two or more handlers to the matched elements, to be executed on alternate clicks."}
-
 
 ## jQuery Effects
 
@@ -527,14 +503,12 @@ $('#menu-button').on('click', () => {
 - [.show()](https://api.jquery.com/show/){data-tooltip="Display the matched elements."}
 - [.toggle()](https://api.jquery.com/toggle/){data-tooltip="Display or hide the matched elements."}
 
-
 ### Sliding
 
 <!-- prettier-ignore -->
 - [.slideDown()](https://api.jquery.com/slideDown/){data-tooltip="Display the matched elements with a sliding motion."}
 - [.slideToggle()](https://api.jquery.com/slideToggle/){data-tooltip="Display or hide the matched elements with a sliding motion."}
 - [.slideUp()](https://api.jquery.com/slideUp/){data-tooltip="Hide the matched elements with a sliding motion."}
-
 
 ### Custom
 
@@ -552,7 +526,6 @@ $('#menu-button').on('click', () => {
 - [jQuery.queue()](https://api.jquery.com/jQuery.queue/){data-tooltip="Show the queue of functions to be executed on the matched element."}
 - [.stop()](https://api.jquery.com/stop/){data-tooltip="Stop the currently-running animation on the matched elements."}
 
-
 ### Fading
 
 <!-- prettier-ignore -->
@@ -560,7 +533,6 @@ $('#menu-button').on('click', () => {
 - [.fadeOut()](https://api.jquery.com/fadeOut/){data-tooltip="Hide the matched elements by fading them to transparent."}
 - [.fadeTo()](https://api.jquery.com/fadeTo/){data-tooltip="Adjust the opacity of the matched elements."}
 - [.fadeToggle()](https://api.jquery.com/fadeToggle/){data-tooltip="Display or hide the matched elements by animating their opacity."}
-
 
 ## jQuery Ajax
 
@@ -590,14 +562,12 @@ $.ajax({
 - [.ajaxStop()](https://api.jquery.com/ajaxStop/){data-tooltip="Register a handler to be called when all Ajax requests have completed. This is an Ajax Event."}
 - [.ajaxSuccess()](https://api.jquery.com/ajaxSuccess/){data-tooltip="Attach a function to be executed whenever an Ajax request completes successfully. This is an Ajax Event."}
 
-
 ### Helper Functions
 
 <!-- prettier-ignore -->
 - [jQuery.param()](https://api.jquery.com/jQuery.param/){data-tooltip="Create a serialized representation of an array, a plain object, or a jQuery object suitable for use in a URL query string or Ajax request. In case a jQuery object is passed, it should contain input elements with name/value properties."}
 - [.serialize()](https://api.jquery.com/serialize/){data-tooltip="Encode a set of form elements as a string for submission."}
 - [.serializeArray()](https://api.jquery.com/serializeArray/){data-tooltip="Encode a set of form elements as an array of names and values."}
-
 
 ### Low-Level Interface
 
@@ -607,7 +577,6 @@ $.ajax({
 - [jQuery.ajaxSetup()](https://api.jquery.com/jQuery.ajaxSetup/){data-tooltip="Set default values for future Ajax requests. Its use is not recommended."}
 - [jQuery.ajaxTransport()](https://api.jquery.com/jQuery.ajaxTransport/){data-tooltip="Creates an object that handles the actual transmission of Ajax data."}
 
-
 ### Shorthand Methods
 
 <!-- prettier-ignore -->
@@ -616,7 +585,6 @@ $.ajax({
 - [jQuery.getScript()](https://api.jquery.com/jQuery.getScript/){data-tooltip="Load a JavaScript file from the server using a GET HTTP request, then execute it."}
 - [jQuery.post()](https://api.jquery.com/jQuery.post/){data-tooltip="Send data to the server using a HTTP POST request."}
 - [.load()](https://api.jquery.com/load/){data-tooltip="Load data from the server and place the returned HTML into the matched elements."}
-
 
 ## Miscellaneous
 
@@ -628,7 +596,6 @@ $.ajax({
 - [jQuery.sub()](https://api.jquery.com/jQuery.sub/){data-tooltip="Creates a new copy of jQuery whose properties and methods can be modified without affecting the original jQuery object."}
 - [jQuery.holdReady()](https://api.jquery.com/jQuery.holdReady/){data-tooltip="Holds or releases the execution of jQuery&apos;s ready event."}
 - [jQuery.when()](https://api.jquery.com/jQuery.when/){data-tooltip="Provides a way to execute callback functions based on zero or more Thenable objects, usually Deferred objects that represent asynchronous events."}
-
 
 ### Deferred Object
 
@@ -651,7 +618,6 @@ $.ajax({
 - [deferred.state()](https://api.jquery.com/deferred.state/){data-tooltip="Determine the current state of a Deferred object. "}
 - [deferred.then()](https://api.jquery.com/deferred.then/){data-tooltip="Add handlers to be called when the Deferred object is resolved, rejected, or still in progress. "}
 - [.promise()](https://api.jquery.com/promise/){data-tooltip=" Return a Promise object to observe when all actions of a certain type bound to the collection, queued or not, have finished. "}
-
 
 ### Utilities
 
@@ -686,7 +652,6 @@ $.ajax({
 - [jQuery.unique()](https://api.jquery.com/jQuery.unique/){data-tooltip="Sorts an array of DOM elements, in place, with the duplicates removed. Note that this only works on arrays of DOM elements, not strings or numbers."}
 - [jQuery.uniqueSort()](https://api.jquery.com/jQuery.uniqueSort/){data-tooltip="Sorts an array of DOM elements, in place, with the duplicates removed. Note that this only works on arrays of DOM elements, not strings or numbers."}
 
-
 ### DOM Element Methods
 
 <!-- prettier-ignore -->
@@ -694,7 +659,6 @@ $.ajax({
 - [.index()](https://api.jquery.com/index/){data-tooltip="Search for a given element from among the matched elements."}
 - [.size()](https://api.jquery.com/size/){data-tooltip="Return the number of elements in the jQuery object."}
 - [.toArray()](https://api.jquery.com/toArray/){data-tooltip="Retrieve all the elements contained in the jQuery set, as an array."}
-
 
 ### Internals
 
@@ -705,7 +669,6 @@ $.ajax({
 - [.length](https://api.jquery.com/length/){data-tooltip="The number of elements in the jQuery object."}
 - [.pushStack()](https://api.jquery.com/pushStack/){data-tooltip="Add a collection of DOM elements onto the jQuery stack."}
 - [.selector](https://api.jquery.com/selector/){data-tooltip="A selector representing selector passed to jQuery(), if any, when creating the original set."}
-
 
 ### Callbacks Object
 
@@ -722,4 +685,3 @@ $.ajax({
 - [callbacks.lock()](https://api.jquery.com/callbacks.lock/){data-tooltip="Lock a callback list in its current state."}
 - [callbacks.locked()](https://api.jquery.com/callbacks.locked/){data-tooltip="Determine if the callbacks list has been locked."}
 - [callbacks.remove()](https://api.jquery.com/callbacks.remove/){data-tooltip="Remove a callback or a collection of callbacks from a callback list."}
-

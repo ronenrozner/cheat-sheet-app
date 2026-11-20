@@ -57,7 +57,6 @@ std::cout << age;     // Print 25
 | `void`    | _N/A_          | _N/A_               |
 | `wchar_t` | 2 ^or^ 4 bytes | 1 wide character    |
 
-
 ### User Input
 
 ```cpp
@@ -327,7 +326,7 @@ else
 | Example                     | Meaning                |
 | --------------------------- | ---------------------- |
 | `exp1 && exp2`              | Both are true _(AND)_  |
-| <code>exp1 \|\| exp2</code> | Either is true _(OR)_  |
+| `exp1` \|\| `exp2`          | Either is true _(OR)_  |
 | `!exp`                      | `exp` is false _(NOT)_ |
 
 #### Bitwise Operators
@@ -335,7 +334,7 @@ else
 | Operator            | Description             |
 | ------------------- | ----------------------- |
 | `a & b`             | Binary AND              |
-| <code>a \| b</code> | Binary OR               |
+| `a` \| `b`          | Binary OR               |
 | `a ^ b`             | Binary XOR              |
 | `~ a`               | Binary One's Complement |
 | `a << b`            | Binary Shift Left       |
@@ -343,7 +342,7 @@ else
 
 ### Ternary Operator
 
-```
+```cpp
            ┌── True ──┐
 Result = Condition ? Exp1 : Exp2;
            └───── False ─────┘
@@ -728,7 +727,6 @@ cout << myCar.brand + " " + myCar.model << endl;  // Output "Ford Mustang"
 - [export](https://en.cppreference.com/w/cpp/keyword/export)
 - [import](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/import&action=edit&redlink=1)
 - [module](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/module&action=edit&redlink=1)
-
 
 ### Includes
 

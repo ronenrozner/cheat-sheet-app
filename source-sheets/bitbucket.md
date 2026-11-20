@@ -16,7 +16,6 @@ tags:
 | `[`      | Expand and collapse left navigation |
 | `/`      | Focus the site search               |
 
-
 ### Most pages (except Your Work and Source)
 
 | Shortcut | Action                         |
@@ -29,7 +28,6 @@ tags:
 | `G` `A`  | Go to your Personal Settings   |
 | `Esc`    | Dismiss dialog or remove focus |
 | `U`      | Go back                        |
-
 
 ### Repository pages (except for Source)
 
@@ -47,7 +45,6 @@ tags:
 | `R` `A`  | Open repository settings      |
 | `F`      | Search for file               |
 
-
 ### Repository pages (except for Source and Settings)
 
 | Shortcut | Action                   |
@@ -57,7 +54,6 @@ tags:
 | `X` `C`  | Compare branches or tags |
 | `X` `P`  | Create pull request      |
 | `X` `I`  | Create issue             |
-
 
 ### Pull requests
 
@@ -70,20 +66,17 @@ tags:
 | `P` `A`        | Switch to the pull request activity tab |
 | `Shift` `T`    | Show the list of tasks                  |
 
-
 ### Repository pages with sidebar
 
 | Shortcut | Action                            |
 | -------- | --------------------------------- |
 | `]`      | Expand and collapse right sidebar |
 
-
 ### Repository source
 
 | Shortcut | Action                |
 | -------- | --------------------- |
 | `F`      | Focus the file filter |
-
 
 ## Also see
 

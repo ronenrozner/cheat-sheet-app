@@ -32,7 +32,6 @@ tags:
 | `C` `S`  | Change to Sepia Theme |
 | `?`      | Open Help Overlay     |
 
-
 ### Item Actions
 
 | Shortcut | Action                         |
@@ -45,7 +44,6 @@ tags:
 | `X`      | Select item in bulk edit       |
 | `J`      | Select the next item           |
 | `K`      | Select the previous item       |
-
 
 ### Article View
 
@@ -60,7 +58,6 @@ tags:
 | `O`        | View the original                        |
 | `Alt` `=`  | Increase the column width (premium only) |
 | `Alt` `-`  | Decrease the column width (premium only) |
-
 
 ## Also see
 

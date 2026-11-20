@@ -15,7 +15,7 @@ tags:
 | Option | Example                                            | Description                               |
 | ------ | -------------------------------------------------- | ----------------------------------------- |
 | `-p`   | mitmproxy -p 8001                                  | Start proxy on port 8001                  |
-| `-m`   | mitmproxy -p 8001 -m reverse:http://127.0.0.1:4000 | Reverse proxy on port 8001 to port 4000   |
+| `-m`   | mitmproxy -p 8001 -m reverse:<http://127.0.0.1:4000> | Reverse proxy on port 8001 to port 4000   |
 | `-w`   | mitmproxy -p 8001 -w traffic.mitm                  | Stream flows to file as they arrive       |
 | `-r`   | mitmproxy -r traffic.mitm                          | Read flows from file                      |
 | `-C`   | mitmproxy -C traffic.mitm                          | Replay client requests from a saved file  |
@@ -45,7 +45,6 @@ h ◀ ─── + ─── ▶ l           ││ page
 | `g` / `G`            | Go to beginning / end |
 | `Arrows`             | Up, Down, Left, Right |
 
-
 ### Copy to Clipboard
 
 Command Syntax:
@@ -65,7 +64,6 @@ Example:
 | 2. Copy as a raw               | `:export.clip raw @focus`          |
 | 2. Copy as a raw HTTP request  | `:export.clip raw_request @focus`  |
 | 2. Copy as a raw HTTP response | `:export.clip raw_response @focus` |
-
 
 Export a flow to the system clipboard.
 
@@ -89,7 +87,6 @@ Example:
 | 2. Export to /tmp/a.request  | `:export.file raw_request @focus /tmp/a.request`   |
 | 2. Export to /tmp/a.response | `:export.file raw_response @focus /tmp/a.response` |
 
-
 Export a flow to the system clipboard.
 
 ### Common Keybindings
@@ -104,7 +101,6 @@ Export a flow to the system clipboard.
 | `r`     | Replay this flow |
 | `Tab`   | Next             |
 | `Enter` | Select           |
-
 
 ### Global Keybindings
 
@@ -122,7 +118,6 @@ Export a flow to the system clipboard.
 | `i`            | Set intercept             |
 | `Ctrl` `right` | Focus next layout pane    |
 | `Shift` `tab`  | Focus next layout pane    |
-
 
 ### Flow (View)
 
@@ -152,7 +147,6 @@ Export a flow to the system clipboard.
 | <code>\|</code> | Run a script on this flow    |
 | `Ctrl` `l`      | Send cuts to clipboard       |
 
-
 ## Mitmproxy Filter
 
 ### Filter
@@ -160,7 +154,6 @@ Export a flow to the system clipboard.
 | -   | -                                     |
 | --- | ------------------------------------- |
 | `f` | Set view filter _(on flow view page)_ |
-
 
 ---
 
@@ -174,7 +167,7 @@ The regex are Python-style, it can be specified as quoted strings
 | ------- | --------- | --- |
 | `!`     | unary not |
 | `&`     | and       |
-| `       | `         | or  |
+| ` | `         | or  |
 | `(...)` | grouping  |
 
 ### Expressions
@@ -211,11 +204,11 @@ Expressions
 
 | -           | -                          |
 | ----------- | -------------------------- |
-| `@all     ` | All flows                  |
-| `@focus   ` | The currently focused flow |
-| `@shown   ` | All flows currently shown  |
-| `@hidden  ` | All flows currently hidden |
-| `@marked  ` | All marked flows           |
+| `@all` | All flows                  |
+| `@focus` | The currently focused flow |
+| `@shown` | All flows currently shown  |
+| `@hidden` | All flows currently hidden |
+| `@marked` | All marked flows           |
 | `@unmarked` | All unmarked flows         |
 
 mitmproxy has a set of convenient flow selectors that operate on the current view

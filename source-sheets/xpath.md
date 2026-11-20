@@ -34,7 +34,6 @@ $x('//a[text()="XPath"]')[0].click()
 | `/`          | :root        |
 | `/html/body` | :root > body |
 
-
 ### Order selectors
 
 | Xpath               | CSS                  |
@@ -45,7 +44,6 @@ $x('//a[text()="XPath"]')[0].click()
 | `//li[@id="id"][1]` | li#id:first-child    |
 | `//a[1]`            | a:first-child        |
 | `//a[last()]`       | a:last-child         |
-
 
 ### Attribute selectors
 
@@ -61,7 +59,6 @@ $x('//a[text()="XPath"]')[0].click()
 | `//a[contains(@href, '://')]`   | a[href*='`:`//']     |
 | `//a[contains(@rel, 'help')]`   | a[rel~='help']       |
 
-
 ### Siblings
 
 | Xpath                                | CSS      |
@@ -69,7 +66,6 @@ $x('//a[text()="XPath"]')[0].click()
 | `//h1/following-sibling::ul`         | h1 ~ ul  |
 | `//h1/following-sibling::ul[1]`      | h1 + ul  |
 | `//h1/following-sibling::[@id="id"]` | h1 ~ #id |
-
 
 ### jQuery
 
@@ -79,7 +75,6 @@ $x('//a[text()="XPath"]')[0].click()
 | `//li/ancestor-or-self::section` | $('li').closest('section') |
 | `//a/@href`                      | $('a').attr('href')        |
 | `//span/text()`                  | $('span').text()           |
-
 
 ### Misc selectors
 
@@ -94,19 +89,14 @@ $x('//a[text()="XPath"]')[0].click()
 | `//a[@name or @href]`             | Or logic                  |
 | `//a                              | //div`                    | Union (joins results) |
 
-
 ## XPath Expressions
 
 ### Steps and axes
-
-  
-
 
 | -    | -    | -    | -               |
 | ---- | ---- | ---- | --------------- |
 | `//` | `ul` | `/`  | `a[@id='link']` |
 | Axis | Step | Axis | Step            |
-
 
 ### Prefixes
 
@@ -116,14 +106,12 @@ $x('//a[text()="XPath"]')[0].click()
 | `/`    | `/html/body/div`      | Root     |
 | `./`   | `./div/p`             | Relative |
 
-
 ### Axes
 
 | Axis | Example             | Means      |
 | ---- | ------------------- | ---------- |
 | `/`  | `//ul/li/a`         | Child      |
 | `//` | `//[@id="list"]//a` | Descendant |
-
 
 ## XPath Predicates
 
@@ -190,7 +178,7 @@ Order is significant, these two are different.
 
 ### Nesting predicates
 
-```
+```bash
 //section[.//h1[@id='hi']]
 ```
 
@@ -264,7 +252,6 @@ boolean()
 | `//` | `ul` | `/child::` | `li` |
 | Axis | Step | Axis       | Step |
 
-
 Steps of an expression are separated by `/`, usually used to pick child nodes. That's not always true: you can specify a
 different "axis" with `::`.
 
@@ -324,7 +311,6 @@ different "axis" with `::`.
 | `following-sibling`  |        |                                                  |
 | `preceding`          |        |                                                  |
 | `preceding-sibling`  |        |                                                  |
-
 
 There are other axes you can use.
 

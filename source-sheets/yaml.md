@@ -22,6 +22,7 @@ tags:
 ### Scalar types
 
 <!-- prettier-ignore -->
+
 ```yaml
 n1: 1            # integer
 n2: 1.234        # float
@@ -61,6 +62,7 @@ other_thing: *VAR_NAME
 #### ↓ Equivalent JSON
 
 <!-- prettier-ignore -->
+
 ```json{.wrap}
 {
   "some_thing": "foobar",
@@ -134,6 +136,7 @@ other_values:
 #### ↓ Equivalent JSON
 
 <!-- prettier-ignore -->
+
 ```json{.wrap}
 {
   "values": [
@@ -186,6 +189,7 @@ YAML uses `---` to separate directives from document content.
 #### ↓ Equivalent JSON
 
 <!-- prettier-ignore -->
+
 ```json{.wrap}
 [
   "Mark McGwire",
@@ -197,6 +201,7 @@ YAML uses `---` to separate directives from document content.
 ### Mapping
 
 <!-- prettier-ignore -->
+
 ```yaml
 hr:  65       # Home runs
 avg: 0.278    # Batting average
@@ -234,6 +239,7 @@ methods: [getter, setter]
 ### Sequence of Mappings
 
 <!-- prettier-ignore -->
+
 ```yaml
 children:
   - name: Jimmy Smith
@@ -248,6 +254,7 @@ children:
 #### ↓ Equivalent JSON
 
 <!-- prettier-ignore -->
+
 ```json{.wrap}
 {
   "children": [
@@ -261,6 +268,7 @@ children:
 ### Sequence of Sequences
 
 <!-- prettier-ignore -->
+
 ```yaml
 my_sequences:
   - [1, 2, 3]
@@ -368,6 +376,7 @@ ordered: !!omap
 #### ↓ Equivalent JSON
 
 <!-- prettier-ignore -->
+
 ```json{.wrap}
 {
   "ordered": [
@@ -423,16 +432,16 @@ Based on the YAML.org [refcard](https://yaml.org/refcard.html).
 
 ### Scalar indicators
 
-|       |                                   |
-| ----- | --------------------------------- | --------------------------------------------- | ----------- |
-| `''`  | Surround in-line unescaped scalar |
-| `"`   | Surround in-line escaped scalar   |
-| `     | `                                 | Block scalar indicator                        |
-| `>`   | Folded scalar indicator           |
-| `-`   | Strip chomp modifier (`           | -`or`>-`)                                     |
-| `+`   | Keep chomp modifier (`            | +`or`>+`)                                     |
-| `1-9` | Explicit indentation modifier (`  | 1`or`>2`).   
- Modifiers can be combined (` | 2-`, `>+1`) |
+\|       |                                   |
+\| ----- | --------------------------------- | --------------------------------------------- | ----------- |
+\| `''`  | Surround in-line unescaped scalar |
+\| `"`   | Surround in-line escaped scalar   |
+\| ` | `                                 | Block scalar indicator                        |
+\| `>`   | Folded scalar indicator           |
+\| `-`   | Strip chomp modifier (`| -`or`>-`)                                     |
+\| `+`   | Keep chomp modifier (`| +`or`>+`)                                     |
+\| `1-9` | Explicit indentation modifier (`| 1`or`>2`).
+Modifiers can be combined (`| 2-`, `>+1`) |
 
 ### Tag Property (usually unspecified)
 
@@ -450,7 +459,7 @@ Based on the YAML.org [refcard](https://yaml.org/refcard.html).
 |                  |                              |
 | ---------------- | ---------------------------- |
 | `#`              | Throwaway comment indicator  |
-| <code>\`@</code> | Both reserved for future use |
+| `@`              | Both reserved for future use |
 
 ### Core types (default automatic tags)
 
@@ -468,14 +477,12 @@ Based on the YAML.org [refcard](https://yaml.org/refcard.html).
 - `\u1234` (16-bit)
 - `\U00102030` (32-bit)
 
-
 #### Protective
 
 - `\\` (\\)
 - `\"` (")
-- `\ ` ( )
-- `\<TAB>` (TAB)
-
+- `\` ( )
+- `<TAB>` (TAB)
 
 #### C
 
@@ -488,7 +495,6 @@ Based on the YAML.org [refcard](https://yaml.org/refcard.html).
 - `\t` (TAB)
 - `\v` (VTAB)
 
-
 #### Additional
 
 - `\e` (ESC)
@@ -496,7 +502,6 @@ Based on the YAML.org [refcard](https://yaml.org/refcard.html).
 - `\N` (NEL)
 - `\L` (LS)
 - `\P` (PS)
-
 
 ### More types
 

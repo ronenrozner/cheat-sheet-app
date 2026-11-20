@@ -27,7 +27,7 @@ fn factorial(n) {
 
 Hook features a modern syntax similar to `C`.
 
-### Hello, world!
+### Hello, world
 
 ```js
 println('Hello, World!');

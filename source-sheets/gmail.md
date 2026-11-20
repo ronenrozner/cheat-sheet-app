@@ -26,7 +26,6 @@ tags:
 | `Cmd` `;`          | Go to next misspelled word (Mac only)    |
 | `Ctrl` `M`         | Open spelling suggestions                |
 
-
 ### Formatting Text
 
 | Shortcut           | Action             |
@@ -47,7 +46,6 @@ tags:
 | `Ctrl` `Shift` `E` | Align center       |
 | `Ctrl` `Shift` `R` | Align right        |
 | `Ctrl` `\`         | Remove formatting  |
-
 
 ### Actions
 
@@ -79,7 +77,6 @@ tags:
 | `Shift` `;` | Collapse entire conversation                    |
 | `Shift` `T` | Add conversation to tasks                       |
 
-
 ### Hangouts
 
 | Shortcut | Action                         |
@@ -89,7 +86,6 @@ tags:
 | `H` `I`  | Show hangout requests          |
 | `H` `C`  | Focus on the conversation list |
 | `H` `P`  | Open phone                     |
-
 
 ### Jumping
 
@@ -105,7 +101,6 @@ tags:
 | `G` `K`            | Go to tasks                                                         |
 | `G` `L`            | Go to label                                                         |
 
-
 ### Threadlist Selection
 
 | Shortcut        | Action                         |
@@ -116,7 +111,6 @@ tags:
 | `Shift` `8` `U` | Select unread conversations    |
 | `Shift` `8` `S` | Select starred conversations   |
 | `Shift` `8` `T` | Select unstarred conversations |
-
 
 ### Navigation
 
@@ -131,7 +125,6 @@ tags:
 | <code>\`</code>         | Go to next inbox section     |
 | `Shift` <code>\`</code> | Go to previous inbox section |
 
-
 ### Application
 
 | Shortcut | Action                      |
@@ -144,7 +137,6 @@ tags:
 | `V`      | Open move to menu           |
 | `L`      | Open label as menu          |
 | `?`      | Open keyboard shortcut help |
-
 
 ## Also see
 

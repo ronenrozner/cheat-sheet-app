@@ -16,14 +16,12 @@ tags:
 | `Alt+Super+=` | Zoom in             |
 | `Alt+Super+-` | Zoom out            |
 
-
 ### Launchers
 
 | Shortcut     | Action              |
 | ------------ | ------------------- |
 | `Super+F1`   | Launch Help Browser |
 | `Ctrl+Alt+T` | Launch Terminal     |
-
 
 ### Screenshots
 
@@ -33,7 +31,6 @@ tags:
 | `Shift+Print`      | Take a screenshot                 |
 | `Print`            | Take a screenshot interactively   |
 | `Alt+Print`        | Take a screenshot of a window     |
-
 
 ### System
 
@@ -49,14 +46,12 @@ tags:
 | `Super+S`      | Show the overview              |
 | `Alt+F2`       | Show the run command prompt    |
 
-
 ### Typing
 
 | Shortcut            | Action                          |
 | ------------------- | ------------------------------- |
 | `Super+space`       | Switch to next typing source    |
 | `Shift+Super+Space` | Switch to previous input source |
-
 
 ### Windows
 
@@ -72,7 +67,6 @@ tags:
 | `Alt+F10`     | Toggle maximization state |
 | `Super+Left`  | View split on left        |
 | `Super+Right` | View split on right       |
-
 
 ### Navigation
 
@@ -99,7 +93,6 @@ tags:
 | `Alt+F6`                | Switch windows of an app directly      |
 | `Super+`                | Switch windows of an application       |
 
-
 ## Also see
 
-- [Gnome Shell Cheatsheet](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet) _(www.gnome.org)_
+- [Gnome Shell Cheatsheet](https://wiki.gnome.org/Projects/GnomeShell/CheatSheet) _(<www.gnome.org>)_

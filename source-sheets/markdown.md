@@ -240,4 +240,3 @@ A markdown table generator: [tableconvert.com](https://tableconvert.com/)
 | <code>\-</code>   | <code>\\\-</code>     | Minus sign \(hyphen\) |
 | <code>\.</code>   | <code>\\\.</code>     | Dot                   |
 | <code>\!</code>   | <code>\\\!</code>     | Exclamation mark      |
-

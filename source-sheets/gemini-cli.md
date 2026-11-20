@@ -8,9 +8,7 @@ tags:
   - google
 ---
 
-## Getting Started
-
-### Quick Start
+## Quick Start
 
 ```bash
 # Install globally
@@ -41,7 +39,7 @@ $ gemini -r latest
 $ gemini -r latest "check for type errors"
 ```
 
-### Authentication
+## Authentication
 
 | Method          | How                                        |
 | --------------- | ------------------------------------------ |
@@ -52,7 +50,7 @@ $ gemini -r latest "check for type errors"
 
 Vertex AI also requires `GOOGLE_CLOUD_PROJECT` and `GOOGLE_CLOUD_LOCATION`.
 
-### Installation Methods
+## Installation Methods
 
 | Method           | Command                             |
 | ---------------- | ----------------------------------- |
@@ -63,7 +61,7 @@ Vertex AI also requires `GOOGLE_CLOUD_PROJECT` and `GOOGLE_CLOUD_LOCATION`.
 
 **System requirements:** Node.js 20+, macOS 15+, Windows 11 24H2+, or Ubuntu 20.04+
 
-### Model Aliases
+## Model Aliases
 
 | Alias        | Model                         | Use For           |
 | ------------ | ----------------------------- | ----------------- |
@@ -72,10 +70,9 @@ Vertex AI also requires `GOOGLE_CLOUD_PROJECT` and `GOOGLE_CLOUD_LOCATION`.
 | `flash`      | gemini-2.5-flash              | Fast, balanced    |
 | `flash-lite` | gemini-2.5-flash-lite         | Simple, fastest   |
 
-
 Set with `-m flash` or `GEMINI_MODEL` env var.
 
-### Key Concepts
+## Key Concepts
 
 | Concept     | Description                                     |
 | ----------- | ----------------------------------------------- |
@@ -250,7 +247,6 @@ Git-aware: respects `.gitignore` for directory inclusion.
 | `Cmd+Z`               | Undo                    |
 | `Ctrl+Shift+Z`        | Redo                    |
 
-
 ### Text Input
 
 | Key              | Action                 |
@@ -263,7 +259,6 @@ Git-aware: respects `.gitignore` for directory inclusion.
 | `Ctrl+R`         | Reverse history search |
 | `Ctrl+P`         | Previous history entry |
 | `Ctrl+N`         | Next history entry     |
-
 
 ### App Controls
 
@@ -279,7 +274,6 @@ Git-aware: respects `.gitignore` for directory inclusion.
 | `Esc` twice | Open rewind dialog        |
 | `Ctrl+C`    | Cancel / quit             |
 | `Ctrl+D`    | Exit                      |
-
 
 ## Sessions & History
 
@@ -558,8 +552,9 @@ Generate a conventional commit message for:
 Command becomes `/git:commit`. Subdirectory `/` → `:` namespace.
 
 **Placeholders:**
+
 | Placeholder | Meaning |
-|---|---|
+| --- | --- |
 | `{{args}}` | Inject user arguments |
 | `!{cmd}` | Execute shell, inject output |
 | `@{path}` | Embed file content |
@@ -611,7 +606,7 @@ Set as default in `settings.json`:
 
 ### Plan Mode Workflow
 
-```
+```shell
 1. Set goal
    └─ natural language or /plan <goal>
 
@@ -640,7 +635,6 @@ Auto model routing: Pro during planning → Flash during implementation.
 | System (Linux)   | `/etc/gemini-cli/settings.json`           |
 | System (macOS)   | `/Library/Application Support/GeminiCli/` |
 | System (Windows) | `C:\ProgramData\gemini-cli\settings.json` |
-
 
 **Precedence (highest wins):**
 CLI args → env vars → system settings → project settings → user settings → system defaults
@@ -694,7 +688,6 @@ Persist in `~/.bashrc`, `~/.zshrc`, or `.gemini/.env`.
 | gVisor (runsc)  | Linux only         | `GEMINI_SANDBOX=runsc`                 |
 | LXC/LXD         | Linux experimental | `GEMINI_SANDBOX=lxc`                   |
 | Windows Sandbox | Windows only       | `GEMINI_SANDBOX=true`                  |
-
 
 ## Hooks
 

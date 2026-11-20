@@ -24,7 +24,6 @@ tags:
 | `Cmd` `[`         | Send backward            |
 | `Cmd` `Shift` `[` | Send to back             |
 
-
 ### Editing
 
 | Shortcut           | Action       |
@@ -33,7 +32,6 @@ tags:
 | `Shift` `(arrows)` | Large nudge  |
 | `Cmd` `D`          | Duplicate    |
 | `Cmd` `R`          | Rename layer |
-
 
 ### Canvas Navigation
 
@@ -47,7 +45,6 @@ tags:
 | `Cmd` `3`        | Center selection    |
 | `Cmd` `0`        | Zoom to actual size |
 
-
 ### Selection
 
 | Shortcut      | Action                  |
@@ -58,7 +55,6 @@ tags:
 | `Shift` `Tab` | Select previous sibling |
 | `Cmd` `A`     | Select all siblings     |
 
-
 ### Preview
 
 | Shortcut         | Action                               |
@@ -66,7 +62,6 @@ tags:
 | `W`              | Rewind prototype                     |
 | `Ctrl` `V`       | Start recording video                |
 | `Ctrl` `Opt` `V` | Start recording video without cursor |
-
 
 ## Also see
 

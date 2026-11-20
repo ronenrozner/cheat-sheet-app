@@ -892,7 +892,7 @@ x = 0
 for index in range(10):
     x = index * 10
     if index == 5:
-    	break
+     break
     print(x)
 ```
 
@@ -904,7 +904,7 @@ Prints: 0 10 20 30 40
 for index in range(3, 8):
     x = index * 10
     if index == 5:
-    	continue
+     continue
     print(x)
 ```
 
@@ -966,7 +966,7 @@ print(x)
 #                     ('age', 30)])
 
 for key, value in johndict.items():
-	print(f"{key} : : {value}")
+ print(f"{key} : : {value}")
 
 # Output: firstname : : John
 # Output: lastname : : Doe

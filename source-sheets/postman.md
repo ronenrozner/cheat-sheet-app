@@ -25,7 +25,6 @@ tags:
 | `Ctrl` `F`         | Search sidebar                   |
 | `Enter`            | Open request in a tab            |
 
-
 ### Manipulation Shortcuts
 
 | Shortcut   | Action      |
@@ -35,7 +34,6 @@ tags:
 | `Delete`   | Delete      |
 | `Ctrl` `D` | Duplicate   |
 | `Ctrl` `E` | Edit/Rename |
-
 
 ### Global Shortcuts
 
@@ -47,7 +45,6 @@ tags:
 | `Ctrl` `\`         | Toggle Sidebar |
 | `Ctrl` `L`         | Jump to URL    |
 | `Ctrl` `Alt` `C`   | Open Console   |
-
 
 ## Also see
 

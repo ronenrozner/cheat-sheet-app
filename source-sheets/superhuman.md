@@ -19,7 +19,6 @@ tags:
 | `X`           | Select conversation |
 | `Shift` `J/K` | Add to selection    |
 
-
 ### Filters
 
 | Shortcut    | Action    |
@@ -28,7 +27,6 @@ tags:
 | `Shift` `S` | Starred   |
 | `Shift` `I` | Important |
 | `Shift` `R` | No reply  |
-
 
 ### Messages
 
@@ -43,7 +41,6 @@ tags:
 | `O`         | Expand message                |
 | `Shift` `O` | Expand all messages           |
 
-
 ### Conversations
 
 | Shortcut    | Action                 |
@@ -57,7 +54,6 @@ tags:
 | `Shift` `1` | Mark as spam           |
 | `Shift` `M` | Mute                   |
 | `Cmd` `U`   | Unsubscribe            |
-
 
 ### Folders (Press keys separately)
 
@@ -77,7 +73,6 @@ tags:
 | `G` `A`  | Go to all mail           |
 | `G` `L`  | Go to label              |
 
-
 ### Format
 
 | Shortcut          | Action          |
@@ -96,7 +91,6 @@ tags:
 | `Cmd` `]`         | Increase indent |
 | `Cmd` `[`         | Decrease indent |
 
-
 ### Labels
 
 | Shortcut    | Action                 |
@@ -108,7 +102,6 @@ tags:
 | `Shift` `Y` | Remove all labels      |
 | `V`         | Move                   |
 
-
 ### Calendar
 
 | Shortcut | Action          |
@@ -116,7 +109,6 @@ tags:
 | `0`      | Toggle calendar |
 | `-`      | Previous day    |
 | `=`      | Next day        |
-
 
 ### Navigation
 
@@ -144,7 +136,6 @@ tags:
 | `Ctrl` `/`           | Copy page link                |
 | `Esc`                | Back                          |
 
-
 ### Pop Out Compose
 
 | Shortcut          | Action                     |
@@ -156,7 +147,6 @@ tags:
 | `Shift` `F`       | Pop out forward            |
 | `Cmd` `/`         | Pop out a draft and search |
 | `Cmd` `D`         | Switch to or from a draft  |
-
 
 ### Compose
 
@@ -177,7 +167,6 @@ tags:
 | `Cmd` `Enter`         | Send                 |
 | `Cmd` `Shift` `Enter` | Send and mark done   |
 | `Cmd` `Shift` `Z`     | Instant send         |
-
 
 ## Also see
 

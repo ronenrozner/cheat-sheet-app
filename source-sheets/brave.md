@@ -30,7 +30,6 @@ tags:
 | `Alt` `F4`           | Close the current window                                             |
 | `Ctrl` `Shift` `Q`   | Quit Brave                                                           |
 
-
 ### Browser
 
 | Shortcut                | Action                                             |
@@ -50,21 +49,19 @@ tags:
 | `Ctrl` `Shift` `Delete` | Open the clear browser data options                |
 | `F1`                    | Open the Brave help center in a new tab            |
 | `Ctrl` `Shift` `M`      | Open profile menu                                  |
-| ``                      |
-
+| ``                      |                                                    |
 
 ### Address Bar
 
-| Shortcut         | Action                                                                          |
-| ---------------- | ------------------------------------------------------------------------------- |
-| `Enter`          | Search with your default search engine (after typing)                           |
-| `Tab`            | Search using a different search engine (after typing)                           |
-| `Ctrl` `Enter`   | Add www. and .com to a site name, and open it in the current tab (after typing) |
-| `Alt` `Enter`    | Open a new tab and perform a search (after typing)                              |
-| `Ctrl` `L`       | Jump to the address bar                                                         |
-| `Ctrl` `K`       | Search from anywhere on the page                                                |
-| `Shift` `Delete` | Remove predictions from your address bar (after highlighting them)              |
-
+| Shortcut         | Action                                                                             |
+| ---------------- | ---------------------------------------------------------------------------------- |
+| `Enter`          | Search with your default search engine (after typing)                              |
+| `Tab`            | Search using a different search engine (after typing)                              |
+| `Ctrl` `Enter`   | Add `www.` and `.com` to a site name, and open it in the current tab (after typing)|
+| `Alt` `Enter`    | Open a new tab and perform a search (after typing)                                 |
+| `Ctrl` `L`       | Jump to the address bar                                                            |
+| `Ctrl` `K`       | Search from anywhere on the page                                                   |
+| `Shift` `Delete` | Remove predictions from your address bar (after highlighting them)                 |
 
 ### Webpage
 
@@ -94,7 +91,6 @@ tags:
 | `Ctrl` `Right`     | Move your cursor to the back of the next word in a text field      |
 | `Ctrl` `Back`      | Delete the previous word in a text field                           |
 | `Alt` `Home`       | Open the home page in the current tab                              |
-
 
 ## Also see
 

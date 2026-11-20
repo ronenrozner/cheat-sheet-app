@@ -43,7 +43,6 @@ var price: Double = 8.99
 - `/` Division
 - `%` Remainder
 
-
 ---
 
 ```swift
@@ -62,7 +61,6 @@ x = 4 % 2 // x is now 0
 - `*=` Multiplication and assignment
 - `/=` Divide and assign quotient
 - `%=` Divide and assign remainder
-
 
 #### Compound Assignment Operators
 
@@ -370,12 +368,12 @@ if weather == "sunny" {
 "B" != "b" // true
 ```
 
--`<` less than   
- -`>` greater than   
- -`<=` less than or equal to   
- -`>=` greater than or equal to   
+-`<` less than
+ -`>` greater than
+ -`<=` less than or equal to
+ -`>=` greater than or equal to
  -`==` is
-equal to   
+equal to
  -`!=` is not equal to
 
 ### Range Operators
@@ -386,8 +384,8 @@ a..<b      // numbers between a and b (including a but excluding b)
 ...b      // numbers till b (including b)
 ```
 
--`a...b` Closed Range   
- -`a..<b` Half-Open Range   
+-`a...b` Closed Range
+ -`a..<b` Half-Open Range
  -`...b` One-Sided Range
 
 ### Ternary conditional operator
@@ -965,7 +963,7 @@ change.updateValue(.10, forKey: "Dime")
 ```
 
 To change the value of a key-value pair, use the `.updateValue()` method or the subscript syntax by appending brackets
-`[ ]` with the existing keys within to the name of the dictionary, then adding the assignment operator _(`= `)_ followed
+`[ ]` with the existing keys within to the name of the dictionary, then adding the assignment operator _(`=`)_ followed
 by the modified value
 
 ### .isEmpty property

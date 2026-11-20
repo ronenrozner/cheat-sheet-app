@@ -20,7 +20,6 @@ tags:
 | `Shift` `E`        | Show export code dialog  |
 | `Enter`            | Edit element             |
 
-
 ### View
 
 | Shortcut           | Action             |
@@ -29,7 +28,6 @@ tags:
 | `Ctrl` `Shift` `G` | Guide overlay      |
 | `Ctrl` `Shift` `E` | Show element edges |
 | `Ctrl` `Shift` `X` | X-ray mode         |
-
 
 ### Left-hand Toolbar
 
@@ -42,7 +40,6 @@ tags:
 | `Ctrl` `Shift` `A` | Make selected element a symbol |
 | `J`                | Show asset manager             |
 
-
 ### Right-hand Tabs
 
 | Shortcut | Action                 |
@@ -51,7 +48,6 @@ tags:
 | `D`      | Show settings tab      |
 | `G`      | Show style manager tab |
 | `H`      | Show interactions tab  |
-
 
 ### Copy/Paste
 
@@ -62,14 +58,12 @@ tags:
 | `Ctrl` `V`     | Paste     |
 | `Alt` `(drag)` | Duplicate |
 
-
 ### Undo/Redo
 
 | Shortcut           | Action |
 | ------------------ | ------ |
 | `Ctrl` `Z`         | Undo   |
 | `Ctrl` `Shift` `Z` | Redo   |
-
 
 ### Device View
 
@@ -80,7 +74,6 @@ tags:
 | `3`      | Phone (landscape) |
 | `4`      | Phone (portrait)  |
 
-
 ### Style Panel
 
 | Shortcut               | Action                                                |
@@ -90,13 +83,11 @@ tags:
 | `Ctrl` `Enter`         | Add class to selected element                         |
 | `Ctrl` `Shift` `Enter` | Rename last class on selected element                 |
 
-
 ### Find
 
 | Shortcut   | Action     |
 | ---------- | ---------- |
 | `Ctrl` `K` | Quick find |
-
 
 ### Other
 
@@ -107,7 +98,6 @@ tags:
 | `Left/Right`       | Select sibling element                   |
 | `Alt` `Left/Right` | Select next or previous element          |
 | `Ctrl` `Shift` `L` | Toggle collaborators on selected element |
-
 
 ## Also see
 

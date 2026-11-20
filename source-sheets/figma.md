@@ -16,7 +16,6 @@ tags:
 | `Ctrl` `C` | Pick Color   |
 | `Ctrl` `/` | Search Menu  |
 
-
 ### Tools
 
 | Shortcut    | Action            |
@@ -34,7 +33,6 @@ tags:
 | `Ctrl` `C`  | Pick Color        |
 | `S`         | Slice Tool        |
 
-
 ### View
 
 | Shortcut         | Action                   |
@@ -49,7 +47,6 @@ tags:
 | `Alt` `1`        | Show Layers              |
 | `Alt` `2`        | Show Components          |
 | `Alt` `3`        | Show Team Library        |
-
 
 ### Zoom
 
@@ -68,7 +65,6 @@ tags:
 | `Home`           | Find Previous Frame    |
 | `End`            | Find Next Frame        |
 
-
 ### Text
 
 | Shortcut             | Action                |
@@ -84,7 +80,6 @@ tags:
 | `Ctrl` `Shift` `</>` | Adjust Font Size      |
 | `Alt` `,/.`          | Adjust Letter Spacing |
 | `Alt` `Shift` `</>`  | Adjust Line Height    |
-
 
 ### Shape
 
@@ -102,7 +97,6 @@ tags:
 | `Ctrl` `J`          | Join Selection (after selecting points)            |
 | `Ctrl` `Shift` `J`  | Smooth Join Selection (after selecting points)     |
 | `Shift` `Backspace` | Delete and Heal Selection (after selecting points) |
-
 
 ### Selection
 
@@ -123,7 +117,6 @@ tags:
 | `Ctrl` `Shift` `H`     | Show/Hide Selection     |
 | `Ctrl` `Shift` `L`     | Lock/Unlock Selection   |
 
-
 ### Cursor
 
 | Shortcut               | Action                                                  |
@@ -137,7 +130,6 @@ tags:
 | `Shift`                | Resize Proportionally (while resizing)                  |
 | `Space`                | Move While Resizing                                     |
 | `Ctrl`                 | Ignore Constraints (Frames Only)                        |
-
 
 ### Edit
 
@@ -153,7 +145,6 @@ tags:
 | `Ctrl` `Alt` `C`   | Copy Properties              |
 | `Ctrl` `Alt` `V`   | Paste Properties             |
 
-
 ### Transform
 
 | Shortcut           | Action              |
@@ -167,7 +158,6 @@ tags:
 | `1`                | Set Opacity to 10%  |
 | `5`                | Set Opacity to 50%  |
 | `0`                | Set Opacity to 100% |
-
 
 ### Arrange
 
@@ -187,7 +177,6 @@ tags:
 | `Ctrl` `Alt` `H` | Distribute Horizontal Spacing |
 | `Ctrl` `Alt` `V` | Distribute Vertical Spacing   |
 
-
 ### Components
 
 | Shortcut           | Action                                               |
@@ -197,7 +186,6 @@ tags:
 | `Ctrl` `Shift` `K` | Create Component                                     |
 | `Ctrl` `Shift` `B` | Detach Instance                                      |
 | `Alt`              | Swap Component Instance (while dragging from Assets) |
-
 
 ## Also see
 

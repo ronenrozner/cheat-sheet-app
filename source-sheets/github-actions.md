@@ -1,7 +1,6 @@
 ---
 title: Github Actions
-intro: |
-  A quick reference to Github Actions for the automation of software workflows, allowing developers to build, test, and
+intro: A quick reference to Github Actions for the automation of software workflows, allowing developers to build, test, and
   deploy code right from their GitHub repositories.
 tags:
   - Github
@@ -33,7 +32,7 @@ jobs:
         run: echo "Hello World!"
 ```
 
-**Viewing your workflow runs**
+### Viewing your workflow runs
 
 - On GitHub.com, navigate to the main page of the repository.
 - Under your repository name, click `Actions`.
@@ -90,7 +89,7 @@ jobs:
         run: echo "This workflow runs on every push to the repository."
 ```
 
-**Event Triggers**
+### Event Triggers
 
 | Event Name                    | Description                                     |
 | :---------------------------- | :---------------------------------------------- |

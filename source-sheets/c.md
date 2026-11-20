@@ -20,13 +20,13 @@ int main(void) {
 Compile `hello.c` file with `gcc`
 
 ```bash
-$ gcc -Wall -g hello.c -o hello
+gcc -Wall -g hello.c -o hello
 ```
 
 Run the compiled binary `hello`
 
 ```bash
-$ ./hello
+./hello
 ```
 
 Output => Hello World!
@@ -499,7 +499,7 @@ int sum3 = sum2 + sum2; // 800 (400 + 400)
 | x `/=` 3             | x `=` x `/` 3             |
 | x `%=` 3             | x `=` x `%` 3             |
 | x `&=` 3             | x `=` x `&` 3             |
-| x <code>\|=</code> 3 | x `=` x <code>\|</code> 3 |
+| x \|= 3              | x `=` x \| 3              |
 | x `^=` 3             | x `=` x `^` 3             |
 | x `>>=` 3            | x `=` x `>>` 3            |
 | x `<<=` 3            | x `=` x `<<` 3            |
@@ -532,9 +532,8 @@ Comparison operators are used to compare two values
 | Symbol            | Name          | Description                                   | Example                       |
 | ----------------- | ------------- | --------------------------------------------- | ----------------------------- |
 | `&&`              | `and` logical | returns true if both statements are true      | `x < 5 && x < 10`             |
-| <code>\|\|</code> | `or` logical  | returns true if one of the statements is true | <code>x < 5 \|\| x < 4</code> |
+| \|                | `or` logical  | returns true if one of the statements is true | 'x < 5 \| x < 4`              |
 | `!`               | `not` logical | Invert result, return false if true           | `!(x < 5 && x < 10)`          |
-
 
 ### Operator Examples
 
@@ -560,38 +559,36 @@ printf("Line 6 -The value of c is %d\n", c);
 
 ### Bitwise operators
 
-| Operator        | Description                                                     | Instance                                              |
-| :-------------- | :-------------------------------------------------------------- | :---------------------------------------------------- |
-| `&`             | Bitwise AND operation, "AND" operation by binary digits         | `(A & B)` will get `12` which is 0000 1100            |
-| <code>\|</code> | Bitwise OR operator, "or" operation by binary digit             | <code>(A \| B)</code> will get`61` which is 0011 1101 |
-| `^`             | XOR operator, perform "XOR" operation by binary digits          | `(A ^ B)` will get `49` which is 0011 0001            |
-| `~`             | Inversion operator, perform "inversion" operation by binary bit | `(~A)` will get `-61` which is 1100 0011              |
-| `<<`            | binary left shift operator                                      | `A << 2` will get `240` which is 1111 0000            |
-| `>>`            | binary right shift operator                                     | `A >> 2` will get `15` which is 0000 1111             |
-
+| Operator  | Description                                                      | Instance                                          |
+| ----------| ---------------------------------------------------------------- | :-------------------------------------------------|
+| `&`       | Bitwise AND operation, "AND" operation by binary digits          | `(A & B)` will get `12` which is 0000 1100        |
+| \|        | Bitwise OR operator, "or" operation by binary digit              | `(A \| B)` will get`61` which is 0011 1101        |
+| `^`       | XOR operator, perform "XOR" operation by binary digits           | `(A ^ B)` will get `49` which is 0011 0001        |
+| `~`       | Inversion operator, perform "inversion" operation by binary bit  | `(~A)` will get `-61` which is 1100 0011          |
+| `<<`      | binary left shift operator                                       | `A << 2` will get `240` which is 1111 0000        |
+| `>>`      | binary right shift operator                                      | `A >> 2` will get `15` which is 0000 1111         |
 
 ## Data Types
 
 ### Basic data types
 
-| Data Type            | Size             | Range                              | Description                         |
-| -------------------- | ---------------- | ---------------------------------- | :---------------------------------- |
-| `char`               | 1 byte           | `−128` ~ `127`                     | single character/alphanumeric/ASCII |
-| `signed char`        | 1 byte           | `−128` ~ `127`                     |                                     |
-| `unsigned char`      | 1 byte           | `0` ~ `255`                        |                                     |
-| `int`                | `2` to `4` bytes | `−32,768` ~ `32,767`               | store integers                      |
-| `signed int`         | 2 bytes          | `−32,768` ~ `32,767`               |                                     |
-| `unsigned int`       | 2 bytes          | `0` ~ `65,535`                     |                                     |
-| `short int`          | 2 bytes          | `−32,768` ~ `32,767`               |                                     |
-| `signed short int`   | 2 bytes          | `−32,768` ~ `32,767`               |                                     |
-| `unsigned short int` | 2 bytes          | `0` ~ `65,535`                     |                                     |
-| `long int`           | 4 bytes          | `-2,147,483,648` ~ `2,147,483,647` |                                     |
-| `signed long int`    | 4 bytes          | `-2,147,483,648` ~ `2,147,483,647` |                                     |
-| `unsigned long int`  | 4 bytes          | `0` ~ `4,294,967,295`              |                                     |
-| `float`              | 4 bytes          | `3.4E-38` ~ `3.4E+38`              |                                     |
-| `double`             | 8 bytes          | `1.7E-308` ~ `1.7E+308`            |                                     |
-| `long double`        | 10 bytes         | `3.4E-4932` ~ `1.1E+4932`          |                                     |
-
+| Data Type            | Size             | Range                              | Description                          |
+| -------------------- | ---------------- | ---------------------------------- | :----------------------------------- |
+| `char`               | 1 byte           | `−128` ~ `127`                     | single character/alphanumeric/ASCII  |
+| `signed char`        | 1 byte           | `−128` ~ `127`                     |                                      |
+| `unsigned char`      | 1 byte           | `0` ~ `255`                        |                                      |
+| `int`                | `2` to `4` bytes | `−32,768` ~ `32,767`               | store integers                       |
+| `signed int`         | 2 bytes          | `−32,768` ~ `32,767`               |                                      |
+| `unsigned int`       | 2 bytes          | `0` ~ `65,535`                     |                                      |
+| `short int`          | 2 bytes          | `−32,768` ~ `32,767`               |                                      |
+| `signed short int`   | 2 bytes          | `−32,768` ~ `32,767`               |                                      |
+| `unsigned short int` | 2 bytes          | `0` ~ `65,535`                     |                                      |
+| `long int`           | 4 bytes          | `-2,147,483,648` ~ `2,147,483,647` |                                      |
+| `signed long int`    | 4 bytes          | `-2,147,483,648` ~ `2,147,483,647` |                                      |
+| `unsigned long int`  | 4 bytes          | `0` ~ `4,294,967,295`              |                                      |
+| `float`              | 4 bytes          | `3.4E-38` ~ `3.4E+38`              |                                      |
+| `double`             | 8 bytes          | `1.7E-308` ~ `1.7E+308`            |                                      |
+| `long double`        | 10 bytes         | `3.4E-4932` ~ `1.1E+4932`          |                                      |
 
 ### Data types
 
@@ -631,7 +628,6 @@ printf("%lf\n", myDouble);
 | `%c`             | `char` character                                      |
 | `%s`             | for `strings` strings                                 |
 
-
 ### Separate base format specifiers
 
 | Format      | Short         | Int         | Long          |
@@ -639,7 +635,6 @@ printf("%lf\n", myDouble);
 | Octal       | `%ho`         | `%o`        | `%lo`         |
 | Decimal     | `%hd`         | `%d`        | `%ld`         |
 | Hexadecimal | `%hx` / `%hX` | `%x` / `%X` | `%lx` / `%lX` |
-
 
 ### Data format example
 
@@ -671,7 +666,6 @@ printf("%c\n", myLetter);
 | `#error`   | Print an error message when standard error is encountered            |
 | `#pragma`  | Issue special commands to the compiler using the standardized method |
 
-
 ```c
 // replace all MAX_ARRAY_LENGTH with 20
 #define MAX_ARRAY_LENGTH 20
@@ -692,7 +686,6 @@ printf("%c\n", myLetter);
 | `__FILE__` | This will contain the current filename, a string constant             |
 | `__LINE__` | This will contain the current line number, a decimal constant         |
 | `__STDC__` | Defined as `1` when the compiler compiles against the `ANSI` standard |
-
 
 `ANSI C` defines a number of macros that you can use, but you cannot directly modify these predefined macros
 
@@ -738,7 +731,7 @@ int main(void) {
 
 When the above code is compiled and executed, it produces the following result:
 
-```
+```c
 Carole and Debra: We love you!
 ```
 
@@ -1108,7 +1101,6 @@ printf("%d %c",
 | `ftell()`   | returns the current `position`                    |
 | `rewind()`  | set the file pointer to the beginning of the file |
 
-
 There are many functions in the C library to `open`/`read`/`write`/`search` and `close` files
 
 ### Open mode parameter
@@ -1117,8 +1109,7 @@ There are many functions in the C library to `open`/`read`/`write`/`search` and 
 | ----- | :---------------------------------------------------------------------------------------------------------- |
 | `r`   | Open a text file in `read` mode, allowing the file to be read                                               |
 | `w`   | Open a text file in `write` mode, allowing writing to the file                                              |
-| `a`   | Open a text file in `append` mode  
-<small>If the file does not exist, a new one will be created</small> |
+| `a`   | Open a text file in `append` mode (If the file does not exist, a new one will be created)                   |
 | `r+`  | Open a text file in `read-write` mode, allowing reading and writing of the file                             |
 | `w+`  | Open a text file in `read-write` mode, allowing reading and writing of the file                             |
 | `a+`  | Open a text file in `read-write` mode, allowing reading and writing of the file                             |
@@ -1128,7 +1119,6 @@ There are many functions in the C library to `open`/`read`/`write`/`search` and 
 | `rb+` | open binary file in `read-write` mode                                                                       |
 | `wb+` | Open binary file in `read-write` mode                                                                       |
 | `ab+` | open binary file in `read-write` mode                                                                       |
-
 
 ### Open the file: fopen()
 

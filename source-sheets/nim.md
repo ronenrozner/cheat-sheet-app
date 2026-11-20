@@ -21,7 +21,7 @@ echo "Hi, ", name, "!"
 Compile `helloworld.nim` with `nim compile`
 
 ```bash
-$ nim compile helloworld.nim
+nim compile helloworld.nim
 ```
 
 Run the compiled binary `helloworld` (or `helloworld.exe` if you're on Windows)
@@ -413,7 +413,6 @@ echo a ^ b      # 1000
 | `mod`    | Modulo         | `x mod y` |
 | `^`      | Power          | `x ^ y`   |
 
-
 ### Assignment
 
 These only work on mutable (`var`) variables, not on `let` or `const`.
@@ -432,7 +431,6 @@ echo value # 2
 | -------- | ------------ | ------- |
 | `=`      | Assign value | `x = y` |
 
-
 #### Update operations
 
 | Syntax   | Expands to  | Meaning          |
@@ -440,7 +438,6 @@ echo value # 2
 | `x += y` | `x = x + y` | add, assign      |
 | `x -= y` | `x = x - y` | subtract, assign |
 | `x *= y` | `x = x * y` | multiply, assign |
-
 
 Other variants like `/=` or `mod=` are not available,  
 so just write them out explicitly, e.g. `x = x / y`.
@@ -467,7 +464,6 @@ echo x > y
 | `>=`   | greater than or equal to | `if x >= y`... |
 | `<=`   | less than or equal to    | `if x <= y`... |
 
-
 Comparison operators are used to compare two values.
 
 #### Lexicographical Comparison
@@ -493,7 +489,6 @@ echo 'a' < 'Z'           # false
 | `not`    | `if not isValid:`      | If `isValid` is not true |
 | `xor`    | `if flagA xor flagB:`  | Only one of them is true |
 
-
 Logical operators work on `bool`.
 
 #### Extra Bitwise Operators
@@ -506,7 +501,6 @@ Logical operators work on `bool`.
 | `not`    | `not a`   | `-61`                        |
 | `shl`    | `a shl 2` | `240`                        |
 | `shr`    | `a shr 2` | `15`                         |
-
 
 These work on integers bit-by-bit; use them for flags, masks, low-level code, etc.
 
