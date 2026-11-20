@@ -1,9 +1,8 @@
 ---
 title: Git
 intro: Everyday Git version-control shortcuts and workflow.
-tagux]
-categoriuts]
-# Git
+categories:
+---
 
 ## Local Commands
 

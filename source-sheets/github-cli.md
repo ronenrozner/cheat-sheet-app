@@ -11,7 +11,7 @@ tags:
 
 ### Installation
 
-**Windows**
+#### Windows
 
 | Tool   | Install                          | Upgrade                          |
 | :----- | :------------------------------- | :------------------------------- |
@@ -19,14 +19,14 @@ tags:
 | Scoop  | `scoop install gh`               | `scoop update gh`                |
 | Choco  | `choco install gh`               | `choco upgrade gh`               |
 
-**Mac OS**
+#### Mac OS
 
 | Tool     | Install                | Upgrade                                        |
 | :------- | :--------------------- | :--------------------------------------------- |
 | Brew     | `brew install gh`      | `brew upgrade gh`                              |
 | MacPorts | `sudo port install gh` | `sudo port selfupdate && sudo port upgrade gh` |
 
-**Linux**
+#### Linux
 
 See the [install instructions](https://github.com/cli/cli/blob/trunk/docs/install_linux.md) for other Linux
 distributions.
@@ -46,7 +46,7 @@ curl -fsSL https://cli.github.com/packages/githubcli-archive-keyring.gpg | sudo 
 
 ### Basic Usage
 
-**Help and Documentation**
+#### Help and Documentation
 
 Display command options:
 
@@ -54,7 +54,7 @@ Display command options:
 | :------------------ | :------------------------------------------------------------------------------------------------------------- |
 | `gh help [command]` | Help provides help for any command in the application. Simply type gh help [path to command] for full details. |
 
-**Authentication**
+#### Authentication
 
 | Command             | Description                                                       |
 | :------------------ | :---------------------------------------------------------------- |
@@ -73,14 +73,14 @@ gh auth --with-token < token.txt
 
 ### Repository Management
 
-**General**
+#### General
 
 | Command                 | Description                                       |
 | :---------------------- | :------------------------------------------------ |
 | `gh repo create`        | Create a new GitHub repository                    |
 | `gh repo list [target]` | List repositories owned by a user or organization |
 
-**Targets**
+#### Targets
 
 | Command                      | Description                                                    |
 | :--------------------------- | :------------------------------------------------------------- |
@@ -97,13 +97,13 @@ gh auth --with-token < token.txt
 
 ### Issues
 
-**Search Issues**
+#### Search Issues
 
 | Command                    | Description                 |
 | :------------------------- | :-------------------------- |
 | `gh search issues [query]` | Search for issues on GitHub |
 
-**Examples**
+#### Examples
 
 ```bash
 # search issues matching set of keywords "readme" and "typo"
@@ -127,7 +127,7 @@ $ gh search issues -- -label:bug
 
 ### Pull Requests
 
-**Pull Request Actions**
+#### Pull Request Actions
 
 | Command        | Description                               |
 | :------------- | :---------------------------------------- |
@@ -135,7 +135,7 @@ $ gh search issues -- -label:bug
 | `gh pr list`   | List pull requests in a GitHub repository |
 | `gh pr status` | Show status of relevant pull requests     |
 
-**Example**
+#### Example
 
 ```shell
 gh pr status
@@ -143,7 +143,7 @@ gh pr status
 
 Sample Output:
 
-```
+``` shell
 Current branch
   #12 Remove the test feature [user:patch-2]
    - All checks failing - Review required
@@ -160,7 +160,7 @@ Requesting a code review from you
 
 ### Github Actions
 
-**General Actions**
+#### General Actions
 
 | Command               | Description                                                                         |
 | :-------------------- | :---------------------------------------------------------------------------------- |
@@ -170,7 +170,7 @@ Requesting a code review from you
 | `gh workflow run`     | Create a workflow_dispatch event for a given workflow                               |
 | `gh workflow view`    | View the summary of a workflow                                                      |
 
-**Running Actions**
+#### Running Actions
 
 | Command           | Description                                                         |
 | :---------------- | :------------------------------------------------------------------ |
@@ -184,7 +184,7 @@ Requesting a code review from you
 
 ### Aliases
 
-**General Alias Settings**
+#### General Alias Settings
 
 | Command           | Description                                                      |
 | :---------------- | :--------------------------------------------------------------- |
@@ -195,14 +195,14 @@ Requesting a code review from you
 
 ### Releases
 
-**General Actions**
+#### General Actions
 
 | Command             | Description                                  |
 | :------------------ | :------------------------------------------- |
 | `gh release create` | Create a new GitHub Release for a repository |
 | `gh release list`   | List releases in a repository                |
 
-**Target Commands**
+#### Target Commands
 
 | Command                   | Description                             |
 | :------------------------ | :-------------------------------------- |
@@ -215,7 +215,7 @@ Requesting a code review from you
 
 ### Configuration
 
-**Targeted Settings**
+#### Targeted Settings
 
 | Command                 | Description                                         |
 | :---------------------- | :-------------------------------------------------- |

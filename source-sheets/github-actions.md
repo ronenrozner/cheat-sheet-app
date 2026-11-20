@@ -383,6 +383,4 @@ jobs:
 
 ## Also see
 
-- [YAML](/yaml) _(cheatsheets.zip)_
-- [Github](/github) _(cheatsheets.zip)_
 - [Github Actions Documentation](https://docs.github.com/en/actions)_(docs.github.com/en/actions)_

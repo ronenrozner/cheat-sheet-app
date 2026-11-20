@@ -1,8 +1,6 @@
 ---
 title: Grep
-intro: |
-  This cheat sheet is intended to be a quick reminder for the main concepts involved in using the command line program
-  grep and assumes you already understand its usage.
+intro: A quick reminder for using the command line program Grep.
 tags:
   - egrep
   - search
@@ -32,7 +30,7 @@ Print lines in myfile.txt containing the string "mellon"
 grep 'mellon' myfile.txt
 ```
 
-Wildcards are accepted in filename.
+### Wildcards
 
 ### Option examples
 
@@ -52,56 +50,47 @@ Wildcards are accepted in filename.
 | `-o`   | grep -o search_string filename            | Only show the matching part of the string            |
 | `-n`   | grep -n "go" demo.txt                     | Show the line numbers of the matches                 |
 
-## Grep regular expressions
-
-### Refer
-
-- [Regex syntax](/regex) _(cheatsheets.zip)_
-- [Regex examples](/regex#regex-examples) _(cheatsheets.zip)_
-
-Please refer to the full version of the regex cheat sheet for more complex requirements.
-
 ### Wildcards
 
-| -               | -                                      |
-| --------------- | -------------------------------------- |
-| .               | Any character.                         |
-| `?` | Optional and can only occur once.      |
-| `*` | Optional and can occur more than once. |
-| `+` | Required and can occur more than once. |
+| -        | -                                      |
+| ---------| -------------------------------------- |
+| .        | Any character.                         |
+| `?`      | Optional and can only occur once.      |
+| `*`      | Optional and can occur more than once. |
+| `+`      | Required and can occur more than once. |
 
 ### Quantifiers
 
-| -               | -                                            |
-| --------------- | -------------------------------------------- |
-| `{n}` | Previous item appears exactly n times.       |
-| `{n,}` | Previous item appears n times or more.       |
-| `{,m}` | Previous item appears n times maximum.       |
-| `{n,m}` | Previous item appears between n and m times. |
+| -        | -                                            |
+| ---------| -------------------------------------------- |
+| `{n}`    | Previous item appears exactly n times.       |
+| `{n,}`   | Previous item appears n times or more.       |
+| `{,m}`   | Previous item appears n times maximum.       |
+| `{n,m}`  | Previous item appears between n and m times. |
 
 ### POSIX
 
 | -               | -                                         |
 | --------------- | ----------------------------------------- |
-| `[:alpha:]`  | Any lower and upper case letter.          |
-| `[:digit:]`  | Any number.                               |
-| `[:alnum:]`  | Any lower and upper case letter or digit. |
-| `[:space:]` | Any whites­pace.                          |
+| `[:alpha:]`     | Any lower and upper case letter.          |
+| `[:digit:]`     | Any number.                               |
+| `[:alnum:]`     | Any lower and upper case letter or digit. |
+| `[:space:]`     | Any whitespace.                           |
 
 ### Character
 
-| -               | -                                         |
-| --------------- | ----------------------------------------- |
-| `[A-Z­a-z]` | Any lower and upper case letter.          |
-| `[0-9]` | Any number.                               |
-| `[0-9­A-Z­a-z]` | Any lower and upper case letter or digit. |
+| -                | -                                         |
+| ---------------- | ----------------------------------------- |
+| `[A-Z­a-z]`      | Any lower and upper case letter.          |
+| `[0-9]`          | Any number.                               |
+| `[0-9­A-Z­a-z]`  | Any lower and upper case letter or digit. |
 
 ### Position
 
 |      |                    |
 | ---- | ------------------ |
-| `^` | Beginning of line. |
-| `$` | End of line.       |
+| `^`  | Beginning of line. |
+| `$`  | End of line.       |
 | `^$` | Empty line.        |
 | `\<` | Start of word.     |
 | `\>` | End of word.       |

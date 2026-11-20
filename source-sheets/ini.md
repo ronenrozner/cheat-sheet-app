@@ -117,13 +117,13 @@ foo = bar
 ### Escape character
 
 | sequence | meaning                                                                                          |
-| :------- | :----------------------------------------------------------------------------------------------- |
-| `\\`     | \ (single backslash, escape escape character)                                                    |
+| :------- | :---------------------------------------------------------------------- |
+| `\\`     | \ (single backslash, escape escape character)                           |
 | `\'`     | apostrophe                                                                                       |
 | `\"`     | double quotes                                                                                    |
 | `\0`     | null character                                                                                   |
 | `\a`     | ringtone/alert/sound                                                                             |
-| `\b`     | Backspace, [Bell character] for some applications (<https://en.wikipedia.org/wiki/Bell_character>) |
+| `\b`     | Backspace (Bell character for some applications) |
 | `\t`     | tab character                                                                                    |
 | `\r`     | carriage return                                                                                  |
 | `\n`     | newline                                                                                          |
@@ -166,3 +166,5 @@ The same as `JSON` below 👇
 ## See also
 
 - [INI file configuration](https://en.wikipedia.org/wiki/INI_file)_(wikipedia.org)_
+- [Bell Character](https://en.wikipedia.org/wiki/Bell_character) _(Bell Character)_
+  

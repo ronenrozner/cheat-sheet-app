@@ -250,7 +250,7 @@ The AI **automatically selects** the right tool combination for your request —
 
 Press **`Shift+Tab` twice** in quick succession:
 
-```
+```prompt
 🎯 Plan Mode: Analysis
 📊 Exploring codebase and gathering insights...
 ```

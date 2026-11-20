@@ -10,22 +10,22 @@ tags:
 
 ### Global Shortcuts
 
-| Shortcut                     | Action                           |
-| ---------------------------- | -------------------------------- |
-| `G` `D`                      | Go to Dashboard                  |
-| `G` `P`                      | Browse to a Project              |
-| `G` `A`                      | Go to Agile                      |
-| `G` `I`                      | Go to Issue Navigator            |
-| `G` `G`                      | Administration Search Dialog Box |
-| `/`                          | Quick Search                     |
-| `C`                          | Create an Issue                  |
-| `?`                          | Open shortcut help               |
-| `Ctrl` `Alt` `D`             | Dashboards drop-down menu        |
-| `Ctrl` `Alt` `P`             | Projects drop-down menu          |
-| `Ctrl` `Alt` `I`             | Issues drop-down menu            |
-| `Ctrl` `Alt` `G`             | Agile drop-down menu             |
-| `Ctrl` `Alt` `S`             | Form Submit                      |
-| `Ctrl` `Alt` <code>\`</code> | Cancel Form                      |
+| Shortcut                       | Action                           |
+| ------------------------------ | -------------------------------- |
+| `G` `D`                        | Go to Dashboard                  |
+| `G` `P`                        | Browse to a Project              |
+| `G` `A`                        | Go to Agile                      |
+| `G` `I`                        | Go to Issue Navigator            |
+| `G` `G`                        | Administration Search Dialog Box |
+| `/`                            | Quick Search                     |
+| `C`                            | Create an Issue                  |
+| `?`                            | Open shortcut help               |
+| `Ctrl` `Alt` `D`               | Dashboards drop-down menu        |
+| `Ctrl` `Alt` `P`               | Projects drop-down menu          |
+| `Ctrl` `Alt` `I`               | Issues drop-down menu            |
+| `Ctrl` `Alt` `G`               | Agile drop-down menu             |
+| `Ctrl` `Alt` `S`               | Form Submit                      |
+| `Ctrl` `Alt` \` `(backtick)`   | Cancel Form                      |
 
 ### Agile Shortcuts
 

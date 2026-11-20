@@ -1,6 +1,6 @@
 ---
 title: HTML Characters Entities
-intro: This cheatsheet is a complete list of HTML entities with their numbers and names. Also included is a full list of ASCII characters that can be represented in HTML.
+intro: A list of HTML entities with their numbers and names. Also included is a full list of ASCII characters that can be represented in HTML.
 tags:
   - html
   - code

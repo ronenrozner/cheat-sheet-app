@@ -1,6 +1,6 @@
 ---
 title: IntelliJ IDEA
-intro: IntelliJ IDEA is a very good Java IDE, most of its commands have shortcuts to keep your hands from leaving the keyboard
+intro: IntelliJ IDEA is a Java IDE. Most of its commands can be activated using keyboard shortcuts.
 tags:
   - jetbrains
   - java
@@ -162,12 +162,12 @@ tags:
 
 ### VCS/Local History
 
-| shortcut            | description           |
-| ------------------- | :-------------------- |
-| `Ctrl` `K`          | Commit project to VCS |
-| `Ctrl` `T`          | Update from VCS       |
-| `Alt` `Shift` `C`   | View recent changes   |
-| `Alt` <kbd>\`</kbd> | VCS Operations Popup  |
+| shortcut             | description           |
+| -------------------  | :-------------------- |
+| `Ctrl` `K`           | Commit project to VCS |
+| `Ctrl` `T`           | Update from VCS       |
+| `Alt` `Shift` `C`    | View recent changes   |
+| `Alt` \` `(backtick)`| VCS Operations Popup  |
 
 ### General
 
@@ -179,7 +179,6 @@ tags:
 | `Ctrl` `Shift` `F12`     | Toggle maximizing editor       |
 | `Alt` `Shift` `F`        | Add to Favorites               |
 | `Alt` `Shift` `I`        | Inspect current file           |
-| `Ctrl` <kbd>\`</kbd>     | Quick switch current scheme    |
 | `Ctrl` `Alt` `S`         | Open Settings dialog           |
 | `Ctrl` `Alt` `Shift` `S` | Open Project Structure dialog  |
 | `Ctrl` `Shift` `A`       | Find Action                    |

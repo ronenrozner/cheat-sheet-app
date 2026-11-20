@@ -360,15 +360,15 @@ Arrays.toString(chars);
 
 ### Operators
 
-- <a data-tooltip="Additive operator (also used for String concatenation)">+</a>
-- <a data-tooltip="Subtraction operator">-</a>
-- <a data-tooltip="Multiplication operator">\*</a>
-- <a data-tooltip="Division operator">/</a>
-- <a data-tooltip="Remainder operator">%</a>
-- <a data-tooltip="Simple assignment operator">=</a>
-- <a data-tooltip="Increment operator; increments a value by 1">++</a>
-- <a data-tooltip="Decrement operator; decrements a value by 1">--</a>
-- <a data-tooltip="Logical complement operator; inverts the value of a boolean">!</a>
+- `<a data-tooltip="Additive operator (also used for String concatenation)">+</a>`
+- `<a data-tooltip="Subtraction operator">-</a>`
+- `<a data-tooltip="Multiplication operator">\*</a>`
+- `<a data-tooltip="Division operator">/</a>`
+- `<a data-tooltip="Remainder operator">%</a>`
+- `<a data-tooltip="Simple assignment operator">=</a>`
+- `<a data-tooltip="Increment operator; increments a value by 1">++</a>`
+- `<a data-tooltip="Decrement operator; decrements a value by 1">--</a>`
+- `<a data-tooltip="Logical complement operator; inverts the value of a boolean">!</a>`
 
 ---
 

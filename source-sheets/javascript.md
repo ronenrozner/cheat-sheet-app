@@ -1,19 +1,12 @@
 ---
 title: JavaScript
-intro: A JavaScript cheat sheet with the most important concepts, functions, methods, and more. A complete quick reference for beginners.
+intro: A complete JavaScript quick reference for beginners. Contains the most important concepts, functions, methods, and more. 
 tags:
   - js
   - web
 ---
 
 ## Getting Started
-
-### Introduction
-
-JavaScript is a lightweight, interpreted programming language.
-
-- [JSON cheatsheet](/json) _(cheatsheets.zip)_
-- [Regex in JavaScript](/regex#regex-in-javascript) _(cheatsheets.zip)_
 
 ### Console
 
@@ -1571,9 +1564,6 @@ const jsonObj = {
   "level": 4
 };
 ```
-
-Also see: [JSON cheatsheet](/json)
-
 ### XMLHttpRequest
 
 ```javascript

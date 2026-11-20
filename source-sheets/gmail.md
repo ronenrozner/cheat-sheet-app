@@ -6,9 +6,7 @@ tags:
   - 
 ---
 
-## Keyboard Shortcuts
-
-### Compose and Chat
+## Compose and Chat
 
 | Shortcut           | Action                                   |
 | ------------------ | ---------------------------------------- |
@@ -26,7 +24,7 @@ tags:
 | `Cmd` `;`          | Go to next misspelled word (Mac only)    |
 | `Ctrl` `M`         | Open spelling suggestions                |
 
-### Formatting Text
+## Formatting Text
 
 | Shortcut           | Action             |
 | ------------------ | ------------------ |
@@ -47,7 +45,7 @@ tags:
 | `Ctrl` `Shift` `R` | Align right        |
 | `Ctrl` `\`         | Remove formatting  |
 
-### Actions
+## Actions
 
 | Shortcut    | Action                                          |
 | ----------- | ----------------------------------------------- |
@@ -77,7 +75,7 @@ tags:
 | `Shift` `;` | Collapse entire conversation                    |
 | `Shift` `T` | Add conversation to tasks                       |
 
-### Hangouts
+## Hangouts
 
 | Shortcut | Action                         |
 | -------- | ------------------------------ |
@@ -87,7 +85,7 @@ tags:
 | `H` `C`  | Focus on the conversation list |
 | `H` `P`  | Open phone                     |
 
-### Jumping
+## Jumping
 
 | Shortcut           | Action                                                              |
 | ------------------ | ------------------------------------------------------------------- |
@@ -101,7 +99,7 @@ tags:
 | `G` `K`            | Go to tasks                                                         |
 | `G` `L`            | Go to label                                                         |
 
-### Threadlist Selection
+## Threadlist Selection
 
 | Shortcut        | Action                         |
 | --------------- | ------------------------------ |
@@ -112,7 +110,7 @@ tags:
 | `Shift` `8` `S` | Select starred conversations   |
 | `Shift` `8` `T` | Select unstarred conversations |
 
-### Navigation
+## Navigation
 
 | Shortcut                | Action                       |
 | ----------------------- | ---------------------------- |
@@ -122,10 +120,10 @@ tags:
 | `K`                     | Newer conversation           |
 | `J`                     | Older conversation           |
 | `Enter`                 | Open conversation            |
-| <code>\`</code>         | Go to next inbox section     |
-| `Shift` <code>\`</code> | Go to previous inbox section |
+| \` `(backtick)`         | Go to next inbox section     |
+| `~`                     | Go to previous inbox section |
 
-### Application
+## Application
 
 | Shortcut | Action                      |
 | -------- | --------------------------- |

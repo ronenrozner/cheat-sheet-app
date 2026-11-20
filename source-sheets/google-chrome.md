@@ -54,13 +54,13 @@ tags:
 
 ### Address bar
 
-| Shortcut         | Action                                                        |
-| ---------------- | ------------------------------------------------------------- |
-| `(type)` `Enter` | Search with your default search engine                        |
-| `(type)` `Tab`   | Search using a different search engine                        |
-| `Ctrl` `Enter`   | Add <www>. and .com to a site name, and open in the current tab |
-| `Alt` `Enter`    | Open a new tab and perform a Google search                    |
-| `Ctrl` `L`       | Jump to the address bar                                       |
+| Shortcut         | Action                                                            |
+| ---------------- | ----------------------------------------------------------------- |
+| `(type)` `Enter` | Search with your default search engine                            |
+| `(type)` `Tab`   | Search using a different search engine                            |
+| `Ctrl` `Enter`   | Add `www.` and `.com` to a site name, and open in the current tab |
+| `Alt` `Enter`    | Open a new tab and perform a Google search                        |
+| `Ctrl` `L`       | Jump to the address bar                                        |
 | `Ctrl` `K`       | Search from anywhere on the page                              |
 | `Shift` `Delete` | Remove predictions from your address bar                      |
 

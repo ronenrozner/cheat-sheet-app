@@ -224,5 +224,3 @@ Start up manually instead:
 ```shell script
 gpgconf --launch gpg-agent
 ```
-
-Check if it was successfully added [here](ms-settings:startupapps).
