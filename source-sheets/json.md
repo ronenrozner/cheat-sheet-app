@@ -18,7 +18,6 @@ tags:
 - JSON filename extension is `.json`
 - JSON Internet Media type is `application/json`
 
-
 ### Examples
 
 ```json

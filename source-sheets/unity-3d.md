@@ -22,7 +22,6 @@ tags:
 | `V`                   | Vertex snap           |
 | `Ctrl` `(left click)` | Snap                  |
 
-
 ### GameObject
 
 | Shortcut           | Action                                                 |
@@ -32,7 +31,6 @@ tags:
 | `Ctrl` `Alt` `F`   | Move to view                                           |
 | `Ctrl` `Shift` `F` | Align with view                                        |
 | `Shift` `F`        | Locks the scene view camera to the selected GameObject |
-
 
 ### Window
 
@@ -48,7 +46,6 @@ tags:
 | `Ctrl` `9`         | Asset store     |
 | `Ctrl` `0`         | Version control |
 | `Ctrl` `Shift` `C` | Console         |
-
 
 ### Edit
 
@@ -69,7 +66,6 @@ tags:
 | `Ctrl` `Shift` `P` | Pause                  |
 | `Ctrl` `Alt` `P`   | Step                   |
 
-
 ### Selection
 
 | Shortcut             | Action             |
@@ -77,13 +73,11 @@ tags:
 | `Ctrl` `Shift` `1-9` | Load selection 1-9 |
 | `Ctrl` `Alt` `1-9`   | Save selection 1-9 |
 
-
 ### Assets
 
 | Shortcut   | Action  |
 | ---------- | ------- |
 | `Ctrl` `R` | Refresh |
-
 
 ### Animation
 
@@ -98,7 +92,6 @@ tags:
 | `Space`     | Play animation    |
 | `,`         | Previous frame    |
 | `Alt` `,`   | Previous keyframe |
-
 
 ## Also see
 

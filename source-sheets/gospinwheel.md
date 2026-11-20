@@ -39,7 +39,6 @@ tags:
 | `Space`   | Start spinning |
 | `Cmd` `K` | Search wheels  |
 
-
 ### Customization Options
 
 - **Entries**: Add bulk names/items via the right panel.
@@ -94,4 +93,3 @@ tags:
 | **Multi-Wheel** |    **Yes (Sync)**     |       No       |      No       |
 | **UI/UX**       |    **Modern 2024**    |     Dated      |     Dated     |
 | **Speed**       |       **Fast**        |    Average     |    Average    |
-

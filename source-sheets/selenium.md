@@ -17,20 +17,18 @@ tags:
 | `Firefox` | WebDriver driver = new FirefoxDriver(); |
 | `Safari`  | WebDriver driver = new SafariDriver();  |
 
-
 ### Selenium Locators
 
 | Locator           | Syntax                                        |
 | ----------------- | --------------------------------------------- |
 | `className`       | driver.findElement(By.className (“key”))      |
 | `cssSelector`     | driver.findElement(By.cssSelector(key"))      |
-| `id `             | driver.findElement(By.id(key"))               |
+| `id`             | driver.findElement(By.id(key"))               |
 | `linkText`        | driver.findElement(By.linkText(key"))         |
 | `name`            | driver.findElement(By.name(“key"))            |
 | `partialLinkText` | driver.findElement(By.partialLinkText(“key")) |
-| `tagName `        | driver.findElement(By.tagName (“key”))        |
+| `tagName`        | driver.findElement(By.tagName (“key”))        |
 | `xpath`           | driver.findElement(By.xpath(“key"))           |
-
 
 ### Navigate to URL
 
@@ -54,11 +52,10 @@ driver.close();
 
 | Description                     | Syntax                                           |
 | ------------------------------- | ------------------------------------------------ |
-| `Navigate to a new URL`         | driver.navigate().to("https://www.newsite.com"); |
+| `Navigate to a new URL`         | driver.navigate().to("<https://www.newsite.com>"); |
 | `Go forward to the next page`   | driver.navigate().forward();                     |
-| `Go back to the previous page ` | driver.navigate().back();                        |
+| `Go back to the previous page` | driver.navigate().back();                        |
 | `Refresh the current page`      | driver.navigate().refresh();                     |
-
 
 ### Frame Handling
 
@@ -66,7 +63,6 @@ driver.close();
 | --------------------------------- | ----------------------------------- |
 | `Switch to a frame`               | driver.switchTo().frame("frameId"); |
 | `Switch back to the main content` | driver.switchTo().defaultContent(); |
-
 
 ### Alerts/Pop-Ups
 

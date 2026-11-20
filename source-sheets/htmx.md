@@ -31,7 +31,7 @@ tags:
 
 ## Core Attributes
 
-### `hx-get`, `hx-post`, etc.
+### `hx-get`, `hx-post`, etc
 
 ```html
 <a hx-get="/page">Load Page</a>

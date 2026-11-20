@@ -21,7 +21,6 @@ tags:
 | `C`          | Toggle crouch  |
 | `Left Ctrl`  | Hold to crouch |
 
-
 ### Weapons and Abilities
 
 | Shortcut | Action                    |
@@ -43,7 +42,6 @@ tags:
 | `H`      | Toggle Gibraltar's shield |
 | `N`      | Inspect weapon            |
 
-
 ### Communication
 
 | Shortcut | Action                   |
@@ -51,9 +49,3 @@ tags:
 | `F`      | Ping enemy here          |
 | `T`      | Hold to use push to talk |
 | `Enter`  | Message team             |
-
-
-## Also see
-
-- [Keyboard shortcuts for Apex Legends](https://www.metabomb.net/off-meta/gameplay-guides/apex-legends-controls-pc-playstation-4xbox-one)
-  _(www.metabomb.net)_

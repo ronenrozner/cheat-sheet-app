@@ -10,13 +10,15 @@ tags:
 
 ### Install
 
-```bash
+```shell
 # Debian, Ubuntu
 $ sudo apt-get install ruby-full
 # Windows
 $ winget install RubyInstallerTeam.Ruby
-$ brew install ruby # macOS
-$ docker run -it --rm ruby:latest # Docker
+# macOS
+$ brew install ruby 
+# Docker
+$ docker run -it --rm ruby:latest 
 ```
 
 ### What is Gemfile and Gemfile.lock
@@ -37,7 +39,7 @@ gem 'rspec', :require => 'spec'
 Install all gems in Gemfile
 
 ```bash
-$ bundle install
+bundle install
 ```
 
 Solve the problem of Gemfile.lock inconsistency between mac for development and linux for production
@@ -49,8 +51,8 @@ bundle lock --add-platform x86_64-linux
 ### Install a specific version of a specific ruby gem
 
 ```bash
-$ gem install bundler -v 2.4.20
-$ gem install minitest -v 5.22.3
+gem install bundler -v 2.4.20
+gem install minitest -v 5.22.3
 ```
 
 ### Update gems using Bundler
@@ -86,13 +88,13 @@ puts "Hello world!"  # Inline comments for code
 | `and`          | Logical AND operator                                                                                       |
 | `begin`        | Begin a block of code                                                                                      |
 | `break`        | Terminate a loop                                                                                           |
-| `case`         | Compare an expression with matching `when` clauses, terminated with   
- `end`                            |
+| `case`         | Compare an expression with matching `when` clauses, terminated with   |
+|`end`                            |  |
 | `class`        | Define a class                                                                                             |
 | `def`          | define a function/method                                                                                   |
 | `defined?`     | Check if a variable or function exist                                                                      |
-| `do`           | Start a block of code, terminated with the   
- `end` keyword                                             |
+| `do`           | Start a block of code, terminated with the   |
+|`end` keyword                                             |  |
 | `else`         | Execute the following code if previous conditions are not met                                              |
 | `elsif`        | Alternative condition for if expressions                                                                   |
 | `end`          | End blocks of code starting with keywords like `begin`, `class`,`def`,`do`,`if`, etc.                      |
@@ -253,7 +255,7 @@ a == 10 ? puts 'Right' : puts 'Wrong'
 From highest to lowest, this is the precedence table for ruby. High precedence operations happen before low precedence
 operations.
 
-- !, ~, unary +
+- !, \~, unary +
 - \*\*
 - unary -
 - \*, /, %
@@ -273,7 +275,7 @@ operations.
 - not
 - or, and
 - modifier-if, modifier-unless, modifier-while, modifier-until
-- { } blocks
+- \{ } blocks
 
 ### Variables and scope
 
@@ -310,16 +312,16 @@ defined? PI
 | -         | -                            | -                                                  | -                                                                                                               |
 | :-------- | :--------------------------- | :------------------------------------------------- | :-------------------------------------------------------------------------------------------------------------- |
 | Type      | Example                      | Class                                              | Documentation                                                                                                   |
-| `Integer` | a = 17                       | a.class > Integer   
-a.class.superclass > Numeric | [#](<(https://ruby-doc.org/3.3.1/Integer.html)>)                                                                |
-| `Float`   | a = 87.23                    | a.class > Float   
-a.class.superclass > Numeric   | [#](https://ruby-doc.org/3.3.1/Float.html)                                                                      |
+| `Integer` | a = 17                       | a.class > Integer   |  |
+|a.class.superclass > Numeric | [#](https://ruby-doc.org/3.3.1/Integer.html)                                                                |  |  |
+| `Float`   | a = 87.23                    | a.class > Float   |  |
+|a.class.superclass > Numeric   | [#](https://ruby-doc.org/3.3.1/Float.html)                                                                      |  |  |
 | `String`  | a = "Hello universe"         | a.class > String                                   | [#](https://ruby-doc.org/3.3.1/String.html)                                                                     |
 | `Array`   | a = [12, 34]                 | a.class > Array                                    | [#](https://ruby-doc.org/3.3.1/Array.html)                                                                      |
 | `Hash`    | a = {type: "tea", count: 10} | a.class > Hash                                     | [#](https://ruby-doc.org/3.3.1/Hash.html)                                                                       |
-| `Boolean` | a = false  
-a = true        | a.class > FalseClass   
-a.class > TrueClass       | [TrueClass](https://ruby-doc.org/3.3.1/TrueClass.html) [FalseClass](https://ruby-doc.org/3.3.1/FalseClass.html) |
+| `Boolean` | a = false  |  |  |
+|a = true        | a.class > FalseClass   |  |  |
+|a.class > TrueClass       | [TrueClass](https://ruby-doc.org/3.3.1/TrueClass.html) [FalseClass](https://ruby-doc.org/3.3.1/FalseClass.html) |  |  |
 | `Symbol`  | a = :status                  | a.class > Symbol                                   | [#](https://ruby-doc.org/3.3.1/Symbol.html)                                                                     |
 | `Range`   | a = 1..3                     | a.class > Range                                    | [#](https://ruby-doc.org/3.3.1/Range.html)                                                                      |
 | `Nil`     | a = nil                      | a.class > NilClass                                 | [#](https://ruby-doc.org/3.3.1/NilClass.html)                                                                   |
@@ -538,58 +540,58 @@ middle, or end
 
 | Function Name                  | Output                                                                                                | Note                                                                                                                                                                                |
 | :----------------------------- | :---------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| length or size                 | `"HELLO World".length` => `11`   
- `"HELLO World".size` => `11`                                      | Returns the length of the string                                                                                                                                                    |
+| length or size                 | `"HELLO World".length` => `11`   |  |
+|`"HELLO World".size` => `11`                                      | Returns the length of the string                                                                                                                                                    |  |
 | reverse                        | `"hello worlD".reverse` => `"Dlrow olleh"`                                                            | Returns the reversed string                                                                                                                                                         |
 | include? other_str             | `"hEllo wOrlD".include? "w"` => `true`                                                                | Returns true if the string or character exists, otherwise returns false                                                                                                             |
 | gsub(pattern, replacement)     | `"hEllo wOrlD".gsub(" ", "_")` => `"hEllo_wOrlD"`                                                     | gsub or global substitute replaces one or more strings with the provided string                                                                                                     |
 | gsub(pattern, hash)            | `"organization".gsub("z", 'z' => 's')` => `"organisation"`                                            | gsub or global substitute replaces one or more strings with the provided hash                                                                                                       |
-| gsub(pattern) {\|match\|block} | `"Price of the phone is 1000 AUD".gsub(/\d+/) {\| s\| '$'+s }`  
-`"Price of the phone is $1000 AUD"` | gsub or global substitute replaces one or more strings with the provided block                                                                                                      |
-| strip                          | `" hEllo WOrlD ".strip`   
- `"hEllo WOrlD"`                                                          | It will remove (trim) any leading and trailing characters: null (“\x00”), horizontal tab (“\t”), newline (\n), vertical tab (“\v”), form feed (f), carriage return(\r), space (" ") |
-| prepend                        | `a = "world"   
- a.prepend("hello ")`   
- `"hello world"`                                           | Adds the string before another string                                                                                                                                               |
-| insert                         | `a = "hello"   
- a.insert(a.length, " world")`   
- `"hello world"`                                  | Inserts the string at a specific position                                                                                                                                           |
-| start_with?                    | `string = "ruby programming"`   
- `string.start_with? "ruby"`   
- `true`                            | Checks if the string starts with a specific prefix                                                                                                                                  |
-| end_with?                      | `string = "ruby programming"`   
- `string.end_with? "ruby"`   
- `false`                             | Checks if the string ends with a specific prefix                                                                                                                                    |
-| delete_suffix                  | `string = "sausage is expensive"`   
- `string.delete_suffix(" is expensive")`   
- `"sausage"`       | Deletes the suffix from the string                                                                                                                                                  |
-| delete_prefix                  | `string = "sausage is expensive"`   
- `string.delete_prefix("sausage")`   
- `" is expensive"`       | Deletes the prefix from the string                                                                                                                                                  |
-| split                          | `string = "a b c d"   
- string.split`   
- `["a", "b", "c", "d"]`                                    | Converts the string into an array of characters                                                                                                                                     |
-| join                           | `arr = ['a', 'b', 'c']   
- arr.join` => `"abc"`                                                      | Converts an array into a string                                                                                                                                                     |
-| to_i                           | `a = "49"   
- a.to_i` => `49`                                                                        | Converts the string into an integer                                                                                                                                                 |
+| gsub(pattern) {\|match\|block} | `"Price of the phone is 1000 AUD".gsub(/\d+/) {\| s\| '$'+s }`  |  |
+|`"Price of the phone is $1000 AUD"` | gsub or global substitute replaces one or more strings with the provided block                                                                                                      |  |
+| strip                          | `" hEllo WOrlD ".strip`   |  |
+|`"hEllo WOrlD"`                                                          | It will remove (trim) any leading and trailing characters: null (“\x00”), horizontal tab (“\t”), newline (\n), vertical tab (“\v”), form feed (f), carriage return(\r), space (" ") |  |
+| prepend                        | `a = "world"   |  |
+|a.prepend("hello ")`   |  |  |
+|`"hello world"`                                           | Adds the string before another string                                                                                                                                               |  |
+| insert                         | `a = "hello"   |  |
+|a.insert(a.length, " world")`   |  |  |
+|`"hello world"`                                  | Inserts the string at a specific position                                                                                                                                           |  |
+| start_with?                    | `string = "ruby programming"`   |  |
+|`string.start_with? "ruby"`   |  |  |
+|`true`                            | Checks if the string starts with a specific prefix                                                                                                                                  |  |
+| end_with?                      | `string = "ruby programming"`   |  |
+|`string.end_with? "ruby"`   |  |  |
+|`false`                             | Checks if the string ends with a specific prefix                                                                                                                                    |  |
+| delete_suffix                  | `string = "sausage is expensive"`   |  |
+|`string.delete_suffix(" is expensive")`   |  |  |
+|`"sausage"`       | Deletes the suffix from the string                                                                                                                                                  |  |
+| delete_prefix                  | `string = "sausage is expensive"`   |  |
+|`string.delete_prefix("sausage")`   |  |  |
+|`" is expensive"`       | Deletes the prefix from the string                                                                                                                                                  |  |
+| split                          | `string = "a b c d"   |  |
+|string.split`   |  |  |
+|`["a", "b", "c", "d"]`                                    | Converts the string into an array of characters                                                                                                                                     |  |
+| join                           | `arr = ['a', 'b', 'c']   |  |
+|arr.join` => `"abc"`                                                      | Converts an array into a string                                                                                                                                                     |  |
+| to_i                           | `a = "49"   |  |
+|a.to_i` => `49`                                                                        | Converts the string into an integer                                                                                                                                                 |  |
 | chop                           | `"abcd?".chop("?")` => `"abcd"`                                                                       | Deletes the last character from the string                                                                                                                                          |
-| count                          | `str = "aaab"   
- str.count("a")`   
- `3`                                                           | Counts the characters in the string                                                                                                                                                 |
-| to_f                           | `a = "49"`   
- `a.to_f`   
- `49.0`                                                                  | Converts the string into a floating point number                                                                                                                                    |
-| to_sym                         | `a = "key"`   
- `a.to_sym`   
- `:key`                                                               | Converts the string into a symbol                                                                                                                                                   |
+| count                          | `str = "aaab"   |  |
+|str.count("a")`   |  |  |
+|`3`                                                           | Counts the characters in the string                                                                                                                                                 |  |
+| to_f                           | `a = "49"`   |  |
+|`a.to_f`   |  |  |
+|`49.0`                                                                  | Converts the string into a floating point number                                                                                                                                    |  |
+| to_sym                         | `a = "key"`   |  |
+|`a.to_sym`   |  |  |
+|`:key`                                                               | Converts the string into a symbol                                                                                                                                                   |  |
 | match                          | `"abcd?".match(/ab/)` => `#<MatchData "ab">`                                                          | Converts the pattern into a regular expression and calls its match method on the string                                                                                             |
 | empty?                         | `"hello".empty?` => `false`                                                                           | Returns true if the length of the string is zero                                                                                                                                    |
 | squeeze                        | `"Booook".squeeze` => `"Bok"`                                                                         | Returns a copy of the string where runs of the same character are replaced by a single character                                                                                    |
 | \*                             | `puts "Ruby " * 4` => `Ruby Ruby Ruby Ruby`                                                           | Returns the concatenation of multiple copies of self                                                                                                                                |
 | +                              | `"sammy " + "shark"` => `"sammyshark"`                                                                | Returns the concatenation of self and the given other string                                                                                                                        |
-| eql?                           | `s = 'foo'` => `true`   
- `s.eql?('foo')` => `true`                                                  | Returns true if the objects have the same length and content; false otherwise                                                                                                       |
+| eql?                           | `s = 'foo'` => `true`   |  |
+|`s.eql?('foo')` => `true`                                                  | Returns true if the objects have the same length and content; false otherwise                                                                                                       |  |
 
 ## Methods
 

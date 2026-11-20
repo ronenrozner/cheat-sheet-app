@@ -19,7 +19,6 @@ tags:
 | `Cmd` `5` | Custom Query    |
 | `Cmd` `6` | Table Triggers  |
 
-
 ### General Shortcuts
 
 | Shortcut               | Action                                     |
@@ -61,7 +60,6 @@ tags:
 | `Cmd` `Opt` `Ctrl` `B` | Bundle editor                              |
 | `Cmd` `Opt` `Ctrl` `N` | Navigator                                  |
 
-
 ### Select
 
 | Shortcut          | Action                    |
@@ -70,7 +68,6 @@ tags:
 | `Ctrl` `L`        | Select current line       |
 | `Cmd` `Shift` `B` | Select enclosing brackets |
 | `Cmd` `A`         | Select all                |
-
 
 ### Table Structure Tab
 
@@ -82,7 +79,6 @@ tags:
 | `Cmd` `R`       | Refresh table structure  |
 | `Cmd` `4`       | Edit table details       |
 
-
 ### Table Content Tab
 
 | Shortcut        | Action                 |
@@ -91,7 +87,6 @@ tags:
 | `Del`           | Delete selected row(s) |
 | `Cmd` `D`       | Duplicate selected row |
 | `Cmd` `R`       | Refresh table contents |
-
 
 ### Custom Query Tab
 
@@ -113,7 +108,6 @@ tags:
 | `Cmd` `Opt` `1` | Show all database names as completion list                          |
 | `Cmd` `Opt` `2` | Show all table and view names as completion list                    |
 | `Cmd` `Opt` `3` | Show all table names from current database as completion list       |
-
 
 ## Also see
 

@@ -16,7 +16,7 @@ tags:
 To enter Emacs, just type its name:
 
 ```shell
-$ emacs
+emacs
 ```
 
 ---
@@ -26,14 +26,12 @@ $ emacs
 | `C-z`       | Suspend Emacs          |
 | `C-x` `C-c` | Exit Emacs permanently |
 
-
 ### Global Description
 
 | -         | -                                           |
 | --------- | :------------------------------------------ |
 | `C-<key>` | Means hold the control, and press `<key>`   |
 | `M-<key>` | Means press the Esc once, and press `<key>` |
-
 
 NOTICE: This cheatsheet follows the above rules.
 
@@ -44,16 +42,13 @@ NOTICE: This cheatsheet follows the above rules.
 | `C-b`     | `C-f`     | Haracter                       |
 | `M-b`     | `M-f`     | Word                           |
 | `C-p`     | `C-n`     | Line                           |
-| `C-a`     | `C-e`     | Line beginning  
-_(or end)_  |
+| `C-a`     | `C-e`     | Line beginning _(or end)_      |
 | `M-a`     | `M-e`     | Sentence                       |
 | `M-{`     | `M-}`     | Paragraph                      |
 | `C-x` `[` | `C-x` `]` | Page                           |
 | `C-M-b`   | `C-M-f`   | Sexp                           |
 | `C-M-a`   | `C-M-e`   | Function                       |
-| `M-<`     | `M->`     | Buffer beginning  
-_(or end)_ |
-
+| `M-<`     | `M->`     | Buffer beginning _(or end)_    |
 
 ### Case Change
 
@@ -64,7 +59,6 @@ _(or end)_ |
 | `M-c`       | Capitalize word  |
 | `C-x` `C-u` | Uppercase region |
 | `C-x` `C-l` | Lowercase region |
-
 
 ### Files
 
@@ -78,19 +72,15 @@ _(or end)_ |
 | `C-x` `C-w` | Write buffer to a specified file                 |
 | `C-x` `C-q` | Toggle read-only status of buffer                |
 
-
 ### Error Recovery
 
 | -                           | -                                          |
 | --------------------------- | :----------------------------------------- |
 | `C-g`                       | Abort partially typed or executing command |
 | `M-x` recover-session       | Recover files lost by a system crash       |
-| `C-x` `u`  
-`C-_`  
-`C-/` | Undo an unwanted change                    |
+| `C-x` `u` `C-_` `C-/`       | Undo an unwanted change                    |
 | `M-x` revert-buffer         | Restore a buffer to its original contents  |
 | `C-l`                       | Redraw garbaged screen                     |
-
 
 ### Transposing
 
@@ -101,7 +91,6 @@ _(or end)_ |
 | `C-x` `C-t` | Transpose lines      |
 | `C-M-t`     | Transpose sexps      |
 
-
 #### Scroll
 
 | -         | -                                              |
@@ -110,9 +99,7 @@ _(or end)_ |
 | `M-v`     | Scroll to previous screen                      |
 | `C-x` `<` | Scroll left                                    |
 | `C-x` `>` | Scroll right                                   |
-| `C-l`     | Scroll current line to   
-center, top, bottom |
-
+| `C-l`     | Scroll current line to center, top, bottom     |
 
 #### Goto
 
@@ -122,13 +109,11 @@ center, top, bottom |
 | `M-g` `c` | Goto char           |
 | `M-m`     | Back to indentation |
 
-
 ### Marking
 
 | -                 | -                       |
 | ----------------- | :---------------------- |
-| `C-@`  
-`C-SPC` | Uet mark here           |
+| `C-@`     `C-SPC` | Uet mark here           |
 | `C-x` `C-x`       | Exchange point and mark |
 | `M-@`             | Set mark arg words away |
 | `M-h`             | Mark paragraph          |
@@ -137,19 +122,15 @@ center, top, bottom |
 | `C-M-h`           | Mark function           |
 | `C-x` `h`         | Mark entire buffer      |
 
-
 ### Killing and Deleting
 
 | Backward      | Forward | Entity to kill           |
 | ------------- | ------- | :----------------------- |
-| `DEL`         | `C-d`   | Character   
-_(delete)_ |
+| `DEL`         | `C-d`   | Character _(delete)_     |
 | `M-DEL`       | `M-d`   | Word                     |
-| `M-0` `C-k`   | `C-k`   | Line   
- _(to end of)_ |
+| `M-0` `C-k`   | `C-k`   | Line  _(to end of)_      |
 | `C-x` `DEL`   | `M-k`   | Sentence                 |
 | `M--` `C-M-k` | `C-M-k` | Sexp                     |
-
 
 #### Killing
 
@@ -161,7 +142,6 @@ _(delete)_ |
 | `C-y`      | Yank back last thing killed          |
 | `M-y`      | Replace last yank with previous kill |
 
-
 ### Getting Help
 
 | -         | -                                        |
@@ -172,7 +152,6 @@ _(delete)_ |
 | `C-h` `k` | Describe the function a key runs         |
 | `C-h` `f` | Describe a function                      |
 | `C-h` `m` | Get mode-specific information            |
-
 
 The help system is simple. Type `C-h` (or `F1`) and follow the directions. If you are a first-time user, type `C-h` `t`
 for a tutorial.
@@ -199,7 +178,6 @@ When two commands are shown, the second is a similar command for a frame instead
 | `C-x` `{`       |                 | Shrink window narrower              |
 | `C-x` `}`       |                 | Grow window wider                   |
 
-
 ### Formatting
 
 | -           | -                                        |
@@ -220,14 +198,12 @@ When two commands are shown, the second is a similar command for a frame instead
 | `C-x` `.`   | Set prefix each line starts with         |
 | `M-o`       | Set face                                 |
 
-
 ### Info
 
 | -         | -                                           |
 | --------- | :------------------------------------------ |
 | `C-h` `i` | Enter the Info documentation reader         |
 | `C-h` `S` | Find specified function or variable in Info |
-
 
 #### Moving within a node
 
@@ -236,7 +212,6 @@ When two commands are shown, the second is a similar command for a frame instead
 | `SPC` | Scroll forward    |
 | `DEL` | Scroll reverse    |
 | `b`   | Beginning of node |
-
 
 #### Moving between nodes
 
@@ -253,7 +228,6 @@ When two commands are shown, the second is a similar command for a frame instead
 | `t` | Go to top node of Info file            |
 | `g` | Go to any node by name                 |
 
-
 #### Other
 
 | -   | -                                |
@@ -262,7 +236,6 @@ When two commands are shown, the second is a similar command for a frame instead
 | `i` | Look up a subject in the indices |
 | `s` | Search nodes for regexp          |
 | `q` | Quit Info                        |
-
 
 ### Minibuffer
 
@@ -280,7 +253,6 @@ The following keys are defined in the minibuffer.
 | `M-s` | Regexp search forward through history   |
 | `C-g` | Abort command                           |
 
-
 Type `C-x` `ESC` `ESC` to edit and repeat the last command that used the minibuffer. Type `F10` to activate menu bar
 items on text terminals.
 
@@ -295,7 +267,6 @@ items on text terminals.
 | `M-x` tags-query-replace | Run query-replace on all the files         |
 | `M-,`                    | Continue last tags search or query-replace |
 
-
 ### Rectangles
 
 | -             | -                                   |
@@ -306,7 +277,6 @@ items on text terminals.
 | `C-x` `r` `o` | Open rectangle, shifting text right |
 | `C-x` `r` `c` | Blank out rectangle                 |
 | `C-x` `r` `t` | Prefix each line with a string      |
-
 
 ### Keyboard Macros
 
@@ -319,7 +289,6 @@ items on text terminals.
 | `M-x` name-last-kbd-macro | Name last keyboard macro            |
 | `M-x` insert-kbd-macro    | Insert Lisp definition in buffer    |
 
-
 ### Buffers
 
 | -           | -                     |
@@ -327,7 +296,6 @@ items on text terminals.
 | `C-x` `b`   | Select another buffer |
 | `C-x` `C-b` | List all buffers      |
 | `C-x` `k`   | Kill a buffer         |
-
 
 ## Emacs Search
 
@@ -358,7 +326,6 @@ items on text terminals.
 | `\_<` | `\_>` | Symbol |
 | `\‘`  | `\’`  | Buffer |
 
-
 ### Regex (conflict)
 
 | These   | Others   | class                     |
@@ -367,7 +334,6 @@ items on text terminals.
 | `\w`    | `\W`     | Word-syntax character     |
 | `\sc`   | `\Sc`    | Character with syntax c   |
 | `\cc`   | `\Cc`    | Character with category c |
-
 
 ### Incremental Search
 
@@ -382,7 +348,6 @@ items on text terminals.
 | `RET`   | Exit incremental search           |
 | `DEL`   | Undo effect of last character     |
 | `C-g`   | Abort current search              |
-
 
 Use `C-s` or `C-r` again to repeat the search in either direction. If Emacs is still searching, `C-g` cancels only the
 part not matched.
@@ -401,7 +366,6 @@ part not matched.
 | `RET`        | Exit query-replace                   |
 | `C-r`        | Enter recursive edit (C-M-c to exit) |
 
-
 ## Misc
 
 ### Shells
@@ -414,7 +378,6 @@ part not matched.
 | `C-u` `M-`  | Filter region through a shell command  |
 | `M-x` shell | Start a shell in window shell          |
 
-
 ### International Character Sets
 
 | -                          | -                                  |
@@ -426,7 +389,6 @@ part not matched.
 | `M-x` list-coding-systems  | show all coding systems            |
 | `M-x` prefer-coding-system | choose preferred coding system     |
 
-
 ### Registers
 
 | -               | -                                    |
@@ -436,7 +398,6 @@ part not matched.
 | `C-x` `r` `SPC` | Save value of point in register      |
 | `C-x` `r` `j`   | Jump to point saved in register      |
 
-
 ### Miscellaneous
 
 | -          | -                 |
@@ -444,7 +405,6 @@ part not matched.
 | `C-u` num  | Numeric argument  |
 | `M--`      | Negative argument |
 | `C-q` char | Quoted insert     |
-
 
 ### Commands Dealing with Emacs Lisp
 
@@ -455,7 +415,6 @@ part not matched.
 | `M-x` eval-region  | Eval region                        |
 | `M-:`              | Read and eval minibuffer           |
 | `M-x` load-library | Load a Lisp library from load-path |
-
 
 ### Simple Customization
 
@@ -481,7 +440,6 @@ Making global key bindings in Emacs Lisp:
 | `C-x` `a` `e`     | Explicitly expand abbrev                 |
 | `M-/`             | Expand previous word dynamically         |
 
-
 ### Spelling Check
 
 | -                   | -                                     |
@@ -490,7 +448,6 @@ Making global key bindings in Emacs Lisp:
 | `M-x` ispell-region | Check spelling of all words in region |
 | `M-x` ispell-buffer | Check spelling of entire buffer       |
 | `M-x` flyspell-mode | Toggle on-the-fly spell checking      |
-
 
 ### Writing Commands
 

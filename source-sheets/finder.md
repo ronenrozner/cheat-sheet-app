@@ -40,7 +40,6 @@ tags:
 | `Cmd` `J`                | Show view options                                                                  |
 | `Cmd` `K`                | Open the Connect to Server window                                                  |
 
-
 ### Finder Shortcuts
 
 | Shortcut                  | Action                                                                               |
@@ -73,7 +72,6 @@ tags:
 | `Opt` `Shift` `Bright`    | Adjust the display brightness in smaller steps                                       |
 | `Ctrl` `Down`             | Show all windows of the front app                                                    |
 | `Opt` `Vol`               | Open Sound preferences                                                               |
-
 
 ## Also see
 

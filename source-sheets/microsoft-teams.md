@@ -24,7 +24,6 @@ tags:
 | `Ctrl` `-` | Zoom out                |
 | `Ctrl` `0` | Return to default zoom  |
 
-
 ### Navigation
 
 | Shortcut              | Action                     |
@@ -42,7 +41,6 @@ tags:
 | `Ctrl` `Shift` `F6`   | Go to the previous section |
 | `Ctrl` `F6`           | Go to the next section     |
 
-
 ### Messaging
 
 | Shortcut           | Action                            |
@@ -53,7 +51,6 @@ tags:
 | `Ctrl` `O`         | Attach a file                     |
 | `Shift` `Enter`    | Start a new line                  |
 | `Alt` `Shift` `R`  | Reply to thread                   |
-
 
 ### Meetings and Calls
 
@@ -68,7 +65,6 @@ tags:
 | `Ctrl` `Shift` `O`     | Toggle video          |
 | `Ctrl` `Shift` `F`     | Toggle fullscreen     |
 | `Ctrl` `Shift` `Space` | Go to sharing toolbar |
-
 
 ## Also see
 

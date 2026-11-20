@@ -18,7 +18,6 @@ tags:
 - Which is interpreted as W pixels in width for every H pixel in height.
 - Resolution is the number of pixels (individual points of color)
 
-
 ### Multi-format of Aspect Ratio
 
 - [Markdown Table](https://tableconvert.com/html-to-markdown?data=https://cheatsheets.zip/aspect-ratio#TableGenerator)
@@ -45,7 +44,6 @@ tags:
 - [PDF](https://tableconvert.com/html-to-pdf?data=https://cheatsheets.zip/aspect-ratio#TableGenerator)
 - [JPEG](https://tableconvert.com/html-to-jpeg?data=https://cheatsheets.zip/aspect-ratio#TableGenerator)
 
-
 ## Lists of Aspect Ratios
 
 ### 1080p
@@ -66,7 +64,6 @@ tags:
 | 2.40         | 1920 x 800  |
 | 2.44         | 1920 x 787  |
 
-
 ### 720p
 
 | Aspect Ratio | Resolution |
@@ -85,7 +82,6 @@ tags:
 | 2.40         | 1280 x 533 |
 | 2.44         | 1280 x 525 |
 
-
 ### Cinema DCP 4K
 
 | Aspect Ratio          | Resolution  |
@@ -94,7 +90,6 @@ tags:
 | Scope (2.39)          | 4096 x 1716 |
 | Full Container (1.90) | 4096 x 2160 |
 
-
 ### Cinema DCP 2K
 
 | Aspect Ratio          | Resolution  |
@@ -102,7 +97,6 @@ tags:
 | Flat (1.85)           | 1998 x 1080 |
 | Scope (2.39)          | 2048 x 858  |
 | Full Container (1.90) | 2048 x 1080 |
-
 
 ### 8K
 
@@ -122,7 +116,6 @@ tags:
 | 2.40         | 8192 x 3413 |
 | 2.44         | 8192 x 3357 |
 
-
 ### 6K
 
 | Aspect Ratio | Resolution  |
@@ -140,7 +133,6 @@ tags:
 | 2.39         | 6144 x 2571 |
 | 2.40         | 6144 x 2560 |
 | 2.44         | 6144 x 2518 |
-
 
 ### 4K
 
@@ -160,7 +152,6 @@ tags:
 | 2.40         | 6144 x 2560 |
 | 2.44         | 6144 x 2518 |
 
-
 ### 3K
 
 | Aspect Ratio | Resolution  |
@@ -178,7 +169,6 @@ tags:
 | 2.39         | 3072 x 1285 |
 | 2.40         | 3072 x 1280 |
 | 2.44         | 3072 x 1259 |
-
 
 ### 2K
 
@@ -198,7 +188,6 @@ tags:
 | 2.40         | 2048 x 853  |
 | 2.44         | 2048 x 838  |
 
-
 ### 8K UHD
 
 | Aspect Ratio | Resolution  |
@@ -216,7 +205,6 @@ tags:
 | 2.39         | 7680 x 3213 |
 | 2.40         | 7680 x 3200 |
 | 2.44         | 7680 x 3148 |
-
 
 ### 5K
 
@@ -236,7 +224,6 @@ tags:
 | 2.40         | 5120 x 2133 |
 | 2.44         | 5120 x 2098 |
 
-
 ### 4K UHD
 
 | Aspect Ratio | Resolution  |
@@ -255,7 +242,6 @@ tags:
 | 2.40         | 3840 x 1600 |
 | 2.44         | 3840 x 1574 |
 
-
 ### 3K UHD
 
 | Aspect Ratio | Resolution  |
@@ -273,4 +259,3 @@ tags:
 | 2.39         | 2880 x 1205 |
 | 2.40         | 2880 x 1200 |
 | 2.44         | 2880 x 1180 |
-

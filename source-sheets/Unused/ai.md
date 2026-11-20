@@ -21,7 +21,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/nowdialogue.com) Dialogue](https://nowdialogue.com)
 - [![Favicon](https://icon.horse/icon/maslo.ai) Maslo ai](https://maslo.ai)
 
-
 ### Text
 
 - [![Favicon](https://icon.horse/icon/quillbot.com) Quillbot paraphraser](https://quillbot.com)
@@ -30,7 +29,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/wordtune.com/read) Wordtune read](https://wordtune.com/read)
 - [![Favicon](https://icon.horse/icon/uberduck.ai) Underduck](https://uberduck.ai)
 - [![Favicon](https://icon.horse/icon/aiseo.ai/templates/slogan-generator.html) Slogan generator](https://aiseo.ai/templates/slogan-generator.html)
-
 
 ### Writing
 
@@ -41,7 +39,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/benchmarkemail.com/features/smart-content) Benchmark email](https://benchmarkemail.com/features/smart-content)
 - [![Favicon](https://icon.horse/icon/sassbook.com/ai-writer) Sassbook ai writer](https://sassbook.com/ai-writer)
 
-
 ### Image editing
 
 - [![Favicon](https://icon.horse/icon/remove.bg) Remove.bg](https://remove.bg)
@@ -50,7 +47,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/topazlabs.com/topaz-photo-ai) Topaz photo ai](https://topazlabs.com/topaz-photo-ai)
 - [![Favicon](https://icon.horse/icon/photoroom.com) Photoroom](https://photoroom.com)
 - [![Favicon](https://icon.horse/icon/erase.bg) Erase.bg](https://erase.bg)
-
 
 ### Productivity
 
@@ -61,7 +57,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/wandb.ai/site) Weights & biases](https://wandb.ai/site)
 - [![Favicon](https://icon.horse/icon/vwo.com/ab-testing-openai-gpt-3) Vwo humans vs ai](https://vwo.com/ab-testing-openai-gpt-3)
 
-
 ### Music
 
 - [![Favicon](https://icon.horse/icon/openai.com/blog/musenet) Musenet (openai)](https://openai.com/blog/musenet)
@@ -70,7 +65,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/soundraw.io) Soundraw](https://soundraw.io)
 - [![Favicon](https://icon.horse/icon/theselyricsdonotexist.com) Ai lyrics generator](https://theselyricsdonotexist.com)
 - [![Favicon](https://icon.horse/icon/phonicmind.com) Phonicmind](https://phonicmind.com)
-
 
 ### Design assistant
 
@@ -81,7 +75,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/pixlr.com) Pixlr](https://pixlr.com)
 - [![Favicon](https://icon.horse/icon/namecheap.com/logo-maker) Launchaco free logo builder](https://namecheap.com/logo-maker)
 
-
 ### Image
 
 - [![Favicon](https://icon.horse/icon/icons8.com/swapper) Swapper](https://icons8.com/swapper)
@@ -90,7 +83,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/looka.com) Looka](https://looka.com)
 - [![Favicon](https://icon.horse/icon/midjourney.com) Midjourney](https://midjourney.com)
 - [![Favicon](https://icon.horse/icon/deepai.org/machine-learning-model/text2img) Text to image api](https://deepai.org/machine-learning-model/text2img)
-
 
 ### Business
 
@@ -101,7 +93,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/durable.co/ai-website-builder) Durable ai site builder](https://durable.co/ai-website-builder)
 - [![Favicon](https://icon.horse/icon/tally.so/r/npeJgq) Startup pitch generator](https://tally.so/r/npeJgq)
 
-
 ### Virtual reality
 
 - [![Favicon](https://icon.horse/icon/myheritage.com/deep-nostalgia) Deep nostalgia™](https://myheritage.com/deep-nostalgia)
@@ -110,7 +101,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/anything.world) Anything world](https://anything.world)
 - [![Favicon](https://icon.horse/icon/aipoly.com) Aipoly](https://aipoly.com)
 - [![Favicon](https://icon.horse/icon/aws.amazon.com/comprehend) Amazon comprehend](https://aws.amazon.com/comprehend)
-
 
 ### Developer tools
 
@@ -121,7 +111,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/httpie.io) Httpie ai](https://httpie.io)
 - [![Favicon](https://icon.horse/icon/runpod.io) Runpod](https://runpod.io)
 
-
 ### Avatar
 
 - [![Favicon](https://icon.horse/icon/myheritage.com/ai-time-machine) Ai time machine](https://myheritage.com/ai-time-machine)
@@ -130,7 +119,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/hey.reface.ai) Reface ai](https://hey.reface.ai)
 - [![Favicon](https://icon.horse/icon/socialbook.io/ai-avatar) Pandora avatars](https://socialbook.io/ai-avatar)
 - [![Favicon](https://icon.horse/icon/livereacting.com/ai-host-for-live-stream) Livereacting ai](https://livereacting.com/ai-host-for-live-stream)
-
 
 ### Fun tools
 
@@ -141,7 +129,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/dreamily.ai/editor) Dreamily](https://dreamily.ai/editor)
 - [![Favicon](https://icon.horse/icon/supermeme.ai) Supermeme.ai](https://supermeme.ai)
 
-
 ### Seo
 
 - [![Favicon](https://icon.horse/icon/writer.com) Writer](https://writer.com)
@@ -150,7 +137,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/wordhero.co) Wordhero](https://wordhero.co)
 - [![Favicon](https://icon.horse/icon/ai-writer.com) Ai-writer](https://ai-writer.com)
 - [![Favicon](https://icon.horse/icon/growthbarseo.com) Growthbar](https://growthbarseo.com)
-
 
 ### Video editing
 
@@ -161,7 +147,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/typestudio.co/tool/video-to-text) Type studio](https://typestudio.co/tool/video-to-text)
 - [![Favicon](https://icon.horse/icon/papercup.com) Papercup](https://papercup.com)
 
-
 ### Code assistant
 
 - [![Favicon](https://icon.horse/icon/replit.com/site/ghostwriter) Ghostwriter](https://replit.com/site/ghostwriter)
@@ -171,13 +156,11 @@ tags:
 - [![Favicon](https://icon.horse/icon/kodezi.com) Kodezi ai](https://kodezi.com)
 - [![Favicon](https://icon.horse/icon/whatthediff.ai) Whatthediff](https://whatthediff.ai)
 
-
 ### Mac
 
 - [![Favicon](https://icon.horse/icon/myfonts.com) Whatthefont](https://myfonts.com)
 - [![Favicon](https://icon.horse/icon/references.design) References.design](https://references.design)
 - [![Favicon](https://icon.horse/icon/github.com/Swift-AI/Swift-AI) Swift ai](https://github.com/Swift-AI/Swift-AI)
-
 
 ### Audio editing
 
@@ -188,7 +171,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/cleanvoice.ai) Cleanvoice ai](https://cleanvoice.ai)
 - [![Favicon](https://icon.horse/icon/krisp.ai) Krisp](https://krisp.ai)
 
-
 ### Copywriting
 
 - [![Favicon](https://icon.horse/icon/inkforall.com) Ink](https://inkforall.com)
@@ -197,7 +179,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/anyword.com) Anyword](https://anyword.com)
 - [![Favicon](https://icon.horse/icon/copysmith.ai) Copysmith](https://copysmith.ai)
 - [![Favicon](https://icon.horse/icon/hypotenuse.ai) Hypotenuse ai](https://hypotenuse.ai)
-
 
 ### General writing
 
@@ -208,7 +189,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/wordai.com) Wordai](https://wordai.com)
 - [![Favicon](https://icon.horse/icon/corrector.app) Corrector app](https://corrector.app)
 
-
 ### Summarizer
 
 - [![Favicon](https://icon.horse/icon/otter.ai) Otter ai](https://otter.ai)
@@ -217,7 +197,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/tactiq.io) Tactiq](https://tactiq.io)
 - [![Favicon](https://icon.horse/icon/genei.io) Genei](https://genei.io)
 - [![Favicon](https://icon.horse/icon/upword.ai) Upword](https://upword.ai)
-
 
 ### Video generator
 
@@ -228,7 +207,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/hourone.ai) Hourone](https://hourone.ai)
 - [![Favicon](https://icon.horse/icon/colossyan.com) Colossyan](https://colossyan.com)
 
-
 ### Legal assistant
 
 - [![Favicon](https://icon.horse/icon/donotpay.com) Donotpay](https://donotpay.com)
@@ -237,7 +215,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/patentpal.com) Patentpal](https://patentpal.com)
 - [![Favicon](https://icon.horse/icon/legalrobot.com) Legal robot](https://legalrobot.com)
 - [![Favicon](https://icon.horse/icon/detangle.ai) Detangle.ai](https://detangle.ai)
-
 
 ### Generative art
 
@@ -248,7 +225,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/withflair.ai) Flair](https://withflair.ai)
 - [![Favicon](https://icon.horse/icon/designedwithai.com) Designed with ai](https://designedwithai.com)
 
-
 ### Text to speech
 
 - [![Favicon](https://icon.horse/icon/speechify.com) Speechify](https://speechify.com)
@@ -257,7 +233,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/wellsaidlabs.com) Wellsaidlabs](https://wellsaidlabs.com)
 - [![Favicon](https://icon.horse/icon/resemble.ai) Resemble](https://resemble.ai)
 - [![Favicon](https://icon.horse/icon/aiva.ai) Aiva](https://aiva.ai)
-
 
 ### Life assistant
 
@@ -268,7 +243,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/looria.com) Looria](https://looria.com)
 - [![Favicon](https://icon.horse/icon/woebothealth.com) Woebot health](https://woebothealth.com)
 
-
 ### Image generator
 
 - [![Favicon](https://icon.horse/icon/hotpot.ai) Hotpot.ai](https://hotpot.ai)
@@ -278,11 +252,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/stockai.com) Stock ai](https://stockai.com)
 - [![Favicon](https://icon.horse/icon/gocharlie.ai) Go charlie](https://gocharlie.ai)
 
-
 ### Book
 
 - [![Favicon](https://icon.horse/icon/readthistwice.com/sona) Sona](https://readthistwice.com/sona)
-
 
 ### Gaming
 
@@ -293,12 +265,10 @@ tags:
 - [![Favicon](https://icon.horse/icon/hiddendoor.co) Hidden door](https://hiddendoor.co)
 - [![Favicon](https://icon.horse/icon/ggpredict.io) Ggpredict](https://ggpredict.io)
 
-
 ### Image scanning
 
 - [![Favicon](https://icon.horse/icon/experiments.withgoogle.com/thing-translator) Thing translator](https://experiments.withgoogle.com/thing-translator)
 - [![Favicon](https://icon.horse/icon/poly.cam) Polycam](https://poly.cam)
-
 
 ### Sales
 
@@ -309,7 +279,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/lavender.ai) Lavender](https://lavender.ai)
 - [![Favicon](https://icon.horse/icon/cresta.com) Cresta](https://cresta.com)
 
-
 ### Audio
 
 - [![Favicon](https://icon.horse/icon/descript.com) Descript](https://descript.com)
@@ -318,7 +287,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/wzrd.ai) Wzrd.ai](https://wzrd.ai)
 - [![Favicon](https://icon.horse/icon/rythmex.com) Rythmex](https://rythmex.com)
 - [![Favicon](https://icon.horse/icon/blogaudio.co) Blogaudio](https://blogaudio.co)
-
 
 ### Analytics
 
@@ -329,11 +297,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/stormly.com) Stormly 2.0](https://stormly.com)
 - [![Favicon](https://icon.horse/icon/sahha.ai) Sahha](https://sahha.ai)
 
-
 ### Fintech
 
 - [![Favicon](https://icon.horse/icon/novamoney.app.link/PH) Nova money](https://novamoney.app.link/PH)
-
 
 ### Marketing
 
@@ -344,7 +310,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/linkgraph.io/seo-content-assistant) Seo content assistant by searchatlas](https://linkgraph.io/seo-content-assistant)
 - [![Favicon](https://icon.horse/icon/adcreative.ai) Adcreative.ai](https://adcreative.ai)
 
-
 ### Story teller
 
 - [![Favicon](https://icon.horse/icon/novelai.net) Novelai](https://novelai.net)
@@ -353,7 +318,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/sceneone.app) Scene one](https://sceneone.app)
 - [![Favicon](https://icon.horse/icon/storypath.app) Story path](https://storypath.app)
 - [![Favicon](https://icon.horse/icon/whatonearth.xyz) What on earth?](https://whatonearth.xyz)
-
 
 ### Low-code/no-code
 
@@ -364,7 +328,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/askviable.com) Viable](https://askviable.com)
 - [![Favicon](https://icon.horse/icon/durable.co) Durable](https://durable.co)
 
-
 ### Art
 
 - [![Favicon](https://icon.horse/icon/wombo.art) Wombo](https://wombo.art)
@@ -374,11 +337,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/alethea.ai/avatars) Ai avatars](https://alethea.ai/avatars)
 - [![Favicon](https://icon.horse/icon/diffusionbee.com) Diffusionbee](https://diffusionbee.com)
 
-
 ### Customer communication
 
 - [![Favicon](https://icon.horse/icon/algolia.com/products/recommendations) Algolia recommend](https://algolia.com/products/recommendations)
-
 
 ### Chrome extensions
 
@@ -389,7 +350,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/fylehq.com) Fyle](https://fylehq.com)
 - [![Favicon](https://icon.horse/icon/socialbook.io/cartoonize) Socialbook cartoonizer](https://socialbook.io/cartoonize)
 
-
 ### Search engine
 
 - [![Favicon](https://icon.horse/icon/algolia.com) Algolia](https://algolia.com)
@@ -398,7 +358,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/onemoreai.com) One more ai](https://onemoreai.com)
 - [![Favicon](https://icon.horse/icon/imaiger.com) Imaiger](https://imaiger.com)
 - [![Favicon](https://icon.horse/icon/dreamsands.ai) Dreamsands](https://dreamsands.ai)
-
 
 ### Research
 
@@ -409,16 +368,13 @@ tags:
 - [![Favicon](https://icon.horse/icon/consensus.app) Consensus](https://consensus.app)
 - [![Favicon](https://icon.horse/icon/akkio.com) Akkio](https://akkio.com)
 
-
 ### Browser extensions
 
 - [![Favicon](https://icon.horse/icon/usemotion.com) Motion task manager](https://usemotion.com)
 
-
 ### Pc
 
 - [![Favicon](https://icon.horse/icon/paperspace.com/gradient) Gradient°](https://paperspace.com/gradient)
-
 
 ### Prompt
 
@@ -429,7 +385,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/krea.ai) Krea](https://krea.ai)
 - [![Favicon](https://icon.horse/icon/pyttipanna.xyz) Pyttipanna](https://pyttipanna.xyz)
 
-
 ### Email
 
 - [![Favicon](https://icon.horse/icon/unbounce.com) The landing page analyzer by unbounce](https://unbounce.com)
@@ -438,7 +393,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/emergingtechbrew.com) Emerging tech brew](https://emergingtechbrew.com)
 - [![Favicon](https://icon.horse/icon/snazzy.ai) Snazzy ai](https://snazzy.ai)
 - [![Favicon](https://icon.horse/icon/conduithq.com) Conduit](https://conduithq.com)
-
 
 ### Image improvement
 
@@ -449,7 +403,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/convert.leiapix.com) Leiapix](https://convert.leiapix.com)
 - [![Favicon](https://icon.horse/icon/github.com/Sanster/lama-cleaner) Lama cleaner](https://github.com/Sanster/lama-cleaner)
 
-
 ### Human resources
 
 - [![Favicon](https://icon.horse/icon/chatbot.com/features) Chatbot](https://chatbot.com/features)
@@ -459,13 +412,11 @@ tags:
 - [![Favicon](https://icon.horse/icon/qatalog.com) Qatalog](https://qatalog.com)
 - [![Favicon](https://icon.horse/icon/hellotars.com/ph) Tars](https://hellotars.com/ph)
 
-
 ### Website
 
 - [![Favicon](https://icon.horse/icon/getresponse.com/features/website-builder) Getresponse](https://getresponse.com/features/website-builder)
 - [![Favicon](https://icon.horse/icon/bookmark.com/ai-website-builder) Aida](https://bookmark.com/ai-website-builder)
 - [![Favicon](https://icon.horse/icon/studio.design) Studio design](https://studio.design)
-
 
 ### Branding
 
@@ -473,17 +424,14 @@ tags:
 - [![Favicon](https://icon.horse/icon/namify.tech) Namify](https://namify.tech)
 - [![Favicon](https://icon.horse/icon/namefruits.com) Namefruits](https://namefruits.com)
 
-
 ### Speech
 
 - [![Favicon](https://icon.horse/icon/speechanalyzer.elsaspeak.com) Elsa speech analyzer](https://speechanalyzer.elsaspeak.com)
 - [![Favicon](https://icon.horse/icon/resemble.ai/speech-to-speech) Speech-to-speech](https://resemble.ai/speech-to-speech)
 
-
 ### Communication
 
 - [![Favicon](https://icon.horse/icon/poised.com) Poised 2.0](https://poised.com)
-
 
 ### Other
 
@@ -494,11 +442,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/handl.ai) Handl](https://handl.ai)
 - [![Favicon](https://icon.horse/icon/aicheatsheet.comuzi.xyz) Ai cheatsheet](https://aicheatsheet.comuzi.xyz)
 
-
 ### Health
 
 - [![Favicon](https://icon.horse/icon/ubiehealth.com) Ubie ai symptom checker](https://ubiehealth.com)
-
 
 ### Aggregator
 
@@ -509,7 +455,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/allthingsai.com) All things ai](https://allthingsai.com)
 - [![Favicon](https://icon.horse/icon/aitogrow.com) Aitogrow](https://aitogrow.com)
 
-
 ### Customer support
 
 - [![Favicon](https://icon.horse/icon/hiverhq.com/harvey-ai-customer-support) Harvey](https://hiverhq.com/harvey-ai-customer-support)
@@ -519,11 +464,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/typewise.app) Typewise](https://typewise.app)
 - [![Favicon](https://icon.horse/icon/quickchat.ai) Quickchat](https://quickchat.ai)
 
-
 ### Movies
 
 - [![Favicon](https://icon.horse/icon/taste.io) Taste](https://taste.io)
-
 
 ### Video
 
@@ -534,7 +477,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/move.ai) Move](https://move.ai)
 - [![Favicon](https://icon.horse/icon/twelvelabs.io) Twelve labs](https://twelvelabs.io)
 
-
 ### Email assistant
 
 - [![Favicon](https://icon.horse/icon/missiveapp.com) Missive](https://missiveapp.com)
@@ -543,7 +485,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/superreply.co) Superreply](https://superreply.co)
 - [![Favicon](https://icon.horse/icon/chatgptwriter.ai) Chatgpt writer](https://chatgptwriter.ai)
 - [![Favicon](https://icon.horse/icon/superhuman.com) Superhuman](https://superhuman.com)
-
 
 ### Messaging
 
@@ -554,7 +495,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/fritz.ai/launch) Fritz](https://fritz.ai/launch)
 - [![Favicon](https://icon.horse/icon/abe.ai) Abe](https://abe.ai)
 
-
 ### Generative video
 
 - [![Favicon](https://icon.horse/icon/lumen5.com) Lumen5](https://lumen5.com)
@@ -564,11 +504,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/boolvideoinvite.carrd.co) Boolvideo](https://boolvideoinvite.carrd.co)
 - [![Favicon](https://icon.horse/icon/quickvid.ai) Quickvid](https://quickvid.ai)
 
-
 ### Safari extensions
 
 - [![Favicon](https://icon.horse/icon/rezi.ai/ai-resume-builder) Rezi 3.0](https://rezi.ai/ai-resume-builder)
-
 
 ### Transcriber
 
@@ -578,12 +516,10 @@ tags:
 - [![Favicon](https://icon.horse/icon/anypod.ai) Anypod](https://anypod.ai)
 - [![Favicon](https://icon.horse/icon/supertranslate.ai) Supertranslate](https://supertranslate.ai)
 
-
 ### Motion capture
 
 - [![Favicon](https://icon.horse/icon/rokoko.com) Rokoko](https://rokoko.com)
 - [![Favicon](https://icon.horse/icon/cascadeur.com) Cascadeur](https://cascadeur.com)
-
 
 ### Voice
 
@@ -593,12 +529,10 @@ tags:
 - [![Favicon](https://icon.horse/icon/whisperapi.com) Whisperapi](https://whisperapi.com)
 - [![Favicon](https://icon.horse/icon/createaivoiceovers.com) Createaivoiceovers](https://createaivoiceovers.com)
 
-
 ### Machine learning
 
 - [![Favicon](https://icon.horse/icon/h2o.ai) H2o ai](https://h2o.ai)
 - [![Favicon](https://icon.horse/icon/nocodebooth.com) Nocodebooth](https://nocodebooth.com)
-
 
 ### Social media assistant
 
@@ -609,7 +543,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/audiolabs.io) Audiolabs](https://audiolabs.io)
 - [![Favicon](https://icon.horse/icon/zaap.ai) Zaap.ai](https://zaap.ai)
 
-
 ### Inspiration
 
 - [![Favicon](https://icon.horse/icon/entreresource.com/chatgpt-cheat-sheet) Gpt cheat sheet](https://entreresource.com/chatgpt-cheat-sheet)
@@ -619,17 +552,14 @@ tags:
 - [![Favicon](https://icon.horse/icon/saaslibrary.dev) Saas library](https://saaslibrary.dev)
 - [![Favicon](https://icon.horse/icon/ordinarypeopleprompts.com) Ordinary prompts](https://ordinarypeopleprompts.com)
 
-
 ### Stocks
 
 - [![Favicon](https://icon.horse/icon/torto.ai/welcome) Torto.ai](https://torto.ai/welcome)
-
 
 ### Voice modulation
 
 - [![Favicon](https://icon.horse/icon/voice.ai/voice-ai-beta/I2p6L) Voice.ai](https://voice.ai/voice-ai-beta/I2p6L)
 - [![Favicon](https://icon.horse/icon/studio.themetavoice.xyz) Metavoice studio](https://studio.themetavoice.xyz)
-
 
 ### Paraphraser
 
@@ -638,11 +568,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/bearly.ai) Bearly](https://bearly.ai)
 - [![Favicon](https://icon.horse/icon/wordfixerbot.com) Wordfixerbot](https://wordfixerbot.com)
 
-
 ### Amazon
 
 - [![Favicon](https://icon.horse/icon/TheReviewIndex.com/us) Thereviewindex](https://TheReviewIndex.com/us)
-
 
 ### Personalized videos
 
@@ -652,7 +580,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/bhuman.ai) Bhuman](https://bhuman.ai)
 - [![Favicon](https://icon.horse/icon/vidyo.ai) Vidyo](https://vidyo.ai)
 
-
 ### Spreadsheets
 
 - [![Favicon](https://icon.horse/icon/excelformulabot.com) Excel formula bot](https://excelformulabot.com)
@@ -661,11 +588,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/sheetplus.ai) Sheet+](https://sheetplus.ai)
 - [![Favicon](https://icon.horse/icon/workspace.google.com/marketplace/app/simple_ml_for_sheets/685936641092) Simple ml](https://workspace.google.com/marketplace/app/simple_ml_for_sheets/685936641092)
 
-
 ### Ipad
 
 - [![Favicon](https://icon.horse/icon/brain.fm) Brain.fm](https://brain.fm)
-
 
 ### Task management
 
@@ -673,11 +598,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/apac.ai) Athena](https://apac.ai)
 - [![Favicon](https://icon.horse/icon/teacherbot.io) Teacherbot](https://teacherbot.io)
 
-
 ### Email marketing
 
 - [![Favicon](https://icon.horse/icon/phrasee.co) Phrasee](https://phrasee.co)
-
 
 ### Fashion
 
@@ -686,11 +609,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/fashionadvisorai.com) Fashionadvisorai](https://fashionadvisorai.com)
 - [![Favicon](https://icon.horse/icon/visualhound.com) Visualhound](https://visualhound.com)
 
-
 ### Generator
 
 - [![Favicon](https://icon.horse/icon/blocksurvey.io/ai-surveys) Blocksurvey](https://blocksurvey.io/ai-surveys)
-
 
 ### 3d
 
@@ -701,12 +622,10 @@ tags:
 - [![Favicon](https://icon.horse/icon/kaedim3d.com) Kaedim](https://kaedim3d.com)
 - [![Favicon](https://icon.horse/icon/masterpiecestudio.com) Masterpiece studio](https://masterpiecestudio.com)
 
-
 ### Home
 
 - [![Favicon](https://icon.horse/icon/shapescale.com) Shapescale](https://shapescale.com)
 - [![Favicon](https://icon.horse/icon/github.com/Shinao/SmartMirror) Smartmirror](https://github.com/Shinao/SmartMirror)
-
 
 ### Api
 
@@ -717,11 +636,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/base64.ai) Base64.ai](https://base64.ai)
 - [![Favicon](https://icon.horse/icon/trueface.ai) Trueface.ai](https://trueface.ai)
 
-
 ### Software engineering
 
 - [![Favicon](https://icon.horse/icon/prodi.gy) Prodigy](https://prodi.gy)
-
 
 ### Open source
 
@@ -732,7 +649,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/datature.io) Datature](https://datature.io)
 - [![Favicon](https://icon.horse/icon/bot.viseo.io) Viseo bot maker](https://bot.viseo.io)
 
-
 ### Chat
 
 - [![Favicon](https://icon.horse/icon/poppylist.com/askpoppy) Ask poppy](https://poppylist.com/askpoppy)
@@ -742,11 +658,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/trudo.ai) Trudo](https://trudo.ai)
 - [![Favicon](https://icon.horse/icon/unschooler.me) Unschooler](https://unschooler.me)
 
-
 ### Playstation
 
 - [![Favicon](https://icon.horse/icon/chatfuel.com) Chatfuel](https://chatfuel.com)
-
 
 ### Startup
 
@@ -757,17 +671,14 @@ tags:
 - [![Favicon](https://icon.horse/icon/validatorai.com) Validator ai](https://validatorai.com)
 - [![Favicon](https://icon.horse/icon/namelix.com) Namelix](https://namelix.com)
 
-
 ### Experiments
 
 - [![Favicon](https://icon.horse/icon/alethea.ai) Alethea](https://alethea.ai)
 - [![Favicon](https://icon.horse/icon/thismodeldoesnotexist.co) This model does not exist](https://thismodeldoesnotexist.co)
 
-
 ### Windows
 
 - [![Favicon](https://icon.horse/icon/superannotate.com) Superannotate desktop](https://superannotate.com)
-
 
 ### Generative code
 
@@ -778,7 +689,6 @@ tags:
 - [![Favicon](https://icon.horse/icon/codesquire.ai) Codesquire](https://codesquire.ai)
 - [![Favicon](https://icon.horse/icon/aigur.dev) Aigur](https://aigur.dev)
 
-
 ### Photography
 
 - [![Favicon](https://icon.horse/icon/portrait.vana.com) Portrait by vana](https://portrait.vana.com)
@@ -788,11 +698,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/github.com/ageitgey/show-facebook-computer-vision-tags) Facebook computer vision tags](https://github.com/ageitgey/show-facebook-computer-vision-tags)
 - [![Favicon](https://icon.horse/icon/dpth.app) Dpth](https://dpth.app)
 
-
 ### Healthcare
 
 - [![Favicon](https://icon.horse/icon/whisper.ai) Whisper ai](https://whisper.ai)
-
 
 ### Resources
 
@@ -801,21 +709,17 @@ tags:
 - [![Favicon](https://icon.horse/icon/experiments.withgoogle.com/collection/ai) Ai experiments](https://experiments.withgoogle.com/collection/ai)
 - [![Favicon](https://icon.horse/icon/flowgpt.com) Flowgpt](https://flowgpt.com)
 
-
 ### Growth hacking
 
 - [![Favicon](https://icon.horse/icon/depict.ai) Depict.ai](https://depict.ai)
-
 
 ### Kids
 
 - [![Favicon](https://icon.horse/icon/brickit.app) Brickit](https://brickit.app)
 
-
 ### Search
 
 - [![Favicon](https://icon.horse/icon/open.ai) Open](https://open.ai)
-
 
 ### Speech-to-text
 
@@ -825,11 +729,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/app.towords.io) Towords](https://app.towords.io)
 - [![Favicon](https://icon.horse/icon/usemelville.com) Melville app](https://usemelville.com)
 
-
 ### Articles
 
 - [![Favicon](https://icon.horse/icon/riku.ai/creators) Riku](https://riku.ai/creators)
-
 
 ### Podcast
 
@@ -837,12 +739,10 @@ tags:
 - [![Favicon](https://icon.horse/icon/sumly.ai) Sumly](https://sumly.ai)
 - [![Favicon](https://icon.horse/icon/tapesearch.com) Tapesearch](https://tapesearch.com)
 
-
 ### Parenting
 
 - [![Favicon](https://icon.horse/icon/smartivity.in/pages/parentivity_bot) Parentivity](https://smartivity.in/pages/parentivity_bot)
 - [![Favicon](https://icon.horse/icon/gosesh.com) Sesh](https://gosesh.com)
-
 
 ### Education assistant
 
@@ -854,22 +754,18 @@ tags:
 - [![Favicon](https://icon.horse/icon/tutorai.me) Tutorai](https://tutorai.me)
 - [![Favicon](https://icon.horse/icon/yippity.io) Yip](https://yippity.io)
 
-
 ### Tracking
 
 - [![Favicon](https://icon.horse/icon/hexowatch.com) Hexowatch](https://hexowatch.com)
-
 
 ### Privacy
 
 - [![Favicon](https://icon.horse/icon/playground.ai) Anonymous camera](https://playground.ai)
 - [![Favicon](https://icon.horse/icon/useguard.com) Guard](https://useguard.com)
 
-
 ### Vehicle
 
 - [![Favicon](https://icon.horse/icon/polymathrobotics.com) Polymath robotics](https://polymathrobotics.com)
-
 
 ### Twitter
 
@@ -879,40 +775,33 @@ tags:
 - [![Favicon](https://icon.horse/icon/tweept3.com) Tweept3](https://tweept3.com)
 - [![Favicon](https://icon.horse/icon/tweetai.com) Tweetai](https://tweetai.com)
 
-
 ### Dev
 
 - [![Favicon](https://icon.horse/icon/edenai.co) Eden ai](https://edenai.co)
 - [![Favicon](https://icon.horse/icon/meetmaya.world) Maya ai](https://meetmaya.world)
 - [![Favicon](https://icon.horse/icon/testkit.app) Testkit](https://testkit.app)
 
-
 ### Saas
 
 - [![Favicon](https://icon.horse/icon/yous.ai) Yous](https://yous.ai)
 - [![Favicon](https://icon.horse/icon/trydocent.ai) Docent](https://trydocent.ai)
 
-
 ### Podcasting
 
 - [![Favicon](https://icon.horse/icon/audo.ai) Audo ai](https://audo.ai)
 
-
 ### Bot
 
 - [![Favicon](https://icon.horse/icon/hirex.ai) Hirex.ai](https://hirex.ai)
-
 
 ### Finance
 
 - [![Favicon](https://icon.horse/icon/glean.ai) Glean ai](https://glean.ai)
 - [![Favicon](https://icon.horse/icon/avanz.ai) Avanzai](https://avanz.ai)
 
-
 ### Self-improvement
 
 - [![Favicon](https://icon.horse/icon/huberman.rile.yt) Huberman ai](https://huberman.rile.yt)
-
 
 ### Robots
 
@@ -920,29 +809,24 @@ tags:
 - [![Favicon](https://icon.horse/icon/motion.ai) Motion ai](https://motion.ai)
 - [![Favicon](https://icon.horse/icon/apitobot.io) Api to bot](https://apitobot.io)
 
-
 ### Slack
 
 - [![Favicon](https://icon.horse/icon/thegist.ai) Thegist](https://thegist.ai)
 - [![Favicon](https://icon.horse/icon/chatbottle.co) Chatbottle](https://chatbottle.co)
 - [![Favicon](https://icon.horse/icon/cai.tools.sap) Bot builder by recast.ai](https://cai.tools.sap)
 
-
 ### Investing
 
 - [![Favicon](https://icon.horse/icon/koble.ai/founderfit) Founderfit by koble](https://koble.ai/founderfit)
-
 
 ### Questions
 
 - [![Favicon](https://icon.horse/icon/therocketbrew.com/jeeves) Jeeves](https://therocketbrew.com/jeeves)
 - [![Favicon](https://icon.horse/icon/godinabox.co) God in a box](https://godinabox.co)
 
-
 ### Construction
 
 - [![Favicon](https://icon.horse/icon/aim.vision) Aim](https://aim.vision)
-
 
 ### Data
 
@@ -953,22 +837,18 @@ tags:
 - [![Favicon](https://icon.horse/icon/olli.ai) Olli](https://olli.ai)
 - [![Favicon](https://icon.horse/icon/autopredict.co.uk) Autopredict](https://autopredict.co.uk)
 
-
 ### Plugin
 
 - [![Favicon](https://icon.horse/icon/tldrdev.ai) Jetbrains ide plugin](https://tldrdev.ai)
-
 
 ### Pet
 
 - [![Favicon](https://icon.horse/icon/digitaldogs.ai) Digital dogs](https://digitaldogs.ai)
 - [![Favicon](https://icon.horse/icon/aipetavatar.com) Aipetavatar](https://aipetavatar.com)
 
-
 ### Sports
 
 - [![Favicon](https://icon.horse/icon/sportsprediction.ai) Ai sports prediction](https://sportsprediction.ai)
-
 
 ### User experience
 
@@ -976,11 +856,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/getairim.com) Airim 2.0](https://getairim.com)
 - [![Favicon](https://icon.horse/icon/akin.nz) Akin](https://akin.nz)
 
-
 ### Quiz
 
 - [![Favicon](https://icon.horse/icon/quizgecko.com) Quizgecko](https://quizgecko.com)
-
 
 ### Sql
 
@@ -990,11 +868,9 @@ tags:
 - [![Favicon](https://icon.horse/icon/ai2sql.io) Ai2sql](https://ai2sql.io)
 - [![Favicon](https://icon.horse/icon/usechannel.com) Channel](https://usechannel.com)
 
-
 ### Linkedin
 
 - [![Favicon](https://icon.horse/icon/sid.black/tools/linkedin-post-generator) Linkedin posts generator](https://sid.black/tools/linkedin-post-generator)
-
 
 ### Food
 
@@ -1002,76 +878,62 @@ tags:
 - [![Favicon](https://icon.horse/icon/foodai.app) Foodai](https://foodai.app)
 - [![Favicon](https://icon.horse/icon/whatcaketobake.com) What cake to bake?](https://whatcaketobake.com)
 
-
 ### Tool
 
 - [![Favicon](https://icon.horse/icon/autoname.org) Autoname](https://autoname.org)
 - [![Favicon](https://icon.horse/icon/assetsai.art) Assetsai](https://assetsai.art)
 - [![Favicon](https://icon.horse/icon/aibusinesstool.com) Aibusinesstool](https://aibusinesstool.com)
 
-
 ### Emoji
 
 - [![Favicon](https://icon.horse/icon/phben.ch) Ph bench](https://phben.ch)
-
 
 ### Newsletters
 
 - [![Favicon](https://icon.horse/icon/subscribe.machinelearnings.co) Machine learnings](https://subscribe.machinelearnings.co)
 
-
 ### Streaming services
 
 - [![Favicon](https://icon.horse/icon/their.tube) Theirtube](https://their.tube)
 
-
 ### Excel
 
 - [![Favicon](https://icon.horse/icon/formula.dog) Formula dog](https://formula.dog)
-
 
 ### Ai detection
 
 - [![Favicon](https://icon.horse/icon/thomas.io/detect-gpt) Detect gpt](https://thomas.io/detect-gpt)
 - [![Favicon](https://icon.horse/icon/nsfw.m1guelpf.me) Is this image nsfw?](https://nsfw.m1guelpf.me)
 
-
 ### News
 
 - [![Favicon](https://icon.horse/icon/speechkit.io) Speechkit](https://speechkit.io)
 - [![Favicon](https://icon.horse/icon/useclarity.com) Clarity](https://useclarity.com)
 
-
 ### Vacation
 
 - [![Favicon](https://icon.horse/icon/letsroam.app) Roamr](https://letsroam.app)
 
-
 ### Logo generator
 
 - [![Favicon](https://icon.horse/icon/makelogoai.com) Make logo ai](https://makelogoai.com)
-
 
 ### Real estate
 
 - [![Favicon](https://icon.horse/icon/airoomplanner.com) Ai room planner](https://airoomplanner.com)
 - [![Favicon](https://icon.horse/icon/coolaiid.com) Coolaiid](https://coolaiid.com)
 
-
 ### Assistant
 
 - [![Favicon](https://icon.horse/icon/eddyai.com) Eddyai](https://eddyai.com)
-
 
 ### Bots
 
 - [![Favicon](https://icon.horse/icon/ai-chatbots.pulse.is) Ai chatbots in messengers](https://ai-chatbots.pulse.is)
 
-
 ### Advertising
 
 - [![Favicon](https://icon.horse/icon/jotapp.tech) Jot](https://jotapp.tech)
-
 
 ### Gift ideas
 
@@ -1079,93 +941,74 @@ tags:
 - [![Favicon](https://icon.horse/icon/coolgiftideas.io) Cool gift ideas](https://coolgiftideas.io)
 - [![Favicon](https://icon.horse/icon/elfhelp.ai) Elf help](https://elfhelp.ai)
 
-
 ### Text-to-speech
 
 - [![Favicon](https://icon.horse/icon/verbatik.com) Verbatik](https://verbatik.com)
-
 
 ### Character
 
 - [![Favicon](https://icon.horse/icon/salewhale.chat) Salewhale](https://salewhale.chat)
 
-
 ### Memory
 
 - [![Favicon](https://icon.horse/icon/heyday.xyz) Heyday](https://heyday.xyz)
-
 
 ### Feedback
 
 - [![Favicon](https://icon.horse/icon/myess.ai) Myess](https://myess.ai)
 
-
 ### Background
 
 - [![Favicon](https://icon.horse/icon/zoomscape.ai) Zoomscape](https://zoomscape.ai)
-
 
 ### Support
 
 - [![Favicon](https://icon.horse/icon/resolveai.co) Resolveai](https://resolveai.co)
 
-
 ### Rank
 
 - [![Favicon](https://icon.horse/icon/reviewz.ai) Reviewz](https://reviewz.ai)
-
 
 ### Letter
 
 - [![Favicon](https://icon.horse/icon/recommendme.to) Recommendme](https://recommendme.to)
 
-
 ### Gift
 
 - [![Favicon](https://icon.horse/icon/text2present.com) Text2present](https://text2present.com)
-
 
 ### Dream
 
 - [![Favicon](https://icon.horse/icon/scarlettpanda.com) Scarlettpanda](https://scarlettpanda.com)
 
-
 ### Excuse
 
 - [![Favicon](https://icon.horse/icon/excuses.ai) Excuses ai](https://excuses.ai)
-
 
 ### Game
 
 - [![Favicon](https://icon.horse/icon/huggingface.co/spaces/huggingface-projects/stable-diffusion-multiplayer) Stable diffusion multiplayer](https://huggingface.co/spaces/huggingface-projects/stable-diffusion-multiplayer)
 
-
 ### Edit
 
 - [![Favicon](https://icon.horse/icon/bigmp4.com) Bigmp4](https://bigmp4.com)
-
 
 ### Translation
 
 - [![Favicon](https://icon.horse/icon/bot.petit.today) Languagepro](https://bot.petit.today)
 
-
 ### Startup tools
 
 - [![Favicon](https://icon.horse/icon/releasenote.ai) Releasenote.ai](https://releasenote.ai)
-
 
 ### E-commerce
 
 - [![Favicon](https://icon.horse/icon/recommendix.com/es-ar) Recommendix](https://recommendix.com/es-ar)
 
-
 ### Beauty
 
 - [![Favicon](https://icon.horse/icon/hairbyai.com) Hairbyai](https://hairbyai.com)
 
-
 ### Photo
 
 - [![Favicon](https://icon.horse/icon/camira.ai) Camira](https://camira.ai)
-

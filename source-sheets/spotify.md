@@ -24,7 +24,6 @@ tags:
 | `Ctrl` `Left`    | Previous track          |
 | `Ctrl` `Up`      | Volume up               |
 
-
 ### General II
 
 | Shortcut              | Action                          |
@@ -41,7 +40,6 @@ tags:
 | `Ctrl` `P`            | Preferences                     |
 | `Ctrl` `Shift` `W`    | Logout active user              |
 | `Alt` `F4`            | Quit                            |
-
 
 ## Also see
 

@@ -28,7 +28,6 @@ tags:
 | `F`          | Select pickaxe                            |
 | `1-5`        | Select weapon slot 1-5                    |
 
-
 ### Building
 
 | Shortcut | Action                                                  |
@@ -43,14 +42,12 @@ tags:
 | `H`      | Upgrade building piece of repair damaged building piece |
 | `G`      | Edit building piece                                     |
 
-
 ### Communication
 
 | Shortcut | Action |
 | -------- | ------ |
 | `Enter`  | Chat   |
 | `B`      | Emote  |
-
 
 ## Also see
 

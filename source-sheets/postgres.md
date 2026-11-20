@@ -13,7 +13,7 @@ tags:
 Switch and connect
 
 ```shell script
-$ sudo -u postgres psql
+sudo -u postgres psql
 ```
 
 List all databases
@@ -49,7 +49,6 @@ postgres=# \!
 | `-l`                | psql -l                                      | List all databases             |
 | `-f`                | psql mydb -f file.sql                        | Execute commands from a file   |
 | `-V`                | psql -V                                      | Print the psql version         |
-
 
 ### Getting help
 
@@ -544,7 +543,6 @@ SELECT make_date(2021,03,25);
 - `\lo_list`
 - `\lo_unlink LOBOID`
 
-
 ## Miscellaneous
 
 ### Backup
@@ -552,13 +550,13 @@ SELECT make_date(2021,03,25);
 Use pg_dumpall to backup all databases
 
 ```shell script
-$ pg_dumpall -U postgres > all.sql
+pg_dumpall -U postgres > all.sql
 ```
 
 Use pg_dump to backup a database
 
 ```shell script
-$ pg_dump -d mydb -f mydb_backup.sql
+pg_dump -d mydb -f mydb_backup.sql
 ```
 
 | -    | -                                              |
@@ -577,13 +575,13 @@ Use `pg_dump -?` to get the full list of options
 Restore a database with psql
 
 ```shell script
-$ psql -U user mydb < mydb_backup.sql
+psql -U user mydb < mydb_backup.sql
 ```
 
 Restore a database with pg_restore
 
 ```shell script
-$ pg_restore -d mydb mydb_backup.sql -c
+pg_restore -d mydb mydb_backup.sql -c
 ```
 
 | -    | -                                                                            |
@@ -594,7 +592,6 @@ $ pg_restore -d mydb mydb_backup.sql -c
 | `-e` | Exit if an error has encountered                                             |
 | `-F` | Format (`c`: custom, `d`: directory, `t`: tar, `p`: plain text sql(default)) |
 
-
 Use `pg_restore -?` to get the full list of options
 
 ### Remote access
@@ -602,7 +599,7 @@ Use `pg_restore -?` to get the full list of options
 Get location of postgresql.conf
 
 ```shell script
-$ psql -U postgres -c 'SHOW config_file'
+psql -U postgres -c 'SHOW config_file'
 ```
 
 Append to postgresql.conf
@@ -621,7 +618,7 @@ host  all  all  ::/0       md5
 Restart PostgreSQL server
 
 ```shell script
-$ sudo systemctl restart postgresql
+sudo systemctl restart postgresql
 ```
 
 ### Import/Export CSV

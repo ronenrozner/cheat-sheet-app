@@ -45,7 +45,6 @@ tags:
 | `&rcub;`   | }      | `&#125;` | right curly bracket    | u+007d ISOnum | \\007d    | <a href='javascript:alert(&quot;\175&quot;)'>\175</a>     |
 |            | ~      | `&#126;` | tilde                  | u+007e ISOnum | \\007e    | <a href='javascript:alert(&quot;\176&quot;)'>\176</a>     |
 
-
 ### HTML Latin
 
 | HTML       | Symbol | Numeric    | Description                         | Hex    | CSS (ISO) | JS (Octal)                                                |
@@ -148,7 +147,6 @@ tags:
 | `&thorn;`  | þ      | `&#254;`   | small thorn, Icelandic              | %FE    | \\00fe    | <a href='javascript:alert(&quot;\376&quot;)'>\376</a>     |
 | `&yuml;`   | ÿ      | `&#255;`   | small y, dieresis or umlaut mark    | %FF    | \\00ff    | <a href='javascript:alert(&quot;\377&quot;)'>\377</a>     |
 
-
 ### HTML Latin Extended
 
 | HTML       | Symbol | Numeric  | Description                           | Hex            | CSS (ISO) | JS (Octal)                                                |
@@ -160,14 +158,12 @@ tags:
 | `&Yuml;`   | Ÿ      | `&#376;` | latin capital letter y with diaeresis | u+0178 ISOlat2 | \\0178    | <a href='javascript:alert(&quot;\u0178&quot;)'>\u0178</a> |
 | `&fnof;`   | ƒ      | `&#402;` | latin small f with hook               | u+0192 ISOtech | \\0192    | <a href='javascript:alert(&quot;\u0192&quot;)'>\u0192</a> |
 
-
 ### HTML Spacing Modifier Letters
 
 | HTML      | Symbol | Numeric | Description                       | Hex           | CSS (ISO) | JS (Octal)                                                |
 | --------- | ------ | ------- | --------------------------------- | ------------- | --------- | --------------------------------------------------------- |
 | `&circ;`  | ˆ      |         | modifier letter circumflex accent | u+02C6 ISOpub | \\02c6    | <a href='javascript:alert(&quot;\u02c6&quot;)'>\u02c6</a> |
 | `&tilde;` | ˜      |         | small tilde                       | u+02DC ISOdia | \\02dc    | <a href='javascript:alert(&quot;\u02dc&quot;)'>\u02dc</a> |
-
 
 ### HTML Greek
 
@@ -226,7 +222,6 @@ tags:
 | `&upsih;`    | ϒ      | `&#978;` | greek upsilon with hook symbol  | u+03D2 NEW     | \\03D2    | <a href='javascript:alert(&quot;\u03D2&quot;)'>\u03D2</a> |
 | `&piv;`      | ϖ      | `&#982;` | greek pi symbol                 | u+03D6 ISOgrk3 | \\03D6    | <a href='javascript:alert(&quot;\u03D6&quot;)'>\u03D6</a> |
 
-
 ### HTML Punctuation
 
 | HTML       | Symbol | Numeric   | Description                                | Hex                 | CSS (ISO) | JS (Octal)                                                |
@@ -258,7 +253,6 @@ tags:
 | `&oline;`  | ‾      | `&#8254;` | overline, aka spacing overscore            | u+203E NEW          | \\203E    | <a href='javascript:alert(&quot;\u203e&quot;)'>\u203e</a> |
 | `&frasl;`  | ⁄      | `&#8260;` | fraction slash                             | u+2044 NEW          | \\2044    | <a href='javascript:alert(&quot;\u8260&quot;)'>\u8260</a> |
 
-
 ### HTML Letter-like Symbols
 
 | HTML        | Symbol | Numeric   | Description                                        | Hex            | CSS (ISO) | JS (Octal)                                                |
@@ -268,7 +262,6 @@ tags:
 | `&real;`    | ℜ      | `&#8476;` | blackletter capital R, aka real part symbol        | u+211C ISOamso | \\211C    | <a href='javascript:alert(&quot;\u211c&quot;)'>\u211c</a> |
 | `&trade;`   | ™     | `&#8482;` | trade mark sign                                    | u+2122 ISOnum  | \\2122    | <a href='javascript:alert(&quot;\u2122&quot;)'>\u2122</a> |
 | `&alefsym;` | ℵ      | `&#8501;` | alef symbol                                        | u+2135 NEW     | \\2135    | <a href='javascript:alert(&quot;\u&quot;)'>\u</a>         |
-
 
 ### HTML Arrows
 
@@ -289,7 +282,6 @@ tags:
 |           | ►      | `&#9658;` | black right pointing triangle                              | u+25B6         | \\25b6    | <a href='javascript:alert(&quot;\u25b6&quot;)'>\u25b6</a> |
 |           | ▲      | `&#9650;` | black up pointing triangle                                 | u+25B2         | \\25b2    | <a href='javascript:alert(&quot;\25b2&quot;)'>\25b2</a>   |
 |           | ▼      | `&#9660;` | black down pointing triangle                               | u+25BC         | \\25bc    | <a href='javascript:alert(&quot;\25bc&quot;)'>\25bc</a>   |
-
 
 ### HTML Mathematical Operators
 
@@ -334,7 +326,6 @@ tags:
 | `&perp;`   | ⊥      | `&#8869;` | up tack                               | u+22A5 ISOtech | \\22A5    | <a href='javascript:alert(&quot;\u22a5&quot;)'>\u22a5</a> |
 | `&sdot;`   | ⋅      | `&#8901;` | dot operator                          | u+22C5 ISOamsb | \\22C5    | <a href='javascript:alert(&quot;\u22c5&quot;)'>\u22c5</a> |
 
-
 ### HTML Technical
 
 | HTML       | Symbol | Numeric   | Description                   | Hex            | CSS (ISO) | JS (Octal)                                                |
@@ -346,14 +337,12 @@ tags:
 | `&lang;`   | 〈     | `&#9001;` | left-pointing angle bracket   | u+2329 ISOtech | \\2329    | <a href='javascript:alert(&quot;\u2329&quot;)'>\u2329</a> |
 | `&rang;`   | 〉     | `&#9002;` | right-pointing angle bracket  | u+232A ISOtech | \\232A    | <a href='javascript:alert(&quot;\u232a&quot;)'>\u232a</a> |
 
-
 ### HTML Miscellaneous
 
-| HTML       | Symbol | Numeric   | Description                     | Hex           | CSS (ISO) | JS (Octal)                                                |
+| HTML | Symbol | Numeric | Description | Hex | CSS (ISO) | JS (Octal) |
 | ---------- | ------ | --------- | ------------------------------- | ------------- | --------- | --------------------------------------------------------- |
-| `&loz;`    | ◊      | `&#9674;` | lozenge                         | u+25CA ISOpub | \\25CA    | <a href='javascript:alert(&quot;\u25ca&quot;)'>\u25ca</a> |
-| `&spades;` | ♠     | `&#9824;` | black spade suit                | u+2660 ISOpub | \\2660    | <a href='javascript:alert(&quot;\u2660&quot;)'>\u2660</a> |
-| `&clubs;`  | ♣     | `&#9827;` | black club suit, aka shamrock   | u+2663 ISOpub | \\2663    | <a href='javascript:alert(&quot;\u2663&quot;)'>\u2663</a> |
-| `&hearts;` | ♥     | `&#9829;` | black heart suit, aka valentine | u+2665 ISOpub | \\2665    | <a href='javascript:alert(&quot;\u2665&quot;)'>\u2665</a> |
-| `&diams;`  | ♦     | `&#9830;` | black diamond suit              | u+2666 ISOpub | \\2666    | <a href='javascript:alert(&quot;\u2666&quot;)'>\u2666</a> |
-
+| `&loz;` | ◊ | `&#9674;` | lozenge | u+25CA ISOpub | \\25CA | <a href='javascript:alert(&quot;\u25ca&quot;)'>\u25ca</a> |
+| `&spades;` | ♠ | `&#9824;` | black spade suit | u+2660 ISOpub | \\2660 | <a href='javascript:alert(&quot;\u2660&quot;)'>\u2660</a> |
+| `&clubs;` | ♣ | `&#9827;` | black club suit, aka shamrock | u+2663 ISOpub | \\2663 | <a href='javascript:alert(&quot;\u2663&quot;)'>\u2663</a> |
+| `&hearts;` | ♥ | `&#9829;` | black heart suit, aka valentine | u+2665 ISOpub | \\2665 | <a href='javascript:alert(&quot;\u2665&quot;)'>\u2665</a> |
+| `&diams;` | ♦ | `&#9830;` | black diamond suit | u+2666 ISOpub | \\2666 | <a href='javascript:alert(&quot;\u2666&quot;)'>\u2666</a> |

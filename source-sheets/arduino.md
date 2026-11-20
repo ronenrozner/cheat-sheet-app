@@ -25,7 +25,6 @@ tags:
 | `Ctrl` `Shift` `M` | Open the serial monitor          |
 | `Ctrl` `K`         | Open the sketch folder           |
 
-
 ## Also see
 
 - [Keyboard shortcuts for the Arduino IDE](https://progtpoint.blogspot.com/2017/02/arduino-keyboard-shortcuts.html)

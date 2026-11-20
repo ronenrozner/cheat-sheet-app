@@ -13,15 +13,15 @@ tags:
 - "Create project, add `package.json` configuration
 
 ```bash
-  $ mkdir myapp # create directory
-  $ cd myapp    # enter the directory
-  $ npm init -y # Initialize a configuration
+  mkdir myapp # create directory
+  cd myapp    # enter the directory
+  npm init -y # Initialize a configuration
   ```
 
 - Install dependencies
 
 ```bash
-  $ npm install express
+  npm install express
   ```
 
 - Entry file `index.js` add code:
@@ -39,8 +39,9 @@ tags:
   ```
 
 - Run the application using the following command
+
 ```bash
-  $ node index.js
+  node index.js
   ```
 
 ### express -h
@@ -60,7 +61,6 @@ Options:
       --git add .gitignore
   -f, --force force non-empty directories
 ```
-
 
 Create a `myapp` project
 

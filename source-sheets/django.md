@@ -10,7 +10,6 @@ tags:
 
 ### Start a new Django Project
 
-
 ```python
 # Create et access project folder
 ~$  mkdir project_name
@@ -35,17 +34,17 @@ tags:
 ~$  python manage.py startapp app_name
 ```
 
-### Migration:
+### Migration
 
-<small>Django create a database table for each models present in your app using those commands:</small>
+**Django creates a database table for each model present in your app using those commands:**
 
-Makemigrations: Create a file under app_name/migrations with the database structure to create
+- Makemigrations: Create a file under `app_name/migrations` with the database structure to create
 
 ```python
 ~$  python manage.py makemigrations
 ```
 
-Migrate: Will read the migrations files and create the actual database and tables
+- Migrate: Will read the migrations files and create the actual database and tables
 
 ```python
 ~$  python manage.py migrate
@@ -102,12 +101,12 @@ Migrate: Will read the migrations files and create the actual database and table
 
 ### Configuration settings
 
-##### Project base templates directory and Apps templates directory:
+#### Project base templates directory and Apps templates directory
 
 - create folder project/templates
 - create folder appfolder/templates/appname
 
-##### Create Static folder in base root and separate for apps:
+#### Create Static folder in base root and separate for apps
 
 - project_name\static\root
 - app_name\static\app_name
@@ -191,7 +190,7 @@ CSRF_COOKIE_SECURE = True
 
 ### Create Data Model
 
-<small>Theses models can be created as database tables with the migrations commands</small>
+Theses models can be created as database tables with the migrations commands:
 
 ```python
 # models.py
@@ -230,7 +229,7 @@ class Customer(models.Model)
         return reverse("customer_detail", kwargs={"pk": self.pk})
 ```
 
-#### We can also use this method to define the ChoiceField value.
+We can also use this method to define the ChoiceField value:
 
 ```python
   class Customer(models.Model)
@@ -244,7 +243,7 @@ class Customer(models.Model)
     type = models.CharField(choices=TypeList.choices, default=1)
 ```
 
-#### To access the ChoiceField value in the template, we need to do the following in the template:
+To access the ChoiceField value in the template, we need to do the following in the template
 
 - In Django templates you can use the "`get_FOO_display()`" method, that will return the readable alias for the field,
   where `'FOO'` is the name of the field.
@@ -547,7 +546,7 @@ path('<int:pk>/update/', PostsUpdateView.as_view(), name='post-update')
 
 ### Basic Template
 
-Templates are store in `project_folder/templates` or in your <code>app_folder/templates/app_name/\*.html</code>
+Templates are store in `project_folder/templates` or in your `app_folder/templates/app_name/\*.html`
 
 ```html
 <!-- Extend from another template -->
@@ -656,7 +655,7 @@ Templates are store in `project_folder/templates` or in your <code>app_folder/te
 
 For example, if your custom tags/filters are in a file called `basetags.py`, your app layout might look like this:
 
-```
+```shell
 app_name/
 └─── templatetags/
      └─── basetags.py
@@ -720,7 +719,7 @@ def to_class_name(object):
 
 Anywhere, create a `context_processors.py` file
 
-```
+```shell
 project_name
 └───app_name
     ├───...
@@ -738,7 +737,7 @@ def site_email(request):
     return { 'site_email' : 'example@gmail.com' }
 ```
 
-3. Add this to your context_processors setting in settings.py (at the bottom for security reasons)
+1. Add this to your context_processors setting in settings.py (at the bottom for security reasons)
 
 ```python
  TEMPLATES = [
@@ -891,7 +890,7 @@ class ArticleForm(ModelForm):
 </form>
 ```
 
-##### A Tailwind CSS template pack for the wonderful django-crispy-forms.
+#### A Tailwind CSS template pack for the wonderful django-crispy-forms
 
 ```bash
 pip install crispy-tailwind
@@ -1530,7 +1529,7 @@ def seed(request):
 ### .env key/value file
 
 ```python
-$ pip install python-decouple
+pip install python-decouple
 ```
 
 Create a file name '.env' in the root folder of your project
@@ -1580,8 +1579,8 @@ def debug_task(self):
 
 #### Step 3: Import the Celery App to Django
 
-<small>To ensure that the Celery app is loaded when Django starts, add the following code into the `__init__.py` file
-that sits on the project module beside on settings.py file.</small>
+To ensure that the Celery app is loaded when Django starts, add the following code into the `__init__.py` file
+that sits on the project module beside on settings.py file.
 
 ```python
 # your_project/__init__.py
@@ -1596,7 +1595,7 @@ __all__ = ('celery_app',)
 ~$ redis-server
 ```
 
-<small>You can test that Redis is working properly by typing this into your terminal:</small>
+You can test that Redis is working properly by typing this into your terminal:
 
 ```python
 ~$ redis-cli ping
@@ -1604,7 +1603,7 @@ __all__ = ('celery_app',)
 
 Redis should reply with PONG - try it!
 
-#### Step 5: Add Redis as a Dependency in the Django Project:
+#### Step 5: Add Redis as a Dependency in the Django Project
 
 ```python
 ~$ pip install redis
@@ -1668,7 +1667,7 @@ AttributeError: 'str' object has no attribute 'items'
 
 ### Add a New Task
 
-#### Step 1: Add tasks.py File to Your Django App.
+#### Step 1: Add tasks.py File to Your Django App
 
 ```python
 # app_name/tasks.py
@@ -1695,7 +1694,7 @@ def adding(x, y):
     return result
 ```
 
-#### Step 2: Assign Task to the Celery.
+#### Step 2: Assign Task to the Celery
 
 You need to assign a task to the celery. To assign this task you need to call this function with something different.
 celery gives us two methods `delay()` and `apply_async()` to call task.
@@ -1708,9 +1707,9 @@ celery gives us two methods `delay()` and `apply_async()` to call task.
 ~$ my_first_task.delay()
 ```
 
-You can send argument to the function using the delay method. <small>To check celery on the action open a separate tab
+You can send argument to the function using the delay method. To check celery on the action open a separate tab
 of the terminal then go to the project directory (activate environment if you are using one) and run this command
-again</small>
+again
 
 ```bash
 ~$ celery -A your_project_name worker -l info

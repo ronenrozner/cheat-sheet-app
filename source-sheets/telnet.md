@@ -16,19 +16,20 @@ tags:
 Standard usage (i.e. a host to connect can be by ip or by domain)
 
 ```shell script
-$ telnet [options] target [port]
+telnet [options] target [port]
 ```
 
 communicate over http protocol
+
 ```shell script
-$ telnet example.com 80
+telnet example.com 80
 ```
 
 create traceroute file
-```shell script
-$ telnet example.com 80
-```
 
+```shell script
+telnet example.com 80
+```
 
 ### Option examples
 
@@ -43,4 +44,3 @@ $ telnet example.com 80
 ## Also see
 
 - [Telnet manpage](https://www.commandlinux.com/man-page/man1/telnet.1.html)
-

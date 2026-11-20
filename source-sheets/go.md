@@ -276,20 +276,20 @@ fmt.Println(s) // Outputs: 90
 package main
 
 import (
-	"fmt"
-	s "strings"
+ "fmt"
+ s "strings"
 )
 
 func main() {
     /* Need to import strings as s */
-	fmt.Println(s.Contains("test", "e"))
+ fmt.Println(s.Contains("test", "e"))
 
     /* Build in */
     fmt.Println(len("hello"))  // => 5
     // Outputs: 101
-	fmt.Println("hello"[1])
+ fmt.Println("hello"[1])
     // Outputs: e
-	fmt.Println(string("hello"[1]))
+ fmt.Println(string("hello"[1]))
 
 }
 ```
@@ -300,42 +300,42 @@ func main() {
 package main
 
 import (
-	"fmt"
-	"os"
+ "fmt"
+ "os"
 )
 
 type point struct {
-	x, y int
+ x, y int
 }
 
 func main() {
-	p := point{1, 2}
-	fmt.Printf("%v\n", p)                        // => {1 2}
-	fmt.Printf("%+v\n", p)                       // => {x:1 y:2}
-	fmt.Printf("%#v\n", p)                       // => main.point{x:1, y:2}
-	fmt.Printf("%T\n", p)                        // => main.point
-	fmt.Printf("%t\n", true)                     // => TRUE
-	fmt.Printf("%d\n", 123)                      // => 123
-	fmt.Printf("%b\n", 14)                       // => 1110
-	fmt.Printf("%c\n", 33)                       // => !
-	fmt.Printf("%x\n", 456)                      // => 1c8
-	fmt.Printf("%f\n", 78.9)                     // => 78.9
-	fmt.Printf("%e\n", 123400000.0)              // => 1.23E+08
-	fmt.Printf("%E\n", 123400000.0)              // => 1.23E+08
-	fmt.Printf("%s\n", "\"string\"")             // => "string"
-	fmt.Printf("%q\n", "\"string\"")             // => "\"string\""
-	fmt.Printf("%x\n", "hex this")               // => 6.86578E+15
-	fmt.Printf("%p\n", &p)                       // => 0xc00002c040
-	fmt.Printf("|%6d|%6d|\n", 12, 345)           // => |    12|   345|
-	fmt.Printf("|%6.2f|%6.2f|\n", 1.2, 3.45)     // => |  1.20|  3.45|
-	fmt.Printf("|%-6.2f|%-6.2f|\n", 1.2, 3.45)   // => |1.20  |3.45  |
-	fmt.Printf("|%6s|%6s|\n", "foo", "b")        // => |   foo|     b|
-	fmt.Printf("|%-6s|%-6s|\n", "foo", "b")      // => |foo   |b     |
+ p := point{1, 2}
+ fmt.Printf("%v\n", p)                        // => {1 2}
+ fmt.Printf("%+v\n", p)                       // => {x:1 y:2}
+ fmt.Printf("%#v\n", p)                       // => main.point{x:1, y:2}
+ fmt.Printf("%T\n", p)                        // => main.point
+ fmt.Printf("%t\n", true)                     // => TRUE
+ fmt.Printf("%d\n", 123)                      // => 123
+ fmt.Printf("%b\n", 14)                       // => 1110
+ fmt.Printf("%c\n", 33)                       // => !
+ fmt.Printf("%x\n", 456)                      // => 1c8
+ fmt.Printf("%f\n", 78.9)                     // => 78.9
+ fmt.Printf("%e\n", 123400000.0)              // => 1.23E+08
+ fmt.Printf("%E\n", 123400000.0)              // => 1.23E+08
+ fmt.Printf("%s\n", "\"string\"")             // => "string"
+ fmt.Printf("%q\n", "\"string\"")             // => "\"string\""
+ fmt.Printf("%x\n", "hex this")               // => 6.86578E+15
+ fmt.Printf("%p\n", &p)                       // => 0xc00002c040
+ fmt.Printf("|%6d|%6d|\n", 12, 345)           // => |    12|   345|
+ fmt.Printf("|%6.2f|%6.2f|\n", 1.2, 3.45)     // => |  1.20|  3.45|
+ fmt.Printf("|%-6.2f|%-6.2f|\n", 1.2, 3.45)   // => |1.20  |3.45  |
+ fmt.Printf("|%6s|%6s|\n", "foo", "b")        // => |   foo|     b|
+ fmt.Printf("|%-6s|%-6s|\n", "foo", "b")      // => |foo   |b     |
 
-	s := fmt.Sprintf("a %s", "string")
-	fmt.Println(s)
+ s := fmt.Sprintf("a %s", "string")
+ fmt.Println(s)
 
-	fmt.Fprintf(os.Stderr, "an %s\n", "error")
+ fmt.Fprintf(os.Stderr, "an %s\n", "error")
 }
 
 ```
@@ -472,18 +472,18 @@ for {
 package main
 
 import (
-	"fmt"
+ "fmt"
 )
 
 type Vertex struct {
-	X int
-	Y int
+ X int
+ Y int
 }
 
 func main() {
-	v := Vertex{1, 2}
-	v.X = 4
-	fmt.Println(v.X, v.Y) // => 4 2
+ v := Vertex{1, 2}
+ v.X = 4
+ fmt.Println(v.X, v.Y) // => 4 2
 }
 ```
 
@@ -742,26 +742,26 @@ See: [Exported names](https://tour.go.dev/basics/3)
 package main
 
 import (
-	"fmt"
-	"time"
+ "fmt"
+ "time"
 )
 
 func f(from string) {
-	for i := 0; i < 3; i++ {
-		fmt.Println(from, ":", i)
-	}
+ for i := 0; i < 3; i++ {
+  fmt.Println(from, ":", i)
+ }
 }
 
 func main() {
-	f("direct")
-	go f("goroutine")
+ f("direct")
+ go f("goroutine")
 
-	go func(msg string) {
-		fmt.Println(msg)
-	}("going")
+ go func(msg string) {
+  fmt.Println(msg)
+ }("going")
 
-	time.Sleep(time.Second)
-	fmt.Println("done")
+ time.Sleep(time.Second)
+ fmt.Println("done")
 }
 ```
 
@@ -773,26 +773,26 @@ See: [Goroutines](https://tour.go.dev/concurrency/1), [Channels](https://tour.go
 package main
 
 import (
-	"fmt"
-	"sync"
-	"time"
+ "fmt"
+ "sync"
+ "time"
 )
 
 func w(id int, wg *sync.WaitGroup) {
-	defer wg.Done()
-	fmt.Printf("%d starting\n", id)
+ defer wg.Done()
+ fmt.Printf("%d starting\n", id)
 
-	time.Sleep(time.Second)
-	fmt.Printf("%d done\n", id)
+ time.Sleep(time.Second)
+ fmt.Printf("%d done\n", id)
 }
 
 func main() {
-	var wg sync.WaitGroup
-	for i := 1; i <= 5; i++ {
-		wg.Add(1)
-		go w(i, &wg)
-	}
-	wg.Wait()
+ var wg sync.WaitGroup
+ for i := 1; i <= 5; i++ {
+  wg.Add(1)
+  go w(i, &wg)
+ }
+ wg.Wait()
 }
 ```
 
@@ -969,29 +969,29 @@ func main() {
 ```go
 // comparable represents types that can be compared.
 type comparable interface {
-	int | float64 | string
+ int | float64 | string
 }
 
 // Max returns the maximum of two comparable values.
 func Max[T comparable](a, b T) T {
-	if a > b {
-		return a
-	}
-	return b
+ if a > b {
+  return a
+ }
+ return b
 }
 
 func main() {
-	// Find the maximum of two integers.
-	maxInt := Max(10, 20)
-	fmt.Println("Max integer:", maxInt)
+ // Find the maximum of two integers.
+ maxInt := Max(10, 20)
+ fmt.Println("Max integer:", maxInt)
 
-	// Find the maximum of two floats.
-	maxFloat := Max(3.14, 2.71)
-	fmt.Println("Max float:", maxFloat)
+ // Find the maximum of two floats.
+ maxFloat := Max(3.14, 2.71)
+ fmt.Println("Max float:", maxFloat)
 
-	// Find the maximum of two strings.
-	maxString := Max("apple", "banana")
-	fmt.Println("Max string:", maxString)
+ // Find the maximum of two strings.
+ maxString := Max("apple", "banana")
+ fmt.Println("Max string:", maxString)
 }
 
 ```
@@ -1002,19 +1002,19 @@ func main() {
 
 // Pair[T, U] represents a generic pair of values.
 type Pair[T, U any] struct {
-	First  T
-	Second U
+ First  T
+ Second U
 }
 
 func main() {
-	pair := Pair[int, string]{First: 42, Second: "hello"}
+ pair := Pair[int, string]{First: 42, Second: "hello"}
 
-	fmt.Println("First:", pair.First)
-	fmt.Println("Second:", pair.Second)
+ fmt.Println("First:", pair.First)
+ fmt.Println("Second:", pair.Second)
 
-	// Print the types of the values in the pair.
-	fmt.Println("Type of First:", reflect.TypeOf(pair.First))
-	fmt.Println("Type of Second:", reflect.TypeOf(pair.Second))
+ // Print the types of the values in the pair.
+ fmt.Println("Type of First:", reflect.TypeOf(pair.First))
+ fmt.Println("Type of Second:", reflect.TypeOf(pair.Second))
 }
 
 ```
@@ -1249,7 +1249,6 @@ func main() {
 - `return`
 - `var`
 - `iota`
-
 
 ### Operators and punctuation
 

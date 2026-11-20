@@ -7,413 +7,151 @@ tags:
 categories:
   - Keyboard Shortcuts
 ---
-# Best Windows Shortcuts on Your Keyboard
+## Best Windows Shortcuts on Your Keyboard
 
-Copy selected content (Ctrl + C can also abort commands):
+Copy selected content (Ctrl + C can also abort commands): `Ctrl + C`
 
-```
-Ctrl + C
-```
+Paste copied content: `Ctrl + V`
 
-Paste copied content:
+Paste unformatted content:`Ctrl + Shift + V`
 
-```
-Ctrl + V
-```
+Cut selected content (good for moving text, files, etc.): `Ctrl + X`
 
-Paste unformatted content:
+Select all available content in focus: `Ctrl + A`
 
-```
-Ctrl + Shift + V
-```
+Undo the previous action: `Ctrl + Z`
 
-Delete and copy selected content (good for moving text, files, etc.):
+Redo the previous action: `Ctrl + Y`
 
-```
-Ctrl + X
-```
+Save what you're working on: `Ctrl + S`
 
-Select all available content in focus:
+Open a new file: `Ctrl + O`
 
-```
-Ctrl + A
-```
+Open the print dialog box: `Ctrl + P`
 
-Undo the previous action:
+Open the search tool to find something on the page: `Ctrl + F`
 
-```
-Ctrl + Z
-```
+Refresh the contents on the screen (only F5 works in some cases): 'Ctrl + R'
 
-Redo the previous action:
+Close the active program: `Alt + F4`
 
-```
-Ctrl + Y
-```
+Enter full-screen mode: `F11`
 
-Save what you're working on:
+Stop or close a prompt or process: `Esc`
 
-```
-Ctrl + S
-```
+## Keyboard Shortcuts for Navigating Windows
 
-Open a new file:
+Lock your user account: `Win + L`
 
-```
-Ctrl + O
-```
+Open File Explorer: `Win + E`
 
-Open the print dialog box:
+Open Windows Settings: `Win + I`
 
-```
-Ctrl + P
-```
+Move focus to the navigation bar to edit or copy the folder path: `Alt + D`
 
-Open the search tool to find something on the page:
+Move one folder up: `Alt + Up`
 
-```
-Ctrl + F
-```
+Show your password on the sign-in screen: `Alt + F8`
 
-Refresh the contents on the screen (only F5 works in some cases):
+Open Task Manager: `Ctrl + Shift + Esc`
 
-```
-Ctrl + R
-```
+Open the Run dialog box to run commands: `Win + R`
 
-Close the active program:
+Quickly switch to the desktop: `Win + D`
 
-```
-Alt + F4
-```
+Open the selected item's Properties window: `Alt + Enter`
 
-Enter full-screen mode:
+Add a Virtual Desktop: `Win + Ctrl + D`
 
-```
-F11
-```
+Switch to the virtual desktop on the left or right: `Win + Ctrl + Left / Right`
 
-Stop or close a prompt or process:
+Show All Open Desktops: `WIN + Tab`
 
-```
-Esc
-```
+Close Current Virtual Desktop: `WIN + Ctrl + F4`
 
-# Keyboard Shortcuts for Navigating Windows
+Select noncontiguous items (like files or folders): `Ctrl + Click`
 
-Lock your user account:
+Select contiguous items (like files or folders): `Shift + Click`
 
-```
-Win + L
-```
+Permanently delete a file or folder (it skips the Recycle Bin): `Shift + Del`
 
-Open File Explorer:
+Cycle between open windows: `Alt + Tab` or `Alt + Shift  + Tab`
 
-```
-Win + E
-```
+Maximize the active window: `Win + Up`
 
-Open Windows Settings:
+Restore the active window: `Win + Down`
 
-```
-Win + i
-```
+Rename the selected file or folder: `F2`
 
-Move focus to the navigation bar to edit or copy the folder path:
+Open the Power User Menu: `Win + X`
 
-```
-Alt + D
-```
+Open a new instance of that app: `Shift + Click Taskbar Icon`
 
-Go to the folder the current folder is stored in:
+Launch that item from the taskbar: `Win + number`
 
-```
-Alt + Up
-```
+Create a new folder: `Ctrl + Shift + N`
 
-Show your password on the sign-in screen:
+Open the Windows About page: `Win + Pause`
 
-```
-Alt + F8
-```
+A possible fix for when your screen is black: `Win + Ctrl + Shift + B`
 
-Open Task Manager (Ctrl + Alt + Del works, too):
+## Keyboard Shortcuts for Screenshots
 
-```
-Ctrl + Shift + Esc
-```
+Screenshot just the active window: `Alt + PrtScn`
 
-Open the Run dialog box to run commands:
+Auto-save full-screen screenshot to Pictures > Screenshots: `Win + PrtScn`
 
-```
-Win + R
-```
+Choose a part of the screen to make a screenshot: `Win + Shift + S`
 
-Quickly switch to the desktop:
+## Keyboard Shortcuts for Text Manipulation
 
-```
-Win + D
-```
+Bold the selected text: `Ctrl + B`
 
-Open the selected item's Properties window:
+Italicize the selected text: `Ctrl + I`
 
-```
-Alt + [Enter or double-click]
-```
+Underline the selected text: `Ctrl + U`
 
-Add a Virtual Desktop:
+Insert a hyperlink into the selected text: `Ctrl + K`
 
-```
-Win + Ctrl + D
-```
+Open the Find and Replace tool (confirmed in MS Word and Google Docs): `Ctrl + H`
 
-Switch to the virtual desktop on the left or right:
+Pick an arrow key with this shortcut to quickly highlight a whole word or paragraph: `Shift + Ctrl + Arrow`
 
-```
-Win + Ctrl + [Left or Right]
-```
+Highlight everything from the cursor to the beginning or end of the line: `Shift + Home / End`
 
-Show All Open Desktops:
+Delete the word to the right of the cursor: `Ctrl + Del`
 
-```
-WIN + Tab
-```
+## Keyboard Shortcuts for Web Browsers
 
-Close Current Virtual Desktop:
+Open a new tab: `Ctrl + T`
 
-```
-WIN + Ctrl + F4
-```
+Reopen the most recently closed tab: `Ctrl + Shift + T`
 
-Select noncontiguous items (like files or folders):
+Close the active tab: `Ctrl + W`
 
-```
-Ctrl + Click
-```
+Open the link in a new tab: `Ctrl + Link`
 
-A possible fix for when your screen is black:
+View your web browsing history: `Ctrl + H`
 
-```
-Win + Ctrl + Shift + B
-```
+View recent or active downloads: `Ctrl + J`
 
-Select every item between the first and last select items:
+Start a search using the default search engine: `Ctrl + E`
 
-```
-Shift + Click
-```
+Jump to the tab in that position from the left: `Ctrl + number`
 
-Permanently delete a file or folder (it skips the Recycle Bin):
+Open the options to delete browsing data: `Ctrl + Shift + Del`
 
-```
-Shift + Del
-```
+Go back or forward a page: `Alt + Left / Right`
 
-Switch to the last used window:
+Adjust the size of the text (scroll up with the mouse to increase the size): `Ctrl + Zoom`
 
-```
-Alt + Tab
-```
+Add `.com` to the end of the text in the address bar, and then visit the page: `Ctrl + Enter`
 
-Snap the active window to one side of the screen:
+Refresh the page, but skip the cache: `Ctrl + F5`
 
-```
-Win + [Arrow]
-```
+Refresh the page, and delete the cache: `Ctrl + Shift + R`
 
-Rename the selected file or folder:
-
-```
-F2
-```
-
-Open the Power User Menu:
-
-```
-Win + X
-```
-
-Open a new instance of that app:
-
-```
-Shift + Click Taskbar Icon
-```
-
-Launch that item from the taskbar:
-
-```
-Win + [number]
-```
-
-Make a new folder:
-
-```
-Ctrl + Shift + N
-```
-
-Open the Windows About page:
-
-```
-Win + Pause
-```
-
-# Keyboard Shortcuts for Screenshots
-
-Screenshot just the active window:
-
-```
-Alt + PrtScn
-```
-
-Auto-save full-screen screenshot to Pictures > Screenshots:
-
-```
-Win + PrtScn
-```
-
-Choose a part of the screen to make a screenshot:
-
-```
-Win + Shift + S
-```
-
-# Keyboard Shortcuts for Text Manipulation
-
-Bold the selected text:
-
-```
-Ctrl + B
-```
-
-Italicize the selected text:
-
-```
-Ctrl + i
-```
-
-Underline the selected text:
-
-```
-Ctrl + U
-```
-
-Insert a hyperlink into the selected text:
-
-```
-Ctrl + K
-```
-
-Open the Find and Replace tool (confirmed in MS Word and Google Docs):
-
-```
-Ctrl + H
-```
-
-Pick an arrow key with this shortcut to quickly highlight a whole word or paragraph:
-
-```
-Shift + Ctrl + [Arrow]
-```
-
-Highlight everything from the cursor to the beginning or end of the line:
-
-```
-Shift + [Home or End]
-```
-
-Delete the word to the right of the cursor:
-
-```
-Ctrl + Del
-```
-
-# Keyboard Shortcuts for Web Browsers
-
-Open a new tab:
-
-```
-Ctrl + T
-```
-
-Reopen the most recently closed tab:
-
-```
-Ctrl + Shift + T
-```
-
-Close the active tab:
-
-```
-Ctrl + W
-```
-
-Open the link in a new tab:
-
-```
-Ctrl + [Link]
-```
-
-View your web browsing history:
-
-```
-Ctrl + H
-```
-
-View recent or active downloads:
-
-```
-Ctrl + J
-```
-
-Start a search using the default search engine:
-
-```
-Ctrl + E
-```
-
-Jump to the tab in that position from the left (e.g., Ctrl + 4):
-
-```
-Ctrl + [number]
-```
-
-Open the options to delete browsing data:
-
-```
-Ctrl + Shift + Del
-```
-
-Go back or forward a page:
-
-```
-Alt + [Left or Right]
-```
-
-Adjust the size of the text (scroll up with the mouse to increase the size):
-
-```
-Ctrl + [Zoom]
-```
-
-Add .com to the end of the text in the address bar, and then visit the page:
-
-```
-Ctrl + Enter
-```
-
-Refresh the page, but skip the cache:
-
-```
-Ctrl + F5
-```
-
-Open LinkedIn (or Teams, Word Online):
-
-```
-Ctrl + Shift + Alt + Win + L
-```
-
-# Windows Shortcuts in Run Command
+## Windows Shortcuts in Run Command
 
 - The quickest way to access the Run command window is to use the keyboard shortcut `Windows + R`
 
@@ -465,7 +203,7 @@ Ctrl + Shift + Alt + Win + L
 | `shutdown -a`         | This command will cancel the scheduled shutdown for one time                     |
 | `shutdown /r /fw`     | Bios Login from windows                                                          |
 
-# Create God Mode Folder
+## Create God Mode Folder
 
 create a new folder on your desktop with this exact name (copy and paste it):
 `GodMode.{ED7BA470-8E54-465E-825C-99712043E01C}`

@@ -28,7 +28,6 @@ tags:
 | `N`                  | Insert New Card            |
 | `,/./</>`            | Move Card to Adjacent List |
 
-
 ### General II
 
 | Shortcut    | Action                |
@@ -47,7 +46,6 @@ tags:
 | `Ctrl` `C`  | Copy Card             |
 | `Ctrl` `V`  | Paste Card            |
 | `Ctrl` `X`  | Move Card             |
-
 
 ## Also see
 

@@ -25,7 +25,6 @@ tags:
 | `Ctrl` `Alt` `O`          | Search for a document, folder, or conversation              |
 | `Ctrl` `Alt` `Left/Right` | Move between tabs in the desktop app                        |
 
-
 ### Style Shortcuts
 
 | Shortcut           | Action                                   |
@@ -41,7 +40,6 @@ tags:
 | `Ctrl` `Alt` `3`   | Small heading style                      |
 | `Ctrl` `Shift` `L` | Bulleted list style                      |
 | `Ctrl` `Alt` `K`   | Code block style                         |
-
 
 ### Editing Shortcuts
 
@@ -64,7 +62,6 @@ tags:
 | `Ctrl` `Alt` `S`    | Finish edit session            |
 | `Ctrl` `Shift` `A`  | Create an anchor link          |
 
-
 ### Spreadsheets
 
 | Shortcut                  | Action                                                       |
@@ -83,8 +80,7 @@ tags:
 | `Ctrl` `:`                | Insert today's date                                          |
 | `Alt` `Enter`             | Hard return within a cell                                    |
 
-
 ## Also see
 
 - [Keyboard shortcuts for Quip](https://www.quipsupport.com/hc/en-us/articles/210436306-What-are-Quip-s-keyboard-shortcuts-)
-  _(www.quipsupport.com)_
+  _(<www.quipsupport.com>)_

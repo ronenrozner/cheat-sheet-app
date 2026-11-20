@@ -73,7 +73,6 @@ tags:
 | `Ctrl` `,`     | Preferences                |
 | `Space`        | Hold for view tool         |
 
-
 ### Pixel Persona
 
 | Shortcut | Action                      |
@@ -92,7 +91,6 @@ tags:
 | `M`      | Cycle marquees              |
 | `,`      | Cycle split view            |
 | `.`      | Reset selection box         |
-
 
 ### Modifiers and Layer Control
 
@@ -119,7 +117,6 @@ tags:
 | `Alt`    | Vector drawing tools - sets node to sharp for creating cusps           |
 | `Ctrl`   | Vector drawing tools - temporarily switches to node editing from pen   |
 
-
 ### Advanced Text
 
 | Shortcut                    | Action                   |
@@ -138,7 +135,6 @@ tags:
 | `Ctrl` `Alt` `Shift` `Down` | Precise lower baseline   |
 | `Ctrl` `Alt` `Down`         | Precise increase leading |
 | `Ctrl` `Alt` `Up`           | Precise decrease leading |
-
 
 ## Also see
 

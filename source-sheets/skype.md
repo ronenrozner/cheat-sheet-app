@@ -29,7 +29,6 @@ tags:
 | `Ctrl` `R`          | Refresh the app                           |
 | `Ctrl` `T`          | Open themes                               |
 
-
 ### General II
 
 | Shortcut           | Action                                   |
@@ -49,7 +48,6 @@ tags:
 | `Ctrl` `S`         | Take a snapshot                          |
 | `Ctrl` `Shift` `H` | Hang up                                  |
 | `Ctrl` `Shift` `M` | Toggle mute                              |
-
 
 ## Also see
 

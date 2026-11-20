@@ -7,18 +7,17 @@ tags:
 ---
 
 
-## Getting Started 
+## Getting Started
 
-### Installation 
+### Installation
 
 ```bash
 curl -sS https://get.symfony.com/cli/installer | bash
 ```
-- [Doc Symfony Download](https://symfony.com/download) 
 
+- [Doc Symfony Download](https://symfony.com/download)
 
 ### Symfony CLI: Basic Commands
-
 
 | Command                         | Description                                   |
 |:--------------------------------|:----------------------------------------------|
@@ -29,8 +28,6 @@ curl -sS https://get.symfony.com/cli/installer | bash
 | `symfony server:start`          | Start server                                  |
 | `symfony server:stop`           | Stop server                                   |
 | `symfony serve -d`              | Run Symfony server in background              |
-
-
 
 ### Creating a New Symfony Project
 
@@ -45,9 +42,7 @@ curl -sS https://get.symfony.com/cli/installer | bash
 
 [Doc Symfony creating app](https://symfony.com/doc/current/setup.html#creating-symfony-applications) {.link-arrow}
 
-
-
-### Symfony Console Basic Usage 
+### Symfony Console Basic Usage
 
 | CMD                       | Description                                               |
 |:--------------------------|:----------------------------------------------------------|
@@ -66,7 +61,6 @@ curl -sS https://get.symfony.com/cli/installer | bash
 | `bin/console lint:twig <dir>`  | Lint Twig templates for syntax errors                  |
 | `bin/console lint:yaml <dir>`  | Lint YAML files for syntax errors                      |
 | `bin/console lint:xliff <dir>` | Lint XLIFF translation files                           |
-
 
 ### Debugging Commands
 
@@ -102,13 +96,9 @@ curl -sS https://get.symfony.com/cli/installer | bash
 | `bin/console importmap:outdated`      | List outdated importmap packages                   |
 | `bin/console importmap:audit`         | Check dependencies for vulnerabilities             |
 
-
-
-
-## ORM & Migration 
+## ORM & Migration
 
 ### Database Connection
-
 
 ```bash
 # MySQL 
@@ -120,24 +110,20 @@ DATABASE_URL="mysql://username:password@127.0.0.1:3307/db_name?serverVersion=X.Y
 # PostgreSQL 
 DATABASE_URL="postgresql://username:password@127.0.0.1:5432/db_name?serverVersion=X.Y.Z&charset=utf8"
 ```
+
 ----
 
-`username` : user of DBMS   
+`username` : user of DBMS
 
-`password` : password of DBMS   
+`password` : password of DBMS
 
-`127.0.0.1`:  `3306` MySQL `3307` MariaDB `5432` PostgreSQL   
- 
-`db_name` : name of data base   
+`127.0.0.1`:  `3306` MySQL `3307` MariaDB `5432` PostgreSQL
+
+`db_name` : name of data base
 
 `serverVersion` : to know server version <code>SHOW GLOBAL VARIABLE LIKE</code> `%version%` in your DBMS
 
-
-
-
 ### Doctrine Commands
-
-
 
 | CMD                                                                                                                                         | Description                              |
 |:--------------------------------------------------------------------------------------------------------------------------------------------|:-----------------------------------------|
@@ -153,13 +139,11 @@ DATABASE_URL="postgresql://username:password@127.0.0.1:5432/db_name?serverVersio
 
 ---
 
-You can run <code>php bin/console doctrine:schema:drop --force && php bin/console doctrine:schema:update --force && php bin/console doctrine:fixtures:load -n</code> to Load data fixtures & reset sequence to 0 
+You can run <code>php bin/console doctrine:schema:drop --force && php bin/console doctrine:schema:update --force && php bin/console doctrine:fixtures:load -n</code> to Load data fixtures & reset sequence to 0
 
 ----
 
 [Doc Symfony Database](https://symfony.com/doc/current/doctrine.html#configuring-the-database) {.link-arrow}
-
-
 
 ### Migration Commands
 
@@ -171,14 +155,13 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `bin/console doctrine:migration:status`                             | Show status of migrations (pending, executed)                       |
 | `bin/console doctrine:migration:diff`                               | Compare current schema with the database and generate migration SQL |
 
-
 ## Symfony Maker
 
 ### Maker-Bundle List
 
 | Command                      | Description                                                                                          |
 |:-----------------------------|:-----------------------------------------------------------------------------------------------------|
-| `bin/console list make `     | List all make commands available                                                                     |
+| `bin/console list make`     | List all make commands available                                                                     |
 | `make:auth`                  | Create a Guard authenticator of different flavors                                                    |
 | `make:command`               | Create a new console command class                                                                   |
 | `make:controller`            | Create a new controller class                                                                        |
@@ -210,13 +193,11 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `make:voter`                 | Create a new security voter class                                                                    |
 | `make:webhook`               | Create a new Webhook                                                                                 |
 
-
 [Doc Symfony Maker Bundle](https://symfony.com/bundles/SymfonyMakerBundle/current/index.html)   {.link-arrow}
 
 ## Controller Basics
 
 ### Route Attributes and Descriptions
-
 
 `use Symfony\Component\Routing\Attribute\Route;`
 
@@ -251,9 +232,7 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `$form->isSubmitted()`           | Check if the form was submitted |
 | `$form->isValid()`               | Check if the form is valid      |
 
-
 ## Form Type : [Doc Symfony Form types](https://symfony.com/doc/current/reference/forms/types.html)  
-
 
 ### Form Fields: Text Fields
 
@@ -268,7 +247,6 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `TelType`      | A tel (phone number) input field        |
 | `UuidType`     | A UUID field                            |
 
-
 ### Form Fields: Numeric Fields
 
 | Type           | Description                                |
@@ -278,8 +256,6 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `NumberType`   | A number field                             |
 | `PercentType`  | A number field for percentages             |
 | `RangeType`    | A range input field (slider)               |
-
-
 
 ### Form Fields: Choice Fields
 
@@ -294,16 +270,12 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `TimezoneType` | Choose a timezone                       |
 | `CurrencyType` | Choose a currency                       |
 
-
-
 ### Form Fields: Symfony UX Fields
 
 | Type            | Description                        |
 |:----------------|:-----------------------------------|
 | `CropperType`   | A Cropper.js image cropper field   |
 | `DropzoneType`  | A Dropzone file upload field       |
-
-
 
 ### Form Fields: Date and Time Fields
 
@@ -316,8 +288,6 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `BirthdayType`     | A date field for birthdays  |
 | `WeekType`         | Select a year and week      |
 
-
-
 ### Form Fields: Other Fields
 
 | Type           | Description                         |
@@ -327,8 +297,6 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `RadioType`    | A radio button field                |
 | `HiddenType`   | A hidden field                      |
 
-
-
 ### Form Fields: Field Groups
 
 | Type              | Description                                                |
@@ -336,12 +304,10 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `CollectionType`  | A group of fields that can be added or removed             |
 | `RepeatedType`    | A field that is repeated (e.g., password confirmation)     |
 
-
-
 ## Validation Attributes and Descriptions :  [Doc Symfony Validation](https://symfony.com/doc/current/validation.html)
 
-
 ### General Constraints
+
 | Attribute                  | Description                                       |
 |:---------------------------|:--------------------------------------------------|
 | `#[Assert\NotBlank]`       | Value is not an empty string/array, false or null |
@@ -351,6 +317,7 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `#[Assert\Type('string')]` | Value is of a specific type                       |
 
 ### Validation: Comparison Constraints
+
 | Attribute                           | Description                                       |
 |:------------------------------------|:--------------------------------------------------|
 | `#[Assert\<Not>EqualTo('Foo')]`     | Value is (not) equal to another value             |
@@ -358,8 +325,9 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `#[Assert\LessThan<OrEqual>(5)]`    | Value is less than (or equal to) another value    |
 | `#[Assert\GreaterThan<OrEqual>(5)]` | Value is greater than (or equal to) another value |
 | `#[Assert\Range(min: 2, max: 10)]`  | Number or DateTime object is within a range       |
- 
+
 ### Validation: String Constraints
+
 | Attribute                          | Description                                           |
 |:-----------------------------------|:------------------------------------------------------|
 | `#[Assert\Length(2, 10)]`          | String is between `<min>` and `<max>` characters long |
@@ -371,8 +339,8 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `#[Assert\Uuid]`                   | String is a valid UUID                                |
 | `#[Assert\CssColor]`               | String is a valid CSS color                           |
 
-
 ### Validation: Date and Time Constraints
+
 | Attribute            | Description                                       |
 |:---------------------|:--------------------------------------------------|
 | `#[Assert\Date]`     | Value is a valid date string in `Y-m-d` format    |
@@ -381,6 +349,7 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `#[Assert\Timezone]` | Value is a valid timezone identifier              |
 
 ### Validation: Password Constraints
+
 | Attribute                          | Description                                 |
 |:-----------------------------------|:--------------------------------------------|
 | `#[Assert\UserPassword]`           | String is the authenticated user's password |
@@ -388,6 +357,7 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `#[Assert\PasswordStrength]`       | Password has sufficient entropy             |
 
 ### Validation: Financial and Other Number Constraints
+
 | Attribute              | Description                                      |
 |:-----------------------|:-------------------------------------------------|
 | `#[Assert\Bic]`        | Value is a valid Business Identifier Code (BIC)  |
@@ -397,51 +367,25 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `#[Assert\Iban]`       | Value is a valid IBAN                            |
 | `#[Assert\Isbn]`       | Value is a valid ISBN                            |
 
-
 ### Validation: File Constraints
+
 | Attribute         | Description                                     |
 |:------------------|:------------------------------------------------|
 | `#[Assert\File]`  | Value is a valid file path or File object       |
 | `#[Assert\Image]` | Same as File, but only accepts image MIME types |
 
-
 ### Validation: Number Constraints
+
 | Attribute                    | Description                 |
 |:-----------------------------|:----------------------------|
 | `#[Assert\Positive<OrZero>]` | Value is positive (or zero) |
 | `#[Assert\Negative<OrZero>]` | Value is negative (or zero) |
 
-
 ### Validation: Choice Constraints
+
 | Attribute                            | Description                               |
 |:-------------------------------------|:------------------------------------------|
 | `#[Assert\Choice(['A', 'B', 'C'])]`  | Value is one of the specified choices     |
 | `#[Assert\Country]`                  | Value is a valid ISO 3166-1 country code  |
 | `#[Assert\Language]`                 | Value is a valid two-letter language code |
 | `#[Assert\Locale]`                   | Value is a valid locale identifier        |
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

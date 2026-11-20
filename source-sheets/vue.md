@@ -10,7 +10,6 @@ tags:
 
 > The ultimate reference for mastering Vue 3.
 
-
 ## ⚙️ 1. Setup
 
 ### CDN (Quick Start)
@@ -26,6 +25,7 @@ tags:
   }).mount("#app");
 </script>
 ```
+
 ### Vite + Vue
 
 ```bash
@@ -35,17 +35,15 @@ npm install
 npm run dev
 ```
 
-
 ## 🧠 2. App Structure
 
-```
+```shell
 src/
 ├─ components/
 ├─ views/
 ├─ App.vue
 ├─ main.js
 ```
-
 
 ## 📦 3. Data, Methods, Template
 
@@ -67,7 +65,6 @@ methods: {
 <h1>{{ message }}</h1>
 <button @click="increment">+</button>
 ```
-
 
 ## 🧰 4. Directives
 
@@ -91,7 +88,6 @@ methods: {
 </ul>
 ```
 
-
 ## 🪝 5. Lifecycle Hooks
 
 ```js
@@ -101,14 +97,12 @@ updated() {},
 unmounted() {}
 ```
 
-
 ## 🎯 6. Events
 
 ```html
 <button @click="sayHi">Click</button>
 <input @keyup.enter="submit" />
 ```
-
 
 ## 🔁 7. Computed & Watch
 
@@ -125,7 +119,6 @@ watch: {
 }
 ```
 
-
 ## 🧱 8. Components
 
 ### Register + Use
@@ -140,7 +133,6 @@ app.component("Greeting", {
 ```html
 <Greeting name="Sumangal" />
 ```
-
 
 ## 🔗 9. Props & Emits
 
@@ -162,7 +154,6 @@ props: {
 this.$emit("custom-event", payload);
 ```
 
-
 ## 🔄 10. v-model with Components
 
 ```js
@@ -176,7 +167,6 @@ emits: ['update:modelValue']
   @input="$emit('update:modelValue', $event.target.value)"
 />
 ```
-
 
 ## ⚒ 11. Composition API
 
@@ -194,7 +184,6 @@ export default {
   }
 };
 ```
-
 
 ## 🌐 12. Vue Router
 
@@ -231,7 +220,6 @@ const app = createApp(App);
 app.use(router).mount("#app");
 ```
 
-
 ## 📦 13. Pinia (Vuex Alternative)
 
 ```bash
@@ -258,7 +246,6 @@ const counter = useCounterStore();
 counter.increment();
 ```
 
-
 ## 🎨 14. Slots
 
 ```html
@@ -271,7 +258,6 @@ counter.increment();
 <!-- Scoped -->
 <slot :user="user"></slot>
 ```
-
 
 ## 🧪 15. Testing
 
@@ -291,7 +277,6 @@ test("renders", () => {
 });
 ```
 
-
 ## 🧼 16. Best Practices
 
 * Use `ref()` for primitives, `reactive()` for objects
@@ -300,13 +285,11 @@ test("renders", () => {
 * Always define `key` in `v-for`
 * Use slots for flexible composition
 
-
 ## 🛠 17. Dev Tools
 
 * 🧩 [Vue DevTools](https://devtools.vuejs.org/)
 * 🧠 [Volar](https://github.com/vuejs/language-tools) for VSCode
 * ⚡ [Vite](https://vitejs.dev) for fast dev environment
-
 
 ## 📚 18. Official Resources
 
@@ -314,4 +297,3 @@ test("renders", () => {
 * 🧭 [Router Docs](https://router.vuejs.org)
 * 📦 [Pinia Docs](https://pinia.vuejs.org)
 * 🧪 [Composition API FAQ](https://vuejs.org/guide/extras/composition-api-faq.html)
-

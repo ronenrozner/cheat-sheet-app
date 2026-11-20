@@ -25,7 +25,6 @@ tags:
 | `Ctrl` `F`         | Opens the find bar, use esc to close it                                                          |
 | `Ctrl` `;`         | Sets the selected date/datetime field to now                                                     |
 
-
 ### Grid View
 
 | Shortcut                  | Action                                                                                                  |
@@ -45,13 +44,11 @@ tags:
 | `Shift` `Enter`           | Insert a record below the selected cell                                                                 |
 | `Enter`                   | Edit the selected cell                                                                                  |
 
-
 ### Gallery View
 
 | Shortcut         | Action                    |
 | ---------------- | ------------------------- |
 | `Ctrl` `Up/Down` | Scroll to edge of gallery |
-
 
 ### Kanban View
 
@@ -64,7 +61,6 @@ tags:
 | `Ctrl` `Up`    | Scroll all stacks to the top                  |
 | `Ctrl` `Down`  | Scroll all stacks to the bottom               |
 
-
 ### Expanded Record
 
 | Shortcut           | Action                                                       |
@@ -72,7 +68,6 @@ tags:
 | `Ctrl` `Shift` `<` | Move to the previous record while viewing an expanded record |
 | `Ctrl` `Shift` `>` | Move to the next record while viewing an expanded record     |
 | `Esc`              | Close expanded record                                        |
-
 
 ## Also see
 

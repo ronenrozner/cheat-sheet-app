@@ -14,19 +14,19 @@ tags:
 Start a new session
 
 ```shell script
-$ tmux
+tmux
 ```
 
 Start a new named session
 
 ```shell script
-$ tmux new -s myname
+tmux new -s myname
 ```
 
 Show all sessions
 
 ```shell script
-$ tmux ls
+tmux ls
 ```
 
 ### Attach session
@@ -34,13 +34,13 @@ $ tmux ls
 Attach to last session
 
 ```shell script
-$ tmux a
+tmux a
 ```
 
 Attach to named
 
 ```shell script
-$ tmux a -t myname
+tmux a -t myname
 ```
 
 ### Kill session
@@ -48,25 +48,25 @@ $ tmux a -t myname
 Kill a session by name
 
 ```shell script
-$ tmux kill-ses -t myname
+tmux kill-ses -t myname
 ```
 
 Kill sessions but the current
 
 ```shell script
-$ tmux kill-ses -a
+tmux kill-ses -a
 ```
 
 Kill sessions but 'myname'
 
 ```shell script
-$ tmux kill-ses -a -t myname
+tmux kill-ses -a -t myname
 ```
 
 ### Tmux help
 
 ```shell script
-$ tmux info
+tmux info
 ```
 
 ### Config
@@ -74,13 +74,13 @@ $ tmux info
 Reload config
 
 ```shell script
-$ tmux source-file ~/.tmux.conf
+tmux source-file ~/.tmux.conf
 ```
 
 Show config
 
 ```shell script
-$ tmux show-options -g
+tmux show-options -g
 ```
 
 ### Copy Mode
@@ -104,7 +104,6 @@ For tmux version 3.5a on macOS 15.3.1 Sequoia, "Copy Mode" functions a bit diffe
 
 ---
 
-
 Mainly works like selecting text in [Vim](/vim#motions)
 
 ## Tmux shortcuts
@@ -115,16 +114,12 @@ Mainly works like selecting text in [Vim](/vim#motions)
 | ------------ | ------------------ |
 | `Ctrl+b` `?` | List all shortcuts |
 
-
-  
-
-
 ---
 
 Show every session, window, pane, etc.
 
 ```shell script
-$ tmux info
+tmux info
 ```
 
 ### Panes (Splits)
@@ -143,7 +138,6 @@ $ tmux info
 | `Ctrl+b` `q`           | Show numbers       |
 | `Ctrl+b` `q` `0`...`9` | Go to # pane       |
 
-
 ### Window (Tabs)
 
 | -                    | -                    |
@@ -159,7 +153,6 @@ $ tmux info
 | `Ctrl+b` `&`         | Close window         |
 | `Ctrl+b` `0`...`9`   | Go to # window       |
 
-
 ### Session (Set of Windows)
 
 | -                    | -                              |
@@ -169,7 +162,6 @@ $ tmux info
 | `Ctrl+b` `$`         | Rename session                 |
 | `Ctrl+b` `(` _/_ `)` | Previous/Next session          |
 
-
 ## Tmux Command Mode
 
 ### Usage
@@ -177,7 +169,6 @@ $ tmux info
 | Command      | Description        |
 | ------------ | ------------------ |
 | `Ctrl+b` `:` | Enter command mode |
-
 
 ### Resizing
 

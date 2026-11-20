@@ -19,7 +19,6 @@ tags:
 | `Shift` `P`        | Preview                 |
 | `Ctrl` `Shift` `S` | Save and Preview        |
 
-
 ### History
 
 | Shortcut           | Action                |
@@ -28,7 +27,6 @@ tags:
 | `Ctrl` `Shift` `Z` | Redo                  |
 | `Ctrl` `[`         | Go to previous canvas |
 | `Ctrl` `]`         | Go to next canvas     |
-
 
 ### Edit
 
@@ -41,7 +39,6 @@ tags:
 | `Ctrl` `D`  | Duplicate  |
 | `Backspace` | Delete     |
 
-
 ### Grid
 
 | Shortcut   | Action                                |
@@ -51,7 +48,6 @@ tags:
 | `Ctrl` `;` | Toggle custom guides                  |
 | `Ctrl` `L` | Toggle smart guides                   |
 | `Alt`      | Toggle snap to grid on drag or resize |
-
 
 ### View
 
@@ -66,7 +62,6 @@ tags:
 | `Ctrl` `Right` | Toggle right pane                                                            |
 | `Ctrl` `Left`  | Toggle left pane                                                             |
 | `Space`        | Pan canvas while keydown                                                     |
-
 
 ### Item
 
@@ -86,14 +81,12 @@ tags:
 | `I`                   | Insert interaction area                   |
 | `Enter`               | Enter selected container                  |
 
-
 ### Group
 
 | Shortcut           | Action           |
 | ------------------ | ---------------- |
 | `Ctrl` `G`         | Group selected   |
 | `Ctrl` `Shift` `G` | Ungroup selected |
-
 
 ### States Preview
 
@@ -102,7 +95,6 @@ tags:
 | `Space`  | Play or pause state transition |
 | `.`      | Forward state transition       |
 | `,`      | Rewind state transition        |
-
 
 ## Also see
 

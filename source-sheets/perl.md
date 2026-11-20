@@ -7,7 +7,7 @@ intro: The perl quick reference cheat sheet that aims at providing help on writi
 
 ### Unix and Linux Installation
 
-- Open a Web browser and go to https://www.perl.org/get.html.
+- Open a Web browser and go to <https://www.perl.org/get.html>.
 
 - Follow the link to download zipped source code available for Unix/Linux.
 
@@ -24,7 +24,7 @@ $make install
 
 ### Windows Installation
 
-- Follow the link for the Strawberry Perl installation on Windows http://strawberryperl.com
+- Follow the link for the Strawberry Perl installation on Windows <http://strawberryperl.com>
 
 - Download either 32bit or 64bit version of installation.
 
@@ -34,7 +34,7 @@ $make install
 
 ### Macintosh Installation
 
-- Open a Web browser and go to https://www.perl.org/get.html.
+- Open a Web browser and go to <https://www.perl.org/get.html>.
 
 - Follow the link to download zipped source code available for Mac OS X.
 
@@ -586,18 +586,18 @@ $b = 15;
 # for even number
 if($a % 2 == 0 )
 {
-	printf "Even Number";
+ printf "Even Number";
 }
 
 # if-else condition to check
 # for even number or odd number
 if($b % 2 == 0 )
 {
-	printf "\nEven Number";
+ printf "\nEven Number";
 }
 else
 {
-	printf "\nOdd Number";
+ printf "\nOdd Number";
 }
 ```
 
@@ -626,7 +626,7 @@ print "$name is  - $status\n";
 print("For Loop:\n");
 for ($count = 1 ; $count <= 3 ; $count++)
 {
-	print "GeeksForGeeks\n"
+ print "GeeksForGeeks\n"
 }
 ```
 
@@ -645,7 +645,7 @@ for ($count = 1 ; $count <= 3 ; $count++)
 print("For-each Loop:\n");
 foreach $word (@data)
 {
-	print ("$word ");
+ print ("$word ");
 }
 
 ```
@@ -664,8 +664,8 @@ $count = 3;
 print("While Loop:\n");
 while ($count >= 0)
 {
-	$count = $count - 1;
-	print "GeeksForGeeks\n";
+ $count = $count - 1;
+ print "GeeksForGeeks\n";
 }
 
 print("\ndo...while Loop:\n");
@@ -674,8 +674,8 @@ $a = 10;
 # do..While loop
 do {
 
-	print "$a ";
-	$a = $a - 1;
+ print "$a ";
+ $a = $a - 1;
 } while ($a > 0);
 
 ```
@@ -698,18 +698,18 @@ package student;
 sub student_data
 {
 
-	# shift will take package name 'student'
-	# and assign it to variable 'class'
-	my $class_name = shift;
-	my $self = {
-				'StudentFirstName' => shift,
-				'StudentLastName' => shift
-			};
-	# Using bless function
-	bless $self, $class_name;
+ # shift will take package name 'student'
+ # and assign it to variable 'class'
+ my $class_name = shift;
+ my $self = {
+    'StudentFirstName' => shift,
+    'StudentLastName' => shift
+   };
+ # Using bless function
+ bless $self, $class_name;
 
-	# returning object from constructor
-	return $self;
+ # returning object from constructor
+ return $self;
 }
 
 # Object creating and constructor calling
@@ -732,7 +732,7 @@ print "$Data->{'StudentLastName'}\n";
 # defining subroutine
 sub ask_user
 {
-	print "Hello Geeks!\n";
+ print "Hello Geeks!\n";
 }
 
 # calling subroutine
@@ -801,14 +801,14 @@ $a = "GEEKSFORGEEKS";
 # its found in $a
 if ($a =~ m[GEEKS])
 {
-	print "Match Found\n";
+ print "Match Found\n";
 }
 
 # Prints match not found
 # if its not found in $a
 else
 {
-	print "Match Not Found\n";
+ print "Match Not Found\n";
 }
 ```
 
@@ -839,15 +839,15 @@ my $filename = 'C:\Users\GeeksForGeeks\GFG.txt';
 if(-e $filename)
 {
 
-	# If File exists
-	print("File $filename exists\n");
+ # If File exists
+ print("File $filename exists\n");
 }
 
 else
 {
 
-	# If File doesn't exists
-	print("File $filename does not exists\n");
+ # If File doesn't exists
+ print("File $filename does not exists\n");
 }
 ```
 
@@ -867,7 +867,7 @@ $Excelsheet->write( "B1", "Next_Column" );
 $Excelbook->close;
 ```
 
-### Reading from an Excel File:
+### Reading from an Excel File
 
 ```perl
 use 5.016;

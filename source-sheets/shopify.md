@@ -19,7 +19,6 @@ tags:
 | `M` `E`     | Your profile            |
 | `O` `S`     | Open the store switcher |
 
-
 ### Adding Items
 
 | Shortcut | Action         |
@@ -32,7 +31,6 @@ tags:
 | `A` `B`  | Add blog post  |
 | `A` `L`  | Add blog       |
 | `A` `G`  | Add page       |
-
 
 ### Admin Panel I
 
@@ -50,7 +48,6 @@ tags:
 | `G` `W` `T` | Go to online store, themes     |
 | `G` `W` `D` | Go to online store, domains    |
 | `G` `T` `L` | Go to settings, locations      |
-
 
 ### Admin Panel II
 
@@ -70,7 +67,6 @@ tags:
 | `G` `P` `T` | Go to products, transfers      |
 | `G` `P` `C` | Go to products, collections    |
 
-
 ### Admin Panel III
 
 | Shortcut    | Action                        |
@@ -86,7 +82,6 @@ tags:
 | `G` `S` `A` | Go to settings, account       |
 | `G` `S` `T` | Go to settings, point of sale |
 | `G` `S` `B` | Go to settings, billing       |
-
 
 ## Also see
 

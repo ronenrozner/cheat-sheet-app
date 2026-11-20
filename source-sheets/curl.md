@@ -24,7 +24,6 @@ tags:
 - SMTP
 - etc...
 
-
 ---
 
 - [Curl GitHub source repository](https://github.com/curl/curl) _(github.com)_
@@ -134,7 +133,7 @@ $ curl -v --include \
 ### Prettify json output for curl response
 
 ```bash
-$ curl -XGET http://${elasticsearch_ip}:9200/_cluster/nodes | python -m json.tool
+curl -XGET http://${elasticsearch_ip}:9200/_cluster/nodes | python -m json.tool
 ```
 
 ### CURL POST
@@ -223,21 +222,21 @@ Download a series of files (output `foo_file1.webp`, `foo_file2.webp...bar_file1
 ### Redirect output to file
 
 ```bash
-$ curl http://url/file > file
+curl http://url/file > file
 ```
 
 ### Basic Authentication
 
 ```bash
-$ curl --user username:password http://example.com/
-$ curl -u username:password http://example.com/
+curl --user username:password http://example.com/
+curl -u username:password http://example.com/
 ```
 
 ### Write to file instead of stdout
 
 ```bash
-$ curl -o file http://url/file
-$ curl --output file http://url/file
+curl -o file http://url/file
+curl --output file http://url/file
 ```
 
 ### Download header information
@@ -250,14 +249,14 @@ $ curl -I url
 ### Write output to a file named remote_file
 
 ```bash
-$ curl -o file http://url/file
-$ curl --output file http://url/file
+curl -o file http://url/file
+curl --output file http://url/file
 ```
 
 ### Execute remote script
 
 ```bash
-$ curl -s http://url/myscript.sh
+curl -s http://url/myscript.sh
 ```
 
 ### Configuration file

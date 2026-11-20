@@ -19,7 +19,6 @@ tags:
 | `L`      | Link       |
 | `Space`  | Pan Canvas |
 
-
 ### Graphics
 
 | Shortcut          | Action    |
@@ -32,7 +31,6 @@ tags:
 | `Cmd` `G`         | Group     |
 | `Cmd` `Shift` `G` | Ungroup   |
 
-
 ### Layout
 
 | Shortcut            | Action         |
@@ -43,14 +41,12 @@ tags:
 | `Cmd` `Opt` `Up`    | Move Forward   |
 | `Cmd` `Opt` `Down`  | Move Backward  |
 
-
 ### Components
 
 | Shortcut          | Action             |
 | ----------------- | ------------------ |
 | `Cmd` `K`         | Create from Design |
 | `Cmd` `Shift` `K` | Create from Code   |
-
 
 ### Text
 
@@ -60,7 +56,6 @@ tags:
 | `Cmd` `I` | Italic          |
 | `Cmd` `U` | Underline       |
 | `Cmd` `T` | Select Typeface |
-
 
 ### Editing
 
@@ -78,7 +73,6 @@ tags:
 | `Cmd` `Shift` `A`        | Select All Siblings |
 | `Cmd` `Opt` `A`          | Select All Children |
 
-
 ### View
 
 | Shortcut   | Action                |
@@ -91,7 +85,6 @@ tags:
 | `Cmd` `0`  | Zoom to 100%          |
 | `Ctrl` `R` | Show Rulers           |
 
-
 ### Window
 
 | Shortcut          | Action   |
@@ -100,7 +93,6 @@ tags:
 | `Cmd` `Shift` `1` | Welcome  |
 | `Cmd` `P`         | Preview  |
 
-
 ## Also see
 
-- [Keyboard shortcuts for Framer X](https://www.framer.com/support/using-framer-x/shortcuts/) _(www.framer.com)_
+- [Keyboard shortcuts for Framer X](https://www.framer.com/support/using-framer-x/shortcuts/) _(<www.framer.com>)_

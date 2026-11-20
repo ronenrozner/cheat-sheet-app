@@ -20,7 +20,6 @@ tags:
 | `Cmd` `K`         | Open command menu |
 | `?`               | Shortcuts         |
 
-
 ### Global Action
 
 | Shortcut                   | Action                   |
@@ -28,7 +27,6 @@ tags:
 | `Ctrl` `Shift` `A`         | Quick add                |
 | `Cmd` `Shift` `O`          | Show or hide mini window |
 | `Cmd` `Option` `Shift` `P` | Start or abandon pomo    |
-
 
 ### Navigation
 
@@ -46,7 +44,6 @@ tags:
 | `G` then `B`              | Go to Summary      |
 | `G` then `G`              | Go to Trash        |
 
-
 ### Task
 
 | Shortcut         | Action         |
@@ -54,7 +51,6 @@ tags:
 | `Cmd` `N`        | Add task       |
 | `Return`         | Add task below |
 | `Shift` `Return` | Add subtask    |
-
 
 ### Quick Add
 
@@ -65,7 +61,6 @@ tags:
 | `#`      | Set tag for the task.      |
 | `~/^`    | Add/move task to list.     |
 | `@`      | Assigned task to a member  |
-
 
 ### Edit Tasks
 
@@ -83,7 +78,6 @@ tags:
 | `Ctrl` `2`        | Set medium priority |
 | `Ctrl` `3`        | Set high priority   |
 
-
 ### Switch Views
 
 | Shortcut     | Action        |
@@ -96,7 +90,6 @@ tags:
 | `M` / `3`    | Month View    |
 | `T`          | Back to Today |
 
-
 ### Sticky Note
 
 | Shortcut          | Action              |
@@ -107,7 +100,6 @@ tags:
 | `Cmd` `Opt` `↑`   | Arrange by Top      |
 | `Cmd` `Opt` `←`   | Arrange by Left     |
 | `Cmd` `Opt` `→`   | Arrange by Right    |
-
 
 ## Keyboard Shortcuts (Windows)
 
@@ -128,7 +120,6 @@ tags:
 | `Ctrl` `2`         | Set tomorrow             |
 | `Ctrl` `3`         | Set next week            |
 
-
 ### General II
 
 | Shortcut         | Action                       |
@@ -146,7 +137,6 @@ tags:
 | `Ctrl` `Alt` `A` | Open the assigned to me list |
 | `Ctrl` `Alt` `1` | Open the inbox               |
 | `Ctrl` `Alt` `C` | Open completed tasks         |
-
 
 ## Also see
 

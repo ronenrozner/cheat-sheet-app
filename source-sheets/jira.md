@@ -27,7 +27,6 @@ tags:
 | `Ctrl` `Alt` `S`             | Form Submit                      |
 | `Ctrl` `Alt` <code>\`</code> | Cancel Form                      |
 
-
 ### Agile Shortcuts
 
 | Shortcut | Action                        |
@@ -48,7 +47,6 @@ tags:
 | `E`      | Edit Issue                    |
 | `Z`      | Projector Mode                |
 
-
 ### Issue Actions and Navigator Shortcuts
 
 | Shortcut | Action                 |
@@ -68,7 +66,6 @@ tags:
 | `L`      | Edit Issue Labels      |
 | `S`      | Share Issue            |
 | `.`      | Operations dialog box  |
-
 
 ## Also see
 

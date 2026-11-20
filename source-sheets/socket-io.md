@@ -599,14 +599,14 @@ server.OnEvent("/", "file", func(s socketio.Conn, data []byte) {
 
 ## Best Practices
 
-# Implement reconnection with exponential backoff on the client.
+# Implement reconnection with exponential backoff on the client
 
-# Sanitize and validate all data on both sides.
+# Sanitize and validate all data on both sides
 
-# Use TLS in production and rotate authentication tokens frequently.
+# Use TLS in production and rotate authentication tokens frequently
 
-# Separate concerns with namespaces and rooms.
+# Separate concerns with namespaces and rooms
 
-# Throttle high-frequency events and enable compression where possible.
+# Throttle high-frequency events and enable compression where possible
 
 > Official docs: [https://socket.io/docs/v4/](https://socket.io/docs/v4/)

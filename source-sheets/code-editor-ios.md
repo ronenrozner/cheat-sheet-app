@@ -34,7 +34,6 @@ tags:
 | `Cmd` `4`         | Toggle preview, in editor only                                |
 | `Cmd` `K`         | Clear scrollback, in terminal and playgrounds only            |
 
-
 ### General Shortcuts II
 
 | Shortcut                    | Action                                      |
@@ -61,7 +60,6 @@ tags:
 | `Ctrl` `E`                  | Move to the end of the current line         |
 | `Ctrl` `Shift` `E`          | Select to the end of the current line       |
 | `Ctrl` `K`                  | Delete to the end of the current line       |
-
 
 ## Also see
 

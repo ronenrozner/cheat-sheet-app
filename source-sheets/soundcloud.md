@@ -23,7 +23,6 @@ tags:
 | `G` `L`         | Navigate to likes    |
 | `G` `C`         | Navigate to library  |
 
-
 ### General II
 
 | Shortcut       | Action                    |
@@ -40,7 +39,6 @@ tags:
 | `G` `S`        | Navigate to stream        |
 | `G` `P`        | Navigate to profile       |
 | `Q`            | Show next up              |
-
 
 ## Also see
 

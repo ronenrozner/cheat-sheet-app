@@ -22,7 +22,6 @@ tags:
 | `D`      | Show or hide details pane                  |
 | `I`      | Show or hide activity pane                 |
 
-
 ### Select items
 
 | Shortcut        | Action                        |
@@ -39,7 +38,6 @@ tags:
 | `Shift` `A`     | Select all visible items      |
 | `Shift` `N`     | Clear all selections          |
 
-
 ### Move between items
 
 | Shortcut       | Action                                |
@@ -48,7 +46,6 @@ tags:
 | `Ctrl` `Up`    | Move up without changing selection    |
 | `Ctrl` `Left`  | Move left without changing selection  |
 | `Ctrl` `Right` | Move right without changing selection |
-
 
 ### Take action on selected items
 
@@ -64,7 +61,6 @@ tags:
 | `Ctrl` `Z`         | Undo last action                           |
 | `Ctrl` `Shift` `Z` | Redo last undone action                    |
 
-
 ### Create new items
 
 | Shortcut    | Action       |
@@ -76,7 +72,6 @@ tags:
 | `Shift` `F` | Folder       |
 | `Shift` `O` | Form         |
 
-
 ### Open menus
 
 | Shortcut | Action                      |
@@ -86,7 +81,6 @@ tags:
 | `F`      | Current folder actions menu |
 | `R`      | Sort menu                   |
 | `T`      | Settings menu               |
-
 
 ### Application actions
 
@@ -99,7 +93,6 @@ tags:
 | `M`         | Show last message               |
 | `/`         | Search your drive               |
 
-
 ### Preview mode actions
 
 | Shortcut | Action     |
@@ -108,7 +101,6 @@ tags:
 | `Space`  | Play/pause |
 | `+/=`    | Zoom in    |
 | `-`      | Zoom out   |
-
 
 ## Also see
 

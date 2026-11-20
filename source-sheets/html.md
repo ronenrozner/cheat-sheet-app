@@ -61,9 +61,8 @@ See: [The Paragraph element](https://developer.mozilla.org/en-US/docs/Web/HTML/E
 | --- | -------- | --------------------------------------------------------------- |
 |     | `href`   | The URL that the hyperlink points to                            |
 |     | `rel`    | Relationship of the linked URL                                  |
-|     | `target` | Link target location:   
-`_self`, `_blank`, `_top`, `_parent` |
-
+|     | `target` | Link target location:   |
+|`_self`, `_blank`, `_top`, `_parent` |  |  |
 
 See: [The \<a> Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attributes)
 
@@ -88,7 +87,6 @@ See: [The \<a> Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Ele
 |     | `width`   | Width of the image                       |
 |     | `height`  | Height of the image                      |
 |     | `loading` | How the browser should load              |
-
 
 See: [The Image Embed element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
 
@@ -132,8 +130,8 @@ You should only have one h1 on your page
 | `<div></div>`   | Division or Section of Page Content  |
 | `` | Section of text within other content |
 | `<p></p>`       | Paragraph of Text                    |
-| `  
-`          | Line Break                           |
+| `  |  |
+|`          | Line Break                           |
 | `<hr>`          | Basic Horizontal Line                |
 
 These are the tags used to divide your page up into sections
@@ -155,11 +153,11 @@ These are the tags used to divide your page up into sections
 #### ↓ Preview
 
 <iframe title="New York"
-    width="342"
-    height="306"
-    id="gmap_canvas"
-    src="https://maps.google.com/maps?q=2880%20Broadway,%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
-    scrolling="no">
+width="342"
+height="306"
+id="gmap_canvas"
+src="https://maps.google.com/maps?q=2880%20Broadway,%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
+scrolling="no">
 </iframe>
 
 See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)
@@ -286,8 +284,8 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 #### ↓ Preview
 
 <video controls="" width="100%">
-    <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-    Sorry, your browser doesn't support embedded videos.
+<source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+Sorry, your browser doesn't support embedded videos.
 </video>
 
 ### HTML5 Audio
@@ -304,7 +302,7 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 #### ↓ Preview
 
 <audio controls class="w-full"
-    src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"> Your browser does not support the
+src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"> Your browser does not support the
 audio element. </audio>
 
 ### HTML5 Ruby
@@ -318,8 +316,8 @@ audio element. </audio>
 #### ↓ Preview
 
 <ruby class="mt-4 text-center text-5xl">
-  汉 <rp>(</rp><rt>hàn</rt><rp>)</rp>
-  字 <rp>(</rp><rt>zì</rt><rp>)</rp>
+汉 <rp>(</rp><rt>hàn</rt><rp>)</rp>
+字 <rp>(</rp><rt>zì</rt><rp>)</rp>
 </ruby>
 
 ### HTML5 kdi
@@ -335,9 +333,9 @@ audio element. </audio>
 #### ↓ Preview
 
 <ul>
- <li>User <bdi>hrefs</bdi>: 60 points</li>
- <li>User <bdi>jdoe</bdi>: 80 points</li>
- <li>User <bdi>إيان</bdi>: 90 points</li>
+<li>User <bdi>hrefs</bdi>: 60 points</li>
+<li>User <bdi>jdoe</bdi>: 80 points</li>
+<li>User <bdi>إيان</bdi>: 90 points</li>
 </ul>
 
 ### HTML5 progress
@@ -354,7 +352,7 @@ audio element. </audio>
 <p>I Love <mark>CheatSheets.zip</mark></p>
 ```
 
-<p>I Love <mark>CheatSheets.zip</mark></p>
+<p>I Love ==CheatSheets.zip==</p>
 
 ## HTML Tables
 
@@ -479,19 +477,16 @@ See: [The Description List element](https://developer.mozilla.org/en-US/docs/Web
 #### ↓ Preview
 
 <form method="POST" action="api/login" style="padding: 20px;">
-    <label for="email">Email: </label> 
-    <input type="email" id="email" name="email" class="border border-slate-400 mt-2">
-      
+<label for="email">Email: </label>
+<input type="email" id="email" name="email" class="border border-slate-400 mt-2">
 
     <label for="pwd">Password: </label> 
     <input type="password" id="pwd" name="pwd" class="border border-slate-400 mt-2">
-      
 
     <input type="submit" value="Login" class="mt-2">
-      
 
-    <input type="checkbox" id="ck" name="ck" class="mt-2">
-    <label for="ck">Remember me</label> 
+<input type="checkbox" id="ck" name="ck" class="mt-2">
+<label for="ck">Remember me</label>
 </form>
 
 The HTML `<form>` element is used to collect and send information to an external source.
@@ -536,8 +531,8 @@ The HTML `<form>` element is used to collect and send information to an external
 #### ↓ Preview
 
 <form style="padding: 20px;">
-    <label for="username">Username:</label>
-    <input type="text" name="username" id="username" class="border border-slate-400">
+<label for="username">Username:</label>
+<input type="text" name="username" id="username" class="border border-slate-400">
 </form>
 
 See: [HTML input Tags](/html#html-input-tags)
@@ -551,7 +546,7 @@ See: [HTML input Tags](/html#html-input-tags)
 #### ↓ Preview
 
 <form style="padding: 20px;">
-    <textarea rows="2" cols="30" name="address" id="address" class="border border-slate-400"style="width: 100%"></textarea>
+<textarea rows="2" cols="30" name="address" id="address" class="border border-slate-400"style="width: 100%"></textarea>
 </form>
 
 Textarea is a multiple-line text input control
@@ -568,10 +563,10 @@ Textarea is a multiple-line text input control
 #### ↓ Preview
 
 <form style="padding: 20px;">
-    <input type="radio" name="gender" id="m">
-    <label for="m">Male</label>
-    <input type="radio" name="gender" id="f">
-    <label for="f">Female</label>
+<input type="radio" name="gender" id="m">
+<label for="m">Male</label>
+<input type="radio" name="gender" id="f">
+<label for="f">Female</label>
 </form>
 
 Radio buttons are used to let the user select exactly one
@@ -588,10 +583,10 @@ Radio buttons are used to let the user select exactly one
 #### ↓ Preview
 
 <form style="padding: 20px;">
-    <input type="checkbox" name="sports" id="soccer">
-    <label for="soccer">Soccer</label>
-    <input type="checkbox" name="sports" id="baseball">
-    <label for="baseball">Baseball</label>
+<input type="checkbox" name="sports" id="soccer">
+<label for="soccer">Soccer</label>
+<input type="checkbox" name="sports" id="baseball">
+<label for="baseball">Baseball</label>
 </form>
 
 Checkboxes allows the user to select one or more
@@ -610,12 +605,12 @@ Checkboxes allows the user to select one or more
 #### ↓ Preview
 
 <form style="padding: 20px">
-    <label for="city">City:</label>
-    <select name="city" id="city" class="border border-slate-400">
-        <option value="1">Sydney</option>
-        <option value="2">Melbourne</option>
-        <option value="3">Cromwell</option>
-    </select>
+<label for="city">City:</label>
+<select name="city" id="city" class="border border-slate-400">
+<option value="1">Sydney</option>
+<option value="2">Melbourne</option>
+<option value="3">Cromwell</option>
+</select>
 </form>
 
 A select box is a dropdown list of options
@@ -635,14 +630,14 @@ A select box is a dropdown list of options
 #### ↓ Preview
 
 <form style="padding: 20px">
-    <fieldset class="border border-slate-400" style="padding: 20px">
-        <legend>Your favorite monster</legend>
-        <input type="radio" id="kra" name="monster">
-        <label for="kra">Kraken</label>  
+<fieldset class="border border-slate-400" style="padding: 20px">
+<legend>Your favorite monster</legend>
+<input type="radio" id="kra" name="monster">
+<label for="kra">Kraken</label>
 
-        <input type="radio" id="sas" name="monster">
-        <label for="sas">Sasquatch</label>
-    </fieldset>
+<input type="radio" id="sas" name="monster">
+<label for="sas">Sasquatch</label>
+</fieldset>
 </form>
 
 ### Datalist tags(HTML5)
@@ -663,16 +658,16 @@ A select box is a dropdown list of options
 #### ↓ Preview
 
 <form style="padding: 20px">
-    <label for="myBrowser">Choose a browser:</label>
-    <input list="browsers" id="myBrowser" name="myBrowser" class="border border-slate-400"/>
-    <datalist id="browsers">
-      <option value="Chrome">
-      <option value="Firefox">
-      <option value="Internet Explorer">
-      <option value="Opera">
-      <option value="Safari">
-      <option value="Microsoft Edge">
-    </datalist>
+<label for="myBrowser">Choose a browser:</label>
+<input list="browsers" id="myBrowser" name="myBrowser" class="border border-slate-400"/>
+<datalist id="browsers">
+<option value="Chrome">
+<option value="Firefox">
+<option value="Internet Explorer">
+<option value="Opera">
+<option value="Safari">
+<option value="Microsoft Edge">
+</datalist>
 </form>
 
 ### Submit and Reset Buttons
@@ -689,10 +684,10 @@ A select box is a dropdown list of options
 #### ↓ Preview
 
 <form action="register.php" method="post" style="padding: 20px">
-    <label for="name">Name:</label>
-    <input type="text" name="name" id="name" class="border border-slate-400">
-    <input type="submit" value="Submit">
-    <input type="reset" value="Reset">
+<label for="name">Name:</label>
+<input type="text" name="name" id="name" class="border border-slate-400">
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
 </form>
 
 `Submit` the data to server; `Reset` to default values
@@ -735,7 +730,6 @@ The input tag is an empty element, identifying the particular type of field info
 |     | `multiple`              | Whether to allow [multiple](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/multiple) values                     |
 |     | `accept=""`             | Expected file type in [file](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file) upload controls            |
 
-
 Also see:
 [Attributes for the \<input> element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes)
 
@@ -776,8 +770,6 @@ Also see:
 |               |                           |
 | ------------- | ------------------------- |
 | `input:focus` | When its keyboard focused |
-
-See: [Input pseudo classes](/css#input-pseudo-classes)
 
 ## HTML meta Tags
 

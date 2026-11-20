@@ -9,7 +9,7 @@ tags:
 
 ## Networking and Infrastructure
 
-### Web Ports 
+### Web Ports
 
 | **Port**     | **Nom**          | **Description**             |
 |:-------------| :--------------- |:----------------------------|
@@ -54,8 +54,6 @@ tags:
 | `8086`   | InfluxDB   | Time Series Database InfluxDB             |
 | `9093`   | Prometheus | Prometheus Alertmanager Alert Management  |
 
-
-
 ## Data Management
 
 ### Data Base Ports
@@ -69,9 +67,6 @@ tags:
 | `27017`   | MongoDB              | MongoDB NoSQL Database                |
 | `11211`   | Memcached            | Memcached Memory Caching System       |
 | `6379`    | Redis                | Redis In-Memory Database              |
-
-
-
 
 ## Communication Services
 
@@ -99,7 +94,6 @@ tags:
 | `143`    | IMAP            | Internet Message Access Protocol |
 | `993`    | IMAPS           | IMAP Secure                      |
 
-
 ### Instant Messaging and VoIP Service Ports
 
 | **Port** | **Nom**     | **Description**                            |
@@ -111,7 +105,6 @@ tags:
 | `1234`   | Skype       | Communication VoIP via Skype               |
 | `5222`   | XMPP        | Extensible Messaging and Presence Protocol |
 | `5223`   | XMPP-Secure | XMPP over SSL                              |
-
 
 ### Voice and Video Service Ports
 
@@ -125,7 +118,6 @@ tags:
 | `5222`          | XMPP       | Extensible messaging protocol for instant messaging     |
 | `9000`          | WebRTC     | Protocols for real-time communication via browser       |
 
-
 ### P2P Download and Sharing Service Ports
 
 | **Port**      | **Nom**    | **Description**                        |
@@ -136,9 +128,6 @@ tags:
 | `1194`        | OpenVPN    | Also used for VPNs and some P2P        |
 | `4661`        | uTorrent   | Port used by uTorrent client           |
 | `37152`       | Steam      | Used by Steam platform for downloads   |
-
-
-
 
 ## Security Services
 
@@ -154,7 +143,6 @@ tags:
 | `1812`   | RADIUS      | Remote Authentication Dial-In User Service |
 | `3306`   | MySQL SSL   | MySQL avec chiffrement SSL                 |
 
-
 ### Cryptography and Security Service Ports
 
 | **Port** | **Nom**   | **Description**                        |
@@ -166,7 +154,6 @@ tags:
 | `8443`   | HTTPS-Alt | Alternative port for HTTPS             |
 | `8888`   | SSL Proxy | Secure proxy using SSL/TLS             |
 | `563`    | SNEWS     | Secure Network News Transfer Protocol  |
-
 
 ## System and Application Services
 
@@ -182,7 +169,6 @@ tags:
 | `2049`   | NFS         | Network File System                     |
 | `548`    | AFP         | Apple Filing Protocol                   |
 
-
 ### Miscellaneous System and App Ports
 
 | **Port**    | **Nom** | **Description**                               |
@@ -192,9 +178,7 @@ tags:
 | `24800`     | Vuze    | Client BitTorrent Vuze                        |
 | `32400`     | Plex    | Serveur multimédia Plex                       |
 
-
 ## Miscellaneous Services
-
 
 ### Gaming Service Ports
 
@@ -206,7 +190,6 @@ tags:
 | `28910`   | Various Games | Various multiplayer games        |
 | `27000`   | Various Games | Additional multiplayer games     |
 
-
 ### Miscellaneous Service Ports
 
 | **Port**  | **Nom** | **Description**                                           |
@@ -215,8 +198,3 @@ tags:
 | `520`     | RIP     | Routing Information Protocol                              |
 | `1900`    | UPnP    | Universal Plug and Play                                   |
 | `3659`    | RADIUS  | Remote Authentication Dial-In User Service                |
-
-
-
-
-

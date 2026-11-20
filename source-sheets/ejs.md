@@ -1,6 +1,6 @@
 ---
 title: EJS
-intro: EJS(Embedded JavaScript) is a simple templating language that lets you generate HTML markup with plain JavaScript.
+intro: EJS (Embedded JavaScript) is a simple templating language that lets you generate HTML markup with plain JavaScript.
 tags:
   - EJS
   - Frontend
@@ -16,7 +16,7 @@ tags:
 #### install
 
 ```shell
-$ npm install ejs
+npm install ejs
 ```
 
 #### hello.ejs
@@ -31,7 +31,7 @@ $ npm install ejs
 #### CLI
 
 ```shell
-$ ejs hello.ejs -o hello.html
+ejs hello.ejs -o hello.html
 ```
 
 ### Render with Data
@@ -73,13 +73,13 @@ Use ejs in a script tag.
 Render and specify an output file.
 
 ```shell
-$ ejs hello.ejs -o hello.html
+ejs hello.ejs -o hello.html
 ```
 
 Feed it a template file and a data file
 
 ```shell
-$ ejs hello.ejs -f data.json -o hello.html
+ejs hello.ejs -f data.json -o hello.html
 ```
 
 ### Comments
@@ -268,7 +268,7 @@ fn(data, null, function (path, d) {
 | strict             | When set to `true`, generated function is in strict mode                                                                                                                                                                      |
 | \_with             | Whether or not to use with() {} constructs. If `false`, then the locals will be stored in the locals object. (Implies `--strict`)                                                                                             |
 | localsName         | Name to use for the object storing local variables when not using with defaults to `locals`                                                                                                                                   |
-| rmWhitespace       | Remove all safe-to-remove whitespace, including leading and trailing whitespace. It also enables a safer version of `-%> `line slurping for all scriptlet tags (it does not strip new lines of tags in the middle of a line). |
+| rmWhitespace       | Remove all safe-to-remove whitespace, including leading and trailing whitespace. It also enables a safer version of `-%>`line slurping for all scriptlet tags (it does not strip new lines of tags in the middle of a line).  |
 | escape             | The escaping function used with `<%=` construct. It is used in rendering and is `.toString()`ed in the generation of client functions. (By default escapes XML).                                                              |
 | outputFunctionName | Set to a string (e.g., 'echo' or 'print') for a function to print output inside scriptlet tags.                                                                                                                               |
 | async              | When true, EJS will use an async function for rendering. (Depends on async/await support in the JS runtime.                                                                                                                   |
@@ -280,14 +280,14 @@ fn(data, null, function (path, d) {
 | Tag               | Description                                                          |
 | ----------------- | :------------------------------------------------------------------- |
 | `<%`              | 'Scriptlet' tag, for control-flow, no output                         |
-| <code><%\_</code> | 'Whitespace Slurping' Scriptlet tag, strips all whitespace before it |
+| `<%_`             | 'Whitespace Slurping' Scriptlet tag, strips all whitespace before it |
 | `<%=`             | Outputs the value into the template (HTML escaped)                   |
 | `<%-`             | Outputs the unescaped value into the template                        |
 | `<%#`             | Comment tag, no execution, no output                                 |
 | `<%%`             | Outputs a literal `<%`                                               |
 | `%>`              | Plain ending tag                                                     |
 | `-%>`             | Trim-mode ('newline slurp') tag, trims following newline             |
-| <code>\_%></code> | 'Whitespace Slurping' ending tag, removes all whitespace after it    |
+| `_%>`             | 'Whitespace Slurping' ending tag, removes all whitespace after it    |
 
 ## CLI
 
@@ -313,7 +313,12 @@ fn(data, null, function (path, d) {
 Examples of use :
 
 ```shell
-$ ejs -p [ -c ] ./template_file.ejs -o ./output.html
-$ ejs ./test/fixtures/user.ejs name=Lerxst
-$ ejs -n -l _ ./some_template.ejs -f ./data_file.json
+ejs -p [ -c ] ./template_file.ejs -o ./output.html
+ejs ./test/fixtures/user.ejs name=Lerxst
+ejs -n -l _ ./some_template.ejs -f ./data_file.json
 ```
+
+## Also see
+
+- [EJS Docs](https://ejs.co/docs/#getting-started) _(ejs.co/docs)_
+- [EJS quick Ref](https://quickref.me/ejs.html) _(quickref.me/ejs)_

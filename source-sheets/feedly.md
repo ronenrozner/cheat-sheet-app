@@ -23,7 +23,6 @@ tags:
 | `Shift` `K` | Previous source or collection |
 | `R`         | Refresh                       |
 
-
 ### Lists
 
 | Shortcut    | Action                      |
@@ -33,7 +32,6 @@ tags:
 | `N`         | Select the next article     |
 | `P`         | Select the previous article |
 | `Shift` `A` | Mark all as read            |
-
 
 ### Selected Article
 
@@ -49,13 +47,11 @@ tags:
 | `C`         | Clip to Evernote                               |
 | `Shift` `V` | Preview                                        |
 
-
 ### Help
 
 | Shortcut | Action                  |
 | -------- | ----------------------- |
 | `?`      | Show keyboard shortcuts |
-
 
 ## Also see
 

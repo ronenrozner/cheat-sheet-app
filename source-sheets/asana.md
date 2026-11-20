@@ -16,7 +16,6 @@ tags:
 | `Tab` `U` | Mark as Upcoming in your My Tasks |
 | `Tab` `L` | Mark as Later in your My Tasks    |
 
-
 ### Inbox
 
 | Shortcut | Action              |
@@ -27,7 +26,6 @@ tags:
 | `F`      | Follow or Unfollow  |
 | `I`      | Archive             |
 | `U`      | Move to Inbox       |
-
 
 ### Task Actions
 
@@ -45,7 +43,6 @@ tags:
 | `Tab` `H`                | Like a Selected Task                          |
 | `:`                      | Create a Section (at the end of a task name)  |
 
-
 ### Navigation
 
 | Shortcut  | Action                                     |
@@ -60,7 +57,6 @@ tags:
 | `Tab` `S` | Focus Subtasks                             |
 | `Tab` `/` | Search for a project, tag, person, or task |
 
-
 ### Selection
 
 | Shortcut          | Action                       |
@@ -69,7 +65,6 @@ tags:
 | `Shift` `(click)` | Select Range                 |
 | `Shift` `Up/Down` | Select Range                 |
 | `Ctrl` `(click)`  | Multi-select Individual Task |
-
 
 ### Application
 
@@ -82,7 +77,6 @@ tags:
 | `Tab` `Q`     | Quick Add                         |
 | `Tab` `Enter` | Post Comment (from comment field) |
 | `Tab` `B`     | What it sounds like               |
-
 
 ## Also see
 

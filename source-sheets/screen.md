@@ -12,7 +12,7 @@ tags:
 ### Getting started
 
 ```shell script
-$ screen
+screen
 ```
 
 1\. Press <kbd>Ctrl-A</kbd> <kbd>D</kbd> to detach session
@@ -22,13 +22,13 @@ $ screen
 2\. List all screen sessions
 
 ```shell script
-$ screen -ls
+screen -ls
 ```
 
 3\. Re-attach a screen Session
 
 ```shell script
-$ screen -r <name/pid>
+screen -r <name/pid>
 ```
 
 ### Options
@@ -43,13 +43,11 @@ $ screen -r <name/pid>
 | `-d`    | screen -d -m wget xxxx.com/large.file | Start screen in detached mode                           |
 | `-X`    | screen -X -S debug kill               | Kill a running session                                  |
 
-
 ### Help
 
 | Command      | Description                    |
 | ------------ | ------------------------------ |
 | `Ctrl-A` `?` | See help _(Lists keybindings)_ |
-
 
 ### Window Management
 
@@ -67,18 +65,16 @@ $ screen -r <name/pid>
 | `Ctrl-A` `\`                           | Kill all windows _(not recommended)_    |
 | `Ctrl-A` `A`                           | Rename current window                   |
 
-
 ### Getting Out
 
 | Command          | Description                               |
 | ---------------- | ----------------------------------------- |
 | `Ctrl-A` `D`     | Detach                                    |
-| `Ctrl-A` `D` `D` | Detach and logout   
+| `Ctrl-A` `D` `D` | Detach and logout
 _(quick exit)_      |
 | `Ctrl-A` `:`     | Exit all session                          |
-| `Ctrl-A` `C-\`   | Force-exit screen   
+| `Ctrl-A` `C-\`   | Force-exit screen
 _(not recommended)_ |
-
 
 ### Split screen
 
@@ -86,11 +82,10 @@ _(not recommended)_ |
 | -------------- | -------------------------------------- | ------------------------ |
 | `Ctrl-A` `S`   | Split display horizontally             |
 | `Ctrl-A` `V`   | Split display vertically               |
-| `Ctrl-A` `     | `                                      | Split display vertically |
+| `Ctrl-A` ` | `                                      | Split display vertically |
 | `Ctrl-A` `TAB` | Jump to next display region            |
 | `Ctrl-A` `X`   | Remove current region                  |
 | `Ctrl-A` `Q`   | Remove all regions but the current one |
-
 
 ### Misc
 
@@ -102,17 +97,16 @@ _(not recommended)_ |
 | `Ctrl-A` `]`      | Paste                                      |
 | `Ctrl-A` `M`      | Monitor window for activity                |
 | `Ctrl-A` `_`      | Monitor window for silence                 |
-| `Ctrl-A` `Ctrl-V` | Enter digraph   
+| `Ctrl-A` `Ctrl-V` | Enter digraph
 _(non-ASCII characters)_ |
 | `Ctrl-A` `X`      | Lock (password protect) display            |
 | `Ctrl-A` `:`      | Enter screen command                       |
 | `Ctrl-A` `H`      | Enable logging in the screen session       |
-
 
 ### Screen tricks
 
 SSH and attach in one line
 
 ```shell script
-$ ssh -t user@host screen -x <name/pid>
+ssh -t user@host screen -x <name/pid>
 ```

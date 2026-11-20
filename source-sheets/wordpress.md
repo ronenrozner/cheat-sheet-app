@@ -30,7 +30,6 @@ tags:
 | `Alt` `Shift` `R` | Align text right                       |
 | `Alt` `Shift` `U` | Unordered list                         |
 
-
 ### Editor II
 
 | Shortcut          | Action                        |
@@ -52,7 +51,6 @@ tags:
 | `Alt` `Shift` `5` | Heading five                  |
 | `Alt` `Shift` `6` | Heading six                   |
 | `Alt` `Shift` `9` | Insert an address             |
-
 
 ## Also see
 

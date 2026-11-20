@@ -48,7 +48,6 @@ tags:
 | `Cmd` `Shift` `?`       | Open the Help menu      |
 | `Cmd` `P`               | Open Preview window     |
 
-
 ### Inserting Layers
 
 | Shortcut | Action            |
@@ -64,7 +63,6 @@ tags:
 | `S`      | Slice tool        |
 | `H`      | Hotspot tool      |
 
-
 ### Selecting Layers
 
 | Shortcut          | Action                         |
@@ -74,7 +72,6 @@ tags:
 | `Fn` `Right`      | Select next Artboard           |
 | `Fn` `Left`       | Select previous Artboard       |
 | `Cmd` `Shift` `J` | Reveal selection in Layer List |
-
 
 ### Moving and Resizing Layers
 
@@ -90,7 +87,6 @@ tags:
 | `Cmd` `Shift` `Right/Down` | Expand by 10px                                                          |
 | `Cmd` `Shift` `Left/Up`    | Contract by 10px                                                        |
 | `Ctrl` `Opt`               | Show distance to baseline or cap height on text layers (while hovering) |
-
 
 ### Editing Layers
 
@@ -118,7 +114,6 @@ tags:
 | `Cmd` `Opt` `I`   | Intersect multiple layers                     |
 | `Cmd` `Opt` `X`   | Difference multiple layers                    |
 
-
 ### Vector Editing
 
 | Shortcut        | Action                         |
@@ -130,7 +125,6 @@ tags:
 | `2`             | Mirrored point type            |
 | `3`             | Disconnected point type        |
 | `4`             | Asymmetric point type          |
-
 
 ### Text Editing
 
@@ -151,7 +145,6 @@ tags:
 | `Cmd` `Opt` `Space`     | Emoji and symbols          |
 | `Cmd` `Opt` `O`         | Convert to outlines        |
 | `Shift` `Enter`         | Insert a line break        |
-
 
 ### Arranging Layers
 
@@ -174,14 +167,12 @@ tags:
 | `Cmd` `Shift` `H`        | Hide or show layer                |
 | `Cmd` `Shift` `L`        | Lock or unlock layer              |
 
-
 ### Exporting Layers
 
 | Shortcut          | Action                   |
 | ----------------- | ------------------------ |
 | `Cmd` `Shift` `E` | Export                   |
 | `Cmd` `E`         | Export selected layer(s) |
-
 
 ### Zoom and Focus
 
@@ -197,7 +188,6 @@ tags:
 | `Cmd` `Opt` `2`         | Show or hide Inspector             |
 | `Cmd` `.`               | Enter presentation mode            |
 | `Cmd` `Opt` `T`         | Show or hide Toolbar               |
-
 
 ### Text Fields
 
@@ -215,7 +205,6 @@ tags:
 | `Opt` `Up`     | Increase value by 0.1 |
 | `Opt` `Down`   | Decrease value by 0.1 |
 
-
 ### Miscellaneous
 
 | Shortcut               | Action                                                              |
@@ -228,7 +217,6 @@ tags:
 | `0-9`                  | With a gradient stop selected, position it between 0% and 100%      |
 | `=`                    | Position selected gradient stop directly between two existing stops |
 
-
 ## Also see
 
-- [Keyboard shortcuts for Sketch](https://www.sketch.com/docs/shortcuts/) _(www.sketch.com)_
+- [Keyboard shortcuts for Sketch](https://www.sketch.com/docs/shortcuts/) _(<www.sketch.com>)_

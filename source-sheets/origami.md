@@ -16,7 +16,6 @@ tags:
 | `Cmd` `Enter` | Insert layer  |
 | `Cmd` `/`     | Documentation |
 
-
 ### Patches
 
 | Shortcut    | Action               |
@@ -48,7 +47,6 @@ tags:
 | `Shift` `R` | Progress             |
 | `R`         | Reverse progress     |
 
-
 ### Organizing Patches
 
 | Shortcut                | Action                               |
@@ -66,7 +64,6 @@ tags:
 | `Cmd` `Shift` `I`       | Patch info                           |
 | `Cmd` `Opt` `L`         | Add patch component to user library  |
 | `Cmd` `Opt` `Shift` `L` | Add patch component to other library |
-
 
 ### Layers
 
@@ -90,7 +87,6 @@ tags:
 | `Cmd` `Opt` `L`            | Add layer to user library  |
 | `Cmd` `Opt` `Shift` `L`    | Add layer to other library |
 
-
 ### Viewer
 
 | Shortcut          | Action            |
@@ -102,7 +98,6 @@ tags:
 | `Cmd` `Shift` `F` | Fullscreen viewer |
 | `Cmd` `Opt` `0`   | 1:1 viewer        |
 
-
 ### Number Inputs
 
 | Shortcut       | Action                 |
@@ -113,7 +108,6 @@ tags:
 | `Shift` `Down` | Decrease number by 10  |
 | `Opt` `Up`     | Increase number by 0.1 |
 | `Opt` `Down`   | Decrease number by 0.1 |
-
 
 ## Also see
 

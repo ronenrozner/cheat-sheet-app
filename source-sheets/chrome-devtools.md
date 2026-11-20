@@ -16,7 +16,6 @@ tags:
 | `Ctrl` `Shift` `J` | Open the Console panel            |
 | `Ctrl` `Shift` `C` | Open the Elements panel           |
 
-
 ### Global Shortcuts
 
 | Shortcut           | Action                                                 |
@@ -39,7 +38,6 @@ tags:
 | `Ctrl` `0`         | Restore default zoom level                             |
 | `Ctrl` `O` `!`     | Run snippet                                            |
 
-
 ### Elements Panel
 
 | Shortcut      | Action                                                            |
@@ -55,7 +53,6 @@ tags:
 | `H`           | Hide the currently-selected element                               |
 | `F2`          | Toggle Edit as HTML mode on the currently-selected element        |
 
-
 ### Sources Panel
 
 | Shortcut           | Action                                                            |
@@ -70,7 +67,6 @@ tags:
 | `Ctrl` `G`         | Go to line                                                        |
 | `Alt` `W`          | Close the active tab                                              |
 
-
 ### Code Editor
 
 | Shortcut     | Action                                                         |
@@ -81,7 +77,6 @@ tags:
 | `Ctrl` `D`   | Select the next occurrence of whatever word the cursor is on   |
 | `Ctrl` `U`   | Deselect the next occurrence of whatever word the cursor is on |
 
-
 ### Performance Panel
 
 | Shortcut   | Action                  |
@@ -90,29 +85,26 @@ tags:
 | `Ctrl` `S` | Save recording          |
 | `Ctrl` `O` | Load recording          |
 
-
 ### Memory Panel
 
 | Shortcut   | Action                  |
 | ---------- | ----------------------- |
 | `Ctrl` `E` | Start or stop recording |
 
-
 ### Console Panel
 
-| Shortcut               | Action                         |
-| ---------------------- | ------------------------------ |
-| `Tab`                  | Accept autocomplete suggestion |
-| `Esc`                  | Reject autocomplete suggestion |
-| `Up`                   | Get previous statement         |
-| `Down`                 | Get next statement             |
-| `Ctrl` <code>\`</code> | Focus the Console              |
-| `Ctrl` `L`             | Clear the console              |
-| `Shift` `Enter`        | Force a multi-line entry       |
-| `Enter`                | Execute                        |
-
+| Shortcut                 | Action                         |
+| ------------------------ | ------------------------------ |
+| `Tab`                    | Accept autocomplete suggestion |
+| `Esc`                    | Reject autocomplete suggestion |
+| `Up`                     | Get previous statement         |
+| `Down`                   | Get next statement             |
+| `Ctrl` `` ` (backtick)`` | Focus the Console              |
+| `Ctrl` `L`               | Clear the console              |
+| `Shift` `Enter`          | Force a multi-line entry       |
+| `Enter`                  | Execute                        |
 
 ## Also see
 
-- [Keyboard shortcuts for Chrome DevTools](https://developers.google.com/web/tools/chrome-devtools/shortcuts)
+- [Keyboard shortcuts for Chrome DevTools](https://developer.chrome.com/docs/devtools/)
   _(developers.google.com)_

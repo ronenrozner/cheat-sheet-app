@@ -10,11 +10,11 @@ tags:
 
 ## Shader Graph Nodes
 
-<code>We are using **SAIT** to indicate the output type is "same as the input type".</code> {.col-span-2}
+`We are using **SAIT** to indicate the output type is "same as the input type".`
 
-## 1. Attributes
+### 1. Attributes
 
-### Positioning
+#### Positioning
 
 **Position** - provides vertex position
 
@@ -24,14 +24,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                        |
     | --------- | ------------------------ |
     | `Vector3` | Provides vertex position |
-
-
 
 **Normal** - supplies surface normal direction
 
@@ -41,14 +38,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                       |
     | --------- | ----------------------- |
     | `Vector3` | Provides surface normal |
-
-
 
 **World Position** - returns the object's world space position
 
@@ -58,14 +52,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                    |
     | --------- | -------------------- |
     | `Vector3` | World space position |
-
-
 
 **Object Position** - returns the object's local space position
 
@@ -75,14 +66,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                    |
     | --------- | -------------------- |
     | `Vector3` | Local space position |
-
-
 
 **Screen Position** - returns the object's screen space position
 
@@ -92,14 +80,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                     |
     | --------- | --------------------- |
     | `Vector4` | Screen space position |
-
-
 
 **Camera Position** - returns the camera's world space position
 
@@ -109,14 +94,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                           |
     | --------- | --------------------------- |
     | `Vector3` | Camera world space position |
-
-
 
 ### Timing
 
@@ -128,7 +110,6 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -       | -                                                                         |
@@ -138,23 +119,18 @@ tags:
     | `Float` | Cos Time (T/8π) - A cosine wave based on time                             |
     | `Float` | Delta Time - Time passed between the previous frame and the current frame |
 
+### 2. Math Operations
 
-
-## 2. Math Operations
-
-### Basic Math
+#### Basic Math
 
 **Add** - adds two values
 
 - **Inputs**
 
-  - | -                     | -            |
-    | --------------------- | ------------ |
-    | `Float`   
- `Vector` | First value  |
-    | `Float`   
- `Vector` | Second value |
-
+  - | -                | -            |
+    | ---------------- | ------------ |
+    | `Float` `Vector` | First value  |
+    | `Float` `Vector` | Second value |
 
 - **Outputs**
 
@@ -162,19 +138,14 @@ tags:
     | ---- | --------------------- |
     | SAIT | Sum of the two inputs |
 
-
-
 **Subtract** - subtracts one value from another
 
 - **Inputs**
 
-  - | -                     | -          |
-    | --------------------- | ---------- |
-    | `Float`   
- `Vector` | Minuend    |
-    | `Float`   
- `Vector` | Subtrahend |
-
+  - | -                | -          |
+    | -------- ------- | ---------- |
+    | `Float` `Vector` |  Minuend   |
+    | `Float` `Vector` | Subtrahend |
 
 - **Outputs**
 
@@ -182,29 +153,25 @@ tags:
     | ---- | ---------------------------- |
     | SAIT | Difference of the two inputs |
 
-
-
 **Multiply** - multiplies two values
 
 - **Inputs**
 
   - | -                                   | -            |
     | ----------------------------------- | ------------ |
-    | `Float`   
- `Vector`   
- `Matrix` | First value  |
-    | `Float`   
- `Vector`   
- `Matrix` | Second value |
+    | `Float`
 
+ `Vector`
+ `Matrix` | First value  |
+    | `Float`
+ `Vector`
+ `Matrix` | Second value |
 
 - **Outputs**
 
   - | -    | -                             |
     | ---- | ----------------------------- |
     | SAIT | The product of the two inputs |
-
-
 
 ### Advanced Math
 
@@ -217,14 +184,11 @@ tags:
     | `Float` | Base     |
     | `Float` | Exponent |
 
-
 - **Outputs**
 
   - | -       | -                                                  |
     | ------- | -------------------------------------------------- |
     | `Float` | Result of base raised to the power of the exponent |
-
-
 
 **Sqrt** - square root of input
 
@@ -234,14 +198,11 @@ tags:
     | ------- | ----------- |
     | `Float` | Input value |
 
-
 - **Outputs**
 
   - | -       | -                        |
     | ------- | ------------------------ |
     | `Float` | Square root of the input |
-
-
 
 **Abs** - outputs absolute value
 
@@ -249,9 +210,9 @@ tags:
 
   - | -                     | -           |
     | --------------------- | ----------- |
-    | `Float`   
- `Vector` | Input value |
+    | `Float`
 
+ `Vector` | Input value |
 
 - **Outputs**
 
@@ -259,27 +220,23 @@ tags:
     | ---- | --------------------------- |
     | SAIT | Absolute value of the input |
 
-
-
 **Dot Product** - calculates dot product between two vectors
 
 - **Inputs**
 
   - | -                        | -             |
     | ------------------------ | ------------- |
-    | `Vector3`   
- `Vector4` | First vector  |
-    | `Vector3`   
- `Vector4` | Second vector |
+    | `Vector3`
 
+ `Vector4` | First vector  |
+    | `Vector3`
+ `Vector4` | Second vector |
 
 - **Outputs**
 
   - | -       | -                  |
     | ------- | ------------------ |
     | `Float` | Dot product result |
-
-
 
 **Cross Product** - calculates cross product between two vectors
 
@@ -290,16 +247,13 @@ tags:
     | `Vector3` | First vector  |
     | `Vector3` | Second vector |
 
-
 - **Outputs**
 
   - | -         | -                    |
     | --------- | -------------------- |
     | `Vector3` | Cross product result |
 
-
-
-### Trigonometry
+#### Trigonometry
 
 **Sin** - outputs sine of input
 
@@ -309,14 +263,11 @@ tags:
     | ------- | ---------------- |
     | `Float` | Input in radians |
 
-
 - **Outputs**
 
   - | -       | -                 |
     | ------- | ----------------- |
     | `Float` | Sine of the input |
-
-
 
 **Cos** - outputs cosine of input
 
@@ -326,16 +277,13 @@ tags:
     | ------- | ---------------- |
     | `Float` | Input in radians |
 
-
 - **Outputs**
 
   - | -       | -                   |
     | ------- | ------------------- |
     | `Float` | Cosine of the input |
 
-
-
-### Interpolation
+#### Interpolation
 
 **Lerp** - linear interpolation between two values
 
@@ -343,13 +291,13 @@ tags:
 
   - | -                     | -                        |
     | --------------------- | ------------------------ |
-    | `Float`   
- `Vector` | Start value              |
-    | `Float`   
- `Vector` | End value                |
-    | `Float`   
- `Vector` | Interpolation factor (T) |
+    | `Float`
 
+ `Vector` | Start value              |
+    | `Float`
+ `Vector` | End value                |
+    | `Float`
+ `Vector` | Interpolation factor (T) |
 
 - **Outputs**
 
@@ -357,19 +305,17 @@ tags:
     | ---- | ------------------- |
     | SAIT | Interpolated result |
 
-
-
 **Step** - creates a step between two thresholds
 
 - **Inputs**
 
   - | -                     | -         |
     | --------------------- | --------- |
-    | `Float`   
- `Vector` | Threshold |
-    | `Float`   
- `Vector` | Input     |
+    | `Float`
 
+ `Vector` | Threshold |
+    | `Float`
+ `Vector` | Input     |
 
 - **Outputs**
 
@@ -377,11 +323,9 @@ tags:
     | ---- | ----------- |
     | SAIT | Step result |
 
+### 3. Color Processing
 
-
-## 3. Color Processing
-
-### Basic Color Manipulation
+#### Basic Color Manipulation
 
 **Color** - provides a constant color value
 
@@ -391,14 +335,11 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -                |
     | --------- | ---------------- |
     | `Vector4` | RGBA color value |
-
-
 
 **Add Color** - adds two color values
 
@@ -409,14 +350,11 @@ tags:
     | `Vector4` | First color  |
     | `Vector4` | Second color |
 
-
 - **Outputs**
 
   - | -         | -                     |
     | --------- | --------------------- |
     | `Vector4` | Sum of the two colors |
-
-
 
 **Multiply Color** - multiplies two color values
 
@@ -427,14 +365,11 @@ tags:
     | `Vector4` | First color  |
     | `Vector4` | Second color |
 
-
 - **Outputs**
 
   - | -         | -                         |
     | --------- | ------------------------- |
     | `Vector4` | Product of the two colors |
-
-
 
 **Lerp Color** - interpolates between two colors
 
@@ -446,14 +381,11 @@ tags:
     | `Vector4` | End color                |
     | `Float`   | Interpolation factor (T) |
 
-
 - **Outputs**
 
   - | -         | -                  |
     | --------- | ------------------ |
     | `Vector4` | Interpolated color |
-
-
 
 ### Color Adjustment
 
@@ -466,14 +398,11 @@ tags:
     | `Vector4` | Input color       |
     | `Float`   | Saturation factor |
 
-
 - **Outputs**
 
   - | -         | -              |
     | --------- | -------------- |
     | `Vector4` | Adjusted color |
-
-
 
 **Contrast** - adjusts contrast of input color
 
@@ -484,14 +413,11 @@ tags:
     | `Vector4` | Input color     |
     | `Float`   | Contrast factor |
 
-
 - **Outputs**
 
   - | -         | -              |
     | --------- | -------------- |
     | `Vector4` | Adjusted color |
-
-
 
 **Hue** - shifts the hue of the input color
 
@@ -502,14 +428,11 @@ tags:
     | `Vector4` | Input color      |
     | `Float`   | Hue shift amount |
 
-
 - **Outputs**
 
   - | -         | -                      |
     | --------- | ---------------------- |
     | `Vector4` | Color with shifted hue |
-
-
 
 **Invert Colors** - inverts the input color
 
@@ -519,14 +442,11 @@ tags:
     | --------- | ----------- |
     | `Vector4` | Input color |
 
-
 - **Outputs**
 
   - | -         | -              |
     | --------- | -------------- |
     | `Vector4` | Inverted color |
-
-
 
 **Replace Color** - replaces a specific color in the input with a new color
 
@@ -538,14 +458,11 @@ tags:
     | `Vector4` | Target color      |
     | `Vector4` | Replacement color |
 
-
 - **Outputs**
 
   - | -         | -                          |
     | --------- | -------------------------- |
     | `Vector4` | Color with replaced values |
-
-
 
 **White Balance** - adjusts the white balance of input color
 
@@ -557,16 +474,13 @@ tags:
     | `Float`   | Temperature value |
     | `Float`   | Tint value        |
 
-
 - **Outputs**
 
   - | -         | -              |
     | --------- | -------------- |
     | `Vector4` | Adjusted color |
 
-
-
-### Channel Operations
+#### Channel Operations
 
 **Channel Mixer** - modifies color channels independently
 
@@ -579,18 +493,15 @@ tags:
     | `Float`   | Green channel multiplier |
     | `Float`   | Blue channel multiplier  |
 
-
 - **Outputs**
 
   - | -         | -              |
     | --------- | -------------- |
     | `Vector4` | Modified color |
 
+### 4. Texture Processing
 
-
-## 4. Texture Processing
-
-### Sampling
+#### Sampling
 
 **Sample Texture** - retrieves color data from texture
 
@@ -601,14 +512,11 @@ tags:
     | `Texture (sampler)` | Texture input  |
     | `Vector2`           | UV coordinates |
 
-
 - **Outputs**
 
   - | -         | -                           |
     | --------- | --------------------------- |
     | `Vector4` | Color data from the texture |
-
-
 
 **UV** - provides UV coordinates for texture mapping
 
@@ -618,16 +526,13 @@ tags:
     | --- | --------- |
     | /   | No inputs |
 
-
 - **Outputs**
 
   - | -         | -              |
     | --------- | -------------- |
     | `Vector2` | UV coordinates |
 
-
-
-### Manipulation
+#### Manipulation
 
 **Tiling Offset** - adjusts tiling and offset of texture
 
@@ -638,14 +543,11 @@ tags:
     | `Vector2` | Tiling values |
     | `Vector2` | Offset values |
 
-
 - **Outputs**
 
   - | -         | -                       |
     | --------- | ----------------------- |
     | `Vector2` | Modified UV coordinates |
-
-
 
 **Distortion** - warps the surface of the object
 
@@ -656,14 +558,11 @@ tags:
     | `Float`   | Distortion strength |
     | `Vector2` | UV coordinates      |
 
-
 - **Outputs**
 
   - | -         | -                     |
     | --------- | --------------------- |
     | `Vector2` | Warped UV coordinates |
-
-
 
 **Parallax** - simulates depth using parallax mapping
 
@@ -675,16 +574,13 @@ tags:
     | `Vector2`         | UV coordinates |
     | `Float`           | Depth value    |
 
-
 - **Outputs**
 
   - | -         | -                       |
     | --------- | ----------------------- |
     | `Vector2` | Adjusted UV coordinates |
 
-
-
-## 5. Effects
+### 5. Effects
 
 ### Visual Effects
 
@@ -697,14 +593,11 @@ tags:
     | `Vector3` | View direction      |
     | `Float`   | Power of the effect |
 
-
 - **Outputs**
 
   - | -       | -                    |
     | ------- | -------------------- |
     | `Float` | Fresnel effect value |
-
-
 
 **Dissolve** - generates a dissolve transition effect
 
@@ -715,14 +608,11 @@ tags:
     | `Texture (sampler)` | Input texture      |
     | `Float`             | Dissolve threshold |
 
-
 - **Outputs**
 
   - | -         | -                      |
     | --------- | ---------------------- |
     | `Vector4` | Dissolve effect output |
-
-
 
 ### Reflection
 
@@ -735,14 +625,11 @@ tags:
     | `Vector3` | Incident direction |
     | `Vector3` | Surface normal     |
 
-
 - **Outputs**
 
   - | -         | -                   |
     | --------- | ------------------- |
     | `Vector3` | Reflected direction |
-
-
 
 ## Custom Function Node
 

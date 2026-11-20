@@ -39,9 +39,9 @@ mysql -h <host> -u <user> -p [db_name]
 | `SHOW TABLES;`           | List tables for current db |
 | `SHOW FIELDS FROM` t`;`  | List fields for a table    |
 | `DESC` t`;`              | Show table structure       |
-| `SHOW CREATE TABLE `t`;` | Show create table sql      |
-| `TRUNCATE TABLE `t`;`    | Remove all data in a table |
-| `DROP TABLE `t`;`        | Delete table               |
+| `SHOW CREATE TABLE`t`;` | Show create table sql      |
+| `TRUNCATE TABLE`t`;`    | Remove all data in a table |
+| `DROP TABLE`t`;`        | Delete table               |
 
 #### Process
 
@@ -533,11 +533,11 @@ DROP INDEX idx_name ON t;
 
 | Data Type   | Format              |
 | ----------- | ------------------- |
-| `DATE     ` | yyyy-MM-dd          |
-| `TIME     ` | hh:mm:ss            |
-| `DATETIME ` | yyyy-MM-dd hh:mm:ss |
+| `DATE` | yyyy-MM-dd          |
+| `TIME` | hh:mm:ss            |
+| `DATETIME` | yyyy-MM-dd hh:mm:ss |
 | `TIMESTAMP` | yyyy-MM-dd hh:mm:ss |
-| `YEAR     ` | yyyy                |
+| `YEAR` | yyyy                |
 
 ### Numeric
 
@@ -619,7 +619,6 @@ DROP INDEX idx_name ON t;
 - [UPPER()](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_upper){data-tooltip="Convert to uppercase"}
 - [WEIGHT_STRING()](https://dev.mysql.com/doc/refman/8.0/en/string-functions.html#function_weight-string){data-tooltip="Return the weight string for a string"}
 
-
 ### Date and Time
 
 <!-- prettier-ignore -->
@@ -685,7 +684,6 @@ DROP INDEX idx_name ON t;
 - [YEARWEEK()](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_yearweek){data-tooltip="Return the year and week"}
 - [GET_FORMAT()](https://dev.mysql.com/doc/refman/8.0/en/date-and-time-functions.html#function_get-format){data-tooltip="'%m.%d.%Y'"}
 
-
 ### Numeric
 
 <!-- prettier-ignore -->
@@ -727,7 +725,6 @@ DROP INDEX idx_name ON t;
 - [TAN()](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_tan){data-tooltip="Return the tangent of the argument"}
 - [TRUNCATE()](https://dev.mysql.com/doc/refman/8.0/en/mathematical-functions.html#function_truncate){data-tooltip="Truncate to specified number of decimal places"}
 
-
 ### Aggregate
 
 <!-- prettier-ignore -->
@@ -750,7 +747,6 @@ DROP INDEX idx_name ON t;
 - [VAR_POP()](https://dev.mysql.com/doc/refman/8.0/en/aggregate-functions.html#function_var-pop){data-tooltip="Return the population standard variance"}
 - [VAR_SAMP()](https://dev.mysql.com/doc/refman/8.0/en/aggregate-functions.html#function_var-samp){data-tooltip="Return the sample variance"}
 - [VARIANCE()](https://dev.mysql.com/doc/refman/8.0/en/aggregate-functions.html#function_variance){data-tooltip="Return the population standard variance"}
-
 
 ### JSON
 
@@ -789,14 +785,12 @@ DROP INDEX idx_name ON t;
 - [JSON_VALUE() (introduced 8.0.21)](https://dev.mysql.com/doc/refman/8.0/en/json-search-functions.html#function_json-value){data-tooltip="Extract value from JSON document at location pointed to by path provided; return this value as VARCHAR(512) or specified type"}
 - [MEMBER OF() (introduced 8.0.17)](https://dev.mysql.com/doc/refman/8.0/en/json-search-functions.html#operator_member-of){data-tooltip="Returns true (1) if first operand matches any element of JSON array passed as second operand, otherwise returns false (0)"}
 
-
 ### Cast
 
 <!-- prettier-ignore -->
 - [BINARY](https://dev.mysql.com/doc/refman/8.0/en/cast-functions.html#operator_binary){data-tooltip="Cast a string to a binary string"}
 - [CAST()](https://dev.mysql.com/doc/refman/8.0/en/cast-functions.html#function_cast){data-tooltip="Cast a value as a certain type"}
 - [CONVERT()](https://dev.mysql.com/doc/refman/8.0/en/cast-functions.html#function_convert){data-tooltip="Cast a value as a certain type"}
-
 
 ### Flow Control
 
@@ -805,7 +799,6 @@ DROP INDEX idx_name ON t;
 - [IF()](https://dev.mysql.com/doc/refman/8.0/en/flow-control-functions.html#function_if){data-tooltip="If/else construct"}
 - [IFNULL()](https://dev.mysql.com/doc/refman/8.0/en/flow-control-functions.html#function_ifnull){data-tooltip="Null if/else construct"}
 - [NULLIF()](https://dev.mysql.com/doc/refman/8.0/en/flow-control-functions.html#function_nullif){data-tooltip="Return NULL if expr1 = expr2"}
-
 
 ### Information
 
@@ -829,7 +822,6 @@ DROP INDEX idx_name ON t;
 - [USER()](https://dev.mysql.com/doc/refman/8.0/en/information-functions.html#function_user){data-tooltip="The user name and host name provided by the client"}
 - [VERSION()](https://dev.mysql.com/doc/refman/8.0/en/information-functions.html#function_version){data-tooltip="Return a string that indicates the MySQL server version"}
 
-
 ### Encryption and Compression
 
 <!-- prettier-ignore -->
@@ -846,7 +838,6 @@ DROP INDEX idx_name ON t;
 - [UNCOMPRESSED_LENGTH()](https://dev.mysql.com/doc/refman/8.0/en/encryption-functions.html#function_uncompressed-length){data-tooltip="Return the length of a string before compression"}
 - [VALIDATE_PASSWORD_STRENGTH()](https://dev.mysql.com/doc/refman/8.0/en/encryption-functions.html#function_validate-password-strength){data-tooltip="Determine strength of password"}
 
-
 ### Locking
 
 <!-- prettier-ignore -->
@@ -855,7 +846,6 @@ DROP INDEX idx_name ON t;
 - [IS_USED_LOCK()](https://dev.mysql.com/doc/refman/8.0/en/locking-functions.html#function_is-used-lock){data-tooltip="Whether the named lock is in use; return connection identifier if true"}
 - [RELEASE_ALL_LOCKS()](https://dev.mysql.com/doc/refman/8.0/en/locking-functions.html#function_release-all-locks){data-tooltip="Release all current named locks"}
 - [RELEASE_LOCK()](https://dev.mysql.com/doc/refman/8.0/en/locking-functions.html#function_release-lock){data-tooltip="Release the named lock"}
-
 
 ### Bit
 
@@ -867,7 +857,6 @@ DROP INDEX idx_name ON t;
 - [BIT_COUNT()](https://dev.mysql.com/doc/refman/8.0/en/bit-functions.html#function_bit-count){data-tooltip="Return the number of bits that are set"}
 - [|](https://dev.mysql.com/doc/refman/8.0/en/bit-functions.html#operator_bitwise-or){data-tooltip="Bitwise OR"}
 - [~](https://dev.mysql.com/doc/refman/8.0/en/bit-functions.html#operator_bitwise-invert){data-tooltip="Bitwise inversion"}
-
 
 ### Miscellaneous
 
@@ -892,7 +881,6 @@ DROP INDEX idx_name ON t;
 - [UUID_SHORT()](https://dev.mysql.com/doc/refman/8.0/en/miscellaneous-functions.html#function_uuid-short){data-tooltip="Return an integer-valued universal identifier"}
 - [UUID_TO_BIN()](https://dev.mysql.com/doc/refman/8.0/en/miscellaneous-functions.html#function_uuid-to-bin){data-tooltip="Convert string UUID to binary"}
 - [VALUES()](https://dev.mysql.com/doc/refman/8.0/en/miscellaneous-functions.html#function_values){data-tooltip="Define the values to be used during an INSERT"}
-
 
 ## Also see
 

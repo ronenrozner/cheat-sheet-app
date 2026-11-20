@@ -21,7 +21,6 @@ tags:
 | `Shift` `[` | Decrease Rotation Grid Size |
 | `Shift` `]` | Increase Rotation Grid Size |
 
-
 ### View Modes
 
 | Shortcut  | Action            |
@@ -34,7 +33,6 @@ tags:
 | `Alt` `7` | Light Complexity  |
 | `Alt` `8` | Shader Complexity |
 | `Alt` `0` | Lightmap Density  |
-
 
 ### Level Editor General
 
@@ -56,7 +54,6 @@ tags:
 | `Ctrl` `Shift` `H` | Toggle FPS                   |
 | `~`                | Command Console              |
 
-
 ### Camera Navigation
 
 | Shortcut     | Action           |
@@ -67,7 +64,6 @@ tags:
 | `Alt` `K`    | Side View        |
 | `Ctrl` `0-9` | Set Bookmark     |
 | `0-9`        | Jump to Bookmark |
-
 
 ### Editing Modes
 
@@ -80,7 +76,6 @@ tags:
 | `Shift` `5` | Brush Editing Mode |
 | `Shift` `6` | Animation Mode     |
 
-
 ### Snapping
 
 | Shortcut      | Action               |
@@ -90,16 +85,14 @@ tags:
 | `Shift` `End` | Snap Bounds to Floor |
 | `Ctrl` `End`  | Snap to World Grid   |
 
-
 ### Play in Editor (PIE)
 
 | Shortcut  | Action            |
 | --------- | ----------------- |
 | `Alt` `P` | Start PIE Session |
 | `Pause`   | Pause             |
-| `F8    `  | Eject from Player |
+| `F8`      | Eject from Player |
 | `Esc`     | Stop PIE Session  |
-
 
 ### Content Browser
 
@@ -110,7 +103,6 @@ Note: You need to select assets first for these shortcuts to work
 | `Alt` `Shift` `A` | Audit Assets     |
 | `Alt` `Shift` `R` | Reference Viewer |
 | `Alt` `Shift` `M` | Size Map         |
-
 
 ## Asset Editors
 
@@ -132,7 +124,6 @@ Note: You need to select assets first for these shortcuts to work
 | `Ctrl` `Shift` `F9` | Remove all Breakpoints          |
 | `Home`              | Zoom to selected node           |
 
-
 ### Asset Editor Viewports
 
 Used in the viewport for the Mesh Editor, Material Editor, Blueprint Editor, etc.
@@ -143,7 +134,6 @@ Used in the viewport for the Mesh Editor, Material Editor, Blueprint Editor, etc
 | `O`      | Toggle Floor           |
 | `P`      | Toggle Post Processing |
 
-
 ### Static Meshes
 
 | Shortcut   | Action                    |
@@ -151,7 +141,6 @@ Used in the viewport for the Mesh Editor, Material Editor, Blueprint Editor, etc
 | `Ctrl` `N` | Show Nanite Fallback Mesh |
 | `Alt` `N`  | Toggle Normals            |
 | `Alt` `S`  | Toggle Sockets            |
-
 
 ## Your own Shortcuts
 
@@ -168,7 +157,7 @@ Used in the viewport for the Mesh Editor, Material Editor, Blueprint Editor, etc
 ## Also see
 
 - [Unreal Engine Blog: Designer's Guide to Shortcuts](https://www.unrealengine.com/en-US/tech-blog/designer-s-guide-to-unreal-engine-keyboard-shortcuts)
-  _(www.unrealengine.com)_
+  _(<www.unrealengine.com>)_
 - [Unreal Developer Community: Unexplored Shortcuts](https://dev.epicgames.com/community/learning/tutorials/yp8j/the-unexplored-unreal-engine-keyboard-shortucts)
   _(dev.epicgames.com)_
 - [Unreal Engine Editor Hotkey Cheat Sheet](https://uecasts.com/resources/unreal-engine-5-editor-hotkeys-cheat-sheet)

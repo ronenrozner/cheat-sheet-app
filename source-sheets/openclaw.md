@@ -76,7 +76,6 @@ openclaw status     # channels + gateway status
 | `--log-level <l>`    | Log level (silent…trace) |
 | `--no-color`         | Disable ANSI colors      |
 
-
 ## Gateway
 
 ### Service Management
@@ -121,7 +120,6 @@ openclaw gateway run --auth token --token <t>
 | `hot`                 | Apply only hot-safe changes                 |
 | `restart`             | Restart on any reload-required change       |
 | `off`                 | No config reload                            |
-
 
 ### Remote Access
 
@@ -197,7 +195,6 @@ openclaw directory groups list --channel discord
 | QQ Bot      | QQ Bot API                       |
 | WebChat     | Built-in browser chat UI         |
 
-
 #### Via plugin (`openclaw plugins install`)
 
 - Matrix
@@ -212,7 +209,6 @@ openclaw directory groups list --channel discord
 - WeChat
 - Zalo / Zalo Personal
 - Voice Call (Plivo/Twilio)
-
 
 ## Messaging
 
@@ -356,7 +352,6 @@ openclaw sessions cleanup
 | 7           | `accountId: "*"` channel fallback  |
 | 8 (lowest)  | Default agent                      |
 
-
 ## Models
 
 ### Configure Models
@@ -461,7 +456,6 @@ openclaw configure
 | `OPENCLAW_PROFILE`          | Active profile name    |
 | `OPENCLAW_CONTAINER`        | Default container name |
 
-
 ### Default Paths
 
 | Path                               | Description         |
@@ -473,7 +467,6 @@ openclaw configure
 | `~/.openclaw/agents/<id>/sessions` | Session store       |
 | `~/.openclaw/credentials/`         | Channel credentials |
 | `~/.openclaw/skills/`              | Shared skills       |
-
 
 ## Memory & Backup
 

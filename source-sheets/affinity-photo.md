@@ -26,7 +26,6 @@ tags:
 | `(arrows)`         | Move item                                      |
 | `Shift` `(arrows)` | Move item in 10x measurement units             |
 
-
 ### Tools (Tone Mapping Persona)
 
 | Shortcut | Action                |
@@ -36,7 +35,6 @@ tags:
 | `B`      | Overlay paint tool    |
 | `E`      | Overlay erase tool    |
 | `G`      | Overlay gradient tool |
-
 
 ### Files
 
@@ -52,7 +50,6 @@ tags:
 | `Ctrl` `Shift` `Alt` `S` | Export                                                  |
 | `Ctrl` `P`               | Print                                                   |
 
-
 ### Vector Graphics
 
 | Shortcut       | Action                                                |
@@ -60,14 +57,12 @@ tags:
 | `Ctrl`         | Edit curves as you draw using node editing (from pen) |
 | `Ctrl` `Enter` | Convert to curves                                     |
 
-
 ### Tools (Export Persona)
 
 | Shortcut | Action            |
 | -------- | ----------------- |
 | `S`      | Slice tool        |
 | `L`      | Layer select tool |
-
 
 ### Tools (Develop Persona)
 
@@ -83,7 +78,6 @@ tags:
 | `C`      | Crop tool             |
 | `Z`      | Zoom tool             |
 | `H`      | View tool             |
-
 
 ### Tools
 
@@ -106,7 +100,6 @@ tags:
 | `M`      | Marquee selection tools cycle            |
 | `L`      | Free hand selection tool                 |
 
-
 ### Tools (Liquify Persona)
 
 | Shortcut | Action                    |
@@ -122,7 +115,6 @@ tags:
 | `W`      | Liquify thaw tool         |
 | `Z`      | Liquify zoom tool         |
 | `H`      | Liquify view tool         |
-
 
 ### Text
 
@@ -162,7 +154,6 @@ tags:
 | `Alt` `Shift` `-`           | Em dash                            |
 | `Ctrl` `Shift` `;`          | Spelling options                   |
 
-
 ### Tools (Panorama Persona)
 
 | Shortcut | Action                            |
@@ -170,7 +161,6 @@ tags:
 | `A`      | Transform source image tool       |
 | `L`      | Add to source image mask tool     |
 | `U`      | Erase from source image mask tool |
-
 
 ### Edit
 
@@ -185,7 +175,6 @@ tags:
 | `Ctrl` `Alt` `V`         | Paste inside         |
 | `Shift` `F5`             | Fill                 |
 | `Alt` `Tab`              | Inpaint              |
-
 
 ### Layer Operations
 
@@ -207,14 +196,12 @@ tags:
 | `F`                      | Toggle between frequency separation layers |
 | `Ctrl` `Alt` `P`         | Edit live projection                       |
 
-
 ### Brush
 
 | Shortcut | Action                                             |
 | -------- | -------------------------------------------------- |
 | `0-9`    | Change selected layer content/brush tool's opacity |
 | `[/]`    | Increase/decrease brush width                      |
-
 
 ### View
 
@@ -237,7 +224,6 @@ tags:
 | `Ctrl` `;`     | Show guides          |
 | `Ctrl` `'`     | Show grid            |
 
-
 ### Pixel Selection / Mask
 
 | Shortcut           | Action                                                       |
@@ -255,7 +241,6 @@ tags:
 | `Q`                | Quick mask                                                   |
 | `Ctrl` `I`         | Invert mask                                                  |
 
-
 ### Workspace
 
 | Shortcut           | Action                     |
@@ -264,7 +249,6 @@ tags:
 | `Ctrl` `Alt` `T`   | Show or hide toolbar       |
 | `Tab`              | Toggle UI                  |
 | `Ctrl` `H`         | Hide workspace             |
-
 
 ### Adjustment and Filter
 
@@ -277,7 +261,6 @@ tags:
 | `Ctrl` `Shift` `Alt` `B` | Black and white adjustment |
 | `Ctrl` `F`               | Repeat filter              |
 
-
 ### Liquify Persona
 
 | Shortcut   | Action      |
@@ -285,7 +268,6 @@ tags:
 | `Ctrl` `D` | Mask all    |
 | `Ctrl` `I` | Invert mask |
 | `Ctrl` `A` | Clear mask  |
-
 
 ### Misc
 
@@ -297,7 +279,6 @@ tags:
 | `Ctrl` `Alt` `R` | Develop persona            |
 | `Ctrl` `Alt` `H` | Hide others (applications) |
 | `Ctrl` `Alt` `M` | Media browser              |
-
 
 ## Also see
 

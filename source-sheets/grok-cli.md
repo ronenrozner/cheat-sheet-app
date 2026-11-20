@@ -135,7 +135,6 @@ $ grok mcp test <name>
 | `Esc`             | Interrupt current operation      |
 | `↑` / `↓`         | Browse input history             |
 
-
 **Auto-edit mode:** Hands-free file editing — the AI edits files without confirmation prompts.
 
 **Context tooltip (`Ctrl+I`):** Shows project stats, git branch, memory pressure, and session info.
@@ -259,8 +258,8 @@ Press **`Shift+Tab` twice** in quick succession:
 **Or use headless mode:**
 
 ```bash{.wrap}
-$ grok -p "analyze changes in this PR and create plan"
-$ grok -p "check if changes follow architecture guidelines"
+grok -p "analyze changes in this PR and create plan"
+grok -p "check if changes follow architecture guidelines"
 ```
 
 **What is blocked in Plan Mode:**
@@ -289,7 +288,6 @@ $ grok -p "check if changes follow architecture guidelines"
 | 🧠 Strategy     | 5–15 sec        | AI generates implementation plan |
 | 📋 Presentation | 1–2 sec         | Format plan for review           |
 | ✅ Approval     | User-controlled | Review, confirm, or refine       |
-
 
 Plan Mode analyzes: project type (Node/Python/React/etc.), directory structure, key components, dependencies, entry points, modules, and architectural patterns.
 
@@ -431,10 +429,10 @@ $ npm install -g grok-cli-hurry-mode
 **Stuck / cached installation:**
 
 ```bash
-$ pkill -f grok
-$ npm uninstall -g grok-cli-hurry-mode
-$ npm cache clean --force
-$ npm install -g grok-cli-hurry-mode@latest
+pkill -f grok
+npm uninstall -g grok-cli-hurry-mode
+npm cache clean --force
+npm install -g grok-cli-hurry-mode@latest
 ```
 
 ### Useful Env Vars

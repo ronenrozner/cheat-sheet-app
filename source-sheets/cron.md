@@ -1,6 +1,7 @@
 ---
 title: Cron
-intro: [Cron](https://en.wikipedia.org/wiki/Cron) is most suitable for scheduling repetitive tasks. Scheduling one-time tasks can be accomplished using the associated at utility.
+intro: Cron is most suitable for scheduling repetitive tasks. 
+   Scheduling one-time tasks can be accomplished using the associated at utility.
 tags:
   - schedule
   - crontab
@@ -11,17 +12,9 @@ tags:
 
 ### Format
 
-```
+```shell
 Min  Hour Day  Mon  Weekday
-```
-
----
-
-```
 *    *    *    *    *  command to be executed
-```
-
-```
 ┬    ┬    ┬    ┬    ┬
 │    │    │    │    └─  Day of Week   (0=Sun .. 6=Sat)
 │    │    │    └──────  Month         (1..12)
@@ -30,8 +23,6 @@ Min  Hour Day  Mon  Weekday
 └─────────────────────  Minute        (0..59)
 ```
 
----
-
 | Field        | Range  | Special characters |
 | ------------ | ------ | ------------------ |
 | Minute       | 0 - 59 | , - \* /           |
@@ -39,7 +30,6 @@ Min  Hour Day  Mon  Weekday
 | Day of Month | 1 - 31 | , - \* ? / L W     |
 | Month        | 1 - 12 | , - \* /           |
 | Day of Week  | 0 - 6  | , - \* ? / L #     |
-
 
 ### Examples
 
@@ -56,13 +46,8 @@ Min  Hour Day  Mon  Weekday
 | `15 0 * * 4#2` | At 00:15am on the second thursday of every month                   |
 | `0 0 1 * *`    | At 12:00 AM, on day 1 of the month (1st of month / monthly)        |
 | `0 0 1 1 *`    | At 12:00 AM, on day 1 of the month, only in January (1st of month) |
-| `@reboot`      | Every reboot   
-_(non-standard)_                                  |
-
-
-### Cron Generator
-
-
+| `@reboot`      | Every reboot                                                       |
+|_(non-standard)_|                                                                    |
 
 ### Special strings
 
@@ -79,14 +64,13 @@ _(non-standard)_                                  |
 
 ### Crontab command
 
-| -            | -                                                                       |
-| ------------ | ----------------------------------------------------------------------- |
-| `crontab -e` | Edit or create a crontab file if doesn’t already exist.                 |
-| `crontab -l` | Display the crontab file.                                               |
-| `crontab -r` | Remove the crontab file.                                                |
-| `crontab -v` | Display the last time you edited your crontab file.  
-_(non-standard)_ |
-
+| -              | -                                                                       |
+| -------------- | ----------------------------------------------------------------------- |
+| `crontab -e`   | Edit or create a crontab file if doesn’t already exist.                 |
+| `crontab -l`   | Display the crontab file.                                               |
+| `crontab -r`   | Remove the crontab file.                                                |
+| `crontab -v`   | Display the last time you edited your crontab file.                     |
+|_(non-standard)_|                                                                         |
 
 ### Special characters
 
@@ -102,6 +86,7 @@ _(non-standard)_ |
 
 ## Also see
 
+- [Cron](https://en.wikipedia.org/wiki/Cron) _(Wikipedia.org)_
 - [Devhints](https://devhints.io/cron) _(devhints.io)_
 - [Crontab Generator](https://crontab-generator.org/) _(crontab-generator.org)_
 - [Crontab guru](https://crontab.guru/) _(crontab.guru)_

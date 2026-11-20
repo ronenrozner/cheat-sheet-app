@@ -23,7 +23,6 @@ tags:
 | `Ctrl` `A`         | Select All                                                           |
 | `Ctrl` `Shift` `A` | Deselect All                                                         |
 
-
 ### Keys for File menu
 
 | Shortcut           | Action          |
@@ -36,7 +35,6 @@ tags:
 | `Ctrl` `Shift` `E` | Export Batch    |
 | `Ctrl` `E`         | Export Selected |
 | `Ctrl` `Shift` `I` | Import          |
-
 
 ### Keys for Pen/Path
 
@@ -51,7 +49,6 @@ tags:
 | `Ctrl` `Alt` `I` | Intersect                |
 | `Ctrl` `Alt` `X` | Exclude overlap          |
 | `Ctrl` `8`       | Convert to path          |
-
 
 ### Keys for Layers (Objects), Groups, and Artboards
 
@@ -68,7 +65,6 @@ tags:
 | `Ctrl` `;`         | Show/Hide artboard guides |
 | `Ctrl` `Shift` `;` | Lock artboard guides      |
 
-
 ### Keys for Align
 
 | Shortcut               | Action                |
@@ -80,7 +76,6 @@ tags:
 | `Shift` `M`            | Middle (vertically)   |
 | `Ctrl` `Shift` `Down`  | Bottom                |
 
-
 ### Keys for Arrange
 
 | Shortcut           | Action         |
@@ -90,14 +85,12 @@ tags:
 | `Ctrl` `[`         | Send backward  |
 | `Ctrl` `Shift` `[` | Send to back   |
 
-
 ### Keys for Distribute
 
 | Shortcut           | Action     |
 | ------------------ | ---------- |
 | `Ctrl` `Shift` `H` | Horizontal |
 | `Ctrl` `Shift` `V` | Vertical   |
-
 
 ### Keys for Text
 
@@ -107,7 +100,6 @@ tags:
 | `Ctrl` `I`         | Italic             |
 | `Ctrl` `Shift` `.` | Increase font size |
 | `Ctrl` `Shift` `,` | Decrease font size |
-
 
 ### Keys for Operations menu
 
@@ -121,7 +113,6 @@ tags:
 | `Shift` `Alt` | Constrain from center                    |
 | `Ctrl`        | Direct select                            |
 | `Ctrl` `Tab`  | Switch between Design and Prototype mode |
-
 
 ### Keys for Tools menu
 
@@ -138,7 +129,6 @@ tags:
 | `Z`        | Zoom              |
 | `Ctrl` `3` | Zoom to selection |
 | `I`        | Eyedropper        |
-
 
 ### Keys for Interface and Viewing Options
 
@@ -158,7 +148,6 @@ tags:
 | `Up/Down`          | Increase or decrease a value in a field by 1  |
 | `Shift` `Up/Down`  | Increase or decrease a value in a field by 10 |
 
-
 ### Keys for Design Specs
 
 | Shortcut           | Action                                     |
@@ -170,14 +159,12 @@ tags:
 | `Esc`              | Go from Spec view to UX flow view          |
 | `Esc`              | Remove focus from artboard in UX flow view |
 
-
 ### Keys for Vector Editing
 
 | Shortcut | Action                               |
 | -------- | ------------------------------------ |
 | `Enter`  | Start editing selected vector object |
 | `Esc`    | Stop editing selected vector object  |
-
 
 ### Keys for Prototyping
 
@@ -187,7 +174,6 @@ tags:
 | `Ctrl` `Enter`     | Preview                                           |
 | `Ctrl` `Shift` `E` | Share prototype online                            |
 | `Left/Right`       | Navigate artboards in preview or shared prototype |
-
 
 ## Also see
 

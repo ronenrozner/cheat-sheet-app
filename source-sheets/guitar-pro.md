@@ -18,7 +18,6 @@ tags:
 | `Ctrl` `Alt` `Down`     | Move down  |
 | `F6`                    | Properties |
 
-
 ### Bar - General
 
 | Shortcut        | Action             |
@@ -29,14 +28,13 @@ tags:
 | `Ctrl` `K`      | Key signature      |
 | `Ctrl` `T`      | Time signature     |
 | `Ctrl` `/`      | Triplet feel       |
-| `               | `                  | Free time |
+| ` | `                  | Free time |
 | `[`             | Repeat open        |
 | `]`             | Repeat close       |
 | `D`             | Directions         |
 | `Ctrl` `R`      | Multi rest         |
 | `Ctrl` `Enter`  | Force line break   |
 | `Shift` `7`     | Prevent line break |
-
 
 ### Bar - Section
 
@@ -46,14 +44,12 @@ tags:
 | `Alt` `Left`     | Previous section |
 | `Alt` `Right`    | Next section     |
 
-
 ### Bar - Simile Mark
 
 | Shortcut           | Action          |
 | ------------------ | --------------- |
 | `Shift` `5`        | Repeat one bar  |
 | `Ctrl` `Shift` `5` | Repeat two bars |
-
 
 ### Note - Duration
 
@@ -63,7 +59,6 @@ tags:
 | `Shift` `5`        | Dotting                                           |
 | `Ctrl` `Shift` `5` | Double dotting                                    |
 | `/`                | Triplet                                           |
-
 
 ### Note - General
 
@@ -91,7 +86,6 @@ tags:
 | `Shift` `I`        | Barre                     |
 | `Shift` `2`        | Timer                     |
 | `T`                | Text                      |
-
 
 ### Effects - General
 
@@ -123,7 +117,6 @@ tags:
 | `Alt` `O`            | Wah open              |
 | `Alt` `C`            | Wah close             |
 
-
 ### Note - Accidentals
 
 | Shortcut         | Action                |
@@ -135,14 +128,12 @@ tags:
 | `Ctrl` `Alt` `9` | Double sharp          |
 | `Ctrl` `Alt` `8` | Change the accidental |
 
-
 ### Effects - Grace Note
 
 | Shortcut  | Action          |
 | --------- | --------------- |
 | `G`       | Before the beat |
 | `Alt` `G` | On the beat     |
-
 
 ### Effects - Vibrato
 
@@ -151,14 +142,12 @@ tags:
 | `V`       | Left-hand vibrato (slight) |
 | `Alt` `V` | Left-hand vibrato (wide)   |
 
-
 ### Effects - Vibrato with Trem. Bar
 
 | Shortcut  | Action                          |
 | --------- | ------------------------------- |
 | `W`       | Vibrato with trem. bar (slight) |
 | `Alt` `W` | Vibrato with trem. bar (wide)   |
-
 
 ### Effects - Slide
 
@@ -167,13 +156,11 @@ tags:
 | `S`       | Legato slide |
 | `Alt` `S` | Shift slide  |
 
-
 ### Effects - Tremolo
 
 | Shortcut    | Action             |
 | ----------- | ------------------ |
 | `Shift` `'` | Thirty-second note |
-
 
 ### Tools
 
@@ -181,7 +168,6 @@ tags:
 | ------------------ | ------------------------ |
 | `F4`               | Check the bars' duration |
 | `Ctrl` `Shift` `M` | Move or swap voices      |
-
 
 ### Sound
 
@@ -196,7 +182,6 @@ tags:
 | `F9`           | Play in loops (speed trainer) |
 | `F2`           | RSI (Realistic Sound Engine)  |
 
-
 ### View
 
 | Shortcut         | Action         |
@@ -208,7 +193,6 @@ tags:
 | `F6`             | Keyboard       |
 | `F6`             | Drums          |
 | `F11`            | Full screen    |
-
 
 ### Edit
 
@@ -227,7 +211,6 @@ tags:
 | `F10`              | Edit automations |
 | `Ctrl` `1-4`       | Voices           |
 
-
 ### General
 
 | Shortcut           | Action            |
@@ -243,7 +226,6 @@ tags:
 | `Ctrl` `P`         | Print             |
 | `F12`              | Preferences       |
 | `Ctrl` `Q`         | Quit              |
-
 
 ## Also see
 

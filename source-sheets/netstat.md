@@ -14,13 +14,13 @@ tags:
 All connections on port 80
 
 ```shell script
-$ netstat -anp | grep :80
+netstat -anp | grep :80
 ```
 
 Netstat Help
 
 ```shell script
-$ netstat -h
+netstat -h
 ```
 
 ### Listening

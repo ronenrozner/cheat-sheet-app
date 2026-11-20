@@ -1,6 +1,6 @@
 ---
 title: Android Studio
-intro: A visual cheat-sheet for the 130 keyboard shortcuts found in the Andriod Studio software
+intro: A visual cheat-sheet for the keyboard shortcuts found in the Android Studio software
 tags:
   - 
   - 
@@ -17,11 +17,10 @@ tags:
 | `Ctrl` `Shift` `F12`     | Minimize or maximize the editor                   |
 | `Alt` `Shift` `F`        | Add to favorites                                  |
 | `Alt` `Shift` `I`        | Inspect the current file with the current profile |
-| `Ctrl` <code>\`</code>   | Quick switch the scheme                           |
+| `Ctrl` `` ` (backtick) ``| Quick switch the scheme                           |
 | `Ctrl` `Alt` `S`         | Open the settings dialogue                        |
 | `Ctrl` `Alt` `Shift` `S` | Open the project structure dialogue               |
 | `Ctrl` `Tab`             | Switch between the tabs and tool window           |
-
 
 ### Navigating and Searching
 
@@ -51,7 +50,6 @@ tags:
 | `Ctrl` `H`                 | Open type hierarchy                         |
 | `Ctrl` `Shift` `H`         | Open method hierarchy                       |
 | `Ctrl` `Alt` `H`           | Open call hierarchy                         |
-
 
 ### Writing Code
 
@@ -101,7 +99,6 @@ tags:
 | `F2`                   | Next highlighted error                                                            |
 | `Shift` `F2`           | Previous highlighted error                                                        |
 
-
 ### Viewing Layouts
 
 | Shortcut           | Action        |
@@ -110,7 +107,6 @@ tags:
 | `Ctrl` `-`         | Zoom out      |
 | `Ctrl` `0`         | Fit to screen |
 | `Ctrl` `Shift` `1` | Actual size   |
-
 
 ### Layout Editor
 
@@ -129,7 +125,6 @@ tags:
 | `Ctrl` `A`        | Select all components                        |
 | `Shift` `(click)` | Select multiple components                   |
 
-
 ### Navigation Editor
 
 | Shortcut         | Action                       |
@@ -144,7 +139,6 @@ tags:
 | `Ctrl` `A`       | Select all destinations      |
 | `Ctrl` `(click)` | Select multiple destinations |
 
-
 ### Build and Run
 
 | Shortcut           | Action                             |
@@ -153,7 +147,6 @@ tags:
 | `Shift` `F10`      | Build and run                      |
 | `Ctrl` `F10`       | Apply changes and restart activity |
 | `Ctrl` `Alt` `F10` | Apply code changes                 |
-
 
 ### Debugging
 
@@ -169,7 +162,6 @@ tags:
 | `F9`                | Resume program      |
 | `Ctrl` `F8`         | Toggle breakpoint   |
 | `Ctrl` `Shift` `F8` | View breakpoints    |
-
 
 ### Refactoring
 
@@ -187,16 +179,14 @@ tags:
 | `Ctrl` `Alt` `C` | Extract constant  |
 | `Ctrl` `Alt` `P` | Extract parameter |
 
-
 ### Version Control
 
-| Shortcut              | Action                  |
-| --------------------- | ----------------------- |
-| `Ctrl` `K`            | Commit project to VCS   |
-| `Ctrl` `T`            | Update project from VCS |
-| `Alt` `Shift` `C`     | View recent changes     |
-| `Alt` <code>\`</code> | Open VCS pop-up         |
-
+| Shortcut                | Action                  |
+| ----------------------- | ----------------------- |
+| `Ctrl` `K`              | Commit project to VCS   |
+| `Ctrl` `T`              | Update project from VCS |
+| `Alt` `Shift` `C`       | View recent changes     |
+| `Alt` `` ` (backtick) ``| Open VCS pop-up         |
 
 ## Also see
 

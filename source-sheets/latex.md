@@ -46,31 +46,31 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 
 ### Accents
 
-| :-                                             | :-                                                                     | :-                                                               |
+| :- | :- | :- |
 | :--------------------------------------------- | :--------------------------------------------------------------------- | :--------------------------------------------------------------- |
-| `KaTeX:a'` `a'`                     | `KaTeX:\tilde{a}` `\tilde{a}`                               | `KaTeX:\mathring{g}` `\mathring{g}`                   |
-| `KaTeX:a''` `a''`                   | `KaTeX:\widetilde{ac}` `\widetilde{ac}`                     | `KaTeX:\overgroup{AB}` `\overgroup{AB}`               |
-| `KaTeX:a^{\prime}` `a^{\prime}`     | `KaTeX:\utilde{AB}` `\utilde{AB}`                           | `KaTeX:\undergroup{AB}` `\undergroup{AB}`             |
-| `KaTeX:\acute{a}` `\acute{a}`       | `KaTeX:\vec{F}` `\vec{F}`                                   | `KaTeX:\Overrightarrow{AB}` `\Overrightarrow{AB}`     |
-| `KaTeX:\bar{y}` `\bar{y}`           | `KaTeX:\overleftarrow{AB}` `\overleftarrow{AB}`             | `KaTeX:\overrightarrow{AB}` `\overrightarrow{AB}`     |
-| `KaTeX:\breve{a}` `\breve{a}`       | `KaTeX:\underleftarrow{AB}` `\underleftarrow{AB}`           | `KaTeX:\underrightarrow{AB}` `\underrightarrow{AB}`   |
-| `KaTeX:\check{a}` `\check{a}`       | `KaTeX:\overleftharpoon{ac}` `\overleftharpoon{ac}`         | `KaTeX:\overrightharpoon{ac}` `\overrightharpoon{ac}` |
-| `KaTeX:\dot{a}` `\dot{a}`           | `KaTeX:\overleftrightarrow{AB}` `\overleftrightarrow{AB}`   | `KaTeX:\overbrace{AB}` `\overbrace{AB}`               |
-| `KaTeX:\ddot{a}` `\ddot{a}`         | `KaTeX:\underleftrightarrow{AB}` `\underleftrightarrow{AB}` | `KaTeX:\underbrace{AB}` `\underbrace{AB}`             |
-| `KaTeX:\grave{a}` `\grave{a}`       | `KaTeX:\overline{AB}` `\overline{AB}`                       | `KaTeX:\overlinesegment{AB}` `\overlinesegment{AB}`   |
-| `KaTeX:\hat{\theta}` `\hat{\theta}` | `KaTeX:\underline{AB}` `\underline{AB}`                     | `KaTeX:\underlinesegment{AB}` `\underlinesegment{AB}` |
-| `KaTeX:\widehat{ac}` `\widehat{ac}` | `KaTeX:\widecheck{ac}` `\widecheck{ac}`                     | `KaTeX:\underbar{X}` `\underbar{X}`                   |
+| `KaTeX:a'` `a'` | `KaTeX:\tilde{a}` `\tilde{a}` | `KaTeX:\mathring{g}` `\mathring{g}` |
+| `KaTeX:a''` `a''` | `KaTeX:\widetilde{ac}` `\widetilde{ac}` | `KaTeX:\overgroup{AB}` `\overgroup{AB}` |
+| `KaTeX:a^{\prime}` `a^{\prime}` | `KaTeX:\utilde{AB}` `\utilde{AB}` | `KaTeX:\undergroup{AB}` `\undergroup{AB}` |
+| `KaTeX:\acute{a}` `\acute{a}` | `KaTeX:\vec{F}` `\vec{F}` | `KaTeX:\Overrightarrow{AB}` `\Overrightarrow{AB}` |
+| `KaTeX:\bar{y}` `\bar{y}` | `KaTeX:\overleftarrow{AB}` `\overleftarrow{AB}` | `KaTeX:\overrightarrow{AB}` `\overrightarrow{AB}` |
+| `KaTeX:\breve{a}` `\breve{a}` | `KaTeX:\underleftarrow{AB}` `\underleftarrow{AB}` | `KaTeX:\underrightarrow{AB}` `\underrightarrow{AB}` |
+| `KaTeX:\check{a}` `\check{a}` | `KaTeX:\overleftharpoon{ac}` `\overleftharpoon{ac}` | `KaTeX:\overrightharpoon{ac}` `\overrightharpoon{ac}` |
+| `KaTeX:\dot{a}` `\dot{a}` | `KaTeX:\overleftrightarrow{AB}` `\overleftrightarrow{AB}` | `KaTeX:\overbrace{AB}` `\overbrace{AB}` |
+| `KaTeX:\ddot{a}` `\ddot{a}` | `KaTeX:\underleftrightarrow{AB}` `\underleftrightarrow{AB}` | `KaTeX:\underbrace{AB}` `\underbrace{AB}` |
+| `KaTeX:\grave{a}` `\grave{a}` | `KaTeX:\overline{AB}` `\overline{AB}` | `KaTeX:\overlinesegment{AB}` `\overlinesegment{AB}` |
+| `KaTeX:\hat{\theta}` `\hat{\theta}` | `KaTeX:\underline{AB}` `\underline{AB}` | `KaTeX:\underlinesegment{AB}` `\underlinesegment{AB}` |
+| `KaTeX:\widehat{ac}` `\widehat{ac}` | `KaTeX:\widecheck{ac}` `\widecheck{ac}` | `KaTeX:\underbar{X}` `\underbar{X}` |
 
 ### Emphasis in \text&lcub;...&rcub;
 
-| :-                                                   | :-                               |
+| :- | :- |
 | :--------------------------------------------------- | :------------------------------- |
-| `KaTeX:\'{a}` `\'{a}`                     | `KaTeX:\~{a}` `\~{a}` |
-| `KaTeX:\.{a}` `\.{a}`                     | `KaTeX:\H{a}` `\H{a}` |
+| `KaTeX:\'{a}` `\'{a}` | `KaTeX:\~{a}` `\~{a}` |
+| `KaTeX:\.{a}` `\.{a}` | `KaTeX:\H{a}` `\H{a}` |
 | ``KaTeX:\\\`{a}`` <code>\\&#96;{a}</code> | `KaTeX:\={a}` `\={a}` |
-| `KaTeX:\"{a}` `\"{a}`                     | `KaTeX:\v{a}` `\v{a}` |
-| `KaTeX:\^{a}` `\^{a}`                     | `KaTeX:\u{a}` `\u{a}` |
-| `KaTeX:\r{a}` `\r{a}`                     |
+| `KaTeX:\"{a}` `\"{a}` | `KaTeX:\v{a}` `\v{a}` |
+| `KaTeX:\^{a}` `\^{a}` | `KaTeX:\u{a}` `\u{a}` |
+| `KaTeX:\r{a}` `\r{a}` |
 
 ### Delimiter Sizing
 
@@ -101,7 +101,6 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | `KaTeX:\gamma`   | `\gamma`   | `KaTeX:\phi`    | `\phi`    | `KaTeX:\xi`      | `\xi`      | `KaTeX:\varsigma`   | `\varsigma`   | `KaTeX:\Psi`    | `\Psi`    | `KaTeX:\daleth`  | `\daleth`  |
 | `KaTeX:\iota`    | `\iota`    | `KaTeX:\pi`     | `\pi`     | `KaTeX:\zeta`    | `\zeta`    | `KaTeX:\vartheta`   | `\vartheta`   | `KaTeX:\Sigma`  | `\Sigma`  | `KaTeX:\gimel`   | `\gimel`   |
 
-
 #### Other letters
 
 | :-               | :-                    | :-               | :-                    | :-               | :-                    | :-                 | :-                      | :-                 | :-                      |
@@ -115,7 +114,6 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | `KaTeX:\gimel`   | `\gimel`   | `KaTeX:\ell`     | `\ell`     | `KaTeX:\Re`      | `\Re`      | `KaTeX:\text{\ae}` | `\text{\ae}` |                    |                         |
 | `KaTeX:\daleth`  | `\daleth`  | `KaTeX:\hbar`    | `\hbar`    | `KaTeX:\real`    | `\real`    | `KaTeX:\text{\AE}` | `\text{\AE}` |                    |                         |
 | `KaTeX:\eth`     | `\eth`     | `KaTeX:\hslash`  | `\hslash`  | `KaTeX:\reals`   | `\reals`   | `KaTeX:\text{\oe}` | `\text{\oe}` |                    |                         |
-
 
 ### Alphabets and Unicode
 
@@ -139,7 +137,6 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | `KaTeX:\varepsilon` | `\varepsilon` | `KaTeX:\varkappa` | `\varkappa` | `KaTeX:\vartheta` | `\vartheta` | `KaTeX:\thetasym`   | `\thetasym`   |
 | `KaTeX:\varpi`      | `\varpi`      | `KaTeX:\varrho`   | `\varrho`   | `KaTeX:\varsigma` | `\varsigma` | `KaTeX:\varphi`     | `\varphi`     |
 | `KaTeX:\digamma`    | `\digamma`    |
-
 
 ### Annotation
 
@@ -175,10 +172,10 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 
 ### Overlap and Spacing
 
-| :-                                                     | :-                                 | :-                                    |
+| :- | :- | :- |
 | :----------------------------------------------------- | :--------------------------------- | :------------------------------------ |
 | `KaTeX:{=}\mathllap{/\,}` {=}\mathllap{/\,} | `KaTeX:\left(x^{\smash{2}}\right)` | \left(x^{\smash{2}}\right) |
-| `KaTeX:\mathrlap{\,/}{=}` \mathrlap{\,/}{=} | `KaTeX:\sqrt{\smash[b]{y}}`        | \sqrt{\smash[b]{y}}        |
+| `KaTeX:\mathrlap{\,/}{=}` \mathrlap{\,/}{=} | `KaTeX:\sqrt{\smash[b]{y}}` | \sqrt{\smash[b]{y}} |
 
 `\sum_{\mathclap{1\le i\le j\le n}} x_{ij}`
 
@@ -197,17 +194,16 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 
 ### Delimiters
 
-| preview                                      | method                           | preview                 | method                         | preview     | method              | preview                          | method                                 | preview                 | method                       |
+| preview | method | preview | method | preview | method | preview | method | preview | method |
 | :------------------------------------------- | :------------------------------- | :---------------------- | :----------------------------- | :---------- | :------------------ | :------------------------------- | :------------------------------------- | :---------------------- | :--------------------------- |
-| `KaTeX:()`                                   | `()`                  | `KaTeX:\lparen \rparen` | `\lparen` `\rparen` | `KaTeX:⌈ ⌉` | `⌈ ⌉`    | `KaTeX:\lceil \rceil`            | `\lceil` `\rceil`           | `KaTeX:\uparrow`        | `\uparrow`        |
-| `KaTeX:[]`                                   | `[]`                  | `KaTeX:\lbrack \rbrack` | `\lbrack` `\rbrack` | `KaTeX:⌊ ⌋` | `⌊ ⌋`    | `KaTeX:\lfloor \rfloor`          | `\lfloor` `\rfloor`         | `KaTeX:\downarrow`      | `\downarrow`      |
-| `KaTeX:\{ \}`                                | `{}`                  | `KaTeX:\lbrace \rbrace` | `\lbrace` `\rbrace` | `KaTeX:⎰⎱`  | `⎰⎱`     | `KaTeX:\lmoustache  \rmoustache` | `\lmoustache` `\rmoustache` | `KaTeX:\updownarrow`    | `\updownarrow`    |
-| `KaTeX:⟨ ⟩`                                  | `⟨⟩`                  | `KaTeX:\langle \rangle` | `\langle` `\rangle` | `KaTeX:⟮ ⟯` | `⟮ ⟯`    | `KaTeX:\lgroup \rgroup`          | `\lgroup` `\rgroup`         | `KaTeX:\Uparrow`        | `\Uparrow`        |
-| `KaTeX:∣`                                    | `\|`                  | `KaTeX:\vert`           | `\vert`             | `KaTeX:┌ ┐` | `┌ ┐`    | `KaTeX:\ulcorner \urcorner`      | `\ulcorner` `\urcorner`     | `KaTeX:\Downarrow`      | `\Downarrow`      |
-| `KaTeX:\|` _(MD syntax conflict)_ | <code>\\&#124;</code> | `KaTeX:\Vert`           | `\Vert`             | `KaTeX:└ ┘` | `└ ┘`    | `KaTeX:\llcorner \lrcorner`      | `\llcorner` `\lrcorner`     | `KaTeX:\Updownarrow`    | `\Updownarrow`    |
-| `KaTeX:∣ ∣`                                  | `\lvert` `\rvert`     | `KaTeX:\lVert \rVert`   | `\lVert` `\rVert`   |             | `\left.` |                                  | `\right.`                   | `KaTeX:\backslash`      | `\backslash`      |
-| `KaTeX:\lang` `KaTeX:\rang`                  | `\lang` `\rang`        | `KaTeX:\lt \gt`         | `\lt \gt`           | `KaTeX:⟦ ⟧` | `⟦ ⟧`    | `KaTeX:\llbracket \rrbracket`    | `\llbracket` `\rrbracket`   | `KaTeX:\lBrace \rBrace` | `\lBrace \rBrace` |
-
+| `KaTeX:()` | `()` | `KaTeX:\lparen \rparen` | `\lparen` `\rparen` | `KaTeX:⌈ ⌉` | `⌈ ⌉` | `KaTeX:\lceil \rceil` | `\lceil` `\rceil` | `KaTeX:\uparrow` | `\uparrow` |
+| `KaTeX:[]` | `[]` | `KaTeX:\lbrack \rbrack` | `\lbrack` `\rbrack` | `KaTeX:⌊ ⌋` | `⌊ ⌋` | `KaTeX:\lfloor \rfloor` | `\lfloor` `\rfloor` | `KaTeX:\downarrow` | `\downarrow` |
+| `KaTeX:\{ \}` | `{}` | `KaTeX:\lbrace \rbrace` | `\lbrace` `\rbrace` | `KaTeX:⎰⎱` | `⎰⎱` | `KaTeX:\lmoustache  \rmoustache` | `\lmoustache` `\rmoustache` | `KaTeX:\updownarrow` | `\updownarrow` |
+| `KaTeX:⟨ ⟩` | `⟨⟩` | `KaTeX:\langle \rangle` | `\langle` `\rangle` | `KaTeX:⟮ ⟯` | `⟮ ⟯` | `KaTeX:\lgroup \rgroup` | `\lgroup` `\rgroup` | `KaTeX:\Uparrow` | `\Uparrow` |
+| `KaTeX:∣` | `\|` | `KaTeX:\vert` | `\vert` | `KaTeX:┌ ┐` | `┌ ┐` | `KaTeX:\ulcorner \urcorner` | `\ulcorner` `\urcorner` | `KaTeX:\Downarrow` | `\Downarrow` |
+| `KaTeX:\|` _(MD syntax conflict)_ | <code>\\&#124;</code> | `KaTeX:\Vert` | `\Vert` | `KaTeX:└ ┘` | `└ ┘` | `KaTeX:\llcorner \lrcorner` | `\llcorner` `\lrcorner` | `KaTeX:\Updownarrow` | `\Updownarrow` |
+| `KaTeX:∣ ∣` | `\lvert` `\rvert` | `KaTeX:\lVert \rVert` | `\lVert` `\rVert` | | `\left.` | | `\right.` | `KaTeX:\backslash` | `\backslash` |
+| `KaTeX:\lang` `KaTeX:\rang` | `\lang` `\rang` | `KaTeX:\lt \gt` | `\lt \gt` | `KaTeX:⟦ ⟧` | `⟦ ⟧` | `KaTeX:\llbracket \rrbracket` | `\llbracket` `\rrbracket` | `KaTeX:\lBrace \rBrace` | `\lBrace \rBrace` |
 
 The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used to match the height of the separators
 `KaTeX:s_1` and `KaTeX:s_2` to the height of their content, e.g. :
@@ -224,7 +220,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\prod`   | `\prod`   | `KaTeX:\oint` | `\oint` | `KaTeX:\bigcap`   | `\bigcap`   | `KaTeX:\bigotimes` | `\bigotimes` | `KaTeX:\bigwedge` | `\bigwedge` |
 | `KaTeX:\coprod` | `\coprod` | `KaTeX:\iint` | `\iint` | `KaTeX:\bigcup`   | `\bigcup`   | `KaTeX:\bigodot`   | `\bigodot`   | `KaTeX:\bigodot`  | `\bigodot`  |
 
-
 ### standard function name{.col-span-3}
 
 | preview         | method               | preview         | method               | preview         | method               | preview         | method               |
@@ -238,14 +233,12 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\min`    | `\min`    | `KaTeX:\Pr`     | `\Pr`     | `KaTeX:\sec`    | `\sec`    | `KaTeX:\sin`    | `\sin`    |
 | `KaTeX:\sinh`   | `\sinh`   | `KaTeX:\sup`    | `\sup`    | `KaTeX:\tan`    | `\tan`    | `KaTeX:\tanh`   | `\tanh`   |
 
-
-#### Function names should be in roman font, not italics, for example:
+#### Function names should be in roman font, not italics, for example
 
 | :-         | :-                         | :-                  | :-                    |
 | :--------- | :------------------------- | :------------------ | :-------------------- |
 | Correct:   | `\tan(at-n\pi)` | `KaTeX:\rightarrow` | `KaTeX:\tan(at-n\pi)` |
 | Incorrect: | `tan(at-n\pi)`  | `KaTeX:\rightarrow` | `KaTeX:tan(at-n\pi)`  |
-
 
 ### Logic and Set Theory{.col-span-3}
 
@@ -259,7 +252,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\isin`    | `\isin`    | `KaTeX:\lor`        | `\lor`        | `KaTeX:\leftrightarrow` | `\leftrightarrow` | `KaTeX:\iff`               | `\iff`                       |
 | `KaTeX:\notin`   | `\notin`   | `KaTeX:\ni`         | `\ni`         | `KaTeX:\notni`          | `\notni`          | `KaTeX:\neg` `KaTeX:\lnot` | `\neg` or `\lnot` |
 
-
 ---
 
 | :-                               | :-                                  | :-                   | :-                      |
@@ -268,11 +260,10 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 
 ### special symbols{.col-span-3}
 
-| :-                 | :-                    | :-                 | :-                    | :-                                             | :-                                                  |
+| :- | :- | :- | :- | :- | :- |
 | :----------------- | :-------------------- | :----------------- | :-------------------- | :--------------------------------------------- | :-------------------------------------------------- |
-| `KaTeX:\bra{\phi}` | \bra{\phi} | `KaTeX:\ket{\psi}` | \ket{\psi} | `KaTeX:\braket{\phi\|\psi}`                    | `\braket{\phi\|\psi}`                    |
+| `KaTeX:\bra{\phi}` | \bra{\phi} | `KaTeX:\ket{\psi}` | \ket{\psi} | `KaTeX:\braket{\phi\|\psi}` | `\braket{\phi\|\psi}` |
 | `KaTeX:\Bra{\phi}` | \Bra{\phi} | `KaTeX:\Ket{\psi}` | \Ket{\psi} | `KaTeX:\Braket{ ϕ \| \frac{∂^2}{∂ t^2} \| ψ }` | `\Braket{ ϕ \| \frac{∂^2}{∂ t^2} \| ψ }` |
-
 
 ## Operator
 
@@ -296,7 +287,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\inf`                       | `\inf`                       | `KaTeX:\max`    | `\max`    | `KaTeX:\sup`     | `\sup`     | `KaTeX:\operatorname*{f}` | `\operatorname*{f}` |
 | `KaTeX:\operatornamewithlimits{f}` | `\operatornamewithlimits{f}` |
 
-
 ### Big operator
 
 | :-             | :-                  | :-                | :-                     | :-                 | :-                      | :-                | :-                     |
@@ -307,7 +297,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\iiint` | `\iiint` | `KaTeX:\smallint` | `\smallint` | `KaTeX:\biguplus`  | `\biguplus`  | `KaTeX:\bigcup`   | `\bigcup`   |
 | `KaTeX:\oint`  | `\oint`  | `KaTeX:\oiint`    | `\oiint`    | `KaTeX:\oiiint`    | `\oiiint`    | `KaTeX:\bigsqcup` | `\bigsqcup` |
 
-
 ### Fractions and binomials
 
 | :-                                  | :-                                       | :-                                  | :-                                       |
@@ -317,20 +306,17 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\genfrac ( ] {2pt}{1}a{a+1}` | `\genfrac ( ] {2pt}{1}a{a+1}` | `KaTeX:{a \above{2pt} b+1}`         | `{a \above{2pt} b+1}`         |
 | `KaTeX:a/b`                         | `a/b`                         | `KaTeX:\cfrac{a}{1 + \cfrac{1}{b}}` | `\cfrac{a}{1 + \cfrac{1}{b}}` |
 
-
 | :-                    | :-                         | :-                    | :-                         |
 | :-------------------- | :------------------------- | :-------------------- | :------------------------- |
 | `KaTeX:\binom{n}{k}`  | `\binom{n}{k}`  | `KaTeX:\dbinom{n}{k}` | `\dbinom{n}{k}` |
 | `KaTeX:{n\brace k}`   | `{n\brace k}`   | `KaTeX:{n \choose k}` | `{n \choose k}` |
 | `KaTeX:\tbinom{n}{k}` | `\tbinom{n}{k}` | `KaTeX:{n\brack k}`   | `{n\brack k}`   |
 
-
 ### \sqrt
 
 | :-               | :-                    | :-                  | :-                       |
 | :--------------- | :-------------------- | :------------------ | :----------------------- |
 | `KaTeX:\sqrt{x}` | `\sqrt{x}` | `KaTeX:\sqrt[3]{x}` | `\sqrt[3]{x}` |
-
 
 ### Binary operator
 
@@ -354,7 +340,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\Cap`      | `\Cap`      | `KaTeX:\doublecap`      | `\doublecap`      | `KaTeX:\oslash`         | `\oslash`         | `KaTeX:\wedge`           | `\wedge`           |
 | `KaTeX:\cap`      | `\cap`      | `KaTeX:\doublecup`      | `\doublecup`      | `KaTeX:\pm`             | `\pm`             | `KaTeX:\plusmn`          | `\plusmn`          |
 | `KaTeX:\wr`       | `\wr``      |
-
 
 ## Relation
 
@@ -394,7 +379,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\dblcolon`         | `\dblcolon` or `\coloncolon`          | `KaTeX:\leq`           | `\leq`                                        | `KaTeX:\simeq`         | `\simeq`         | `KaTeX:\vDash`            | `\vDash`                             |
 | `KaTeX:\doteq`            | `\doteq`                                         | `KaTeX:\leqq`          | `\leqq`                                       | `KaTeX:\smallfrown`    | `\smallfrown`    | `KaTeX:\Vdash`            | `\Vdash`                             |
 | `KaTeX:\Doteq`            | `\Doteq`                                         | `KaTeX:\leqslant`      | `\leqslant`                                   | `KaTeX:\smallsmile`    | `\smallsmile`    | `KaTeX:\Vvdash`           | `\Vvdash`                            |
-
 
 ### Negative relationship
 
@@ -453,7 +437,6 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\Leftarrow`        | `\Leftarrow`        | `KaTeX:\nRightarrow`         | `\nRightarrow`         | `KaTeX:\upuparrows`        | `\upuparrows`        |
 | `KaTeX:\leftarrowtail`    | `\leftarrowtail`    | `KaTeX:\nwarrow`             | `\nwarrow`             |                            |                                 |
 | `KaTeX:\leftharpoondown`  | `\leftharpoondown`  | `KaTeX:\Rarr`                | `\Rarr`                |                            |                                 |
-
 
 ### Extensible arrows
 

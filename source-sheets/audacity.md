@@ -21,7 +21,6 @@ tags:
 | `Ctrl` `Shift` `L` | Export multiple |
 | `Ctrl` `Shift` `I` | Import audio    |
 
-
 ### Edit Menu
 
 | Shortcut           | Action                           |
@@ -53,7 +52,6 @@ tags:
 | `Alt` `I`          | Split labeled audio              |
 | `Alt` `J`          | Join labeled audio               |
 | `Alt` `Shift` `J`  | Detach labeled audio at silences |
-
 
 ### Extra Menu
 
@@ -119,7 +117,6 @@ tags:
 | `Shift` `S`            | Solo or unsolo focused track           |
 | `Shift` `C`            | Close focused track                    |
 
-
 ### Select Menu
 
 | Shortcut           | Action                           |
@@ -137,7 +134,6 @@ tags:
 | `Ctrl` `Alt` `P`   | Previous clip                    |
 | `Ctrl` `Alt` `N`   | Next clip                        |
 
-
 ### View Menu
 
 | Shortcut           | Action                  |
@@ -153,7 +149,6 @@ tags:
 | `Ctrl` `Shift` `X` | Expand collapsed tracks |
 | `Ctrl` `[`         | Skip to selection start |
 | `Ctrl` `]`         | Skip to selection end   |
-
 
 ### Transport Menu
 
@@ -173,7 +168,6 @@ tags:
 | `Home`          | Cursor to project start     |
 | `End`           | Cursor to project end       |
 
-
 ### Tracks Menu
 
 | Shortcut           | Action                      |
@@ -183,13 +177,11 @@ tags:
 | `Ctrl` `U`         | Mute all tracks             |
 | `Ctrl` `Shift` `U` | Unmute all tracks           |
 
-
 ### Effect Menu
 
 | Shortcut   | Action             |
 | ---------- | ------------------ |
 | `Ctrl` `R` | Repeat last effect |
-
 
 ## Also see
 

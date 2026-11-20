@@ -20,7 +20,6 @@ tags:
 | `Ctrl` `Shift` `R` | Reload (override cache) |
 | `Ctrl` `.`         | Stop                    |
 
-
 ### Current Page
 
 | Shortcut        | Action                             |
@@ -39,7 +38,6 @@ tags:
 | `Ctrl` `-`      | Zoom Out                           |
 | `Ctrl` `0`      | Zoom Reset                         |
 
-
 ### Editing
 
 | Shortcut           | Action                  |
@@ -55,7 +53,6 @@ tags:
 | `Ctrl` `A`         | Select All              |
 | `Ctrl` `Z`         | Undo                    |
 
-
 ### Search
 
 | Shortcut           | Action                                             |
@@ -69,7 +66,6 @@ tags:
 | `Ctrl` `K`         | Focus Search bar                                   |
 | `Ctrl` `Up/Down`   | Change the Default Search Engine                   |
 | `Alt` `Up/Down`    | View menu to switch, add, or manage search engines |
-
 
 ### Windows and Tabs
 
@@ -101,14 +97,12 @@ tags:
 | `Ctrl` `9`              | Select Last Tab                              |
 | `Ctrl` `Shift` `X`      | Moves the URL left or right                  |
 
-
 ### History
 
 | Shortcut                | Action               |
 | ----------------------- | -------------------- |
 | `Ctrl` `Shift` `H`      | History sidebar      |
 | `Ctrl` `Shift` `Delete` | Clear Recent History |
-
 
 ### Bookmarks
 
@@ -119,7 +113,6 @@ tags:
 | `Ctrl` `B`                          | Bookmarks sidebar          |
 | `Ctrl` `Shift` `S`                  | Library window (Bookmarks) |
 | `(search field in Library)` `Space` | Search for all Bookmarks   |
-
 
 ### Tools
 
@@ -141,7 +134,6 @@ tags:
 | `Ctrl` `Shift` `J` | Browser Console        |
 | `Ctrl` `I`         | Page Info              |
 
-
 ### PDF Viewer
 
 | Shortcut         | Action                          |
@@ -158,7 +150,6 @@ tags:
 | `H`              | Choose Hand Tool                |
 | `Ctrl` `Alt` `G` | Focus the Page Number input box |
 
-
 ### Miscellaneous
 
 | Shortcut               | Action                             |
@@ -171,7 +162,6 @@ tags:
 | `Ctrl` `Alt` `R`       | Toggle Reader Mode                 |
 | `F7`                   | Caret Browsing                     |
 | `Ctrl` `L`             | Select Location Bar                |
-
 
 ### Media Shortcuts
 
@@ -188,7 +178,6 @@ tags:
 | `Ctrl` `Right` | Seek forward 10%        |
 | `Home`         | Seek to the beginning   |
 | `End`          | Seek to the end         |
-
 
 ## Also see
 

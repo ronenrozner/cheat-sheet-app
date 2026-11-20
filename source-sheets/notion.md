@@ -28,7 +28,6 @@ tags:
 | Open Page Link in New Tab    | `Cmd` `Click`            | `Ctrl` `Click`         |
 | Open Page Link in New Window | `Option` `Shift` `Click` | `Alt` `Shift` `Click`  |
 
-
 ### View & Mode
 
 | Action                   | Mac Shortcut             | Windows/Linux Shortcut    |
@@ -38,7 +37,6 @@ tags:
 | Zoom In                  | `Cmd` `+`                | `Ctrl` `+`                |
 | Zoom Out                 | `Cmd` `-`                | `Ctrl` `-`                |
 | Reset Zoom               | `Cmd` `0`                | `Ctrl` `0`                |
-
 
 ---
 
@@ -97,7 +95,6 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 | :------------------------- | :-------------- | :--------------------- |
 | New Line within same block | `Shift` `Enter` | `Shift` `Enter`        |
 
-
 ---
 
 # Creating & Modifying Blocks
@@ -115,7 +112,6 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 | Select all blocks                          | `Cmd` `A`           | `Ctrl` `A`             |
 | Edit selected block (or text within block) | `Enter`             | `Enter`                |
 
-
 ### Moving & Structuring
 
 | Action                                  | Mac Shortcut               | Windows/Linux Shortcut     |
@@ -131,7 +127,6 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 | Turn block into a page                  | `Cmd` `Option` `9`         | `Ctrl` `Alt` `9`           |
 | Move block(s) to another page           | `Cmd` `Option` `Shift` `M` | `Ctrl` `Alt` `Shift` `M`   |
 
-
 ---
 
 # Comments & Mentions
@@ -141,7 +136,6 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 | Action                   | Mac Shortcut      | Windows/Linux Shortcut |
 | :----------------------- | :---------------- | :--------------------- |
 | Add comment to selection | `Cmd` `Shift` `M` | `Ctrl` `Shift` `M`     |
-
 
 ### Mentions & Links (Type in block)
 
@@ -159,7 +153,6 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 | Emoji Picker (System) | `Cmd` `Ctrl` `Space`   | `Win` `.` or `Win` `;` |
 | Emoji Picker (Notion) | `:` + emoji name + `:` | `:` + emoji name + `:` |
 
-
 ---
 
 # Database Shortcuts
@@ -176,13 +169,11 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 | Select column              | `Cmd` `Shift` `K`     | `Ctrl` `Shift` `K`     |
 | Select multiple cards/rows | `Shift` `Click`       | `Shift` `Click`        |
 
-
 ### Other
 
 | Action                     | Mac Shortcut      | Windows/Linux Shortcut |
 | :------------------------- | :---------------- | :--------------------- |
 | Quick Find within Database | `Cmd` `Shift` `P` | `Ctrl` `Shift` `P`     |
-
 
 ---
 

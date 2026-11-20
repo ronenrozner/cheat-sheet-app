@@ -26,7 +26,6 @@ tags:
 | `Cmd` `Shift` `R` | Start local recording                                               |
 | `Cmd` `Shift` `C` | Start cloud recording                                               |
 
-
 ### Meetings II
 
 | Shortcut               | Action                                                                   |
@@ -46,14 +45,12 @@ tags:
 | `Ctrl` `Opt` `Cmd` `H` | Show or hide meeting controls                                            |
 | `Cmd` `W`              | Prompt to end or leave meeting                                           |
 
-
 ### Chat Shortcuts
 
 | Shortcut  | Action                    |
 | --------- | ------------------------- |
 | `Cmd` `K` | Jump to chat with someone |
 | `Cmd` `T` | Screenshot                |
-
 
 ### General Shortcuts
 
@@ -62,7 +59,6 @@ tags:
 | `Cmd` `W`  | Close the current window                                        |
 | `Cmd` `L`  | Switch to portrait or landscape view, depending on current view |
 | `Ctrl` `T` | Switch from one tab to the next                                 |
-
 
 ## Windows Keyboard Shortcuts
 
@@ -89,7 +85,6 @@ tags:
 | `Alt` `N`            | Switch camera                                                                     |
 | `Alt` `F`            | Enter or exit full screen                                                         |
 
-
 ### All Shortcuts II
 
 | Shortcut                 | Action                                 |
@@ -112,7 +107,6 @@ tags:
 | `Ctrl` `F`               | Search                                 |
 | `Ctrl` `Tab`             | Move to the next tab                   |
 | `Ctrl` `Shift` `Tab`     | Move to the previous tab               |
-
 
 ## Also see
 

@@ -23,7 +23,6 @@ tags:
 | `Down`       | Decrease volume 5%                                                                |
 | `1-9`        | Seek to the 10-90% of the video                                                   |
 
-
 ### General II
 
 | Shortcut    | Action                                                      |
@@ -38,7 +37,6 @@ tags:
 | `I`         | Launch the Miniplayer                                       |
 | `.`         | Move forward a single frame (while paused)                  |
 | `,`         | Move back a single frame (while paused)                     |
-
 
 ## Also see
 

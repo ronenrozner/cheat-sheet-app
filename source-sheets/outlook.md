@@ -30,7 +30,6 @@ tags:
 | `Alt` `H` `M, V`   | Move to folder     |
 | `Alt` `J` `A`      | Attachment Save As |
 
-
 ### Basic navigation
 
 | Shortcut             | Action                                                      |
@@ -57,7 +56,6 @@ tags:
 | `Alt` `Right`        | Go forward to next view in the main Outlook window          |
 | `Ctrl` `Shift` `W`   | Select the InfoBar and, if available, show menu of commands |
 
-
 ### Search
 
 | Shortcut           | Action                                                      |
@@ -71,7 +69,6 @@ tags:
 | `Ctrl` `H`         | Find and replace text/symbols in Reading pane               |
 | `Ctrl` `Alt` `K`   | Expand search to include items from the current folder      |
 | `Ctrl` `Alt` `Z`   | Expand search to include subfolders                         |
-
 
 ### Create an item or file
 
@@ -90,7 +87,6 @@ tags:
 | `Ctrl` `T`         | Post a reply in the selected folder |
 | `Ctrl` `Shift` `P` | Create a Search folder              |
 | `Ctrl` `Shift` `K` | Create a task                       |
-
 
 ### Commands in most views
 
@@ -113,7 +109,6 @@ tags:
 | `Ctrl` `L`         | Left align text                                       |
 | `Ctrl` `E`         | Center text                                           |
 | `Ctrl` `R`         | Right align text                                      |
-
 
 ### Mail
 
@@ -155,7 +150,6 @@ tags:
 | `Ctrl` `Alt` `U`   | Check Mark for download status            |
 | `Ctrl` `B`         | Display Send/Receive progress             |
 
-
 ### Calendar
 
 | Shortcut           | Action                                               |
@@ -179,7 +173,6 @@ tags:
 | `Ctrl` `,`         | Go to previous appointment                           |
 | `Ctrl` `.`         | Go to next appointment                               |
 | `Ctrl` `G`         | Set up recurrence for an open appointment or meeting |
-
 
 ### People
 
@@ -207,7 +200,6 @@ tags:
 | `Alt` `D`           | Open the Check Address dialog box                                  |
 | `Alt` `Shift` `1-3` | In contact form, display Email 1-3                                 |
 
-
 ### Tasks
 
 | Shortcut                 | Action                            |
@@ -227,7 +219,6 @@ tags:
 | `Tab`                    | Switch between Folder/Tasks/To-Do |
 | `Ctrl` `Z`               | Undo last action                  |
 | `Insert`                 | Flag an item or mark complete     |
-
 
 ### Format text
 
@@ -261,13 +252,11 @@ tags:
 | `Ctrl` `Shift` `T` | Reduce a hanging indent          |
 | `Ctrl` `Q`         | Remove paragraph formatting      |
 
-
 ### Add web information to items
 
 | Shortcut   | Action                                            |
 | ---------- | ------------------------------------------------- |
 | `Ctrl` `K` | Insert or edit a hyperlink in the body of an item |
-
 
 ### Printing
 
@@ -279,7 +268,6 @@ tags:
 | `Alt` `F, P, I` | Select a printer from Print view               |
 | `Alt` `F, P, R` | Open the Print Options dialog box              |
 
-
 ### Send/Receive
 
 | Shortcut         | Action                                      |
@@ -289,20 +277,17 @@ tags:
 | `Ctrl` `M`       | Start a send/receive                        |
 | `Ctrl` `Alt` `S` | Define Send/Receive groups                  |
 
-
 ### Visual Basic Editor
 
 | Shortcut    | Action                   |
 | ----------- | ------------------------ |
 | `Alt` `F11` | Open Visual Basic Editor |
 
-
 ### Macros
 
 | Shortcut   | Action     |
 | ---------- | ---------- |
 | `Alt` `F8` | Play macro |
-
 
 ### Forms
 
@@ -311,20 +296,17 @@ tags:
 | `Ctrl` `N`               | Create an InfoPath form |
 | `Ctrl` `Shift` `Alt` `T` | Close an InfoPath form  |
 
-
 ### Flags
 
 | Shortcut           | Action                                 |
 | ------------------ | -------------------------------------- |
 | `Ctrl` `Shift` `G` | Open the Flag for Follow Up dialog box |
 
-
 ### Color categories
 
 | Shortcut  | Action                                                                 |
 | --------- | ---------------------------------------------------------------------- |
 | `Alt` `D` | Delete the selected category from the list in the Color categories box |
-
 
 ## Also see
 

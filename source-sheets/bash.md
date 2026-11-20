@@ -5,8 +5,6 @@ tags: [shell, terminal, linux]
 categories: [Keyboard Shortcuts]
 ---
 
-# Bash
-
 ## Navigation & History
 
 | Key           | Action                            |
@@ -29,31 +27,18 @@ categories: [Keyboard Shortcuts]
 | `pwd`             | Print working directory          |
 | `mkdir -p a/b/c`  | Create nested directories        |
 | `cp -r src dest`  | Recursively copy                 |
-| `mv old new`      | Move or rename                   |
+| `mv old new`      | Move or rename files             |
 | `rm -rf dir`      | Recursively force remove         |
 | `cat file`        | Print file contents              |
 | `head -n 10 file` | First 10 lines                   |
 | `tail -f log`     | Follow a log live                |
 
-## Built-in Patterns
+## Built-in Pat`terns
 
 ### Pipe: feed one command into the next
-```bash
-cat file | grep error | wc -l
-```
 
-### Redirect output- overwrite
 ```bash
-echo "done" > out.txt
-```
-### Redirect output- append
-```bash
-echo "done" >> out.txt
-```
+ls -la | grep ".txt$
 
-### Combine conditions
-```bash
-if [ -f file.txt ] && [ -w file.txt ]; then
-  echo "exists and writable"  
-fi
-```
+
+- **Bash** (bash.md) — tags: shell, terminal, linux — backlinks: 0

@@ -10,7 +10,7 @@ tags:
   - Tips
 ---
 
-### Legend
+## Legend
 
 - `pattern` — phrase to invoke a voice/text command or a response to be played
 - `value` — specified value

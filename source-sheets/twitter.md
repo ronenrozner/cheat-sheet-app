@@ -24,7 +24,6 @@ tags:
 | `/`            | Search             |
 | `Ctrl` `Enter` | Send tweet         |
 
-
 ### Navigation
 
 | Shortcut | Action             |
@@ -34,7 +33,6 @@ tags:
 | `K`      | Previous tweet     |
 | `Space`  | Page down          |
 | `.`      | Load new tweets    |
-
 
 ### Timelines
 
@@ -50,7 +48,6 @@ tags:
 | `G` `M`  | Direct messages         |
 | `G` `S`  | Settings and privacy    |
 | `G` `U`  | Go to someone's profile |
-
 
 ## Also see
 

@@ -23,7 +23,6 @@ tags:
 | `PgUp`        | Scroll up      |
 | `PgDn`        | Scroll down    |
 
-
 ### Selection
 
 | Shortcut             | Action                          |
@@ -33,7 +32,6 @@ tags:
 | `Alt` `Shift` `Up`   | Select until first conversation |
 | `Alt` `Shift` `Down` | Select until last conversation  |
 | `Ctrl` `A`           | Select all conversations        |
-
 
 ### Application
 
@@ -55,7 +53,6 @@ tags:
 | `Ctrl` `Alt` `S`   | Toggle right sidebar              |
 | `Ctrl` `Alt` `N`   | Main right sidebar action         |
 | `Ctrl` `Alt` `R`   | Reload                            |
-
 
 ### Actions
 
@@ -88,7 +85,6 @@ tags:
 | `Ctrl` `Shift` `P`     | Pin to sidebar               |
 | `Ctrl` `Shift` `G`     | Merge...                     |
 
-
 ### Composer
 
 | Shortcut               | Action             |
@@ -100,7 +96,6 @@ tags:
 | `Ctrl` `Shift` `B`     | Add BCC recipients |
 | `Ctrl` `K`             | Insert a link      |
 | `Ctrl` `Shift` `O`     | Open responses     |
-
 
 ### Formatting
 
@@ -116,7 +111,6 @@ tags:
 | `Ctrl` `[`         | Decrease indent    |
 | `Ctrl` `]`         | Increase indent    |
 
-
 ### Calendar
 
 | Shortcut   | Action       |
@@ -131,13 +125,11 @@ tags:
 | `M`        | Month view   |
 | `A`        | Agenda view  |
 
-
 ### Jumping
 
 | Shortcut     | Action            |
 | ------------ | ----------------- |
 | `Ctrl` `1-9` | Go to Mailbox 1-9 |
-
 
 ## Also see
 

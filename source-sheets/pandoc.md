@@ -14,7 +14,7 @@ tags:
 Syntax
 
 ```shell script
-$ pandoc -s [source file] -o [output file]
+pandoc -s [source file] -o [output file]
 ```
 
 ## Pandoc examples
@@ -24,19 +24,19 @@ $ pandoc -s [source file] -o [output file]
 Simple .tex to .docx
 
 ```shell script
-$ pandoc -s file.tex -o file.docx
+pandoc -s file.tex -o file.docx
 ```
 
 .tex to .docx with default citations
 
 ```shell script
-$ pandoc -s file.tex --citeproc --bibliography=bib_library.bib -o file.docx
+pandoc -s file.tex --citeproc --bibliography=bib_library.bib -o file.docx
 ```
 
 .tex to .docx with specific citations
 
 ```shell script
-$ pandoc -s file.tex --citeproc --bibliography=bib_library.bib --csl=apa.csl -o file.docx
+pandoc -s file.tex --citeproc --bibliography=bib_library.bib --csl=apa.csl -o file.docx
 ```
 
 Get `.csl` file from [here](https://github.com/citation-style-language/styles)
@@ -44,7 +44,7 @@ Get `.csl` file from [here](https://github.com/citation-style-language/styles)
 .tex to .docx with cross references
 
 ```shell script
-$ pandoc -s file.tex --filter pandoc-crossref -o file.docx
+pandoc -s file.tex --filter pandoc-crossref -o file.docx
 ```
 
 Get the filter `pandoc-crossref` from [here](https://github.com/lierdakil/pandoc-crossref/releases)

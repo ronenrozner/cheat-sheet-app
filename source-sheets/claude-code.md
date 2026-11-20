@@ -16,7 +16,7 @@ tags:
 #### macOS / Linux / WSL
 
 ```bash
-$ curl -fsSL https://claude.ai/install.sh | bash
+curl -fsSL https://claude.ai/install.sh | bash
 ```
 
 #### Windows PowerShell
@@ -28,7 +28,7 @@ $ curl -fsSL https://claude.ai/install.sh | bash
 #### Homebrew (macOS)
 
 ```bash
-$ brew install --cask claude-code
+brew install --cask claude-code
 ```
 
 #### WinGet (Windows)
@@ -44,8 +44,8 @@ Windows requires [Git for Windows](https://git-scm.com/downloads/win).
 ### First Session
 
 ```bash
-$ cd your-project
-$ claude
+cd your-project
+claude
 ```
 
 - Log in on first run (Claude Pro / Max / Team / Enterprise or Anthropic Console)
@@ -66,7 +66,6 @@ $ claude
 | MCP             | Connect Claude to external tools and APIs             |
 | Permission mode | Controls what Claude can do without asking            |
 
-
 ### Common Prompts
 
 - `what does this project do?`
@@ -77,7 +76,6 @@ $ claude
 - `create a PR and describe my changes`
 - `review my changes for security issues`
 - `add input validation to the signup form`
-
 
 ## CLI Commands
 
@@ -97,7 +95,6 @@ $ claude
 | `claude doctor`             | Check installation health         |
 | `claude auto-mode defaults` | Print auto mode classifier rules  |
 | `claude agents`             | List configured subagents         |
-
 
 #### Auth Commands
 
@@ -163,7 +160,7 @@ Add Claude as a linter in `package.json`:
 Use `--output-format` for structured output:
 
 ```bash
-$ claude -p "analyze for bugs" --output-format json
+claude -p "analyze for bugs" --output-format json
 ```
 
 ## CLI Flags
@@ -187,7 +184,6 @@ $ claude -p "analyze for bugs" --output-format json
 | `--from-pr [num]`       | Resume sessions linked to PR              |
 | `--version, -v`         | Print version number                      |
 
-
 ### Output & Format
 
 | Flag                         | Description                     |
@@ -200,7 +196,6 @@ $ claude -p "analyze for bugs" --output-format json
 | `--include-partial-messages` | Stream partial chunks           |
 | `--no-session-persistence`   | Don't save session to disk      |
 | `--fallback-model <m>`       | Fallback when overloaded        |
-
 
 ### Tools & Access
 
@@ -217,7 +212,6 @@ $ claude -p "analyze for bugs" --output-format json
 | `--mcp-config <file>`                  | Load MCP config from file      |
 | `--strict-mcp-config`                  | Only use CLI MCP config        |
 
-
 ### System Prompt Flags
 
 | Flag                              | Behavior                      |
@@ -226,7 +220,6 @@ $ claude -p "analyze for bugs" --output-format json
 | `--system-prompt-file <file>`     | Replace from file             |
 | `--append-system-prompt <text>`   | Append to default prompt      |
 | `--append-system-prompt-file <f>` | Append from file              |
-
 
 Prefer `--append-*` to preserve Claude's built-in capabilities. Use `--system-prompt` only when full control is needed.
 
@@ -248,7 +241,6 @@ Prefer `--append-*` to preserve Claude's built-in capabilities. Use `--system-pr
 | `/usage`           | Show plan limits and rate limit status    |
 | `/context`         | Visualize context window usage            |
 | `/btw <q>`         | Side question without adding to history   |
-
 
 ### Code & Git
 
@@ -327,7 +319,6 @@ Prefer `--append-*` to preserve Claude's built-in capabilities. Use `--system-pr
 | `Option+T`  | Toggle extended thinking (macOS)   |
 | `Option+O`  | Toggle fast mode (macOS)           |
 
-
 ### Text Editing
 
 | Shortcut | Description             |
@@ -338,7 +329,6 @@ Prefer `--append-*` to preserve Claude's built-in capabilities. Use `--system-pr
 | `Alt+Y`  | Cycle paste history     |
 | `Alt+B`  | Move back one word      |
 | `Alt+F`  | Move forward one word   |
-
 
 ### Vim Mode
 
@@ -382,7 +372,6 @@ macOS: set Option as Meta in terminal prefs for `Alt+*` shortcuts to work.
 | `dontAsk`           | Only pre-approved tools                | Locked CI/CD environments            |
 | `bypassPermissions` | All actions except protected dirs      | Containers and VMs only              |
 
-
 Regardless of mode, writes to `.git`, `.vscode`, `.idea`, `.husky`, and `.claude` always prompt (except `.claude/commands`, `.claude/agents`, `.claude/skills`).
 
 #### Configure Default Mode
@@ -400,7 +389,7 @@ Regardless of mode, writes to `.git`, `.vscode`, `.idea`, `.husky`, and `.claude
 Requires Team / Enterprise / API plan + Claude Sonnet 4.6 or Opus 4.6. A separate classifier reviews each action before it runs and blocks actions that escalate beyond your intent. Enable at startup:
 
 ```bash
-$ claude --enable-auto-mode
+claude --enable-auto-mode
 ```
 
 ### Switch Modes
@@ -409,21 +398,21 @@ $ claude --enable-auto-mode
 
 Press `Shift+Tab` to cycle:
 
-```
+```claude
 default → acceptEdits → plan → (auto)
 ```
 
 **At startup:**
 
 ```bash
-$ claude --permission-mode plan
-$ claude --permission-mode acceptEdits
+claude --permission-mode plan
+claude --permission-mode acceptEdits
 ```
 
 **Bypass all (containers only):** {.primary}
 
 ```bash
-$ claude --dangerously-skip-permissions
+claude --dangerously-skip-permissions
 ```
 
 ### Permission Rules
@@ -451,7 +440,6 @@ View and edit rules with `/permissions`.
 | Project        | `./CLAUDE.md` or `./.claude/CLAUDE.md`    | Team via git           |
 | User           | `~/.claude/CLAUDE.md`                     | Personal, all projects |
 | Local          | `./CLAUDE.local.md` (add to `.gitignore`) | Personal, this project |
-
 
 Files in parent directories load at launch. Subdirectory files load on demand when Claude reads files there. More specific scope wins on conflict.
 
@@ -493,7 +481,7 @@ Rules without `paths` load every session. Rules with `paths` load only when matc
 
 Claude saves its own notes in:
 
-```
+```claude
 ~/.claude/projects/<project>/memory/
 ├── MEMORY.md          # index (first 200 lines loaded)
 ├── debugging.md       # topic files (loaded on demand)
@@ -507,7 +495,7 @@ Claude saves its own notes in:
 Disable via env:
 
 ```bash
-$ export CLAUDE_CODE_DISABLE_AUTO_MEMORY=1
+export CLAUDE_CODE_DISABLE_AUTO_MEMORY=1
 ```
 
 ### Import Syntax
@@ -556,7 +544,6 @@ Build commands: @package.json
 | `TaskCreated`        | Task created via TaskCreate        |
 | `TaskCompleted`      | Task marked complete               |
 
-
 **Exit codes**: `0` = success (JSON decision), `2` = block action (stderr to model), other = non-blocking error.
 
 Use `$CLAUDE_PROJECT_DIR` to reference hook scripts relative to the project root.
@@ -569,7 +556,6 @@ Use `$CLAUDE_PROJECT_DIR` to reference hook scripts relative to the project root
 | `http`    | POST JSON to an HTTP endpoint           |
 | `prompt`  | Ask Claude for a yes/no decision        |
 | `agent`   | Spawn subagent with tools to verify     |
-
 
 #### Auto-format After File Edits
 
@@ -620,45 +606,45 @@ Config in `~/.claude/settings.json` (user) or `.claude/settings.json` (project).
 #### Stdio server (local process)
 
 ```bash
-$ claude mcp add my-server -- npx my-mcp-server
+claude mcp add my-server -- npx my-mcp-server
 ```
 
 #### With environment variables
 
 ```bash
-$ claude mcp add -e KEY=val my-server -- npx server
+claude mcp add -e KEY=val my-server -- npx server
 ```
 
 #### HTTP server
 
 ```bash{.wrap}
-$ claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
+claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
 ```
 
 #### HTTP with auth header
 
 ```bash{.wrap}
-$ claude mcp add --transport http my-api https://api.example.com/mcp --header "Authorization: Bearer $TOKEN"
+claude mcp add --transport http my-api https://api.example.com/mcp --header "Authorization: Bearer $TOKEN"
 ```
 
 #### JSON format
 
 ```bash
-$ claude mcp add-json my-server '{"command":"npx","args":["my-mcp"]}'
+claude mcp add-json my-server '{"command":"npx","args":["my-mcp"]}'
 ```
 
 #### Import from Claude Desktop
 
 ```bash
-$ claude mcp add-from-claude-desktop
+claude mcp add-from-claude-desktop
 ```
 
 #### Manage servers
 
 ```bash
-$ claude mcp list           # list all servers
-$ claude mcp get <name>     # show server details
-$ claude mcp remove <name>  # remove a server
+claude mcp list           # list all servers
+claude mcp get <name>     # show server details
+claude mcp remove <name>  # remove a server
 ```
 
 Config stored in `~/.claude/settings.json` (user) or `.claude/settings.json` (project).
@@ -667,7 +653,7 @@ Config stored in `~/.claude/settings.json` (user) or `.claude/settings.json` (pr
 
 **Reference MCP resources with `@`:**
 
-```
+```claude
 @github:repos/owner/repo/issues
 @memory:entities
 @filesystem:/path/to/file
@@ -675,7 +661,7 @@ Config stored in `~/.claude/settings.json` (user) or `.claude/settings.json` (pr
 
 **Run MCP prompts as slash commands:**
 
-```
+```claude
 /mcp__github__search_repositories
 /mcp__memory__create_entities
 ```
@@ -684,7 +670,7 @@ MCP tool pattern: `mcp__<server>__<tool>`
 
 **Manage in session:**
 
-```
+```claude
 /mcp
 ```
 
@@ -724,7 +710,7 @@ Worktrees are created at `.claude/worktrees/<name>/` and branch from `origin/HEA
 
 Add to `.gitignore`:
 
-```
+```claude
 .claude/worktrees/
 ```
 
@@ -732,7 +718,7 @@ Add to `.gitignore`:
 
 Create `.worktreeinclude` in project root:
 
-```
+```claude
 .env
 .env.local
 config/secrets.json
@@ -754,7 +740,7 @@ $ git worktree remove ../project-feat
 Re-sync origin HEAD after remote branch change:
 
 ```bash
-$ git remote set-head origin -a
+git remote set-head origin -a
 ```
 
 ### Subagents
@@ -837,11 +823,10 @@ $ claude -r my-session -p "continue the task"
 | `json`        | Full metadata + cost info |
 | `stream-json` | Real-time per-turn events |
 
-
 #### Bare mode (faster startup)
 
 ```bash
-$ claude --bare -p "query"
+claude --bare -p "query"
 ```
 
 Skips hooks, CLAUDE.md auto-discovery, plugins, MCP, and auto memory. Sets `CLAUDE_CODE_SIMPLE=1`. Ideal for scripting.
@@ -857,13 +842,13 @@ $ claude -p "query" --no-session-persistence
 
 **Create a cloud scheduled task:**
 
-```
+```claude
 /schedule review open PRs every morning at 9am
 ```
 
 **Session-scoped loop (stays open):**
 
-```
+```claude
 /loop 5m check for new issues
 ```
 
