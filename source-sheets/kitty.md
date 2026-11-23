@@ -7,8 +7,6 @@ tags:
   - macOS
 ---
 
-# Kitty terminal emulator
-
 ## Tabs and Windows
 
 ### Scrolling
@@ -70,4 +68,4 @@ tags:
 
 ## Also see
 
-- [Keyboard shortcuts for Kitty](https://sw.kovidgoyal.net/kitty/overview/#design-philosophy)
+- [Kitty Keyboard shortcuts](https://sw.kovidgoyal.net/kitty/overview/#design-philosophy) _(Kitty Overview)_

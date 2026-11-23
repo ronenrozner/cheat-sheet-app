@@ -6,9 +6,7 @@ tags:
   - 
 ---
 
-## 1Password Keyboard Shortcuts for Mac
-
-### Global keyboard shortcuts
+## Global keyboard shortcuts
 
 | `Shortcut`               | Action             |
 | ------------------------ | ------------------ |
@@ -16,7 +14,6 @@ tags:
 | `Shift` `cmd` `Space`    | Show Quick Access. |
 | `Shift` `cmd` `L`        | Lock 1Password.    |
 | `cmd` `\`                | Autofill.          |
-
 
 ### 1Password app
 
@@ -56,7 +53,6 @@ tags:
 | `cmd` `M`          | Minimize the app to the Dock.                                                                |
 | `cmd` `W`          | Close the current window.                                                                    |
 
-
 ### 1Password in the browser
 
 | `Shortcut`                  | Action                                                                                    |
@@ -86,7 +82,6 @@ tags:
 | `Shift` `cmd` `L`           | Lock 1Password.                                                                           |
 | `Esc`                       | Close the 1Password pop-up.                                                               |
 
-
 ### Quick Access
 
 | `Shortcut`            | Action                                                                              |
@@ -103,7 +98,6 @@ tags:
 | `Shift` `Return`      | Fill the item in the currently focused app.                                         |
 | `Shift` `cmd` `O`     | Open the item in the app.                                                           |
 
-
 ## 1Password Keyboard Shortcuts for iOS
 
 ### 1Password app (I)
@@ -119,7 +113,6 @@ tags:
 | `cmd` `]`     | Go forward.                      |
 | `Down Arrow`  | Focus next item.                 |
 
-
 ### 1Password app (II)
 
 | `Shortcut`         | Action                                              |
@@ -131,7 +124,6 @@ tags:
 | `Option` `cmd` `C` | Copy the one-time password of the selected.         |
 | `cmd` `O`          | Open the selected in a separate window.             |
 | `cmd` `E`          | Edit the selected.                                  |
-
 
 ### 1Password app (III)
 
@@ -145,7 +137,6 @@ tags:
 | `Shift` `cmd` `D` | Collapse or expand the sidebar.      |
 | `Shift` `cmd` `L` | Lock 1Password.                      |
 
-
 ## 1Password Keyboard Shortcuts for Windows
 
 ### Global keyboard shortcuts
@@ -156,7 +147,6 @@ tags:
 | `Ctrl` `Shift` `Space`     | Show Quick Access. |
 | `Ctrl` `Shift` `L`         | Lock 1Password.    |
 | `Ctrl` `\`                 | Fill in Browser.   |
-
 
 ### 1Password app
 
@@ -194,7 +184,6 @@ tags:
 | `Ctrl` `-`          | Zoom out.                                                                                    |
 | `Ctrl` `0`          | Revert to actual size.                                                                       |
 
-
 ### 1Password in the browser
 
 | `Shortcut`               | Action                                                                                    |
@@ -224,7 +213,6 @@ tags:
 | `Ctrl` `Shift` `L`       | Lock 1Password.                                                                           |
 | `Esc`                    | Close the 1Password pop-up.                                                               |
 
-
 ### Quick Access
 
 | `Shortcut`             | Action                                                                              |
@@ -240,7 +228,6 @@ tags:
 | `Alt` `Enter`          | Open the website for the login in your browser and fill your username and password. |
 | `Ctrl` `Shift` `O`     | Open the item in the app.                                                           |
 
-
 ## 1Password Keyboard Shortcuts for Linux
 
 ### X11
@@ -251,7 +238,6 @@ tags:
 | `Ctrl` `Shift` `Space`  | Show Quick Access. |
 | `Ctrl` `Shift` `L`      | Lock 1Password.    |
 | `Ctrl` `\`              | Fill in Browser.   |
-
 
 ### 1Password app
 
@@ -290,7 +276,6 @@ tags:
 | `Ctrl` `-`          | Zoom out.                                                                                    |
 | `Ctrl` `0`          | Revert to actual size.                                                                       |
 
-
 ### 1Password in the browser
 
 | `Shortcut`                     | Action                                                                                    |
@@ -320,7 +305,6 @@ tags:
 | `Ctrl` `Shift` `L`             | Lock 1Password.                                                                           |
 | `Esc`                          | Close the 1Password pop-up.                                                               |
 
-
 ### GNOME
 
 | Shortcut               | Action                   |
@@ -330,7 +314,6 @@ tags:
 | `Ctrl` `Shift` `L`     | 1password --lock         |
 | `Ctrl` `\`             | 1password --fill         |
 
-
 ### KDE Plasma
 
 | `Trigger`              | Action                   |
@@ -339,7 +322,6 @@ tags:
 | `Ctrl` `Shift` `Space` | 1password --quick-access |
 | `Ctrl` `Shift` `L`     | 1password --lock         |
 | `Ctrl` `\`             | 1password --fill         |
-
 
 ### Quick Access
 
@@ -355,7 +337,6 @@ tags:
 | `Ctrl` `O`             | Open item details in new window.                                                    |
 | `Alt` `Enter`          | Open the website for the login in your browser and fill your username and password. |
 | `Ctrl` `Shift` `O`     | Open the item in the app.                                                           |
-
 
 ## Also see
 

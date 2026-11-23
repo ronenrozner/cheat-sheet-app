@@ -25,9 +25,6 @@ find . -name "json_*"
 
 ---
 
-- [Regex reference](/regex) _(cheatsheets.zip)_
-- [Find cheatsheet](https://gist.github.com/gr1ev0us/3a9b9d9dbdd38f6379288eb2686fc538) _(gist.github.com)_
-
 ### Option Examples
 
 | Option      | Example                                    | Description                                 |
@@ -37,7 +34,7 @@ find . -name "json_*"
 | `-iname`    | find . -type f -iname "hello"              | Find file by name (case-insensitive)        |
 | `-size`     | find . -size +1G                           | Find files larger than 1G                   |
 | `-user`     | find . -type d -user jack                  | Find jack's file                            |
-| `-regex`    | find /var -regex '.\*/tmp/.\*[0-9]\*.file' | Using Regex with find. See [regex](/regex)  |
+| `-regex`    | find /var -regex '.\*/tmp/.\*[0-9]\*.file' | Using Regex with find.                      |
 | `-maxdepth` | find . -maxdepth 1 -name "a.txt"           | In the current directory and subdirectories |
 | `-mindepth` | find / -mindepth 3 -maxdepth 5 -name pass  | Between sub-directory level 2 and 4         |
 
@@ -227,8 +224,8 @@ find . -type f -empty -delete
 
 ### Means
 
-| Option  | Description                                                     |
-| ------- | --------------------------------------------------------------- |
+| Option  | Description                                          |
+| ------- | ---------------------------------------------------- |
 | `atime` | access time (last time file opened)                  |
 | `mtime` | modified time (last time file contents was modified) |
 | `ctime` | changed time (last time file inode was changed)      |
@@ -329,8 +326,6 @@ Find readable and writable files and modify the content `old` to `new`
 ```shell script
 find ./ -type f -readable -writable -exec sed -i "s/old/new/g" {} \;
 ```
-
-See also: [sed cheatsheet](/sed)
 
 ### Find and rename
 

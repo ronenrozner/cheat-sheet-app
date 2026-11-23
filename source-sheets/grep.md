@@ -52,7 +52,7 @@ grep 'mellon' myfile.txt
 
 ### Wildcards
 
-| -        | -                                      |
+|          |                                        |
 | ---------| -------------------------------------- |
 | .        | Any character.                         |
 | `?`      | Optional and can only occur once.      |
@@ -61,7 +61,7 @@ grep 'mellon' myfile.txt
 
 ### Quantifiers
 
-| -        | -                                            |
+|          |                                              |
 | ---------| -------------------------------------------- |
 | `{n}`    | Previous item appears exactly n times.       |
 | `{n,}`   | Previous item appears n times or more.       |
@@ -70,7 +70,7 @@ grep 'mellon' myfile.txt
 
 ### POSIX
 
-| -               | -                                         |
+|                 |                                           |
 | --------------- | ----------------------------------------- |
 | `[:alpha:]`     | Any lower and upper case letter.          |
 | `[:digit:]`     | Any number.                               |
@@ -79,7 +79,7 @@ grep 'mellon' myfile.txt
 
 ### Character
 
-| -                | -                                         |
+|                  |                                           |
 | ---------------- | ----------------------------------------- |
 | `[A-Z­a-z]`      | Any lower and upper case letter.          |
 | `[0-9]`          | Any number.                               |

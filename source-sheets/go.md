@@ -1,6 +1,6 @@
 ---
 title: Go
-intro: This cheat sheet provided basic syntax and methods to help you using [Go](https://go.dev/).
+intro: Go cheat sheet providing basic syntax and methods.
 tags:
   - Go
 ---
@@ -47,8 +47,6 @@ b, c := 1, 2             // int
 d := true                // bool
 ```
 
-See: [Basic types](#go-basic-types)
-
 ### Functions
 
 ```go
@@ -67,8 +65,6 @@ func say(message string) {
 }
 ```
 
-See: [Functions](#go-functions)
-
 ### Comments
 
 ```go
@@ -85,8 +81,6 @@ if true {
     fmt.Println("Yes!")
 }
 ```
-
-See: [Flow control](#go-flow-control)
 
 ## Go Basic types
 
@@ -128,8 +122,6 @@ fmt.Println("x + 4 =", x + 4)
 fmt.Println("x * 4 =", x * 4)
 ```
 
-See: [More Operators](#go-operators-and-punctuation)
-
 ### Booleans
 
 ```go
@@ -146,8 +138,6 @@ fmt.Println(true || true)   // true
 fmt.Println(true || false)  // true
 fmt.Println(!true)          // false
 ```
-
-See: [More Operators](#go-operators-and-punctuation)
 
 ### Arrays
 
@@ -216,8 +206,6 @@ a := new(int)
 *a = 234
 ```
 
-See: [Pointers](https://tour.go.dev/moretypes/1)
-
 ### Slices
 
 ```go
@@ -234,8 +222,6 @@ fmt.Println(s[1:3])
 
 slice := []int{2, 3, 4}
 ```
-
-See also: [Slices example](https://gobyexample.com/slices)
 
 ### Constants
 
@@ -1252,15 +1238,14 @@ func main() {
 
 ### Operators and punctuation
 
-|                 |                 |                  |                  |                   |      |       |     |     |
-| --------------- | --------------- | ---------------- | ---------------- | ----------------- | ---- | ----- | --- | --- |
-| `+`             | `&`             | `+=`             | `&=`             | `&&`              | `==` | `!=`  | `(` | `)` |
-| `-`             | `\|` | `-=`             | \|=| `\|\|` | `<`  | `<=`  | `[` | `]` |
-| `*` | `^`             | `*=` | `^=`             | `<-`              | `>`  | `>=`  | `{` | `}` |
-| `/`             | `<<`            | `/=`             | `<<=`            | `++`              | `=`  | `:=`  | `,` | `;` |
-| `%`             | `>>`            | `%=`             | `>>=`            | `--`              | `!`  | `...` | `.` | `:` |
-|                 | `&^`            |             |                  `&^=`|                   |      `~`|       |     |     |
-|  |  |  |  |  |  |  |  |  |
+|       |       |       |       |       |       |       |       |       |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| `+`   | `&`   | `+=`  | `&=`  | `&&`  | `==`  | `!=`  | `(`   | `)`   |
+| `-`   | `\|`  | `-=`  | \|=   | `\|\|`| `<`   | `<=`  | `[`   | `]`   |
+| `*`   | `^`   | `*=`  | `^=`  | `<-`  | `>`   | `>=`  | `{`   | `}`   |
+| `/`   | `<<`  | `/=`  | `<<=` | `++`  | `=`   | `:=`  | `,`   | `;`   |
+| `%`   | `>>`  | `%=`  | `>>=` | `--`  | `!`   | `...` | `.`   | `:`   |
+|       | `&^`  |       | `&^=` |       | `~`   |       |       |       |
 
 ## Also see
 

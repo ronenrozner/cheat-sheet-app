@@ -360,44 +360,35 @@ Arrays.toString(chars);
 
 ### Operators
 
-- `<a data-tooltip="Additive operator (also used for String concatenation)">+</a>`
-- `<a data-tooltip="Subtraction operator">-</a>`
-- `<a data-tooltip="Multiplication operator">\*</a>`
-- `<a data-tooltip="Division operator">/</a>`
-- `<a data-tooltip="Remainder operator">%</a>`
-- `<a data-tooltip="Simple assignment operator">=</a>`
-- `<a data-tooltip="Increment operator; increments a value by 1">++</a>`
-- `<a data-tooltip="Decrement operator; decrements a value by 1">--</a>`
-- `<a data-tooltip="Logical complement operator; inverts the value of a boolean">!</a>`
-
----
-
-- <a data-tooltip="Equal to">==</a>
-- <a data-tooltip="Not equal to">!=</a>
-- <a data-tooltip="Greater than">></a>
-- <a data-tooltip="Greater than or equal to">>=</a>
-- <a data-tooltip="Less than"><</a>
-- <a data-tooltip="Less than or equal to"><=</a>
-
----
-
-- <a data-tooltip="Conditional-AND">&&</a>
-- <a data-tooltip="Conditional-OR">||</a>
-- [?:](#ternary-operator){data-tooltip="Ternary (shorthand for if-then-else statement)"}
-
----
-
-- <a data-tooltip="Compares an object to a specified type">instanceof</a>
-
----
-
-- <a data-tooltip="Unary bitwise complement">~</a>
-- <a data-tooltip="Signed left shift"><<</a>
-- <a data-tooltip="Signed right shift">>></a>
-- <a data-tooltip="Unsigned right shift">>>></a>
-- <a data-tooltip="Bitwise AND">&</a>
-- <a data-tooltip="Bitwise exclusive OR">^</a>
-- <a data-tooltip="Bitwise inclusive OR">|</a>
+|            |                                         |
+| ---------- | --------------------------------------- |
+| `+`        | Addition                                |
+| `-`        | Subtruction                             |
+| `*`        | Multiplication                          |
+| `/`        | Division                                |
+| `%`        | Remainder                               |
+| `=`        | Assignment                              |
+| `++`       | Increment value by 1                    |
+| `--`       | Decrement value by 1                    |
+| `!`        | Invert the value of Boolean             |
+| `==`       | Equal to                                |
+| `!=`       | Not Equal to                            |
+| `>`        | Greater than                            |
+| `>=`       | Greater than or equal to                |
+| `<`        | Less than                               |
+| `<=`       | Less than or equal to                   |
+| `&&`       | Conditional AND                         |
+| `\|\|`     | Conditional OR                          |
+| `[?:]`     | Ternary (if-then-else statement)        |
+|`instanceof`| Compares an object to a specified type  |
+| `~`        | Unary bitwise complement                |
+| `<<`       | Signed left shift                       |
+| `>>`       | Signed right shift                      |
+| `<<<`      | Unigned left shift                      |
+| `>>>`      | Signed right shift                      |
+| `&`        | Bitwise AND                             |
+| `^`        | Bitwise XOR                             |
+| `\|`       | Bitwise OR                              |
 
 ### If else
 
@@ -673,8 +664,6 @@ text.replaceAll("\\s+", "");
 text.split("\\|");
 text.split(Pattern.quote("|"));
 ```
-
-See: [Regex in java](/regex#regex-in-java)
 
 ### Comment
 

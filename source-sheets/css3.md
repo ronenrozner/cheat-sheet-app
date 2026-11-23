@@ -265,16 +265,16 @@ See also: [Adjacent](https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_s
 
 ### Attribute selectors
 
-\|                      |                                    |
-\| -------------------- | ---------------------------------- | ---------------------------- |
-\| `a[target]`          | With a target attribute |
-\| `a[target="_blank"]` | Open in new tab                    |
-\| `a[href^="/index"]`  | Starts with /index      |
-\| `[class              | ="chair"]`                         | Starts with chair |
-\| `[class*="chair"]`   | containing chair        |
-\| `[title~="chair"]`   | Contains the word chair |
-\| `a[href$=".doc"]`    | Ends with .doc          |
-\| `[type="button"]`    | Specified type                     |
+|                      |                             |
+| -------------------- | ----------------------------|
+| `a[target]`          | With a target attribute     |
+| `a[target="_blank"]` | Open in new tab             |
+| `a[href^="/index"]`  | Starts with /index          |
+| `[class="chair"]`    | Starts with chair           |
+| `[class*="chair"]`   | containing chair            |
+| `[title~="chair"]`   | Contains the word chair     |
+| `a[href$=".doc"]`    | Ends with .doc              |
+| `[type="button"]`    | Specified type              |
 
 See also: [Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
 
@@ -351,7 +351,7 @@ See also: [Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS
 | `font-style:`      | specifies the font style for a text.                                     |
 | `text-decoration:` | property specifies the decoration added to text.                         |
 | `text-align:`      | specifies the horizontal alignment of text in an element.                |
-| `text-transform:`  | controls the capitalization of text.     |
+| `text-transform:`  | controls the capitalization of text.                                     |
 
 See also: [Font](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
 
@@ -1029,8 +1029,6 @@ html {
   scroll-behavior: smooth;
 }
 ```
-
-[Click me](#css-getting-started), the page will scroll smoothly to Getting started
 
 ## Modern CSS
 
