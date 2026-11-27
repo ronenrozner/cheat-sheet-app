@@ -161,7 +161,7 @@ To start an application in Cluster mode
 pm2 start app.js -i max
 ```
 
-Read more about cluster mode [here](https://pm2.keymetrics.io/docs/usage/quick-start/).
+Read more about cluster mode [Quick Start](https://pm2.keymetrics.io/docs/usage/quick-start/).
 
 ### Ecosystem File
 
@@ -174,7 +174,7 @@ pm2 ecosystem
 
 This will generate an ecosystem.config.js file
 
-```
+```syntax
 module.exports = {
   apps : [{
     name: "app",
@@ -198,7 +198,7 @@ And start it easily
 pm2 start ecosystem.config.js
 ```
 
-Read more about application declaration [here](https://pm2.keymetrics.io/docs/usage/application-declaration/)
+Read more about [application declaration](https://pm2.keymetrics.io/docs/usage/application-declaration/)
 
 ### Setup startup script
 
@@ -209,13 +209,13 @@ generate an active startup script
 pm2 save
 ```
 
-Read more about startup script generator [here](https://pm2.keymetrics.io/docs/usage/startup/)
+Read more about [startup script generator](https://pm2.keymetrics.io/docs/usage/startup/)
 
 ### Restart application on changes
 
 It’s pretty easy with the `--watch` option
 
-```
+```shell
 cd /path/to/my/app
 pm2 start env.js --watch --ignore-watch="node_modules"
 ```

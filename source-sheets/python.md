@@ -13,7 +13,6 @@ tags:
 - [Python](https://www.python.org/) _(python.org)_
 - [Python Document](https://docs.python.org/3/index.html) _(docs.python.org)_
 - [Learn X in Y minutes](https://learnxinyminutes.com/docs/python/) _(learnxinyminutes.com)_
-- [Regex in python](/regex#regex-in-python) _(cheatsheets.zip)_
 
 ### Hello World
 
@@ -156,8 +155,6 @@ message += "Part 2."
 >>> f'{num} + 10 = {num + 10}'
 '10 + 10 = 20'
 ```
-
-See: [Python F-Strings](#python-f-strings-since-python-3-6)
 
 ## Python Built-in Data Types
 

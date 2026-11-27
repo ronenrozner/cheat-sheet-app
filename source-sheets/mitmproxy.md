@@ -12,20 +12,20 @@ tags:
 
 ### Usage
 
-| Option | Example                                            | Description                               |
-| ------ | -------------------------------------------------- | ----------------------------------------- |
-| `-p`   | mitmproxy -p 8001                                  | Start proxy on port 8001                  |
+| Option | Example                                              | Description                               |
+| ------ | ---------------------------------------------------- | ----------------------------------------- |
+| `-p`   | mitmproxy -p 8001                                    | Start proxy on port 8001                  |
 | `-m`   | mitmproxy -p 8001 -m reverse:<http://127.0.0.1:4000> | Reverse proxy on port 8001 to port 4000   |
-| `-w`   | mitmproxy -p 8001 -w traffic.mitm                  | Stream flows to file as they arrive       |
-| `-r`   | mitmproxy -r traffic.mitm                          | Read flows from file                      |
-| `-C`   | mitmproxy -C traffic.mitm                          | Replay client requests from a saved file  |
-| `-S`   | mitmproxy -S traffic.mitm                          | Replay server responses from a saved file |
-| `-s`   | mitmproxy -s myScript.py                           | Execute a script                          |
-| `-h`   | mitmproxy -h                                       | mitmproxy quick help                      |
+| `-w`   | mitmproxy -p 8001 -w traffic.mitm                    | Stream flows to file as they arrive       |
+| `-r`   | mitmproxy -r traffic.mitm                            | Read flows from file                      |
+| `-C`   | mitmproxy -C traffic.mitm                            | Replay client requests from a saved file  |
+| `-S`   | mitmproxy -S traffic.mitm                            | Replay server responses from a saved file |
+| `-s`   | mitmproxy -s myScript.py                             | Execute a script                          |
+| `-h`   | mitmproxy -h                                         | mitmproxy quick help                      |
 
 ### Movement
 
-```
+```mitproxy
         k                 Ctrl b
         ▲                   ▲▲
         │                   ││
@@ -49,7 +49,7 @@ h ◀ ─── + ─── ▶ l           ││ page
 
 Command Syntax:
 
-```
+```mitproxy
 :export.clip format flow
 ```
 
@@ -71,7 +71,7 @@ Export a flow to the system clipboard.
 
 Command Syntax:
 
-```
+```mitproxy
 :export.file format flow path
 ```
 
@@ -144,7 +144,7 @@ Export a flow to the system clipboard.
 | `r`             | Replay this flow             |
 | `v`             | Reverse flow list order      |
 | `w`             | Save listed flows to file    |
-| <code>\|</code> | Run a script on this flow    |
+| `\|`            | Run a script on this flow    |
 | `Ctrl` `l`      | Send cuts to clipboard       |
 
 ## Mitmproxy Filter
@@ -157,17 +157,15 @@ Export a flow to the system clipboard.
 
 ---
 
-- [RegEX cheatsheet](/regex) _(cheatsheets.zip)_
-
 The regex are Python-style, it can be specified as quoted strings
 
 ### Operators
 
 | -       | -         |
-| ------- | --------- | --- |
+| ------- | --------- |
 | `!`     | unary not |
 | `&`     | and       |
-| ` | `         | or  |
+| `\|`    | or        |
 | `(...)` | grouping  |
 
 ### Expressions
@@ -204,11 +202,11 @@ Expressions
 
 | -           | -                          |
 | ----------- | -------------------------- |
-| `@all` | All flows                  |
-| `@focus` | The currently focused flow |
-| `@shown` | All flows currently shown  |
-| `@hidden` | All flows currently hidden |
-| `@marked` | All marked flows           |
+| `@all`      | All flows                  |
+| `@focus`    | The currently focused flow |
+| `@shown`    | All flows currently shown  |
+| `@hidden`   | All flows currently hidden |
+| `@marked`   | All marked flows           |
 | `@unmarked` | All unmarked flows         |
 
 mitmproxy has a set of convenient flow selectors that operate on the current view
@@ -217,25 +215,25 @@ mitmproxy has a set of convenient flow selectors that operate on the current vie
 
 URL containing "google.com"
 
-```
+```mitproxy
 google\.com
 ```
 
 Requests whose body contains the string "test"
 
-```
+```mitproxy
 ~q ~b test
 ```
 
 Anything but requests with a text/html content type:
 
-```
+```mitproxy
 !(~q & ~t "text/html")
 ```
 
 Replace entire GET string in a request (quotes required to make it work):
 
-```
+```mitproxy
 ":~q ~m GET:.*:/replacement.html"
 ```
 

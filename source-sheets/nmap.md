@@ -49,12 +49,12 @@ namp -p, 80 -T5 -O target
 
 ### Timing
 
-| Option                                                              | Meaning                                                                                            |
-|:--------------------------------------------------------------------|:---------------------------------------------------------------------------------------------------|
-| `-T<0-5>`                                                           | Timing template – paranoid (0), sneaky (1), polite (2), normal (3), aggressive (4), and insane (5) |
-| `--min-parallelism <numprobes>` and `--max-parallelism <numprobes>` | Minimum and maximum number of parallel probes                                                      |
-| `--min-rate <number>` and `--max-rate <number>`                     | Minimum and maximum rate (packets/second)                                                          |
-| `--host-timeout`                                                    | Maximum amount of time to wait for a target host                                                   |
+| Option | Meaning |
+| :---------------------------------------- | :---------------------------------------------------------------- |
+| `-T<0-5>` | Timing template – paranoid (0), sneaky (1), polite (2), normal (3), aggressive (4), and insane (5) |
+| `--min-parallelism <numprobes>` and<br>`--max-parallelism <numprobes>` | Minimum and maximum number of parallel probes |
+| `--min-rate <number>` and<br>`--max-rate <number>` | Minimum and maximum rate (packets/second) |
+| `--host-timeout` | Maximum amount of time to wait for a target host |
 
 ## Formating answers
 
@@ -83,7 +83,7 @@ namp -p, 80 -T5 -O target
 | `-PP -sn`  | **ICMP** | Timestamp Scan    | Gathering device time info (less common)       |
 | `-PM -sn`  | **ICMP** | Address Mask Scan | Determining subnet mask info from hosts        |
 | `-PS -sn`  | **TCP**  | SYN Ping Scan     | Detecting open TCP ports and live hosts        |
-| `-PA -sn` | **TCP**  | ACK Ping Scan     | Identifying firewall rules and open ports      |
+| `-PA -sn`  | **TCP**  | ACK Ping Scan     | Identifying firewall rules and open ports      |
 | `-PU -sn`  | **ICMP** | Ping Scan         | Finding hosts with open UDP services           |
 
 ## Investigation Exemple

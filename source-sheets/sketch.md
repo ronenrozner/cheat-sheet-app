@@ -182,7 +182,7 @@ tags:
 | `Cmd` `1`               | Zoom to all elements on Canvas     |
 | `Cmd` `2`               | Zoom to selected layer(s)          |
 | `Cmd` `3`               | Center selected layer(s) in Canvas |
-| `Shift` <code>\`</code> | Temporarily zoom out to 100%       |
+| `Shift` `\`             | Temporarily zoom out to 100%       |
 | `Cmd` `Ctrl` `F`        | Toggle full screen                 |
 | `Cmd` `Opt` `1`         | Show or hide Layer list            |
 | `Cmd` `Opt` `2`         | Show or hide Inspector             |

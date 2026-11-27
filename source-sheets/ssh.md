@@ -28,9 +28,7 @@ Connect via pem file (0400 permissions)
 
 ```shell script
 ssh -i /path/file.pem root@192.168.1.5
-```
-
-See: [SSH Permissions](/chmod#ssh-permissions)
+````
 
 ### Executing
 
@@ -103,14 +101,14 @@ scp user@server:/dir/* .
 
 ### SCP Options
 
-| Options       | Description                                    |
-| ------------- | ---------------------------------------------- |
-| scp `-r`      | Recursively copy entire directories |
-| scp `-C`      | Compresses data                     |
-| scp `-v`      | Prints verbose info                 |
-| scp `-P` 8080 | Uses a specific Port                |
-| scp `-B`      | Batch mode _(Prevents password)_    |
-| scp `-p`      | Preserves times and modes           |
+| Options       | Description                               |
+| ------------- | ------------------------------------- |
+| scp `-r`      | Recursively copy entire directories   |
+| scp `-C`      | Compresses data                       |
+| scp `-v`      | Prints verbose info                   |
+| scp `-P` 8080 | Uses a specific Port                  |
+| scp `-B`      | Batch mode _(Prevents password)_      |
+| scp `-p`      | Preserves times and modes             |
 
 ### Config sample
 

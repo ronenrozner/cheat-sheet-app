@@ -119,7 +119,7 @@ tags:
 
 | Shortcut              | Action                  |
 | --------------------- | ----------------------- |
-| `Alt` <code>\`</code> | VCS quick popup         |
+| `Alt` `\`             | VCS quick popup         |
 | `Ctrl` `K`            | Commit project to VCS   |
 | `Ctrl` `T`            | Update project from VCS |
 | `Alt` `Shift` `C`     | View recent changes     |

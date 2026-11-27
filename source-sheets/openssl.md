@@ -74,14 +74,14 @@ openssl x509 -noout -dates certificate.crt
 
 ```bash
 echo | openssl s_client -servername www.openssl.org -connect \
-www.openssl.org:443 2>/dev/null | openssl x509 -noout -text|more
+  www.openssl.org:443 2>/dev/null | openssl x509 -noout -text|more
 echo | openssl s_client -servername imap.arcor.de -connect \
-imap.arcor.de:993 2>/dev/null | openssl x509 -noout -text|more
+  imap.arcor.de:993 2>/dev/null | openssl x509 -noout -text|more
 ```
 
 ### Verify certificates
 
-**OK**
+OK
 
 ```bash
 openssl verify -verbose -x509_strict -CAfile \

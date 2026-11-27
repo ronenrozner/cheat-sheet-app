@@ -12,7 +12,7 @@ tags:
 
 | Shortcut                  | Action                                                      |
 | ------------------------- | ----------------------------------------------------------- |
-| <code>\`</code>           | Toggle styles between different types of headings and lists |
+| `\`                       | Toggle styles between different types of headings and lists |
 | `Tab`                     | Indent a list item                                          |
 | `Shift` `Tab`             | De-indent a list item                                       |
 | `Shift` `Enter`           | Add a single space between lines                            |

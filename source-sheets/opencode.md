@@ -32,7 +32,7 @@ $ cat error.log | opencode run "Explain this error"
 
 Inside the TUI:
 
-```
+```opencode
 /init           # analyze project, create AGENTS.md
 @src/api.ts     # fuzzy-reference a file
 !ls -la         # run a shell command inline

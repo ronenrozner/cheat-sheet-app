@@ -1,7 +1,8 @@
 ---
 title: Nginx
-intro: nginx quick reference cheat sheet
+intro: Nginx quick reference cheat sheet
 ---
+
 ## Getting Started
 
 ### Install & Service
@@ -473,16 +474,16 @@ proxy_next_upstream_tries 3;
 ### Request & Client
 
 | Variable               | Description                  |
-| --------------------- | ---------------------------- |
-| `$host`               | Host header / server name    |
-| `$server_name`        | Chosen server_name           |
-| `$remote_addr`        | Client IP                    |
-| `$http_user_agent`    | User‑Agent                   |
-| `$request_method`     | GET/POST/...                 |
+| ---------------------- | ---------------------------- |
+| `$host`                | Host header / server name    |
+| `$server_name`         | Chosen server_name           |
+| `$remote_addr`         | Client IP                    |
+| `$http_user_agent`     | User‑Agent                   |
+| `$request_method`      | GET/POST/...                 |
 
 ### Paths & Files
 
-| Variable                 | Description            |
+| Variable                | Description            |
 | ----------------------- | ---------------------- |
 | `$document_root`        | Current root           |
 | `$realpath_root`        | Symlink‑resolved root  |
@@ -493,7 +494,7 @@ proxy_next_upstream_tries 3;
 ### Upstream
 
 | Variable | Description |
-| -------------------------- | ------------------ |
+| ------------------------- | ------------------ |
 | `$upstream_addr` | Upstream server(s) |
 | `$upstream_status` | Upstream status |
 | `$upstream_response_time` | Time from upstream |

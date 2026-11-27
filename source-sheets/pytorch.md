@@ -6,18 +6,18 @@ tags:
   - Python
 ---
 
-## Imports { .cols-1 }
+## Imports
 
 ### General
 
-```
+```python
 import torch                                        # root package
 from torch.utils.data import Dataset, DataLoader    # dataset representation and loading
 ```
 
 ### Neural Network API
 
-```
+```python
 import torch.autograd as autograd         # computation graph
 from torch import Tensor                  # tensor node in the computation graph
 import torch.nn as nn                     # neural networks
@@ -28,7 +28,7 @@ from torch.jit import script, trace       # hybrid frontend decorator and tracin
 
 ### Torchscript and JIT
 
-```
+```python
 torch.jit.trace()         # takes your module or function and an example
                           # data input, and traces the computational steps
                           # that the data encounters as it progresses through the model
@@ -39,7 +39,7 @@ torch.jit.trace()         # takes your module or function and an example
 
 ### ONNX
 
-```
+```python
 torch.onnx.export(model, dummy data, xxxx.proto)       # exports an ONNX formatted
                                                        # model using a trained model, dummy
                                                        # data and the desired file name
@@ -54,7 +54,7 @@ onnx.helper.printable_graph(model.graph)               # print a human readable
 
 ### Vision
 
-```
+```python
 from torchvision import datasets, models, transforms     # vision datasets,
                                                          # architectures &
                                                          # transforms
@@ -64,7 +64,7 @@ import torchvision.transforms as transforms              # composable transforms
 
 ### Distributed Training
 
-```
+```python
 import torch.distributed as dist             # distributed communication
 from torch.multiprocessing import Process    # memory sharing processes
 ```
@@ -73,7 +73,7 @@ from torch.multiprocessing import Process    # memory sharing processes
 
 ### Creation
 
-```
+```python
 x = torch.randn(*size)              # tensor with independent N(0,1) entries
 x = torch.[ones|zeros](*size)       # tensor with all 1's [or 0's]
 x = torch.tensor(L)                 # create tensor from [nested] list or ndarray L
@@ -85,7 +85,7 @@ requires_grad=True                  # arg, when set to True, tracks computation
 
 ### Dimensionality
 
-```
+```python
 x.size()                                  # return tuple-like object of dimensions
 x = torch.cat(tensor_seq, dim=0)          # concatenates tensors along dim
 y = x.view(a,b,...)                       # reshapes x into size (a,b,...)
@@ -100,7 +100,7 @@ y = x.squeeze(dim=1)                      # removes specified dimension of size 
 
 ### Algebra
 
-```
+```python
 ret = A.mm(B)       # matrix multiplication
 ret = A.mv(x)       # matrix-vector multiplication
 x = x.t()           # matrix transpose
@@ -108,7 +108,7 @@ x = x.t()           # matrix transpose
 
 ### GPU Usage
 
-```
+```python
 torch.cuda.is_available                                     # check for cuda
 x = x.cuda()                                                # move x's data from
                                                             # CPU to GPU and return new object
@@ -131,7 +131,7 @@ x = x.to(device)                                            # copy your tensors 
 
 ### Deep Learning
 
-```
+```python
 nn.Linear(m,n)                                # fully connected layer from
                                               # m to n units
 
@@ -152,7 +152,7 @@ nn.Embedding(num_embeddings, embedding_dim)   # (tensor-wise) mapping from
 
 ### Loss Functions
 
-```
+```python
 nn.X                                  # where X is L1Loss, MSELoss, CrossEntropyLoss
                                       # CTCLoss, NLLLoss, PoissonNLLLoss,
                                       # KLDivLoss, BCELoss, BCEWithLogitsLoss,
@@ -165,7 +165,7 @@ nn.X                                  # where X is L1Loss, MSELoss, CrossEntropy
 
 ### Activation Functions
 
-```
+```python
 nn.X                                  # where X is ReLU, ReLU6, ELU, SELU, PReLU, LeakyReLU,
                                       # RReLu, CELU, GELU, Threshold, Hardshrink, HardTanh,
                                       # Sigmoid, LogSigmoid, Softplus, SoftShrink,
@@ -175,7 +175,7 @@ nn.X                                  # where X is ReLU, ReLU6, ELU, SELU, PReLU
 
 ### Optimizers
 
-```
+```python
 opt = optim.x(model.parameters(), ...)      # create optimizer
 opt.step()                                  # update weights
 optim.X                                     # where X is SGD, Adadelta, Adagrad, Adam,
@@ -185,7 +185,7 @@ optim.X                                     # where X is SGD, Adadelta, Adagrad,
 
 ### Learning rate scheduling
 
-```
+```python
 scheduler = optim.X(optimizer,...)      # create lr scheduler
 scheduler.step()                        # update lr after optimizer updates weights
 optim.lr_scheduler.X                    # where X is LambdaLR, MultiplicativeLR,
@@ -198,7 +198,7 @@ optim.lr_scheduler.X                    # where X is LambdaLR, MultiplicativeLR,
 
 ### Datasets
 
-```
+```python
 Dataset                    # abstract class representing dataset
 TensorDataset              # labelled dataset in the form of tensors
 Concat Dataset             # concatenation of Datasets
@@ -206,7 +206,7 @@ Concat Dataset             # concatenation of Datasets
 
 ### Dataloaders and DataSamplers
 
-```
+```python
 DataLoader(dataset, batch_size=1, ...)      # loads data batches agnostic
                                             # of structure of individual data points
 

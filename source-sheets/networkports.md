@@ -5,8 +5,6 @@ tags:
   - Network
 ---
 
-# Network Ports
-
 ## Networking and Infrastructure
 
 ### Web Ports

@@ -6,29 +6,27 @@ tags:
   - RDBMS
 ---
 
-## Getting Started
+## Getting started
 
-### Getting started
-
-Switch and connect
+### Switch and connect
 
 ```shell script
 sudo -u postgres psql
 ```
 
-List all databases
+### List all databases
 
 ```shell script
 postgres=# \l
 ```
 
-Connect to the database named postgres
+### Connect to the database named postgres
 
 ```shell script
 postgres=# \c postgres
 ```
 
-Disconnect
+### Disconnect
 
 ```shell script
 postgres=# \q
@@ -66,55 +64,55 @@ Run in PostgreSQL console
 
 Show version
 
-```
+```sql
 SHOW SERVER_VERSION;
 ```
 
 Show system status
 
-```sql{.wrap}
+```sql
 \conninfo
 ```
 
 Show environmental variables
 
-```sql{.wrap}
+```sql
 SHOW ALL;
 ```
 
 List users
 
-```sql{.wrap}
+```sql
 SELECT rolname FROM pg_roles;
 ```
 
 Show current user
 
-```sql{.wrap}
+```sql
 SELECT current_user;
 ```
 
 Show current user's permissions
 
-```
+```sql
 \du
 ```
 
 Show current database
 
-```sql{.wrap}
+```sql
 SELECT current_database();
 ```
 
 Show all tables in database
 
-```sql{.wrap}
+```sql
 \dt
 ```
 
 List functions
 
-```sql{.wrap}
+```sql
 \df <schema>
 ```
 
@@ -122,37 +120,37 @@ List functions
 
 List databases
 
-```sql{.wrap}
+```sql
 \l
 ```
 
 Connect to database
 
-```sql{.wrap}
+```sql
 \c <database_name>
 ```
 
 Show current database
 
-```sql{.wrap}
+```sql
 SELECT current_database();
 ```
 
 [Create database](http://www.postgresql.org/docs/current/static/sql-createdatabase.html)
 
-```sql{.wrap}
+```sql
 CREATE DATABASE <database_name> WITH OWNER <username>;
 ```
 
 [Drop database](http://www.postgresql.org/docs/current/static/sql-dropdatabase.html)
 
-```sql{.wrap}
+```sql
 DROP DATABASE IF EXISTS <database_name>;
 ```
 
 [Rename database](http://www.postgresql.org/docs/current/static/sql-alterdatabase.html)
 
-```sql{.wrap}
+```sql
 ALTER DATABASE <old_name> RENAME TO <new_name>;
 ```
 
@@ -160,7 +158,7 @@ ALTER DATABASE <old_name> RENAME TO <new_name>;
 
 List tables, in current db
 
-```sql{.wrap}
+```sql
 \dt
 
 SELECT table_schema,table_name FROM information_schema.tables ORDER BY table_schema,table_name;
@@ -168,7 +166,7 @@ SELECT table_schema,table_name FROM information_schema.tables ORDER BY table_sch
 
 List tables, globally
 
-```sql{.wrap}
+```sql
 \dt *.*.
 
 SELECT * FROM pg_catalog.pg_tables
@@ -176,7 +174,7 @@ SELECT * FROM pg_catalog.pg_tables
 
 List table schema
 
-```sql{.wrap}
+```sql
 \d <table_name>
 \d+ <table_name>
 
@@ -187,7 +185,7 @@ WHERE table_name = '<table_name>';
 
 [Create table](http://www.postgresql.org/docs/current/static/sql-createtable.html)
 
-```sql{.wrap}
+```sql
 CREATE TABLE <table_name>(
   <column_name> <column_type>,
   <column_name> <column_type>
@@ -196,7 +194,7 @@ CREATE TABLE <table_name>(
 
 Create table, with an auto-incrementing primary key
 
-```sql{.wrap}
+```sql
 CREATE TABLE <table_name> (
   <column_name> SERIAL PRIMARY KEY
 );
@@ -204,7 +202,7 @@ CREATE TABLE <table_name> (
 
 [Delete table](http://www.postgresql.org/docs/current/static/sql-droptable.html)
 
-```sql{.wrap}
+```sql
 DROP TABLE IF EXISTS <table_name> CASCADE;
 ```
 
@@ -219,7 +217,7 @@ psql
 
 [Grant](http://www.postgresql.org/docs/current/static/sql-grant.html) all permissions on database
 
-```sql{.wrap}
+```sql
 GRANT ALL PRIVILEGES ON DATABASE <db_name> TO <user_name>;
 ```
 
@@ -504,16 +502,15 @@ SELECT make_date(2021,03,25);
 | `\C [STRING]`             | Set table title, or unset if none          |
 | `\f [STRING]`             | Show or set field separator for unaligned  |
 | `\H`                      | Toggle HTML output mode                    |
-| <code>\t [on\|off]</code> | Show only rows                             |
+| `\t [on\|off]`            | Show rows only                             |
 | `\T [STRING]`             | Set or unset HTML \<table\> tag attributes |
-| <code>\x [on\|off]</code> | Toggle expanded output                     |
+| `\x [on\|off]`            | Toggle expanded output                     |
 
 ### Input/Output
 
 | -                 | -                                                              |
 | ----------------- | :------------------------------------------------------------- |
-| `\copy ...`       | Import/export table  
- _See also:_ [copy](#import-export-csv) |
+| `\copy ...`       | Import/export table                                            |
 | `\echo [STRING]`  | Print string                                                   |
 | `\i FILE`         | Execute file                                                   |
 | `\o [FILE]`       | Export all results to file                                     |
@@ -532,7 +529,7 @@ SELECT make_date(2021,03,25);
 | -                              | -                    |
 | ------------------------------ | :------------------- |
 | `\cd [DIR]`                    | Change the directory |
-| <code>\timing [on\|off]</code> | Toggle timing        |
+| `\timing [on\|off]`            | Toggle timing        |
 | `\! [COMMAND]`                 | Execute in shell     |
 | `\! ls -l`                     | List all in shell    |
 

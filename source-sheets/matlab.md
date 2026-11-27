@@ -1,6 +1,6 @@
 ---
 title: MATLAB
-intro: This quick reference cheat sheet provides an example introduction to using the [MATLAB](https://mathworks.cn/) scientific computing language to get started quickly
+intro: This MATLAB quick reference cheat sheet provides an introduction to using the scientific computing language
 ---
 
 ## Getting Started
@@ -8,10 +8,6 @@ intro: This quick reference cheat sheet provides an example introduction to usin
 ### Introduction
 
 MATLAB is short for `matrix laboratory`
-
----
-
-- [MATLAB official website](https://www.mathworks.com)
 
 ### Matrix and array operations
 
@@ -23,7 +19,7 @@ a + 10
 
 MATLAB will execute the above statement and return the following results:
 
-```
+```matlab
 ans = 3×3
     11    13    15
     12    14    16
@@ -38,7 +34,7 @@ sin(a)
 
 MATLAB will execute the above statement and return the following results:
 
-```
+```matlab
 ans = 3×3
     0.8415    0.1411   -0.9589
     0.9093   -0.7568   -0.2794
@@ -53,7 +49,7 @@ a'
 
 ---
 
-```
+```matlab
 ans = 3×3
      1     2     7
      3     4     8
@@ -68,7 +64,7 @@ p = a*inv(a)
 
 ---
 
-```
+```matlab
 p = 3×3
     1.0000         0         0
          0    1.0000         0
@@ -86,7 +82,7 @@ A = [a,a]
 
 ---
 
-```
+```matlab
 A = 3×6
 
      1     3     5     1     3     5
@@ -104,7 +100,7 @@ A = [a; a]
 
 ---
 
-```
+```matlab
 A = 6×3
 
      1     3     5
@@ -125,7 +121,7 @@ a = [1 2 3 4]
 
 MATLAB will execute the above statement and return the following results:
 
-```
+```matlab
 a = 1×4
      1     2     3     4
 ```
@@ -138,7 +134,7 @@ a = [1 3 5; 2 4 6; 7 8 10]
 
 ---
 
-```
+```matlab
 a = 3×3
      1     3     5
      2     4     6
@@ -153,7 +149,7 @@ z = zeros(5,1)
 
 ---
 
-```
+```matlab
 z = 5×1
      0
      0
@@ -172,7 +168,7 @@ sqrt(-1)
 
 ---
 
-```
+```matlab
 ans = 0.0000 + 1.0000i
 ```
 
@@ -184,7 +180,7 @@ c = [3+4i, 4+3j; -i, 10j]
 
 ---
 
-```
+```matlab
 c = 2×2 complex
 
    3.0000 + 4.0000i   4.0000 + 3.0000i
@@ -195,43 +191,43 @@ c = 2×2 complex
 
 ### Input the command
 
-| -                                                                               | -                                                                         |
-| ------------------------------------------------------------------------------- | :------------------------------------------------------------------------ |
-| [ans](https://www.mathworks.com/help/matlab/ref/ans.html)                       | Most recently calculated answer                                           |
-| [clc](https://www.mathworks.com/help/matlab/ref/clc.html)                       | Clear the command line window                                             |
-| [diary](https://www.mathworks.com/help/matlab/ref/diary.html)                   | Record the text of the command line window into the log file              |
-| [format](https://www.mathworks.com/help/matlab/ref/format.html)                 | Set the output display format                                             |
-| [home](https://www.mathworks.com/help/matlab/ref/home.html)                     | Send cursor reset                                                         |
-| [iskeyword](https://www.mathworks.com/help/matlab/ref/iskeyword.html)           | Determine if the input is a MATLAB keyword |
-| [more](https://www.mathworks.com/help/matlab/ref/more.html)                     | Control paging output in the command line window                          |
-| [commandwindow](https://www.mathworks.com/help/matlab/ref/commandwindow.html)   | Select command window                                                     |
-| [commandhistory](https://www.mathworks.com/help/matlab/ref/commandhistory.html) | Open command history window                                               |
+| -                 | -                                                            |
+| ----------------- | :----------------------------------------------------------- |
+| `ans`             | Most recently calculated answer                              |
+| `clc`             | Clear the command line window                                |
+| `diary`           | Record the text of the command line window into the log file |
+| `format`          | Set the output display format                                |
+| `home`            | Send cursor reset                                            |
+| `iskeyword`       | Determine if the input is a MATLAB keyword                   |
+| `more`            | Control paging output in the command line window             |
+| `commandwindow`   | Select command window                                        |
+| `commandhistory`  | Open command history window                                  |
 
 #### Objects
 
-| -                                                                          | -                                                |
-| -------------------------------------------------------------------------- | :----------------------------------------------- |
-| [DisplayFormatOptions](https://www.mathworks.com/help/matlab/ref/ans.html) | Output display format in the command line window |
+\| -                      | -                                                 |
+\| -------------------------------------------------------------------------- |
+\| `DisplayFormatOptions` | Output display format in the command line window  |
 
 ### Matrices and Arrays
 
 Create and combine arrays
 
-| -                                                                 | -                                                                 |
-| ----------------------------------------------------------------- | :---------------------------------------------------------------- |
-| [zeros](https://www.mathworks.com/help/matlab/ref/zeros.html)     | Create an array of all zeros                                      |
-| [ones](https://www.mathworks.com/help/matlab/ref/ones.html)       | Create an array of all 1s                                         |
-| [rand](https://www.mathworks.com/help/matlab/ref/rand.html)       | Uniformly distributed random numbers                              |
-| [true](https://www.mathworks.com/help/matlab/ref/true.html)       | Logical value 1 (true)                                            |
-| [false](https://www.mathworks.com/help/matlab/ref/false.html)     | logical 0 (false)                                                 |
-| [eye](https://www.mathworks.com/help/matlab/ref/eye.html)         | identity matrix                                                   |
-| [diag](https://www.mathworks.com/help/matlab/ref/diag.html)       | Create a diagonal matrix or get the diagonal elements of a matrix |
-| [blkdiag](https://www.mathworks.com/help/matlab/ref/blkdiag.html) | block diagonal matrix                                             |
-| [cat](https://www.mathworks.com/help/matlab/ref/double.cat.html)  | Concatenate arrays.                                               |
-| [horzcat](https://www.mathworks.com/help/matlab/ref/horzcat.html) | Concatenate arrays horizontally                                   |
-| [vertcat](https://www.mathworks.com/help/matlab/ref/vertcat.html) | Concatenate arrays vertically                                     |
-| [repelem](https://www.mathworks.com/help/matlab/ref/repelem.html) | Repeat array element copy                                         |
-| [repmat](https://www.mathworks.com/help/matlab/ref/repmat.html)   | Repeat array copy                                                 |
+| -              | -                                                                 |
+| ---------------| ----------------------------------------------------------------- |
+| `zeros`        | Create an array of zeros                                          |  
+|  ones`         | Create an array of ones                                           |
+| `rand`         | Uniformly distributed random numbers                              |  
+| `true`         | Logical value 1 (true)                                            |  
+| `false`        | logical 0 (false)                                                 |  
+| `eye`          | identity matrix                                                   |  
+| `diag`         | Create a diagonal matrix or get the diagonal elements of a matrix |  
+| `blkdiag`      | block diagonal matrix                                             |  
+| `cat`          | Concatenate arrays                                                |
+| `horzcat`      | Concatenate arrays horizontally                                   |
+| `vertcat`      | Concatenate arrays vertically                                     |
+| `repelem`      | Repeat array element copy                                         |
+| `repmat`       | Repeat array copy                                                 |
 
 Create grid
 
@@ -281,12 +277,12 @@ Refactor and rearrange
 
 index
 
-| -                                                                 | -                                                                                    |
-| ----------------------------------------------------------------- | :----------------------------------------------------------------------------------- |
-| [colon](https://www.mathworks.com/help/matlab/ref/colon.html)     | vector creation, array subscript and <code class="literal">for</code> loop iteration |
-| [end](https://www.mathworks.com/help/matlab/ref/end.html)         | Terminate a code block or indicate the maximum array index                           |
-| [ind2sub](https://www.mathworks.com/help/matlab/ref/ind2sub.html) | Convert linear index to subscript                                                    |
-| [sub2ind](https://www.mathworks.com/help/matlab/ref/sub2ind.html) | Convert subscript to linear index                                                    |
+\| -                 | -                                                           |
+\| ------------------------------------------------------------------------------- |
+\| `colon`           | vector creation, array subscript and for loop iteration     |
+\| `end`             | Terminate a code block or indicate the maximum array index  |
+\| `ind2sub`         | Convert linear index to subscript                           |
+\| `sub2ind`         | Convert subscript to linear index                           |
 
 ### Value type
 
@@ -628,7 +624,7 @@ value comparison
 | [>](https://www.mathworks.com/help/matlab/ref/gt.html)              | Determine greater than                           |
 | [<=](https://www.mathworks.com/help/matlab/ref/le.html)             | Determine less than or equal to                  |
 | [<](https://www.mathworks.com/help/matlab/ref/lt.html)              | Determine less than                              |
-| [~=](https://www.mathworks.com/help/matlab/ref/ne.html)             | Determine Inequality                             |
+| [\~=](https://www.mathworks.com/help/matlab/ref/ne.html)             | Determine Inequality                             |
 | [isequal](https://www.mathworks.com/help/matlab/ref/isequal.html)   | Determine array equality                         |
 | [isequaln](https://www.mathworks.com/help/matlab/ref/isequaln.html) | Test array equality, treat `NaN` values as equal |
 
@@ -640,7 +636,7 @@ true or false condition
 | ----------------------------------------------------------------------------------------------------- | :---------------------------------------------------------- |
 | [Short-circuit &&, \|\|](https://www.mathworks.com/help/matlab/ref/logicaloperatorsshortcircuit.html) | Logical operators with short-circuit function               |
 | [&](https://www.mathworks.com/help/matlab/ref/and.html)                                               | Computational logic `AND`                                   |
-| [~](https://www.mathworks.com/help/matlab/ref/not.html)                                               | Computational logic `NOT`                                   |
+| [\~](https://www.mathworks.com/help/matlab/ref/not.html)                                               | Computational logic `NOT`                                   |
 | [\|](https://www.mathworks.com/help/matlab/ref/or.html)                                               | Calculation logic `OR`                                      |
 | [xor](https://www.mathworks.com/help/matlab/ref/xor.html)                                             | Compute logical exclusive `OR`                              |
 | [all](https://www.mathworks.com/help/matlab/ref/all.html)                                             | Determine whether all array elements are non-zero or `true` |
@@ -1358,3 +1354,7 @@ Define import rules
 | --------------------------------------------------------------------------------- | :--------------------------------------- |
 | [thingSpeakRead](https://www.mathworks.com/help/matlab/ref/thingspeakread.html)   | Read data stored in `ThingSpeak` channel |
 | [thingSpeakWrite](https://www.mathworks.com/help/matlab/ref/thingspeakwrite.html) | write data to `ThingSpeak` channel       |
+
+See Also:
+
+- [MATLAB official website](https://www.mathworks.com)

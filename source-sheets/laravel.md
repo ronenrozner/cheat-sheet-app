@@ -1,7 +1,6 @@
 ---
 title: Laravel
-intro: |
-  [Laravel](https://laravel.com/docs/8.x/) is an expressive and progressive web application framework for PHP. 
+intro: Laravel is an expressive and progressive web application framework for PHP. 
   This cheat sheet provides a reference for common commands and features for Laravel 8.
 tags:
   - web
@@ -24,45 +23,46 @@ tags:
 - Tokenizer PHP Extension
 - XML PHP Extension
 
-Ensure your web server directs all requests to your application's `public/index.php` file, See:
-[Deployment](#deployment)
+Ensure your web server directs all requests to your application's `public/index.php` file.
 
 ### Windows
 
-- #### Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
+- Install: [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
-- #### Install & enable [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install)
+- Install & enable: [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install)
 
-- #### Ensure that Docker Desktop is [configured to use WSL2](https://docs.docker.com/desktop/windows/wsl/)
+- Ensure Docker Desktop is [configured to use WSL2](https://docs.docker.com/desktop/windows/wsl/)
 
-- #### In WSL2 terminal
+- Run in WSL2 terminal:
 
 ```shell
-      $ curl -s https://laravel.build/example-app | bash
-      $ cd example-app
-      $ ./vendor/bin/sail up
-      ```
+  curl -s https://laravel.build/example-app | bash
+  cd example-app
+  ./vendor/bin/sail up
+```
 
 Access application via `http://localhost`
 
 ### Mac
 
-- #### Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
-- #### In terminal:
+#### Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
+
+#### In terminal
+
 ```shell
-      $ curl -s https://laravel.build/example-app | bash
-      $ cd example-app
-      $ ./vendor/bin/sail up
-      ```
+  curl -s https://laravel.build/example-app | bash
+  cd example-app
+  ./vendor/bin/sail up
+```
 
 Access application via `http://localhost`
 
 ### Linux
 
 ```shell
-$ curl -s https://laravel.build/example-app | bash
-$ cd example-app
-$ ./vendor/bin/sail up
+curl -s https://laravel.build/example-app | bash
+cd example-app
+./vendor/bin/sail up
 ```
 
 Installation via [Composer](https://getcomposer.org)
@@ -358,8 +358,6 @@ Route::get('/user/{id}/{name}', function ($id, $name) {
 })->where(['id' => '[0-9]+', 'name' => '[a-z]+']);
 ```
 
-See also: [Regex Cheatsheet](/regex)
-
 ### Named Routes
 
 Route names should always be unique
@@ -369,8 +367,6 @@ Route::get('/user/profile', function () {
     //
 })->name('profile');
 ```
-
-See: [Helpers](#helpers-cols-3)
 
 ### Fallback Routes
 
@@ -478,7 +474,7 @@ return redirect()->route('profile');
 echo route('post.show', ['post' => $post]);
 ```
 
-The route helper will automatically extract the model's route key. See [Routing](#routing-cols-4)
+The route helper will automatically extract the model's route key.
 
 ### URL Generation
 
@@ -608,8 +604,6 @@ request.
   <input type="hidden" name="_token" value="{{ csrf_token() }}" />
 </form>
 ```
-
-See [Forms](#forms-cols-3)
 
 ### Accessing Request
 
@@ -745,8 +739,6 @@ $request->collect('users')->each(function ($user) {
 });
 ```
 
-See [Helpers](#helpers-cols-3)
-
 Retrieve user input (also gets values from query string)
 
 ```php
@@ -853,9 +845,6 @@ Or use the `old()` helper
 ```php
 <input type="text" name="username" value="{{ old('username') }}">
 ```
-
-See: [Helpers](#helpers-cols-3)  
-See: [Forms](#forms-cols-3)
 
 ### Uploaded Files
 
@@ -1199,8 +1188,6 @@ these HTTP verbs:
   <div class="alert alert-danger">{{ $message }}</div>
 @enderror
 ```
-
-See: [Validation](#validation-cols-3)
 
 ### Repopulating Forms
 
@@ -1618,8 +1605,6 @@ Route::get('/home', function () {
     session(['key' => 'value']);
 });
 ```
-
-See: [Session Helper]()
 
 #### All Session Data
 

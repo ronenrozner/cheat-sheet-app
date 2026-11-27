@@ -10,18 +10,18 @@ tags:
 
 ### systemd utility List
 
-| Utility                               | Description                                                    |
-| ------------------------------------- | -------------------------------------------------------------- |
-| [`systemctl`](#systemctl)             | Manages services (start, stop, restart, enable, disable, etc.) |
-| [`journalctl`](#journalctl)           | Views and filters logs collected by the systemd journal        |
-| [`loginctl`](#loginctl)               | Manages user logins and sessions                               |
-| [`hostnamectl`](#hostnamectl)         | Sets or queries the hostname and related machine metadata      |
-| [`timedatectl`](#timedatectl)         | Sets or queries the system date, time, and NTP settings        |
-| [`systemd-analyze`](#systemd-analyze) | Analyzes system boot-up performance                            |
-| [`systemd-cgtop`](#systemd-cgtop)     | Monitors control group resource usage in real time             |
-| [`systemd-run`](#systemd-run)         | Runs a command as a transient service or scope                 |
-| [`resolvectl`](#resolvectl)           | Resolves domain names using the systemd-resolved service       |
-| [`busctl`](#busctl)                   | Interacts with the D-Bus message bus system                    |
+| Utility            | Description                                                    |
+| ------------------ | -------------------------------------------------------------- |
+| `systemctl`        | Manages services (start, stop, restart, enable, disable, etc.) |
+| `journalctl`       | Views and filters logs collected by the systemd journal        |
+| `loginctl`         | Manages user logins and sessions                               |
+| `hostnamectl`      | Sets or queries the hostname and related machine metadata      |
+| `timedatectl`      | Sets or queries the system date, time, and NTP settings        |
+| `systemd-analyze`  | Analyzes system boot-up performance                            |
+| `systemd-cgtop`    | Monitors control group resource usage in real time             |
+| `systemd-run`      | Runs a command as a transient service or scope                 |
+| `resolvectl`       | Resolves domain names using the systemd-resolved service       |
+| `busctl`           | Interacts with the D-Bus message bus system                    |
 
 ---
 

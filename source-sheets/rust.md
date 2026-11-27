@@ -33,8 +33,6 @@ Hello, World!
 | `isize`                   | pointer-sized signed integers   |
 | `usize`                   | pointer-sized unsigned integers |
 
-See: [Rust Types](#rust-types)
-
 ### Formatting
 
 ```rust{.wrap}
@@ -357,7 +355,7 @@ let modulus: i32 = a % b;        // => 4
 | Operator            | Description             |
 | ------------------- | ----------------------- |
 | `g & h`             | Binary AND              |
-| <code>g \| h</code> | Binary OR               |
+| `g \| h`            | Binary OR               |
 | `g ^ h`             | Binary XOR              |
 | `!g`                | Binary one's complement |
 | `g << h`            | Binary shift left       |
@@ -380,7 +378,7 @@ let left_shift = h << 4;  // => 32
 | Example               | Meaning               |
 | --------------------- | --------------------- |
 | `c && d`              | Both are true _(AND)_ |
-| <code>c \|\| d</code> | Either is true _(OR)_ |
+| `c \|\| d`            | Either is true _(OR)_ |
 | `!c`                  | `c` is false _(NOT)_  |
 
 ---
@@ -408,7 +406,7 @@ let mut l = k;
 | `k -= l`             | Subtract a value and assign, then k=0   |
 | `k /= l`             | Divide a value and assign, then k=1     |
 | `k *= l`             | Multiply a value and assign, then k=81  |
-| <code>k \|= l</code> | Bitwise OR and assign, then k=89        |
+| `k \|= l`            | Bitwise OR and assign, then k=89        |
 
 ## Rust Flow Control
 

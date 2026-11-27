@@ -71,9 +71,8 @@ tags:
 | `Ctrl` `K`         | Create an HTML link                |
 | `Ctrl` `Y`         | Strike-through                     |
 | `Ctrl` `H`         | Highlight                          |
-| <code>\`</code>    | Create an inline block of code     |
+| `\`                | Create an inline block of code     |
 
 ## Also see
 
-- [Keyboard shortcuts for Roam Research](https://www.roamtips.com/home/the-complete-list-of-roam-research-keyboard-shortcuts)
-  _(<www.roamtips.com>)_
+- [Keyboard shortcuts for Roam Research](https://www.roamtips.com/home/the-complete-list-of-roam-research-keyboard-shortcuts)_(<www.roamtips.com>)_

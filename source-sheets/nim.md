@@ -26,18 +26,19 @@ nim compile helloworld.nim
 
 Run the compiled binary `helloworld` (or `helloworld.exe` if you're on Windows)
 
-```
+```nim
 ./helloworld
 Hello, World!
 What's your name?
 Hi, <name>!
 ```
 
-There is also a possibility
-to both compile and run the
-program with just one command.
+There is also a possibility to both compile and run the program with just one command.
 We need to type:
-`$ nim c -r helloworld.nim`
+
+```sh
+nim c -r helloworld.nim
+```
 
 #### Common compile commands (terminal)
 
@@ -46,13 +47,6 @@ nim c -r main.nim          # debug build, run after compile
 nim c -d:release main.nim  # optimized release build
 nim c --mm:arc main.nim    # ARC memory management (Nim 2 default)
 ```
-
-### Useful Resources
-
-- [Nim](https://www.nim-lang.org/) _(nim-lang.org)_
-- [The Nim Manual](https://nim-lang.org/docs/manual.html) _(../docs/manual.html)_
-- [Nim Basics](https://narimiran.github.io/nim-basics/) _(narimiran.github.io)_
-- [Learn X in Y minutes](https://learnxinyminutes.com/docs/nim/) _(learnxinyminutes.com)_
 
 ### Variables
 
@@ -1202,3 +1196,10 @@ let x = 10
 dbg(x * 2)
 # prints: x * 2 = 20
 ```
+
+### See Also
+
+- [Nim](https://www.nim-lang.org/) _(nim-lang.org)_
+- [The Nim Manual](https://nim-lang.org/docs/manual.html) _(../docs/manual.html)_
+- [Nim Basics](https://narimiran.github.io/nim-basics/) _(narimiran.github.io)_
+- [Learn X in Y minutes](https://learnxinyminutes.com/docs/nim/) _(learnxinyminutes.com)_

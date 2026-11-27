@@ -8,7 +8,7 @@ tags:
 
 ## HCL Syntax
 
-```
+```syntax
 (Block Name)  (Resource Type)  (Resource Name)
       |           |                 |
       ▽           ▽                 ▽
@@ -32,7 +32,7 @@ tags:
 Order of Precedence: defaults < env vars < terraform.tfvars file < terraform.tfvars.json file < .auto.tfvars < command
 line (-var & -var-file)
 
-```
+```syntax
 variable "<VAR NAME>" {
     description = "<DESCRIPTION OF THE VAR>"
     type        = <VAR TYPE>
@@ -85,7 +85,7 @@ variable "egress_dsg" {
 
 count, for_each, [for( o in var.list: o.id])
 
-```
+```syntax
 # creating multiple EC2 instances using count
 resource "aws_instance" "server" {
   ami = "ami-06ec8443c2a35b0ba"
@@ -126,7 +126,7 @@ output "short_upper_names" {
 
 `Splat(var.list[*].id)`
 
-```
+```syntax
 # Launch an EC2 instance
 resource "aws_instance" "server" {
   ami = "ami-05cafdf7c9f772ad2"
@@ -143,7 +143,7 @@ output "private_addresses"{
 
 if two resources depends on each other, depends_on specifies that dependency to enforce ordering
 
-```
+```syntax
 resource "aws_iam_role_policy" "example" {
     name = "example"
     role = "s3 access"
@@ -170,7 +170,7 @@ resource "aws_instance" "my_server" {
 
 A set of meta arguments to control behavior specific resources
 
-```
+```syntax
 resources "aws_instance" "server" {
   ami           = "ami-a1b3414"
   instance_type = "t2.micro"
@@ -213,7 +213,7 @@ resources "aws_instance" "server" {
 
 Details of the provider(s) being used. Includes information like access mechanisms, regional options, profile touse etc.
 
-```
+```syntax
 provider "aws" {
   region = "us-east-1"
 }
@@ -227,7 +227,7 @@ provider "aws" {
 
 ### Requiring Providers
 
-```
+```syntax
 terraform {
 
   # required_providers block specifies source and version
@@ -245,7 +245,7 @@ terraform {
 A local value assigns a name to an expression, so you can use the name multiple times within a module instead of
 repeating the expression
 
-```
+```syntax
 locals {
   service_name = "forum"
   owner        = "Community Team"
@@ -260,7 +260,7 @@ locals {
 
 ### Output block
 
-```
+```syntax
 output "api_base_url" {
   value = "https://${aws_instance.example.private_dns}:8433/"
 
@@ -279,7 +279,7 @@ output "api_base_url" {
 
 Data sources that can be queried (cloud provider, local list, etc.)
 
-```
+```syntax
 data "aws_ami" "example" {
   most_recent = true
 
@@ -293,7 +293,7 @@ data "aws_ami" "example" {
 
 ### Modules
 
-```
+```syntax
 module "myec2" {
   source = "../modules/ec2"
 
@@ -310,7 +310,7 @@ A backend defines where Terraform stores its state data files.
 
 Available backends: local(default), remote, azurerm, consul, cos, gcs, http, Kubernetes, oss, pg, s3
 
-```
+```syntax
 terraform {
   backend "remote" {
     organization = "example_corp"
@@ -339,13 +339,6 @@ terraform {
 | `terraform.workspace`                             | Current workspace       |
 
 ---
-
-## Terraform CLI
-
-<!-- I don't know what this means but it doesn't fit in a category and breaks the content -->
-<!-- I'm leaving it commented... -->
-
-<!-- Create/Edit TF config file -> init -> plan -> validate -> apply -> destroy -->
 
 ### Initialization
 

@@ -81,9 +81,9 @@ grep 'mellon' myfile.txt
 
 |                  |                                           |
 | ---------------- | ----------------------------------------- |
-| `[A-Z­a-z]`      | Any lower and upper case letter.          |
+| `[A-Z­a-z]`       | Any lower and upper case letter.          |
 | `[0-9]`          | Any number.                               |
-| `[0-9­A-Z­a-z]`  | Any lower and upper case letter or digit. |
+| `[0-9­A-Z­a-z]`    | Any lower and upper case letter or digit. |
 
 ### Position
 

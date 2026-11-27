@@ -10,7 +10,7 @@ tags:
 
 ### Connect MySQL
 
-```
+```sql
 mysql -u <user> -p
 
 mysql [db_name]
@@ -39,9 +39,9 @@ mysql -h <host> -u <user> -p [db_name]
 | `SHOW TABLES;`           | List tables for current db |
 | `SHOW FIELDS FROM` t`;`  | List fields for a table    |
 | `DESC` t`;`              | Show table structure       |
-| `SHOW CREATE TABLE`t`;` | Show create table sql      |
-| `TRUNCATE TABLE`t`;`    | Remove all data in a table |
-| `DROP TABLE`t`;`        | Delete table               |
+| `SHOW CREATE TABLE`t`;`  | Show create table sql      |
+| `TRUNCATE TABLE`t`;`     | Remove all data in a table |
+| `DROP TABLE`t`;`         | Delete table               |
 
 #### Process
 
@@ -66,13 +66,13 @@ mysqldump -u user -p db_name > db.sql
 
 Export db without schema
 
-```{.wrap}
+```sql
 mysqldump -u user -p db_name --no-data=true --add-drop-table=false > db.sql
 ```
 
 Restore a backup
 
-```
+```sql
 mysql -u user -p db_name < db.sql
 ```
 
@@ -524,8 +524,8 @@ DROP INDEX idx_name ON t;
 | `BLOB`       | String (0 - 65535)          |
 | `MEDIUMTEXT` | String (0 - 16777215)       |
 | `MEDIUMBLOB` | String (0 - 16777215)       |
-| `LONGTEXT`   | String (0 - 429496­7295)    |
-| `LONGBLOB`   | String (0 - 429496­7295)    |
+| `LONGTEXT`   | String (0 - 429496­7295)     |
+| `LONGBLOB`   | String (0 - 429496­7295)     |
 | `ENUM`       | One of preset options       |
 | `SET`        | Selection of preset options |
 
@@ -533,11 +533,11 @@ DROP INDEX idx_name ON t;
 
 | Data Type   | Format              |
 | ----------- | ------------------- |
-| `DATE` | yyyy-MM-dd          |
-| `TIME` | hh:mm:ss            |
-| `DATETIME` | yyyy-MM-dd hh:mm:ss |
+| `DATE`      | yyyy-MM-dd          |
+| `TIME`      | hh:mm:ss            |
+| `DATETIME`  | yyyy-MM-dd hh:mm:ss |
 | `TIMESTAMP` | yyyy-MM-dd hh:mm:ss |
-| `YEAR` | yyyy                |
+| `YEAR`      | yyyy                |
 
 ### Numeric
 
@@ -546,11 +546,11 @@ DROP INDEX idx_name ON t;
 | `TINYINT x`   | Integer (-128 to 127)                                         |
 | `SMALLINT x`  | Integer (-32768 to 32767)                                     |
 | `MEDIUMINT x` | Integer (-8388608 to 8388607)                                 |
-| `INT x`       | Integer (-2147­483648 to 214748­3647)                         |
-| `BIGINT x`    | Integer (-9223­372­036­854­775808 to 922337­203­685­477­5807) |
+| `INT x`       | Integer (-2147­483648 to 214748­3647)                           |
+| `BIGINT x`    | Integer (-9223­372­036­854­775808 to 922337­203­685­477­5807)         |
 | `FLOAT`       | Decimal (precise to 23 digits)                                |
 | `DOUBLE`      | Decimal (24 to 53 digits)                                     |
-| `DECIMAL`     | "­DOU­BLE­" stored as string                                  |
+| `DECIMAL`     | "­DOU­BLE­" stored as string                                     |
 
 ## MySQL Functions & Operators
 
@@ -881,7 +881,3 @@ DROP INDEX idx_name ON t;
 - [UUID_SHORT()](https://dev.mysql.com/doc/refman/8.0/en/miscellaneous-functions.html#function_uuid-short){data-tooltip="Return an integer-valued universal identifier"}
 - [UUID_TO_BIN()](https://dev.mysql.com/doc/refman/8.0/en/miscellaneous-functions.html#function_uuid-to-bin){data-tooltip="Convert string UUID to binary"}
 - [VALUES()](https://dev.mysql.com/doc/refman/8.0/en/miscellaneous-functions.html#function_values){data-tooltip="Define the values to be used during an INSERT"}
-
-## Also see
-
-- [Regex in MySQL](/regex#regex-in-mysql) _(cheatsheets.zip)_

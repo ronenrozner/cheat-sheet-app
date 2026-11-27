@@ -51,14 +51,14 @@ services:
 
 | Term           | Description                                    |
 | -------------- | ---------------------------------------------- |
-| **Workflow**   | A collection of connected nodes                |
-| **Node**       | A single step or action                        |
-| **Trigger**    | Node that starts a workflow                    |
-| **Execution**  | One run of a workflow                          |
-| **Item**       | A single JSON data object passed between nodes |
-| **Connection** | Link between two nodes                         |
-| **Credential** | Stored auth config for a service               |
-| **Expression** | Dynamic value using `{{ }}` syntax             |
+| `Workflow`     | A collection of connected nodes                |
+| `Node`         | A single step or action                        |
+| `Trigger`      | Node that starts a workflow                    |
+| `Execution`    | One run of a workflow                          |
+| `Item`         | A single JSON data object passed between nodes |
+| `Connection*`  | Link between two nodes                         |
+| `Credential`   | Stored auth config for a service               |
+| `Expression`   | Dynamic value using `{{ }}` syntax             |
 
 ## Expressions
 
@@ -354,7 +354,7 @@ Configure via UI with:
 
 Common cron patterns:
 
-```
+```cron
 */15 * * * *    Every 15 minutes
 0 9 * * 1-5     Weekdays at 9 AM
 0 0 * * *       Daily at midnight
@@ -364,7 +364,7 @@ Common cron patterns:
 
 ### Webhook Trigger
 
-```
+```syntax
 # Test URL (manual execution only)
 https://your-n8n.com/webhook-test/{id}
 
@@ -430,7 +430,7 @@ Combine with **AND** / **OR** logic.
 
 Routes items to one of multiple named branches based on a value. Use when you need more than 2 paths.
 
-```
+```syntax
 Value:    {{ $json.status }}
 
 Case 0  → "pending"
@@ -471,7 +471,7 @@ Combines items from two input branches.
 
 Process a large item list in chunks to avoid timeouts.
 
-```
+```syntax
 Batch Size: 10
 ```
 

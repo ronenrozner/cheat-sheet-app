@@ -15,7 +15,7 @@ CSS is rich in capabilities and is more than simply laying out pages.
 
 #### External stylesheet
 
-```html{.wrap}
+```html
 <link href="./path/to/stylesheet/style.css" rel="stylesheet" type="text/css" />
 ```
 
@@ -31,7 +31,7 @@ CSS is rich in capabilities and is more than simply laying out pages.
 
 #### Inline styles
 
-```html{.wrap}
+```html
 <h2 style="text-align: center;">Centered text</h2>
 
 <p style="color: blue; font-size: 18px;">Blue, 18-point text</p>
@@ -254,8 +254,7 @@ See also: [Type](https://developer.mozilla.org/en-US/docs/Web/CSS/Type_selectors
 | `div.classname` | Div with certain classname            |
 | `div#idname`    | Div with certain ID                   |
 | `div p`         | Paragraphs inside divs                |
-| `div > p`       | All p tags                            |
-|_one level deep in div_ |                                |
+| `div > p`       | All p tags _one level deep in div_    |
 | `div + p`       | P tags immediately after div          |
 | `div ~ p`       | P tags preceded by div                |
 

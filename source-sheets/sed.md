@@ -118,8 +118,7 @@ sed 's/old/new/[flags]' [input-file]
 | Command   | Description                                                        |
 | --------- | ------------------------------------------------------------------ |
 | `b label` | Branch to a label (for looping)                                    |
-| `t label` | Branch to a label only on successful substitution  
-(for looping) |
+| `t label` | Branch to a label only on successful substitution (for looping)    |
 | `:label`  | Label for the b and t commands (for looping)                       |
 | `N`       | Append next line to pattern space                                  |
 | `P`       | Print 1st line in multi-line                                       |
@@ -127,12 +126,11 @@ sed 's/old/new/[flags]' [input-file]
 
 ### Misc Flags
 
-| Flag                      | Description                                                                  |
-| ------------------------- | ---------------------------------------------------------------------------- |
-| <code>/ \| ^ @ ! #</code> | Substitution delimiter can be any character                                  |
-| `&`                       | Gets the matched pattern                                                     |
-| `( ) \1 \2 \3`            | Group using `(` and `)`.  
-Use `\1`, `\2` in replacement to refer the group |
+| Flag            | Description                                        |
+| --------------- | -------------------------------------------------- |
+| `/ \| ^ @ ! #`  | Substitution delimiter can be any character        |
+| `&`             | Gets the matched pattern                           |
+| `( ) \1 \2 \3`  | Group using `(` and `)`. Use `\1`, `\2` in replacement to refer the group |
 
 ## Sed examples
 

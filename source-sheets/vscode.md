@@ -180,8 +180,8 @@ tags:
 
 | Shortcut                       | Action                     |
 | ------------------------------ | -------------------------- |
-| `Ctrl` <code>\`</code>         | Show integrated terminal   |
-| `Ctrl` `Shift` <code>\`</code> | Create new terminal        |
+| `Ctrl` `\`                     | Show integrated terminal   |
+| `Ctrl` `Shift` `\`             | Create new terminal        |
 | `Ctrl` `C`                     | Copy selection             |
 | `Ctrl` `V`                     | Paste into active terminal |
 | `Ctrl` `Up/Down`               | Scroll up/down             |
@@ -352,8 +352,8 @@ tags:
 
 | Shortcut          | Action                   |
 | ----------------- | ------------------------ |
-| <code>⌃\`</code>  | Show integrated terminal |
-| <code>⌃⇧\`</code> | Create new terminal      |
+| `⌃\`              | Show integrated terminal |
+| `⌃⇧\`             | Create new terminal      |
 | `⌘C`              | Copy selection           |
 | `⌘↑` / `↓`        | Scroll up/down           |
 | `PgUp` / `PgDn`   | Scroll page up/down      |

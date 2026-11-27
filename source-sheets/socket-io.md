@@ -6,29 +6,17 @@ tags:
   - web
 ---
 
-# Socket.IO Multi-Language Cheat Sheet (v4)
-
-## Introduction
-
-### Introduction
-
-- [Socket.IO Official Website](https://socket.io/) _(socket.io)_
-- [Socket.IO Documentation (v4.1)](https://socket.io/docs/v4/) _(socket.io)_
-- [Socket.IO GitHub Repository](https://github.com/socketio/socket.io) _(github.com)_
-- [Getting Started with Socket.IO (Chat App Tutorial)](https://socket.io/get-started/chat/) _(socket.io)_
-- [FreeCodeCamp Socket.IO Tutorial](https://www.freecodecamp.org/news/socket-io-tutorial/) _(freecodecamp.org)_
-
-## Installation / Setup
+## Introduction (v4)
 
 ### Installation / Setup
 
-**JavaScript (Node.js)**
+#### JavaScript (Node.js)
 
 ```bash
 npm install socket.io socket.io-client
 ```
 
-**Python**
+#### Python
 
 ```bash
 pip install python-socketio eventlet
@@ -36,7 +24,7 @@ pip install python-socketio eventlet
 pip install python-socketio aiohttp
 ```
 
-**Java**
+#### Java
 
 ```groovy
 implementation 'io.socket:socket.io-client:2.0.1'
@@ -44,36 +32,33 @@ implementation 'io.socket:socket.io-client:2.0.1'
 
 ### Installation / Setup
 
-**Swift (iOS)**
+### Swift (iOS)
 
 ```ruby
 pod 'Socket.IO-Client-Swift', '~> 16.0.1'
 ```
 
-**C# (.NET)**
+#### C# (.NET)
 
 ```powershell
 Install-Package SocketIoClientDotNet
 ```
 
-**React Native**
+#### React Native
 
 ```bash
 npm install socket.io-client
 ```
 
-### Installation / Setup
-
-**Go**
+#### Go
 
 ```bash
 go get github.com/googollee/go-socket.io
 ```
 
-**Rust**
+#### Rust
 
 ```bash
-
 cargo add socketio-client
 
 ```
@@ -84,14 +69,14 @@ cargo add socketio-client
 
 ### JavaScript (Browser Client then Node.js Server)
 
-**Client**
+#### Client
 
 ```js
 import { io } from 'socket.io-client';
 const socket = io('http://localhost:3000');
 ```
 
-**Server**
+#### Server
 
 ```js
 const io = require('socket.io')(3000, {
@@ -104,7 +89,7 @@ io.on('connection', (socket) => {
 
 ### Python (Client then Server)
 
-**Client**
+#### Client
 
 ```python
 import socketio
@@ -112,7 +97,7 @@ sio = socketio.Client()
 sio.connect('http://localhost:3000')
 ```
 
-**Server**
+#### Server
 
 ```python
 import socketio, eventlet, flask
@@ -131,7 +116,7 @@ if __name__ == '__main__':
 
 ### Java (Client then Server)
 
-**Client**
+#### Client
 
 ```java
 IO.Options opts = new IO.Options();
@@ -139,7 +124,7 @@ Socket socket = IO.socket("http://localhost:3000", opts);
 socket.connect();
 ```
 
-**Server**
+#### Server
 
 ```java
 import io.socket.engineio.server.EngineIoServer;
@@ -157,7 +142,7 @@ io.on("connection", args -> {
 
 ### Swift (iOS Client then Server)
 
-**Client**
+#### Client
 
 ```swift
 let manager = SocketManager(
@@ -168,19 +153,20 @@ let socket = manager.defaultSocket
 socket.connect()
 ```
 
-**Server**
-_Server setups in Swift are uncommon; usually Node.js or Python is used._
+#### Server
+
+Server setups in Swift are uncommon; usually Node.js or Python is used.
 
 ### C# (.NET Client then Server)
 
-**Client**
+#### Client
 
 ```csharp
 var socket = IO.Socket("http://localhost:3000");
 socket.Connect();
 ```
 
-**Server**
+#### Server
 
 ```csharp
 using Fleck;
@@ -193,18 +179,18 @@ server.Start(socket =>
 
 ### React Native (Client)
 
-**Client**
+#### Client
 
 ```js
 import io from 'socket.io-client';
 const socket = io('http://localhost:3000');
 ```
 
-_(Server side same as JavaScript above.)_
+(Server side same as JavaScript above.)
 
 ### Go (Client then Server)
 
-**Client**
+#### Client
 
 ```go
 import "github.com/googollee/go-socket.io-client"
@@ -214,7 +200,7 @@ socket, err := gosocketio.Dial(
 )
 ```
 
-**Server**
+#### Server
 
 ```go
 import (
@@ -233,7 +219,7 @@ go http.ListenAndServe(":3000", nil)
 
 ### Rust (Client then Server)
 
-**Client**
+#### Client
 
 ```rust
 use socketio_client::ClientBuilder;
@@ -247,8 +233,9 @@ async fn run() -> Result<(), Box<dyn std::error::Error>> {
 }
 ```
 
-**Server**
-_Rust server support is experimental; commonly use Node.js/Python servers._
+#### Server
+
+Rust server support is experimental; commonly use Node.js/Python servers.
 
 ---
 
@@ -256,14 +243,14 @@ _Rust server support is experimental; commonly use Node.js/Python servers._
 
 ### JavaScript (Client then Server)
 
-**Client**
+#### Client
 
 ```js
 socket.emit('msg', 'Hi');
 socket.on('reply', (data) => console.log('Reply:', data));
 ```
 
-**Server**
+#### Server
 
 ```js
 io.on('connection', (socket) => {
@@ -276,7 +263,7 @@ io.on('connection', (socket) => {
 
 ### Python (Client then Server)
 
-**Client**
+#### Client
 
 ```python
 sio.emit('msg', 'Hi')
@@ -286,7 +273,7 @@ def on_reply(data):
     print('Reply:', data)
 ```
 
-**Server**
+#### Server
 
 ```python
 @sio.event
@@ -297,14 +284,14 @@ def msg(sid, data):
 
 ### Java (Client then Server)
 
-**Client**
+#### Client
 
 ```java
 socket.emit("msg", "Hi");
 socket.on("reply", args -> System.out.println("Reply: " + args[0]));
 ```
 
-**Server**
+#### Server
 
 ```java
 io.on("connection", args -> {
@@ -318,7 +305,7 @@ io.on("connection", args -> {
 
 ### Swift (Client then Server)
 
-**Client**
+#### Client
 
 ```swift
 socket.emit("msg", "Hi")
@@ -327,19 +314,20 @@ socket.on("reply") { data, _ in
 }
 ```
 
-**Server**
+#### Server
+
 _Server side in Swift is rare; use Node.js/Python._
 
 ### C# (Client then Server)
 
-**Client**
+#### Client
 
 ```csharp
 socket.Emit("msg", "Hi");
 socket.On("reply", data => Console.WriteLine("Reply: " + data));
 ```
 
-**Server**
+#### Server
 
 ```csharp
 socket.OnMessage = message =>
@@ -351,7 +339,7 @@ socket.OnMessage = message =>
 
 ### Go (Client then Server)
 
-**Client**
+#### Client
 
 ```go
 socket.Emit("msg", "Hi")
@@ -360,7 +348,7 @@ socket.On("reply", func(msg string) {
 })
 ```
 
-**Server**
+#### Server
 
 ```go
 server.OnEvent("/", "msg", func(s socketio.Conn, msg string) {
@@ -371,14 +359,15 @@ server.OnEvent("/", "msg", func(s socketio.Conn, msg string) {
 
 ### Rust (Client then Server)
 
-**Client**
+#### Client
 
 ```rust
 socket.emit("msg", Payload::String("Hi"));
 socket.on("reply", |payload| println!("Reply: {:?}", payload));
 ```
 
-**Server**
+#### Server
+
 _Experimental; typically use Node.js/Python._
 
 ---
@@ -387,7 +376,7 @@ _Experimental; typically use Node.js/Python._
 
 ### Client (All Languages)
 
-- **Join a room:**
+#### Join a room
 
 ```js
   // JavaScript/Python/C#/etc.
@@ -397,7 +386,7 @@ _Experimental; typically use Node.js/Python._
 
 ### Server (All Languages)
 
-- **Node.js**
+#### Node.js
 
 ```js
   io.on('connection', (socket) => {
@@ -408,7 +397,7 @@ _Experimental; typically use Node.js/Python._
   });
   ```
 
-- **Python**
+#### Python
 
 ```python
   @sio.event
@@ -417,7 +406,7 @@ _Experimental; typically use Node.js/Python._
       sio.emit('msg', 'Hello Room', room=room)
   ```
 
-- **Go**
+#### Go
 
 ```go
   server.OnEvent("/", "join", func(s socketio.Conn, room string) {
@@ -432,10 +421,14 @@ _Experimental; typically use Node.js/Python._
 
 ### Client (All Languages)
 
+#### JavaScript
+
 ```js
 socket.on('disconnect', (reason) => console.log('Disconnected:', reason));
 socket.on('connect_error', (err) => console.error('Connection error:', err));
 ```
+
+#### Python
 
 ```python
 @sio.event
@@ -447,11 +440,15 @@ def connect_error(data):
     print('Connection error:', data)
 ```
 
+#### GO
+
 ```go
 // Go client library varies; similar patterns apply.
 ```
 
 ### Server (All Languages)
+
+#### JavaScript
 
 ```js
 io.on('connection', (socket) => {
@@ -460,6 +457,8 @@ io.on('connection', (socket) => {
   );
 });
 ```
+
+#### GO
 
 ```go
 server.OnDisconnect("/", func(s socketio.Conn, reason string) {
@@ -473,9 +472,13 @@ server.OnDisconnect("/", func(s socketio.Conn, reason string) {
 
 ### Client (All Languages)
 
+#### JavaScript
+
 ```js
 const adminSocket = io('/admin');
 ```
+
+#### Python
 
 ```python
 sio.connect('http://localhost:3000/admin', namespaces=['/admin'])
@@ -483,11 +486,15 @@ sio.connect('http://localhost:3000/admin', namespaces=['/admin'])
 
 ### Server (All Languages)
 
+#### Java Script
+
 ```js
 io.of('/admin').on('connection', (socket) => {
   console.log('Admin connected:', socket.id);
 });
 ```
+
+#### GO
 
 ```go
 server.Of("/admin").OnConnect(func(s socketio.Conn) {
@@ -501,17 +508,23 @@ server.Of("/admin").OnConnect(func(s socketio.Conn) {
 
 ### Client (All Languages)
 
+#### JavaScript
+
 ```js
 const socket = io('http://localhost:3000', {
   auth: { token: 'abc' }
 });
 ```
 
+#### Python
+
 ```python
 sio.connect('http://localhost:3000', auth={'token': 'abc'})
 ```
 
 ### Server (All Languages)
+
+#### JavaScript
 
 ```js
 io.use((socket, next) => {
@@ -528,6 +541,8 @@ io.use((socket, next) => {
 
 - Log events:
 
+#### JavaScript
+
 ```js
   socket.onAny((event, ...args) => console.log(event, args));
   ```
@@ -536,20 +551,21 @@ io.use((socket, next) => {
 
 ### Server
 
-- **JavaScript**
+#### JavaScript
 
 ```bash
   DEBUG=socket.io* node server.js
   ```
 
-- **Python**
+#### Python
 
 ```python
   import logging
   logging.getLogger('socketio').setLevel(logging.DEBUG)
   ```
 
-- **Go**
+#### Go
+
   Print handler errors and use middleware for structured logs.
 
 ---
@@ -558,10 +574,11 @@ io.use((socket, next) => {
 
 ### Middleware
 
-**Client**
-_(Rarely needed)_
+#### Client
 
-**Server**
+(Rarely needed)
+
+#### Server
 
 ```js
 io.use((socket, next) => {
@@ -579,7 +596,7 @@ server.Use(func(s socketio.Conn, next func()) {
 
 ### Binary Streaming
 
-**Client**
+#### Client
 
 ```js
 fetch('/file')
@@ -587,7 +604,7 @@ fetch('/file')
   .then((buf) => socket.emit('file', buf));
 ```
 
-**Server**
+#### Server
 
 ```go
 server.OnEvent("/", "file", func(s socketio.Conn, data []byte) {
@@ -597,16 +614,11 @@ server.OnEvent("/", "file", func(s socketio.Conn, data []byte) {
 
 ---
 
-## Best Practices
+## See Also
 
-# Implement reconnection with exponential backoff on the client
-
-# Sanitize and validate all data on both sides
-
-# Use TLS in production and rotate authentication tokens frequently
-
-# Separate concerns with namespaces and rooms
-
-# Throttle high-frequency events and enable compression where possible
-
-> Official docs: [https://socket.io/docs/v4/](https://socket.io/docs/v4/)
+- [Socket.IO Official Website](https://socket.io/) _(socket.io)_
+- [Socket.IO Documentation (v4.1)](https://socket.io/docs/v4/) _(socket.io)_
+- [Socket.IO GitHub Repository](https://github.com/socketio/socket.io) _(github.com)_
+- [Getting Started with Socket.IO (Chat App Tutorial)](https://socket.io/get-started/chat/) _(socket.io)_
+- [FreeCodeCamp Socket.IO Tutorial](https://www.freecodecamp.org/news/socket-io-tutorial/) _(freecodecamp.org)_
+  

@@ -1,242 +1,213 @@
 ---
 title: Markdown
-intro: This is a quick reference cheat sheet to the Markdown syntax.
+intro: A simple quick reference to common Markdown syntax.
 tags:
   - md
-  - Markup
+  - markup
   - text
   - format
 ---
 
-## Markdown Quick Reference
+## Headings
 
-### Headers (atx style)
+<!-- prettier-ignore -->
+````markdown
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+````
+
+Setext headings:
 
 <!-- prettier-ignore -->
 ```markdown
-# h1
-## h2
-### h3
-#### h4
-##### h5
-###### h6
+Heading 1
+=========
+
+Heading 2
+---------
 ```
 
-### Headers (setext style)
+## Text
 
 <!-- prettier-ignore -->
 ```markdown
-Header 1
-========
-
-Header 2
---------
+*italic* or _italic_
+**bold** or __bold__
+***bold italic***
+~~strikethrough~~
+`inline code`
 ```
 
-### Blockquotes
+## Paragraphs and breaks
 
+<!-- prettier-ignore -->
 ```markdown
-> This is  
-> a blockquote
+A paragraph has one or more lines.
+
+A blank line starts a new paragraph.
+
+Use an HTML break:<br>
+or end a line with a backslash.
+```
+
+## Blockquotes
+
+<!-- prettier-ignore -->
+```markdown
+> This is a blockquote.
 >
-> > Nested  
-> > Blockquote
+> > This is nested.
 ```
 
-### Unordered List
+## Lists
+
+### Unordered list
 
 <!-- prettier-ignore -->
 ```markdown
-* Item 1
-* Item 2
-  * item 3a
-  * item 3b
+- First item
+- Second item
+  - Nested item
+  - Another nested item
 ```
 
-or
+`*` and `+` can also be used as list markers.
 
-```markdown
-- Item 1
-- Item 2
-```
-
-or
+### Ordered list
 
 <!-- prettier-ignore -->
 ```markdown
-_ Item 1
-+ Item 2
+1. First item
+2. Second item
+   1. Nested item
+   2. Another nested item
 ```
 
-or
-
-```markdown
-- [ ] Checkbox off
-- [x] Checkbox on
-```
-
-### Ordered List
-
-```markdown
-1. Item 1
-2. Item 2  
-   a. Item 3a  
-   b. Item 3b
-```
-
-### Links
-
-```markdown
-[link](http://google.com)
-
-[link][google]  
-[google]: http://google.com
-
-<http://google.com>
-```
-
-### Emphasis
+### Task list
 
 <!-- prettier-ignore -->
 ```markdown
-*italic*  
-_italic_
-
-**bold**  
-__bold__
-
-`inline code`  
-~~struck out~~
+- [ ] Not done
+- [x] Done
 ```
 
-### Horizontal line
+## Links
 
-Hyphens
+<!-- prettier-ignore -->
+```markdown
+[QuickRef](https://quickref.me/markdown)
+<https://quickref.me/markdown>
+
+[Reference link][quickref]
+
+[quickref]: https://quickref.me/markdown
+```
+
+## Images
+
+<!-- prettier-ignore -->
+```markdown
+![Alt text](/images/example.png)
+
+[![Alt text](/images/example.png)](https://example.com)
+
+![Alt text][logo]
+
+[logo]: /images/example.png "Optional title"
+```
+
+## Horizontal rules
 
 <!-- prettier-ignore -->
 ```markdown
 ---
-```
-
-Asterisks
-
-<!-- prettier-ignore -->
-```markdown
 ***
-```
-
-Underscores
-
-<!-- prettier-ignore -->
-```markdown
 ___
 ```
 
-### Code
+## Code
 
+### Fenced code block
+
+<!-- prettier-ignore -->
 ````markdown
 ```javascript
-console.log('This is a block code');
+console.log('Hello, world!');
 ```
 ````
 
+Use a language after the opening fence for syntax highlighting. Tildes work too:
+
 <!-- prettier-ignore -->
-```markdown
+````markdown
 ~~~css
 .button {
   border: none;
 }
 ~~~
-```
+````
 
+### Indented code block
+
+<!-- prettier-ignore -->
 ```markdown
-    4 space indent makes a code block
+    Four spaces create an indented code block.
 ```
 
-### Escaped code
+### Escaping fences
 
-Escaped code blocks can be done with more back ticks on the outside or a different symbol.
+Wrap a fenced example with a longer fence or a different fence character:
 
 <!-- prettier-ignore -->
 `````markdown
 ````markdown
 ```bash
-echo hi
+echo "Hello"
 ```
 ````
-
-~~~markdown
-```bash
-echo hi
-```
-~~~
-
 `````
 
-#### Inline code
-
-```markdown
-`Inline code` has back-ticks around it
-```
-
-### Tables
-
-```markdown
-| Left column | Center column | Right column |
-| :---------- | :-----------: | -----------: |
-| Cell 1      |   Centered    |        $1600 |
-| Cell 2      |    Cell 3     |          $12 |
-```
-
-Simple style
+## Tables
 
 <!-- prettier-ignore -->
 ```markdown
-Left column | Center column | Right column
-:----------:|:-------------:|:-----------:
-   Cell 1   |   Centered    |    $1600
-   Cell 2   |    Cell 3     |     $12
+| Left | Center | Right |
+| :--- | :----: | ----: |
+| One  |  Two   | Three |
+| A    |   B    |     C |
 ```
 
-A markdown table generator: [tableconvert.com](https://tableconvert.com/)
+Alignment markers are optional. Use `:---`, `:---:`, and `---:` for left, center, and right alignment.
 
-### Images
+## Escaping characters
 
-```markdown
-![GitHub Logo](/images/logo.png)
+Prefix Markdown punctuation with a backslash when it should appear as plain text.
 
-![Alt Text](url)
+| Character            | Escape        |
+| -------------------- | ------------- |
+| Backslash `\`        | `\\`          |
+| Backtick `` ` ``     | `\``          |
+| Asterisk `*`         | `\*`          |
+| Underscore `_`       | `\_`          |
+| Braces `{}`          | `\{` and `\}` |
+| Brackets `[]`        | `\[` and `\]` |
+| Parentheses `()`     | `\(` and `\)` |
+| Hash `#`             | `\#`          |
+| Plus `+`             | `\+`          |
+| Hyphen `-`           | `\-`          |
+| Period `.`           | `\.`          |
+| Exclamation mark `!` | `\!`          |
+
+## HTML
+
+Most Markdown renderers allow inline HTML when Markdown alone is not enough.
+
+<!-- prettier-ignore -->
+```html
+<kbd>Ctrl</kbd> + <kbd>C</kbd>
+<mark>Highlighted text</mark>
 ```
-
-#### Image with link
-
-```markdown
-[![GitHub Logo](/images/logo.png)](https://github.com/)
-
-[![Alt Text](image_url)](link_url)
-```
-
-#### Reference style
-
-```markdown
-![alt text][logo]
-
-[logo]: /images/logo.png 'Logo Title'
-```
-
-### Backslash escapes
-
-| Characters        | Escape                | Description           |
-| ----------------- | --------------------- | :-------------------- |
-| <code>\\</code>   | <code>\\\\</code>     | Backslash             |
-| <code>\`</code>   | <code>\\\`</code>     | Backtick              |
-| <code>\*</code>   | <code>\\\*</code>     | Asterisk              |
-| <code>\_</code>   | <code>\\\_</code>     | Underscore            |
-| <code>\{\}</code> | <code>\\\{\\\}</code> | Curly braces          |
-| <code>\[\]</code> | <code>\\\[\\\]</code> | Square brackets       |
-| <code>\(\)</code> | <code>\\\(\\\)</code> | Parentheses           |
-| <code>\#</code>   | <code>\\\#</code>     | Hash mark             |
-| <code>\+</code>   | <code>\\\+</code>     | Plus sign             |
-| <code>\-</code>   | <code>\\\-</code>     | Minus sign \(hyphen\) |
-| <code>\.</code>   | <code>\\\.</code>     | Dot                   |
-| <code>\!</code>   | <code>\\\!</code>     | Exclamation mark      |

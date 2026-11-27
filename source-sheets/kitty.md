@@ -40,23 +40,23 @@ tags:
 
 ### Windows
 
-| Action | Shortcut               |
-| ------ | ---------------------- |
-| `O`    | View selected issue    |
-| `J`    | Next Issue             |
-| `K`    | Previous Issue         |
-| `U`    | Back to the Navigator  |
-| `[`    | Hide/Show Left Section |
-| `N`    | Next Activity          |
-| `P`    | Previous Activity      |
-| `F`    | Focus search field     |
-| `Esc`  | Escape field           |
-| `E`    | Edit Issue             |
-| `A`    | Assign Issue           |
-| `M`    | Comment on Issue       |
-| `L`    | Edit Issue Labels      |
-| `S`    | Share Issue            |
-| `.`    | Operations dialog box  |
+| Action            | Shortcut                         |
+|:----------------- |:-------------------------------- |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+|   |   |
+
 
 ### Other keyboard shortcuts
 

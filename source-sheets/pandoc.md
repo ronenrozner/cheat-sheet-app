@@ -39,7 +39,7 @@ pandoc -s file.tex --citeproc --bibliography=bib_library.bib -o file.docx
 pandoc -s file.tex --citeproc --bibliography=bib_library.bib --csl=apa.csl -o file.docx
 ```
 
-Get `.csl` file from [here](https://github.com/citation-style-language/styles)
+Get `.csl` file from [GitHub](https://github.com/citation-style-language/styles)
 
 .tex to .docx with cross references
 
@@ -47,8 +47,8 @@ Get `.csl` file from [here](https://github.com/citation-style-language/styles)
 pandoc -s file.tex --filter pandoc-crossref -o file.docx
 ```
 
-Get the filter `pandoc-crossref` from [here](https://github.com/lierdakil/pandoc-crossref/releases)
+Get the filter `pandoc-crossref` from [GitHub](https://github.com/lierdakil/pandoc-crossref/releases)
 
 ## Also see
 
-- [pandoc examples](https://pandoc.org/demos.html)
+- [Pandoc demos](https://pandoc.org/demos.html)

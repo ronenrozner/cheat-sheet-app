@@ -5,8 +5,6 @@ tags: [shell, windows, scripting]
 categories: [Keyboard Shortcuts]
 ---
 
-# PowerShell
-
 ## Console Shortcuts
 
 | Key            | Action                              |
@@ -54,7 +52,7 @@ Get-ChildItem -Recurse | Where-Object { $_.Extension -eq '.log' } | Measure-Obje
 
 ## Registry
 
-#### Read a registry value
+### Read a registry value
 
 ```powershell
 Get-ItemProperty HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall\* |

@@ -11,8 +11,6 @@ tags:
   - reference
 ---
 
-# Notion Keyboard Shortcuts
-
 ## Most Popular / Essential
 
 ### Create & Navigate
@@ -40,7 +38,7 @@ tags:
 
 ---
 
-# Markdown Style Formatting
+## Markdown Style Formatting
 
 ### On New Lines
 
@@ -66,7 +64,7 @@ Type the following at the beginning of an empty line, then press `Space`:
 
 ---
 
-# Text Formatting & Editing
+## Text Formatting & Editing
 
 ### Basic Formatting
 
@@ -97,7 +95,7 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 
 ---
 
-# Creating & Modifying Blocks
+## Creating & Modifying Blocks
 
 ### Creation & Selection
 
@@ -129,7 +127,7 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 
 ---
 
-# Comments & Mentions
+## Comments & Mentions
 
 ### Comments
 
@@ -155,7 +153,7 @@ Turn into To-do list | `Cmd` `Option` `4` | `Ctrl` `Alt` `4` | | Turn into Bulle
 
 ---
 
-# Database Shortcuts
+## Database Shortcuts
 
 ### Navigation & Selection
 

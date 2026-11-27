@@ -102,10 +102,6 @@ For tmux version 3.5a on macOS 15.3.1 Sequoia, "Copy Mode" functions a bit diffe
 | `Ctrl + <Space>` | Start selection |
 | `Ctrl + w`       | Copy selection  |
 
----
-
-Mainly works like selecting text in [Vim](/vim#motions)
-
 ## Tmux shortcuts
 
 ### Getting started
@@ -157,7 +153,7 @@ tmux info
 
 | -                    | -                              |
 | -------------------- | ------------------------------ |
-| `Ctrl+b` `d`         | Detach from session |
+| `Ctrl+b` `d`         | Detach from session            |
 | `Ctrl+b` `s`         | Show all sessions              |
 | `Ctrl+b` `$`         | Rename session                 |
 | `Ctrl+b` `(` _/_ `)` | Previous/Next session          |

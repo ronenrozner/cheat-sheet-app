@@ -88,9 +88,9 @@ import numpy as np
 | -                     | -                                                                         |
 | --------------------- | ------------------------------------------------------------------------- |
 | `arr[5]`              | Returns the element at index 5                                            |
-| `arr[2,5]`            | Returns the 2D array element on index [2][5]                              |
+| `arr[2,5]`            | Returns the 2D array element on index \[2\]\[5\]                          |
 | `arr[1]=4`            | Assigns array element on index 1 the value 4                              |
-| `arr[1,3]=10`         | Assigns array element on index [1][3] the value 10                        |
+| `arr[1,3]=10`         | Assigns array element on index \[1\]\[3\] the value 10                    |
 | `arr[0:3]`            | Returns the elements at indices 0,1,2 (On a 2D array: returns rows 0,1,2) |
 | `arr[0:3,4]`          | Returns the elements on rows 0,1,2 at column 4                            |
 | `arr[:2]`             | Returns the elements at indices 0,1 (On a 2D array: returns rows 0,1)     |

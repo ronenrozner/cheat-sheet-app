@@ -15,17 +15,17 @@ tags:
 screen
 ```
 
-1\. Press <kbd>Ctrl-A</kbd> <kbd>D</kbd> to detach session
+Press `Ctrl-A` `D` to detach session
 
 ---
 
-2\. List all screen sessions
+List all screen sessions
 
 ```shell script
 screen -ls
 ```
 
-3\. Re-attach a screen Session
+Re-attach a screen Session
 
 ```shell script
 screen -r <name/pid>
@@ -67,22 +67,20 @@ screen -r <name/pid>
 
 ### Getting Out
 
-| Command          | Description                               |
+|  Command         | Description                               |
 | ---------------- | ----------------------------------------- |
 | `Ctrl-A` `D`     | Detach                                    |
-| `Ctrl-A` `D` `D` | Detach and logout
-_(quick exit)_      |
+| `Ctrl-A` `D` `D` | Detach and logout _(quick exit)_          |
 | `Ctrl-A` `:`     | Exit all session                          |
-| `Ctrl-A` `C-\`   | Force-exit screen
-_(not recommended)_ |
+| `Ctrl-A` `C-\`   | Force-exit screen _(not recommended)_     |
 
 ### Split screen
 
 | Command        | Description                            |
-| -------------- | -------------------------------------- | ------------------------ |
+| -------------- | -------------------------------------- |
 | `Ctrl-A` `S`   | Split display horizontally             |
 | `Ctrl-A` `V`   | Split display vertically               |
-| `Ctrl-A` ` | `                                      | Split display vertically |
+| `Ctrl-A` `\|`  | Split display vertically               |
 | `Ctrl-A` `TAB` | Jump to next display region            |
 | `Ctrl-A` `X`   | Remove current region                  |
 | `Ctrl-A` `Q`   | Remove all regions but the current one |
@@ -97,8 +95,7 @@ _(not recommended)_ |
 | `Ctrl-A` `]`      | Paste                                      |
 | `Ctrl-A` `M`      | Monitor window for activity                |
 | `Ctrl-A` `_`      | Monitor window for silence                 |
-| `Ctrl-A` `Ctrl-V` | Enter digraph
-_(non-ASCII characters)_ |
+| `Ctrl-A` `Ctrl-V` | Enter digraph _(non-ASCII characters)_     |
 | `Ctrl-A` `X`      | Lock (password protect) display            |
 | `Ctrl-A` `:`      | Enter screen command                       |
 | `Ctrl-A` `H`      | Enable logging in the screen session       |
