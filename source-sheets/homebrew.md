@@ -18,11 +18,9 @@ xcode-select --install
 
 Install Homebrew :
 
-```bash{.wrap}
+```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
-
-[Official Website](https://brew.sh/) {.link-arrow}
 
 ### Commands
 
@@ -220,3 +218,6 @@ Display all formula that will be removed (dry run)
 ```bash
 brew cleanup -n
 ```
+## See Also
+
+- [brew.sh](https://brew.sh/) _(Official Website)_

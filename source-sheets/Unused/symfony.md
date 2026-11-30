@@ -5,8 +5,6 @@ tags:
   - php
   - web
 ---
-
-
 ## Getting Started
 
 ### Installation
@@ -121,7 +119,7 @@ DATABASE_URL="postgresql://username:password@127.0.0.1:5432/db_name?serverVersio
 
 `db_name` : name of data base
 
-`serverVersion` : to know server version <code>SHOW GLOBAL VARIABLE LIKE</code> `%version%` in your DBMS
+`serverVersion` : to know server version `SHOW GLOBAL VARIABLE LIKE` `%version%` in your DBMS
 
 ### Doctrine Commands
 
@@ -137,61 +135,61 @@ DATABASE_URL="postgresql://username:password@127.0.0.1:5432/db_name?serverVersio
 | `bin/console doctrine:query:dql <dql cmd>`                                                                                                  | Run a DQL query                          |
 | `bin/console doctrine:fixtures:load`                                                                                                        | Load data fixtures into the database     |
 
----
+----
 
-You can run <code>php bin/console doctrine:schema:drop --force && php bin/console doctrine:schema:update --force && php bin/console doctrine:fixtures:load -n</code> to Load data fixtures & reset sequence to 0
+You can run `php bin/console doctrine:schema:drop --force && php bin/console doctrine:schema:update --force && php bin/console doctrine:fixtures:load -n` to Load data fixtures & reset sequence to 0
 
 ----
 
-[Doc Symfony Database](https://symfony.com/doc/current/doctrine.html#configuring-the-database) {.link-arrow}
+[Doc Symfony Database](https://symfony.com/doc/current/doctrine.html#configuring-the-database)
 
 ### Migration Commands
 
-| CMD                                                                 | Description                                                         |
-|:--------------------------------------------------------------------|:--------------------------------------------------------------------|
-| `bin/console make:migration`                                        | Generate a new migration based on schema changes                    |
-| `bin/console doctrine:migration:generate`                           | Generate a new migration based on schema changes                    |
-| `bin/console doctrine:migration:migrate` or `php bin/console d:m:m` | Execute pending migrations to update the database                   |
-| `bin/console doctrine:migration:status`                             | Show status of migrations (pending, executed)                       |
-| `bin/console doctrine:migration:diff`                               | Compare current schema with the database and generate migration SQL |
+| CMD                           | Description                                                         |
+|:------------------------------|:--------------------------------------------------------------------|
+| `bin/console make:migration`  | Generate a new migration based on schema changes                    |
+| `bin/console doctrine:migration:generate` | Generate a new migration based on schema changes        |
+| `bin/console doctrine:migration:migrate` or `php bin/console d:m:m` | Execute pending migrations to update the database  |
+| `bin/console doctrine:migration:status` | Show status of migrations (pending, executed)              |
+| `bin/console doctrine:migration:diff`   | Compare current schema with the database and generate migration SQL |
 
 ## Symfony Maker
 
 ### Maker-Bundle List
 
-| Command                      | Description                                                                                          |
-|:-----------------------------|:-----------------------------------------------------------------------------------------------------|
-| `bin/console list make`     | List all make commands available                                                                     |
-| `make:auth`                  | Create a Guard authenticator of different flavors                                                    |
-| `make:command`               | Create a new console command class                                                                   |
-| `make:controller`            | Create a new controller class                                                                        |
-| `make:crud`                  | Create CRUD for Doctrine entity class                                                                |
-| `make:docker:database`       | Add a database container to your compose.yaml file                                                   |
-| `make:entity`                | Create or update a Doctrine entity class, and optionally an API Platform resource                    |
-| `make:fixtures`              | Create a new class to load Doctrine fixtures                                                         |
-| `make:form`                  | Create a new form class                                                                              |
-| `make:functional-test`       | Create a new test class                                                                              |
-| `make:listener`              | [make:subscriber] Creates a new event subscriber class or a new event listener class                 |
-| `make:message`               | Create a new message and handler                                                                     |
-| `make:messenger-middleware`  | Create a new messenger middleware                                                                    |
-| `make:migration`             | Create a new migration based on database changes                                                     |
-| `make:registration-form`     | Create a new registration form system                                                                |
-| `make:reset-password`        | Create controller, entity, and repositories for use with symfonycasts/reset-password-bundle          |
-| `make:schedule`              | Create a scheduler component                                                                         |
-| `make:security:custom`       | Create a custom security authenticator                                                               |
-| `make:security:form-login`   | Generate the code needed for the form_login authenticator                                            |
-| `make:serializer:encoder`    | Create a new serializer encoder class                                                                |
-| `make:serializer:normalizer` | Create a new serializer normalizer class                                                             |
-| `make:stimulus-controller`   | Create a new Stimulus controller                                                                     |
-| `make:subscriber`            | Creates a new event subscriber class or a new event listener class                                   |
-| `make:test`                  | [make:unit-test make:functional-test] Create a new test class                                        |
-| `make:twig-component`        | Create a Twig (or Live) component                                                                    |
-| `make:twig-extension`        | Create a new Twig extension with its runtime class                                                   |
-| `make:unit-test`             | Create a new test class                                                                              |
-| `make:user`                  | Create a new security user class                                                                     |
-| `make:validator`             | Create a new validator and constraint class                                                          |
-| `make:voter`                 | Create a new security voter class                                                                    |
-| `make:webhook`               | Create a new Webhook                                                                                 |
+|  | Command                 | Description                                          |
+|------------------------|:-----------------------------------------------------| :- |
+| `bin/console list make` | List all make commands available                     |  |
+| `make:auth`             | Create a Guard authenticator of different flavors    |  |
+| `make:command`          | Create a new console command class                   |  |
+| `make:controller`       | Create a new controller class                                |  |
+| `make:crud`             | Create CRUD for Doctrine entity class                   |  |
+| `make:docker:database`  | Add a database container to your compose.yaml file          |  |
+| `make:entity`           | Create or update a Doctrine entity class, and optionally an API Platform resource  |  |
+| `make:fixtures`         | Create a new class to load Doctrine fixtures       |  |
+| `make:form`             | Create a new form class                |  |
+| `make:functional-test`  | Create a new test class                    |  |
+| `make:listener`         | [make:subscriber] Creates a new event subscriber class or a new event listener class|  |
+| `make:message`          | Create a new message and handler      |  |
+|  | `make:messenger-middleware` | Create a new messenger middleware                                                                     |
+| `make:migration`        | Create a new migration based on database changes                                                     |  |
+| `make:registration-form`| Create a new registration form system                                                                |  |
+| `make:reset-password`   | Create controller, entity, and repositories for use with symfonycasts/reset-password-bundle          |  |
+| `make:schedule`         | Create a scheduler component                                                                         |  |
+| `make:security:custom`  | Create a custom security authenticator                                          |  |
+|  | `make:security:form-login` | Generate the code needed for the form_login authenticator       |
+|  | `make:serializer:encoder` | Create a new serializer encoder class    |
+| `make:serializer:normalizer` | Create a new serializer normalizer class  |  |
+| `make:stimulus-controller` | Create a new Stimulus controller |  |
+| `make:subscriber`     | Creates a new event subscriber class or a new event listener class |  |
+| `make:test`           | [make:unit-test make:functional-test] Create a new test class      |  |
+| `make:twig-component` | Create a Twig (or Live) component       |  |
+| `make:twig-extension` | Create a new Twig extension with its runtime class          |  |
+| `make:unit-test`      | Create a new test class         |  |
+| `make:user`           | Create a new security user class           |  |
+| `make:validator`      | Create a new validator and constraint class               |  |
+| `make:voter`          | Create a new security voter class                |  |
+| `make:webhook`        | Create a new Webhook                 |  |
 
 [Doc Symfony Maker Bundle](https://symfony.com/bundles/SymfonyMakerBundle/current/index.html)   {.link-arrow}
 
@@ -232,7 +230,7 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 | `$form->isSubmitted()`           | Check if the form was submitted |
 | `$form->isValid()`               | Check if the form is valid      |
 
-## Form Type : [Doc Symfony Form types](https://symfony.com/doc/current/reference/forms/types.html)  
+## Form Type : [Doc Symfony Form types](https://symfony.com/doc/current/reference/forms/types.html)
 
 ### Form Fields: Text Fields
 
@@ -320,8 +318,8 @@ You can run <code>php bin/console doctrine:schema:drop --force && php bin/consol
 
 | Attribute                           | Description                                       |
 |:------------------------------------|:--------------------------------------------------|
-| `#[Assert\<Not>EqualTo('Foo')]`     | Value is (not) equal to another value             |
-| `#[Assert\<Not>IdenticalTo('Foo')]` | Value is (not) identical to another value         |
+| `#[Assert<Not>EqualTo('Foo')]`     | Value is (not) equal to another value             |
+| `#[Assert<Not>IdenticalTo('Foo')]` | Value is (not) identical to another value         |
 | `#[Assert\LessThan<OrEqual>(5)]`    | Value is less than (or equal to) another value    |
 | `#[Assert\GreaterThan<OrEqual>(5)]` | Value is greater than (or equal to) another value |
 | `#[Assert\Range(min: 2, max: 10)]`  | Number or DateTime object is within a range       |

@@ -1,8 +1,10 @@
 ---
 title: HTML
-intro: This HTML quick reference cheat sheet lists the common HTML and HTML5 tags in readable layout.
+intro: This HTML quick reference lists common HTML and HTML5 tags in a readable layout.
 tags:
   - web
+  - html
+  - html5
 ---
 
 ## Getting Started
@@ -19,7 +21,7 @@ tags:
     <title>HTML5 Boilerplate</title>
   </head>
   <body>
-    <h1>Hello world, hello CheatSheets.zip!</h1>
+    <h1>Hello world, hello QuickRef.ME!</h1>
   </body>
 </html>
 ```
@@ -40,7 +42,7 @@ Or try it out in the [jsfiddle](https://jsfiddle.net/Fechin/1e4wz20b/)
 ### Paragraph
 
 ```html
-<p>I'm from CheatSheets.zip</p>
+<p>I'm from QuickRef.ME</p>
 <p>Share quick reference cheat sheet.</p>
 ```
 
@@ -49,7 +51,7 @@ See: [The Paragraph element](https://developer.mozilla.org/en-US/docs/Web/HTML/E
 ### HTML link
 
 ```html
-<a href="https://cheatsheets.zip">CheatSheets</a>
+<a href="https://quickref.me">QuickRef</a>
 <a href="mailto:jack@abc.com">Email</a>
 <a href="tel:+12345678">Call</a>
 <a href="sms:+12345678&body=ha%20ha">Msg</a>
@@ -57,12 +59,11 @@ See: [The Paragraph element](https://developer.mozilla.org/en-US/docs/Web/HTML/E
 
 ---
 
-|     |          |                                                                 |
-| --- | -------- | --------------------------------------------------------------- |
-|     | `href`   | The URL that the hyperlink points to                            |
-|     | `rel`    | Relationship of the linked URL                                  |
-|     | `target` | Link target location:   |
-|`_self`, `_blank`, `_top`, `_parent` |  |  |
+|          |                                                                 |
+| -------- | --------------------------------------------------------------- |
+| `href`   | The URL that the hyperlink points to                            |
+| `rel`    | Relationship of the linked URL                                  |
+| `target` | Link target location: `_self`, `_blank`, `_top`, `_parent`      |
 
 See: [The \<a> Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attributes)
 
@@ -80,13 +81,13 @@ See: [The \<a> Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Ele
 
 ---
 
-|     |           |                                          |
-| --- | --------- | ---------------------------------------- |
-|     | `src`     | Required, Image location _(URL \| Path)_ |
-|     | `alt`     | Describe of the image                    |
-|     | `width`   | Width of the image                       |
-|     | `height`  | Height of the image                      |
-|     | `loading` | How the browser should load              |
+|           |                                          |
+| --------- | ---------------------------------------- |
+| `src`     | Required, Image location _(URL \| Path)_ |
+| `alt`     | Describe of the image                    |
+| `width`   | Width of the image                       |
+| `height`  | Height of the image                      |
+| `loading` | How the browser should load              |
 
 See: [The Image Embed element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
 
@@ -128,17 +129,16 @@ You should only have one h1 on your page
 |                 |                                      |
 | --------------- | ------------------------------------ |
 | `<div></div>`   | Division or Section of Page Content  |
-| `` | Section of text within other content |
+| `<span></span>` | Section of text within other content |
 | `<p></p>`       | Paragraph of Text                    |
-| `  |  |
-|`          | Line Break                           |
+| `<br>`          | Line Break                           |
 | `<hr>`          | Basic Horizontal Line                |
 
 These are the tags used to divide your page up into sections
 
 ### Inline Frame
 
-```html{.wrap}
+```html
 <iframe
   title="New York"
   width="342"
@@ -150,23 +150,13 @@ These are the tags used to divide your page up into sections
 </iframe>
 ```
 
-#### ↓ Preview
-
-<iframe title="New York"
-width="342"
-height="306"
-id="gmap_canvas"
-src="https://maps.google.com/maps?q=2880%20Broadway,%20New%20York&t=&z=13&ie=UTF8&iwloc=&output=embed"
-scrolling="no">
-</iframe>
-
 See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/iframe)
 
 ### JavaScript in HTML
 
 ```html
 <script type="text/javascript">
-  let text = 'Hello CheatSheets.zip';
+  let text = "Hello QuickRef.ME";
   alert(text);
 </script>
 ```
@@ -210,10 +200,10 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
     <nav>...</nav>
   </header>
   <main>
-    <h1>CheatSheets.zip</h1>
+    <h1>QuickRef.ME</h1>
   </main>
   <footer>
-    <p>©2023 CheatSheets.zip</p>
+    <p>©2023 QuickRef.ME</p>
   </footer>
 </body>
 ```
@@ -271,7 +261,7 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 
 ### HTML5 Video
 
-```html{.wrap}
+```html
 <video controls="" width="100%">
   <source
     src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4"
@@ -281,16 +271,9 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 </video>
 ```
 
-#### ↓ Preview
-
-<video controls="" width="100%">
-<source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
-Sorry, your browser doesn't support embedded videos.
-</video>
-
 ### HTML5 Audio
 
-```html{.wrap}
+```html
 <audio
   controls
   src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"
@@ -299,26 +282,14 @@ Sorry, your browser doesn't support embedded videos.
 </audio>
 ```
 
-#### ↓ Preview
-
-<audio controls class="w-full"
-src="https://interactive-examples.mdn.mozilla.net/media/cc0-audio/t-rex-roar.mp3"> Your browser does not support the
-audio element. </audio>
 
 ### HTML5 Ruby
 
-```html{.wrap}
+```html
 <ruby>
   汉 <rp>(</rp><rt>hàn</rt><rp>)</rp> 字 <rp>(</rp><rt>zì</rt><rp>)</rp>
 </ruby>
 ```
-
-#### ↓ Preview
-
-<ruby class="mt-4 text-center text-5xl">
-汉 <rp>(</rp><rt>hàn</rt><rp>)</rp>
-字 <rp>(</rp><rt>zì</rt><rp>)</rp>
-</ruby>
 
 ### HTML5 kdi
 
@@ -330,29 +301,17 @@ audio element. </audio>
 </ul>
 ```
 
-#### ↓ Preview
-
-<ul>
-<li>User <bdi>hrefs</bdi>: 60 points</li>
-<li>User <bdi>jdoe</bdi>: 80 points</li>
-<li>User <bdi>إيان</bdi>: 90 points</li>
-</ul>
-
 ### HTML5 progress
 
 ```html
 <progress value="50" max="100"></progress>
 ```
 
-<progress value="50" max="100" class="w-full"></progress>
-
 ### HTML5 mark
 
 ```html
-<p>I Love <mark>CheatSheets.zip</mark></p>
+<p>I Love <mark>QuickRef.ME</mark></p>
 ```
-
-<p>I Love ==CheatSheets.zip==</p>
 
 ## HTML Tables
 
@@ -474,33 +433,18 @@ See: [The Description List element](https://developer.mozilla.org/en-US/docs/Web
 </form>
 ```
 
-#### ↓ Preview
-
-<form method="POST" action="api/login" style="padding: 20px;">
-<label for="email">Email: </label>
-<input type="email" id="email" name="email" class="border border-slate-400 mt-2">
-
-    <label for="pwd">Password: </label> 
-    <input type="password" id="pwd" name="pwd" class="border border-slate-400 mt-2">
-
-    <input type="submit" value="Login" class="mt-2">
-
-<input type="checkbox" id="ck" name="ck" class="mt-2">
-<label for="ck">Remember me</label>
-</form>
-
 The HTML `<form>` element is used to collect and send information to an external source.
 
 ### Form Attribute
 
-| Attribute  | Description                                                                                         |
-| ---------- | --------------------------------------------------------------------------------------------------- |
-| `name`     | Name of form for scripting                                                                          |
-| `action`   | URL of form script                                                                                  |
-| `method`   | HTTP method, `POST` / `GET` _(default)_                                                             |
-| `enctype`  | Media type, See [enctype](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/enctype) |
-| `onsubmit` | Runs when the form was submit                                                                       |
-| `onreset`  | Runs when the form was reset                                                                        |
+| Attribute  | Description                              |
+| ---------- | ---------------------------------------- |
+| `name`     | Name of form for scripting               |
+| `action`   | URL of form script                       |
+| `method`   | HTTP method, `POST` / `GET` _(default)_        |
+| `enctype`  | Media type, See [enctype](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/enctype)  |
+| `onsubmit` | Runs when the form was submit            |
+| `onreset`  | Runs when the form was reset             |
 
 ### Label tags
 
@@ -528,26 +472,11 @@ The HTML `<form>` element is used to collect and send information to an external
 <label for="Name">Name:</label> <input type="text" name="Name" id="" />
 ```
 
-#### ↓ Preview
-
-<form style="padding: 20px;">
-<label for="username">Username:</label>
-<input type="text" name="username" id="username" class="border border-slate-400">
-</form>
-
-See: [HTML input Tags](/html#html-input-tags)
-
 ### Textarea tags
 
 ```html{.wrap}
 <textarea rows="2" cols="30" name="address" id="address"></textarea>
 ```
-
-#### ↓ Preview
-
-<form style="padding: 20px;">
-<textarea rows="2" cols="30" name="address" id="address" class="border border-slate-400"style="width: 100%"></textarea>
-</form>
 
 Textarea is a multiple-line text input control
 
@@ -560,15 +489,6 @@ Textarea is a multiple-line text input control
 <label for="f">Female</label>
 ```
 
-#### ↓ Preview
-
-<form style="padding: 20px;">
-<input type="radio" name="gender" id="m">
-<label for="m">Male</label>
-<input type="radio" name="gender" id="f">
-<label for="f">Female</label>
-</form>
-
 Radio buttons are used to let the user select exactly one
 
 ### Checkboxes
@@ -579,15 +499,6 @@ Radio buttons are used to let the user select exactly one
 <input type="checkbox" name="s" id="bas" />
 <label for="bas">Baseball</label>
 ```
-
-#### ↓ Preview
-
-<form style="padding: 20px;">
-<input type="checkbox" name="sports" id="soccer">
-<label for="soccer">Soccer</label>
-<input type="checkbox" name="sports" id="baseball">
-<label for="baseball">Baseball</label>
-</form>
 
 Checkboxes allows the user to select one or more
 
@@ -602,17 +513,6 @@ Checkboxes allows the user to select one or more
 </select>
 ```
 
-#### ↓ Preview
-
-<form style="padding: 20px">
-<label for="city">City:</label>
-<select name="city" id="city" class="border border-slate-400">
-<option value="1">Sydney</option>
-<option value="2">Melbourne</option>
-<option value="3">Cromwell</option>
-</select>
-</form>
-
 A select box is a dropdown list of options
 
 ### Fieldset tags
@@ -626,19 +526,6 @@ A select box is a dropdown list of options
   <label for="sas">Sasquatch</label>
 </fieldset>
 ```
-
-#### ↓ Preview
-
-<form style="padding: 20px">
-<fieldset class="border border-slate-400" style="padding: 20px">
-<legend>Your favorite monster</legend>
-<input type="radio" id="kra" name="monster">
-<label for="kra">Kraken</label>
-
-<input type="radio" id="sas" name="monster">
-<label for="sas">Sasquatch</label>
-</fieldset>
-</form>
 
 ### Datalist tags(HTML5)
 
@@ -655,21 +542,6 @@ A select box is a dropdown list of options
 </datalist>
 ```
 
-#### ↓ Preview
-
-<form style="padding: 20px">
-<label for="myBrowser">Choose a browser:</label>
-<input list="browsers" id="myBrowser" name="myBrowser" class="border border-slate-400"/>
-<datalist id="browsers">
-<option value="Chrome">
-<option value="Firefox">
-<option value="Internet Explorer">
-<option value="Opera">
-<option value="Safari">
-<option value="Microsoft Edge">
-</datalist>
-</form>
-
 ### Submit and Reset Buttons
 
 ```html
@@ -681,15 +553,6 @@ A select box is a dropdown list of options
 </form>
 ```
 
-#### ↓ Preview
-
-<form action="register.php" method="post" style="padding: 20px">
-<label for="name">Name:</label>
-<input type="text" name="name" id="name" class="border border-slate-400">
-<input type="submit" value="Submit">
-<input type="reset" value="Reset">
-</form>
-
 `Submit` the data to server; `Reset` to default values
 
 ## HTML input Tags
@@ -698,72 +561,72 @@ A select box is a dropdown list of options
 
 The input tag is an empty element, identifying the particular type of field information to obtain from a user.
 
-```html{.wrap}
+```html
 <input type="text" name="?" value="?" minlength="6" required />
 ```
 
 ---
 
-| -   |                         |                                                                                                                               |
-| --- | ----------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-|     | `type="…"`              | The type of data that is being input                                                                                          |
-|     | `value="…"`             | Default value                                                                                                                 |
-|     | `name="…"`              | Used to describe this data in the HTTP request                                                                                |
-|     | `id="…"`                | Unique identifier that other HTML elements                                                                                    |
-|     | `readonly`              | Stops the user from modifying                                                                                                 |
-|     | `disabled`              | Stops any interaction                                                                                                         |
-|     | `checked`               | The radio or checkbox select or not                                                                                           |
-|     | `required`              | Being compulsory, See [required](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/required#example)               |
-|     | `placeholder="…"`       | Adds a temporary, See [::placeholder](https://developer.mozilla.org/en-US/docs/Web/CSS/::placeholder#examples)                |
-|     | `autocomplete="off"`    | Disable auto completion                                                                                                       |
-|     | `autocapitalize="none"` | Disable auto capitalization                                                                                                   |
-|     | `inputmode="…"`         | Display a specific keyboard, See [inputmode](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inputmode)   |
-|     | `list="…"`              | The id of an associated [datalist](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)                        |
-|     | `maxlength="…"`         | Maximum number of characters                                                                                                  |
-|     | `minlength="…"`         | Minimum number of characters                                                                                                  |
-|     | `min="…"`               | Minimum numerical value on range & number                                                                                     |
-|     | `max="…"`               | Maximum numerical value on range & number                                                                                     |
-|     | `step="…"`              | How the number will increment in range & number                                                                               |
-|     | `pattern="…"`           | Specifies a [Regular expression](/regex), See [pattern](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/pattern) |
-|     | `autofocus`             | Be focused                                                                                                                    |
-|     | `spellcheck`            | Perform spell checking                                                                                                        |
-|     | `multiple`              | Whether to allow [multiple](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/multiple) values                     |
-|     | `accept=""`             | Expected file type in [file](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file) upload controls            |
+|                         |                                                    |
+| ----------------------- | --------------------------------------------------- | - |
+| `type="…"`              | The type of data that is being input              |  |
+| `value="…"`             | Default value   |  |
+|  `name="…"`              | Used to describe this data in the HTTP request   |  |
+|`id="…"`                | Unique identifier that other HTML elements        |  |
+| `readonly`              | Stops the user from modifying           |
+| `disabled`              | Stops any interaction                   |
+| `checked`               | The radio or checkbox select or not     |
+| `required`              | Being compulsory, See [required](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/required#example)     |
+| `placeholder="…"`       | Adds a temporary, See [::placeholder](https://developer.mozilla.org/en-US/docs/Web/CSS/::placeholder#examples)  |
+| `autocomplete="off"`    | Disable auto completion     |
+| `autocapitalize="none"` | Disable auto capitalization   |
+| `inputmode="…"`         | Display a specific keyboard, See [inputmode](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/inputmode)   |
+| `list="…"`              | The id of an associated [datalist](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)  |
+| `maxlength="…"`         | Maximum number of characters      |
+| `minlength="…"`         | Minimum number of characters      |
+| `min="…"`               | Minimum numerical value on range & number   |
+| `max="…"`               | Maximum numerical value on range & number   |
+| `step="…"`              | How the number will increment in range & number  |
+| `pattern="…"`           | Specifies a Regular expression, See [pattern](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/pattern) |
+| `autofocus`             | Be focused  |
+| `spellcheck`            | Perform spell checking  |
+| `multiple`              | Whether to allow [multiple](https://developer.mozilla.org/en-US/docs/Web/HTML/Attributes/multiple) values   |
+| `accept=""`             | Expected file type in [file](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input/file) upload controls  |
 
 Also see:
 [Attributes for the \<input> element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input#attributes)
 
 ### Input types
 
-|                   |                                                                                                                                          |
-| ----------------- | ---------------------------------------------------------------------------------------------------------------------------------------- |
-| `type="checkbox"` | <input type="checkbox" class="border border-slate-400">                                                                                  |
-| `type="radio"`    | <input type="radio" class="border border-slate-400">                                                                                     |
-| `type="file"`     | <input type="file" class="border border-slate-400">                                                                                      |
-| `type="hidden"`   | <input type="hidden" class="border border-slate-400">                                                                                    |
-| `type="text"`     | <input type="text" class="border border-slate-400">                                                                                      |
-| `type="password"` | <input type="password" class="border border-slate-400">                                                                                  |
-| `type="image"`    | <input type="image" src="https://raw.githubusercontent.com/mdn/learning-area/master/html/forms/image-type-example/login.png" width="70"> |
-| `type="reset"`    | <input type="reset" class="border border-slate-400">                                                                                     |
-| `type="button"`   | <input type="button" class="border border-slate-400" value="button">                                                                     |
-| `type="submit"`   | <input type="submit" class="border border-slate-400">                                                                                    |
+|                   |                            |
+| ----------------- | ---------------------------|
+| `type="checkbox"` | Checkbox |
+| `type="radio"`    | Radio button |
+| `type="file"`     | File browser and selector   |
+| `type="hidden"`   | Hidden text   |
+| `type="text"`     | Text input     |
+| `type="password"` | Password input |
+| `type="image"`    | Image |
+| `type="reset"`    | Reset button |
+| `type="button"`   | Button |
+| `type="submit"`   | Submit button  |
 
 #### New Input Types in HTML5
 
-|                         |                                                                      |
-| ----------------------- | -------------------------------------------------------------------- |
-| `type="color"`          | <input type="color" value="#0FB881" class="border border-slate-400"> |
-| `type="date"`           | <input type="date" class="border border-slate-400">                  |
-| `type="time"`           | <input type="time" class="border border-slate-400">                  |
-| `type="month"`          | <input type="month" class="border border-slate-400">                 |
-| `type="datetime-local"` | <input type="datetime-local" class="border border-slate-400">        |
-| `type="week"`           | <input type="week" class="border border-slate-400">                  |
-| `type="email"`          | <input type="email" class="border border-slate-400">                 |
-| `type="tel"`            | <input type="tel" class="border border-slate-400">                   |
-| `type="url"`            | <input type="url" class="border border-slate-400">                   |
-| `type="number"`         | <input type="number" class="border border-slate-400">                |
-| `type="search"`         | <input type="search" class="border border-slate-400">                |
-| `type="range"`          | <input type="range" class="border border-slate-400">                 |
+|  Type                   | Description                     |
+| ----------------------- | ------------------------------- |
+| `type="color"`          | Color selector and viewer       |
+| `type="date"`           | Date selector                   |
+| `type="time"`           | Time selector                   |
+| `type="month"`          | Month selector                  |
+| `type="datetime-local"` | Date and Time selector (local)  |
+| `type="week"`           | Week selector                   |
+| `type="email"`          | Email address input             |
+| `type="tel"`            | Telephone number input          |
+| `type="url"`            | URL input                       |
+| `type="number"`         | Number selector                 |
+| `type="search"`         | Search term input               |
+| `type="range"`          | Range slider                    |
 
 ### Input CSS selectors
 
@@ -835,7 +698,7 @@ The meta tag describes meta data within an HTML document. It explains additional
 <meta property="og:type" content="website" />
 <meta property="og:locale" content="en_CA" />
 <meta property="og:title" content="HTML cheatsheet" />
-<meta property="og:url" content="https://cheatsheets.zip/html" />
+<meta property="og:url" content="https://quickref.me/html" />
 <meta property="og:image" content="https://xxx.com/image.jpg" />
 <meta property="og:site_name" content="Name of your website" />
 <meta property="og:description" content="Description of this page" />

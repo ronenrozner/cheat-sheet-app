@@ -2,6 +2,7 @@
 title: Chmod
 intro: This quick reference cheat sheet provides a brief overview of file permissions, and the operation of the chmod command
 tags:
+  - linux
   - permission
 ---
 
@@ -245,9 +246,8 @@ find /path -type d -exec chmod 755 {} \;
 find /path -type f -exec chmod 644 {} \;
 ```
 
-See: [Command Substitution](https://tldp.org/LDP/abs/html/commandsub.html)
-
-## Also see
+## See also
 
 - [Modify File Permissions with chmod](https://www.linode.com/docs/guides/modify-file-permissions-with-chmod/)
-  _(linode.com)_
+- [Command Substitution](https://tldp.org/LDP/abs/html/commandsub.html)
+ 

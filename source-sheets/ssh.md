@@ -5,7 +5,6 @@ tags:
   - protocol
   - remote
   - network
-  - 22
 ---
 
 ## Getting Started

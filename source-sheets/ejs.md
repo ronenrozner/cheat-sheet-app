@@ -7,9 +7,7 @@ tags:
   - Framework
 ---
 
-<!-- NOTE: EJS does not have Prettier support, so manually format and add a prettier-ignore above broken code blocks -->
-
-## Get Started { .cols-3 }
+## Get Started
 
 ### Hello world
 
@@ -21,7 +19,6 @@ npm install ejs
 
 #### hello.ejs
 
-<!-- prettier-ignore -->
 ```html
 <% if (user.email) { %>
   <h1><%= user.email %></h1>
@@ -90,7 +87,6 @@ ejs hello.ejs -f data.json -o hello.html
 
 ---
 
-<!-- prettier-ignore -->
 ```html
 <%# This is a multi-line EJS comment.
     It can span multiple lines,
@@ -130,7 +126,6 @@ Include a template with data:
 
 ---
 
-<!-- prettier-ignore -->
 ```html
 <ul>
   <% users.forEach(function(user){ %>
@@ -156,7 +151,6 @@ To include a template, needs a file name option, paths are relative
 
 ### Using loops
 
-<!-- prettier-ignore -->
 ```html
 <ul>
   <% for(i=0; i < users.length; i++) { %>
@@ -204,7 +198,6 @@ ejs.fileLoader = myFileLoader;
 
 ### Layouts
 
-<!-- prettier-ignore -->
 ```html
 <%- include('header'); -%>
 <h1>

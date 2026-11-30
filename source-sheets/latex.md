@@ -1,6 +1,7 @@
 ---
 title: LaTeX
-intro: This cheat sheet summarizes a reference list of [LaTeX](https://www.latex-project.org/) commonly used display math notation and some application examples of [KaTeX](https://katex.org/).
+intro: A reference of LaTeX math notation and KaTeX examples, recreated from QuickRef's LaTeX cheat sheet.
+source_url: https://quickref.me/latex
 ---
 
 ## Getting Started
@@ -67,17 +68,17 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | :--------------------------------------------------- | :------------------------------- |
 | `KaTeX:\'{a}` `\'{a}` | `KaTeX:\~{a}` `\~{a}` |
 | `KaTeX:\.{a}` `\.{a}` | `KaTeX:\H{a}` `\H{a}` |
-| ``KaTeX:\\\`{a}`` <code>\\&#96;{a}</code> | `KaTeX:\={a}` `\={a}` |
+| ``KaTeX:\\\`{a}`` `\\&#96;{a}` | `KaTeX:\={a}` `\={a}` |
 | `KaTeX:\"{a}` `\"{a}` | `KaTeX:\v{a}` `\v{a}` |
 | `KaTeX:\^{a}` `\^{a}` | `KaTeX:\u{a}` `\u{a}` |
-| `KaTeX:\r{a}` `\r{a}` |
+| `KaTeX:\r{a}` `\r{a}` | |
 
 ### Delimiter Sizing
 
-| :-                                  | :-                                       |
-| :---------------------------------- | :--------------------------------------- |
-| `KaTeX:\left(\LARGE{AB}\right)`     | `\left(\LARGE{AB}\right)`     |
-| `KaTeX:( \big( \Big( \bigg( \Bigg(` | `( \big( \Big( \bigg( \Bigg(` |
+| :-                                  | :-                                |
+| :---------------------------------- | :-------------------------------- |
+| `KaTeX:\left(\LARGE{AB}\right)`     | `\left(\LARGE{AB}\right)`         |
+| `KaTeX:( \big( \Big( \bigg( \Bigg(` | `( \big( \Big( \bigg( \Bigg(`     |
 
 ---
 
@@ -136,7 +137,7 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | `KaTeX:\phi`        | `\phi`        | `KaTeX:\chi`      | `\chi`      | `KaTeX:\psi`      | `\psi`      | `KaTeX:\omega`      | `\omega`      |
 | `KaTeX:\varepsilon` | `\varepsilon` | `KaTeX:\varkappa` | `\varkappa` | `KaTeX:\vartheta` | `\vartheta` | `KaTeX:\thetasym`   | `\thetasym`   |
 | `KaTeX:\varpi`      | `\varpi`      | `KaTeX:\varrho`   | `\varrho`   | `KaTeX:\varsigma` | `\varsigma` | `KaTeX:\varphi`     | `\varphi`     |
-| `KaTeX:\digamma`    | `\digamma`    |
+| `KaTeX:\digamma`    | `\digamma`    |  |  |  |  |  |  |
 
 ### Annotation
 
@@ -147,7 +148,7 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | `KaTeX:\xcancel{ABC}`                                 | `\xcancel{ABC}`     | `KaTeX:\not =`                           | `\not =`                           |
 | `KaTeX:\sout{abc}`                                    | `\sout{abc}`        | `KaTeX:\boxed{\pi=\frac c d}`            | `\boxed{\pi=\frac c d}`            |
 | `KaTeX:\$a_{\angl n}` _MD syntax conflict_ | `$a_{\angl n}`      | `KaTeX:a_\angln`                         | `a_\angln`                         |
-| `KaTeX:\phase{-78^\circ}`                             | `\phase{-78^\circ}` |
+| `KaTeX:\phase{-78^\circ}`                             | `\phase{-78^\circ}` |  |  |
 
 \tag{hi} x+y^{2x}
 
@@ -201,7 +202,7 @@ Example based on KaTeX showing on one line: `KaTeX:\int_0^\infty x^2 dx`
 | `KaTeX:\{ \}` | `{}` | `KaTeX:\lbrace \rbrace` | `\lbrace` `\rbrace` | `KaTeX:⎰⎱` | `⎰⎱` | `KaTeX:\lmoustache  \rmoustache` | `\lmoustache` `\rmoustache` | `KaTeX:\updownarrow` | `\updownarrow` |
 | `KaTeX:⟨ ⟩` | `⟨⟩` | `KaTeX:\langle \rangle` | `\langle` `\rangle` | `KaTeX:⟮ ⟯` | `⟮ ⟯` | `KaTeX:\lgroup \rgroup` | `\lgroup` `\rgroup` | `KaTeX:\Uparrow` | `\Uparrow` |
 | `KaTeX:∣` | `\|` | `KaTeX:\vert` | `\vert` | `KaTeX:┌ ┐` | `┌ ┐` | `KaTeX:\ulcorner \urcorner` | `\ulcorner` `\urcorner` | `KaTeX:\Downarrow` | `\Downarrow` |
-| `KaTeX:\|` _(MD syntax conflict)_ | <code>\\&#124;</code> | `KaTeX:\Vert` | `\Vert` | `KaTeX:└ ┘` | `└ ┘` | `KaTeX:\llcorner \lrcorner` | `\llcorner` `\lrcorner` | `KaTeX:\Updownarrow` | `\Updownarrow` |
+| `KaTeX:\|` _(MD syntax conflict)_ | `\\&#124;` | `KaTeX:\Vert` | `\Vert` | `KaTeX:└ ┘` | `└ ┘` | `KaTeX:\llcorner \lrcorner` | `\llcorner` `\lrcorner` | `KaTeX:\Updownarrow` | `\Updownarrow` |
 | `KaTeX:∣ ∣` | `\lvert` `\rvert` | `KaTeX:\lVert \rVert` | `\lVert` `\rVert` | | `\left.` | | `\right.` | `KaTeX:\backslash` | `\backslash` |
 | `KaTeX:\lang` `KaTeX:\rang` | `\lang` `\rang` | `KaTeX:\lt \gt` | `\lt \gt` | `KaTeX:⟦ ⟧` | `⟦ ⟧` | `KaTeX:\llbracket \rrbracket` | `\llbracket` `\rrbracket` | `KaTeX:\lBrace \rBrace` | `\lBrace \rBrace` |
 
@@ -285,7 +286,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\det`                       | `\det`                       | `KaTeX:\liminf` | `\liminf` | `KaTeX:\Pr`      | `\Pr`      | `KaTeX:\varlimsup`        | `\varlimsup`        |
 | `KaTeX:\gcd`                       | `\gcd`                       | `KaTeX:\limsup` | `\limsup` | `KaTeX:\projlim` | `\projlim` | `KaTeX:\varprojlim`       | `\varprojlim`       |
 | `KaTeX:\inf`                       | `\inf`                       | `KaTeX:\max`    | `\max`    | `KaTeX:\sup`     | `\sup`     | `KaTeX:\operatorname*{f}` | `\operatorname*{f}` |
-| `KaTeX:\operatornamewithlimits{f}` | `\operatornamewithlimits{f}` |
+| `KaTeX:\operatornamewithlimits{f}` | `\operatornamewithlimits{f}` |  |  |  |  |  |  |
 
 ### Big operator
 
@@ -339,7 +340,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\bullet`   | `\bullet`   | `KaTeX:\doublebarwedge` | `\doublebarwedge` | `KaTeX:\otimes`         | `\otimes`         | `KaTeX:\veebar`          | `\veebar`          |
 | `KaTeX:\Cap`      | `\Cap`      | `KaTeX:\doublecap`      | `\doublecap`      | `KaTeX:\oslash`         | `\oslash`         | `KaTeX:\wedge`           | `\wedge`           |
 | `KaTeX:\cap`      | `\cap`      | `KaTeX:\doublecup`      | `\doublecup`      | `KaTeX:\pm`             | `\pm`             | `KaTeX:\plusmn`          | `\plusmn`          |
-| `KaTeX:\wr`       | `\wr``      |
+| `KaTeX:\wr`       | `\wr``      |  |  |  |  |  |  |
 
 ## Relation
 
@@ -471,7 +472,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 | `KaTeX:\text{\textemdash}`        | `\text{\textemdash}`           | `KaTeX:\dotso`               | `\dotso`               | `KaTeX:\text{\textdagger}`    | `\text{\textdagger}`    |
 | `KaTeX:\text{\textasciitilde}`    | `\text{\textasciitilde}`       | `KaTeX:\sdot`                | `\sdot`                | `KaTeX:\ddag`                 | `\ddag`                 |
 | `KaTeX:\text{\textasciicircum}`   | `\text{\textasciicircum}`      | `KaTeX:\mathellipsis`        | `\mathellipsis`        | `KaTeX:\ddagger`              | `\ddagger`              |
-| <code>KaTeX:\`</code>             | \`                             | `KaTeX:\text{\textellipsis}` | `\text{\textellipsis}` | `KaTeX:\text{\textdaggerdbl}` | `\text{\textdaggerdbl}` |
+| `KaTeX:\`              | \`                             | `KaTeX:\text{\textellipsis}` | `\text{\textellipsis}` | `KaTeX:\text{\textdaggerdbl}` | `\text{\textdaggerdbl}` |
 | `KaTeX:\text{\textquoteleft}`     | `text{\textquoteleft}`         | `KaTeX:\Box`                 | `\Box`                 | `KaTeX:\Dagger`               | `\Dagger`               |
 | `KaTeX:\lq`                       | `\lq`                          | `KaTeX:\square`              | `\square`              | `KaTeX:\angle`                | `\angle`                |
 | `KaTeX:\text{\textquoteright}`    | `\text{\textquoteright}`       | `KaTeX:\blacksquare`         | `\blacksquare`         | `KaTeX:\measuredangle`        | `\measuredangle`        |
@@ -502,7 +503,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 
 ### Environments 1
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{matrix}
@@ -511,7 +512,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{matrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{matrix}
@@ -520,11 +521,11 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{matrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ### Environments 2
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{array}{cc}
@@ -533,7 +534,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{array}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{array}{cc}
@@ -544,7 +545,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 
 ### Environments 3
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{pmatrix}
@@ -553,7 +554,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{pmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{pmatrix}
@@ -562,11 +563,11 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{pmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ### Environments 4
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{bmatrix}
@@ -584,7 +585,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 
 ### Environments 5
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{vmatrix}
@@ -593,7 +594,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{vmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{vmatrix}
@@ -602,11 +603,11 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{vmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ### Environments 6
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{Vmatrix}
@@ -615,7 +616,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{Vmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{Vmatrix}
@@ -624,11 +625,11 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{Vmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ### Environments 7
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{Bmatrix}
@@ -646,7 +647,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 
 ### Environments 8
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \def\arraystretch{1.5}
@@ -658,7 +659,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 \end{array}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \def\arraystretch{1.5}
@@ -672,7 +673,7 @@ The pair of expressions `\left` `KaTeX:s_1` and `\right` `KaTeX:s_2` can be used
 
 ### Environments 9
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 x = \begin{cases}
@@ -690,7 +691,7 @@ x = \begin{cases}
 
 ### Environments 10
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{rcases}
@@ -708,7 +709,7 @@ x = \begin{cases}
 
 ### Environments 11
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{smallmatrix}
@@ -717,7 +718,7 @@ x = \begin{cases}
 \end{smallmatrix}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{smallmatrix}
@@ -728,7 +729,7 @@ x = \begin{cases}
 
 ### Environments 12
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \sum_{
@@ -738,7 +739,7 @@ x = \begin{cases}
 \end{subarray}}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \sum_{
@@ -750,7 +751,7 @@ x = \begin{cases}
 
 ### Environments 13
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{equation}
@@ -760,7 +761,7 @@ x = \begin{cases}
 \end{equation}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{equation}
@@ -772,7 +773,7 @@ x = \begin{cases}
 
 ### Environments 14
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{align}
@@ -781,7 +782,7 @@ x = \begin{cases}
 \end{align}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{align}
@@ -792,7 +793,7 @@ x = \begin{cases}
 
 ### Environments 15
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{gather}
@@ -801,7 +802,7 @@ x = \begin{cases}
 \end{gather}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{gather}
@@ -812,7 +813,7 @@ x = \begin{cases}
 
 ### Environments 16
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{alignat}{2}
@@ -821,7 +822,7 @@ x = \begin{cases}
 \end{alignat}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{alignat}{2}
@@ -832,7 +833,7 @@ x = \begin{cases}
 
 ### Environments 17
 
-<!--rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start;-->
+<!-- rehype:body-style=display: flex;flex-direction: row;justify-content: flex-start; -->
 
 ```KaTeX
 \begin{CD}
@@ -842,7 +843,7 @@ x = \begin{cases}
 \end{CD}
 ```
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{CD}
@@ -856,7 +857,7 @@ x = \begin{cases}
 
 ### Unordered List
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{itemize}
@@ -868,7 +869,7 @@ x = \begin{cases}
 
 ### Ordered List
 
-<!--rehype:style=flex:1;-->
+<!-- rehype:style=flex:1; -->
 
 ```LaTeX
 \begin{enumerate}
@@ -907,7 +908,7 @@ x = \begin{cases}
 | `KaTeX:\displaystyle\sum_{i=1}^n` | \displaystyle\sum\_{i=1}^n | `KaTeX:\textstyle\sum_{i=1}^n` | \textstyle\sum\_{i=1}^n |
 | `KaTeX:\scriptstyle x`            | \scriptstyle x             | `KaTeX:\scriptscriptstyle x`   | \scriptscriptstyle x    |
 | `KaTeX:\lim\limits_x`             | \lim\limits_x              | `KaTeX:\lim\nolimits_x`        | \lim\nolimits_x         |
-| `KaTeX:\verb!x^2!`                | \verb!x^2!                 |
+| `KaTeX:\verb!x^2!`                | \verb!x^2!                 |  |  |
 
 ## Also See
 

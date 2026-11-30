@@ -4,12 +4,9 @@ intro: This cheatsheet is a complete list of ASCII Code Table with their numbers
 tags:
   - ASCII
   - code
-  - Table
 ---
 
 ## ASCII Code Table
-
-### ASCII Code Table
 
 | Symbol                             | Dec | Oct | Hex | Bin      |
 | ---------------------------------- | --- | --- | --- | -------- |

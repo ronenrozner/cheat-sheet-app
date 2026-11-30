@@ -64,7 +64,7 @@ Comments must appear alone on lines in some cases
 - No explicit `section end` delimiter
 - End at the next `section` declaration or at the end of the file
 - Section and attribute names are case insensitive
-<!--rehype:className=style-round-->
+  <!-- rehype:className=style-round -->
 
 ```ini
 [section]
@@ -116,22 +116,22 @@ foo = bar
 
 ### Escape character
 
-| sequence | meaning                                                                                          |
+| sequence | meaning                                                                 |
 | :------- | :---------------------------------------------------------------------- |
 | `\\`     | \ (single backslash, escape escape character)                           |
-| `\'`     | apostrophe                                                                                       |
-| `\"`     | double quotes                                                                                    |
-| `\0`     | null character                                                                                   |
-| `\a`     | ringtone/alert/sound                                                                             |
-| `\b`     | Backspace (Bell character for some applications) |
-| `\t`     | tab character                                                                                    |
-| `\r`     | carriage return                                                                                  |
-| `\n`     | newline                                                                                          |
-| `\;`     | semicolon                                                                                        |
-| `\#`     | number sign                                                                                      |
-| `\=`     | equal sign                                                                                       |
-| `\:`     | colon                                                                                            |
-| `\x????` | Unicode character for the hexadecimal code point corresponding to ????                           |
+| `\'`     | apostrophe                                     |
+| `\"`     | double quotes                                                           |
+| `\0`     | null character                                 |
+| `\a`     | ringtone/alert/sound                                                  |
+| `\b`     | Backspace (Bell character for some applications)                        |
+| `\t`     | tab character                                                           |
+| `\r`     | carriage return                                                         |
+| `\n`     | newline                                                                 |
+| `\;`     | semicolon                                                               |
+| `\#`     | number sign                                                             |
+| `\=`     | equal sign                                                              |
+| `\:`     | colon                                                                   |
+| `\x????` | Unicode character for the hexadecimal code point corresponding to ????  |
 
 ### Array
 
@@ -167,4 +167,3 @@ The same as `JSON` below 👇
 
 - [INI file configuration](https://en.wikipedia.org/wiki/INI_file)_(wikipedia.org)_
 - [Bell Character](https://en.wikipedia.org/wiki/Bell_character) _(Bell Character)_
-  

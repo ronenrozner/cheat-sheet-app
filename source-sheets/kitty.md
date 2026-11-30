@@ -40,32 +40,56 @@ tags:
 
 ### Windows
 
-| Action            | Shortcut                         |
-|:----------------- |:-------------------------------- |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-|   |   |
-
+| Action                    | Shortcut                                    |
+| ------------------------- |:------------------------------------------- |
+| New window                | ctrl+shift+enter (⌘+↩)                      |
+| New OS window             | ctrl+shift+n (⌘+n)                          |
+| Close window              | ctrl+shift+w (⇧+⌘+d)                        |
+| Resize window             | ctrl+shift+r (⌘+r)                          |
+| Next window               | ctrl+shift+]                                |
+| Previous window           | ctrl+shift+[                                |
+| Move window forward       | ctrl+shift+f                                |
+| Move window backward      | ctrl+shift+b                                |
+| Move window to top        | ctrl+shift+`                                |
+| Visually focus window     | ctrl+shift+f7                               |
+| Visually swap window      | ctrl+shift+f8                               |
+| Focus specific window     | ctrl+shift+1 … ctrl+shift+0 (⌘+1 … ⌘+9)     |
 
 ### Other keyboard shortcuts
 
+| Action                  | Shortcut                                          |
+| ----------------------- |:------------------------------------------------- |
+| Show this help          | ctrl+shift+f1                                     |
+| Copy to clipboard       | ctrl+shift+c (⌘+c)                                |
+| Paste from clipboard    | ctrl+shift+v (⌘+v)                                |
+| Paste from selection    | ctrl+shift+s                                      |
+| Pass selection to program | ctrl+shift+o                                    |
+| Increase font size      | ctrl+shift+equal (⌘++)                            |
+| Decrease font size      | ctrl+shift+minus (⌘+-)                            |
+| Restore font size       | ctrl+shift+backspace (⌘+0)                        |
+| Toggle fullscreen       | ctrl+shift+f11 (⌃+⌘+f)                            |
+| Toggle maximized        | ctrl+shift+f10                                    |
+| Input Unicode character | ctrl+shift+u (⌃+⌘+space)                          |
+| Open URL in web browser | ctrl+shift+e                                      |
+| Reset the terminal      | ctrl+shift+delete (⌥+⌘+r)                         |
+| Edit kitty.conf         | ctrl+shift+f2 (⌘+,)                               |
+| Reload kitty.conf       | ctrl+shift+f5 (⌃+⌘+,)                             |
+| Debug kitty.conf        | ctrl+shift+f6 (⌥+⌘+,)                             |
+| Open a kitty shell      | ctrl+shift+escape                                 |
+| Increase background opacity | ctrl+shift+a>m                                |
+| Decrease background opacity | ctrl+shift+a>l                                |
+| Full background opacity  | ctrl+shift+a>1                                   |
+| Reset background opacity | ctrl+shift+a+d                                   |
+
 ### Configuring kitty
+
+- `ctrl+shift+f2` open config file.
+- `ctrl+shift+f3` browse all available mappable actions via the Command palette.
 
 ### Layouts
 
-### Extending kitty
+- Switch between layouts with `ctrl+shift+l`.
 
 ## Also see
 
-- [Kitty Keyboard shortcuts](https://sw.kovidgoyal.net/kitty/overview/#design-philosophy) _(Kitty Overview)_
+- [Kitty Keyboard shortcuts](https://sw.kovidgoyal.net/kitty/overview/#design-philosophy)

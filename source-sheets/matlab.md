@@ -331,7 +331,7 @@ Value range
 | [Inf](https://www.mathworks.com/help/matlab/ref/inf.html)           | Create an array with all values `Inf`                                 |
 | [intmax](https://www.mathworks.com/help/matlab/ref/intmax.html)     | The maximum value of a specific integer type                          |
 | [intmin](https://www.mathworks.com/help/matlab/ref/intmin.html)     | The minimum value of a specific integer type                          |
-| [NaN](https://www.mathworks.com/help/matlab/ref/nan.html)           | Create an array where all values are <code class="literal">NaN</code> |
+| [NaN](https://www.mathworks.com/help/matlab/ref/nan.html)           | Create an array where all values are NaN |
 | [realmax](https://www.mathworks.com/help/matlab/ref/realmax.html)   | The largest positive floating point number                            |
 | [realmin](https://www.mathworks.com/help/matlab/ref/realmin.html)   | Minimum standard floating point number                                |
 
@@ -539,8 +539,8 @@ replace
 | [matches](https://www.mathworks.com/help/matlab/ref/matches.html)   | Determine if a pattern matches a string                                                     |
 | [strcmp](https://www.mathworks.com/help/matlab/ref/strcmp.html)     | Compare strings                                                                             |
 | [strcmpi](https://www.mathworks.com/help/matlab/ref/strcmpi.html)   | Compare strings (case insensitive)                                                          |
-| [strncmp](https://www.mathworks.com/help/matlab/ref/strncmp.html)   | compares the first <code class="literal">n</code> characters of a string (case sensitive)   |
-| [strncmpi](https://www.mathworks.com/help/matlab/ref/strncmpi.html) | Compare the first <code class="literal">n</code> characters of a string (case insensitive ) |
+| [strncmp](https://www.mathworks.com/help/matlab/ref/strncmp.html)   | compares the first n characters of a string (case sensitive)  |
+| [strncmpi](https://www.mathworks.com/help/matlab/ref/strncmpi.html) | Compare the first n characters of a string (case insensitive) |
 
 ### Basic Arithmetic
 
