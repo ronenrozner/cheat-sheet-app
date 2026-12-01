@@ -7,181 +7,153 @@ tags:
   - pattern
 ---
 
-<!-- Editor's note: this page uses  (yellow tailwind spans) to color matching text and  to color non-matching
-text -->
-
 ## Getting Started
-
-### Introduction
-
-This is a quick cheat sheet to getting started with regular expressions.
-
-- [Regex in Python](#regex-in-python) _(cheatsheets.zip)_
-- [Regex in JavaScript](#regex-in-javascript) _(cheatsheets.zip)_
-- [Regex in PHP](#regex-in-php) _(cheatsheets.zip)_
-- [Regex in Java](#regex-in-java) _(cheatsheets.zip)_
-- [Regex in MySQL](#regex-in-mysql) _(cheatsheets.zip)_
-- [Regex in Vim](/vim#search-and-replace) _(cheatsheets.zip)_
-- [Regex in Emacs](/emacs#search) _(cheatsheets.zip)_
-- [Online regex tester](https://regex101.com/) _(regex101.com)_
 
 ### Character Classes
 
-| Pattern       | Description                                                                |
-| ------------- | :------------------------------------------------------------------------- |
-| `[abc]`       | A single character of: a, b or c          |
-| `[^abc]`      | A character except: a, b or c             |
-| `[a-z]`       | A character in the range: a-z                                   |
-| `[^a-z]`      | A character not in the range: a-z                               |
-| `[0-9]`       | A digit in the range: 0-9                                       |
-| `[a-zA-Z]`    | A character in the range: a-z or A-Z                 |
-| `[a-zA-Z0-9]` | A character in the range: a-z, A-Z or 0-9 |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `.` | Any character | Skips line terminators unless the s flag is set; inside square brackets it stands for a literal dot. |
+| `\d` | Digit character | Equivalent to the class `[0-9]`, so only the ten Arabic numerals count. |
+| `\D` | Non-digit character | Matches anything \d would reject, the same as `[^0-9]`. |
+| `\w` | Word character | Covers A to Z in both cases, 0 to 9 and the underscore, so an accented letter such as É is left out. |
+| `\W` | Non-word character | The opposite of \w, so punctuation, spaces and accented letters such as É match it. |
+| `\s` | Whitespace character | Also counts tabs, line breaks, form feeds and other Unicode space characters, not only the plain space. |
+| `\S` | Non-whitespace character | Matches any single character that \s would not, letters and punctuation included. |
+| `[xyz]` | Character class | Matches one of the listed characters; a hyphen placed first or last in the brackets is taken literally. |
+| `[a-c]` | Character range | A hyphen between two characters covers the whole range, so `[a-d]` equals `[abcd]`. |
+| `[^xyz]` | Negated character class | A caret right after the opening bracket inverts the class, so any character not listed matches. |
+| `\p{UnicodeProperty}` | Unicode property class | Selects characters by a Unicode property such as emoji or Han script; needs the u or v flag. |
+| `\P{UnicodeProperty}` | Negated Unicode property | The complement of \p: any code point that lacks the named property, again only with u or v. |
 
-### Quantifiers
+### Escapes
 
-| Pattern  | Description           |
-| -------- | :-------------------- |
-| `a?`     | Zero or one of a      |
-| `a*`     | Zero or more of a     |
-| `a+`     | One or more of a      |
-| `[0-9]+` | One or more of 0-9    |
-| `a{3}`   | Exactly 3 of a        |
-| `a{3,}`  | 3 or more of a        |
-| `a{3,6}` | Between 3 and 6 of a  |
-| `a*`     | Greedy quantifier     |
-| `a*?`    | Lazy quantifier       |
-| `a*+`    | Possessive quantifier |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `\t` | Horizontal tab | |
+| `\r` | Carriage return | |
+| `\n` | Line feed | |
+| `\v` | Vertical tab | |
+| `\f` | Form feed | |
+| `[\b]` | Backspace character | Works only inside square brackets; a bare \b is the word-boundary assertion instead. |
+| `\0` | NUL character | Never put a further digit straight after it in the pattern. |
+| `\cX` | Control character | The X is any letter, upper or lower case, so \cM\cJ finds a carriage return followed by a line feed. |
+| `\xhh` | Hex character code | Takes exactly two hex digits giving the code of the character. |
+| `\uHHHH` | Unicode escape | Takes exactly four hex digits and stands for one UTF-16 code unit. |
+| `\u{H…H}` | Code point escape | Accepts one to six hex digits and works only in Unicode-aware mode, that is with u or v. |
+| `\` | Escape next character | Makes a special character literal, as \* for an asterisk, or gives a plain letter a special meaning, as in \b. |
+| `\\` | Literal backslash | A backslash escapes itself, so two in a row stand for one backslash in the text. |
 
-### Common Metacharacters
+### Anchors and boundaries
 
-| Pattern | Description                                                  |
-| ------- | :----------------------------------------------------------- | -------------------------------------------- |
-| `^`     | Matches the start of a string.                               |
-| `{`     | Starts a quantifier for the number of occurrences.           |
-| `+`     | Matches one or more of the preceding element.                |
-| `<`     | Not a standard regex meta character (commonly used in HTML). |
-| `[`     | Starts a character class.                                    |
-| `*`     | Matches zero or more of the preceding element.               |
-| `)`     | Ends a capturing group.                                      |
-| `>`     | Not a standard regex meta character (commonly used in HTML). |
-| `.`     | Matches any character except a newline.                      |
-| `(`     | Starts a capturing group.                                    |
-| ` | `                                                            | Acts as a logical OR within a regex pattern. |
-| `$`     | Matches the end of a string.                                 |
-| `\`     | Escapes a meta character, giving it literal meaning.         |
-| `?`     | Matches zero or one of the preceding element.                |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `^` | Start of input | With the m flag it also matches just after each line break; at the start of brackets it negates instead. |
+| `$` | End of input | With the m flag it also matches right before each line break, so it can anchor every line. |
+| `\b` | Word boundary | Zero-width: it marks the spot between a word character and a non-word character, and consumes nothing. |
+| `\B` | Not a word boundary | Matches between two word characters or two non-word characters, as in the middle of a word. |
+| `\A` | Start of string | Matches only at the very beginning, even with the m flag; works only in Unicode-aware mode. |
+| `\z` | End of string | Matches only at the very end, even when m is on; again Unicode-aware mode only. |
+| `\Z` | End before final newline | Like \z, but a single trailing line break, a line terminator or \r\n, may follow. |
 
 Escape these special characters with `\`
 
-### Meta Sequences
+### Groups and lookarounds
 
-| Pattern      | Description                                                 |
-| ------------ | :---------------------------------------------------------- |
-| `.`          | Any single character                                        |
-| `\s`         | Any whitespace character                                    |
-| `\S`         | Any non-whitespace character                                |
-| `\d`         | Any digit, Same as [0-9]                                    |
-| `\D`         | Any non-digit, Same as [^0-9]                               |
-| `\w`         | Any word character                                          |
-| `\W`         | Any non-word character                                      |
-| `\X`         | Any Unicode sequences, linebreaks included                  |
-| `\C`         | Match one data unit                                         |
-| `\R`         | Unicode newlines                                            |
-| `\v`         | Vertical whitespace character                               |
-| `\V`         | Negation of \v - anything except newlines and vertical tabs |
-| `\h`         | Horizontal whitespace character                             |
-| `\H`         | Negation of \h                                              |
-| `\K`         | Reset match                                                 |
-| `\n`         | Match nth subpattern                                        |
-| `\pX`        | Unicode property X                                          |
-| `\p{...}`    | Unicode property or script category                         |
-| `\PX`        | Negation of \pX                                             |
-| `\P{...}`    | Negation of \p                                              |
-| `\Q...\E`    | Quote; treat as literals                                    |
-| `\k<name>`   | Match subpattern `name`                                     |
-| `\k'name'`   | Match subpattern `name`                                     |
-| `\k{name}`   | Match subpattern `name`                                     |
-| `\gn`        | Match nth subpattern                                        |
-| `\g{n}`      | Match nth subpattern                                        |
-| `\g<n>`      | Recurse nth capture group                                   |
-| `\g'n'`      | Recurses nth capture group.                                 |
-| `\g{-n}`     | Match nth relative previous subpattern                      |
-| `\g<+n>`     | Recurse nth relative upcoming subpattern                    |
-| `\g'+n'`     | Match nth relative upcoming subpattern                      |
-| `\g'letter'` | Recurse named capture group `letter`                        |
-| `\g{letter}` | Match previously-named capture group `letter`               |
-| `\g<letter>` | Recurses named capture group `letter`                       |
-| `\xYY`       | Hex character YY                                            |
-| `\x{YYYY}`   | Hex character YYYY                                          |
-| `\ddd`       | Octal character ddd                                         |
-| `\cY`        | Control character Y                                         |
-| `[\b]`       | Backspace character                                         |
-| `\`          | Makes any character literal                                 |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `(x)` | Capturing group | Remembers the match; groups are numbered in the order of their opening parentheses. |
+| `(?<Name>x)` | Named capturing group | Puts the match on the result's groups property under that name, so code can read it by name. |
+| `(?:x)` | Non-capturing group | Groups part of a pattern without storing it, so it never shows up among the numbered results. |
+| `\1` | Numbered backreference | Matches the same text that group 1 captured; any positive number points to that group. |
+| `\k<Name>` | Named backreference | Repeats the text that the group with this name captured earlier in the match. |
+| `(?flags:x)` | Inline flag modifier | Turns flags on for the enclosed part only; just i, m and s may be used. |
+| `(?flags-flags:x)` | Inline flag removal | Flags before the hyphen are switched on and those after it off, for the enclosed part only. |
+| `x\|y` | Alternation | Either side may match; wrap it in a group such as (?:x\|y) to use it inside a longer pattern. |
+| `x(?=y)` | Lookahead | Matches x only when y comes next; y itself is not part of the match. |
+| `x(?!y)` | Negative lookahead | Matches x only when y does not come next, as in \d+(?!\.) for a number without a decimal point. |
+| `(?<=y)x` | Lookbehind | Matches x only when y comes right before it; y stays out of the match. |
+| `(?<!y)x` | Negative lookbehind | Matches x only when y does not come before it, as in (?<!-)\d+ for a number with no minus sign. |
 
-### Anchors
+### Quantifiers
 
-| Pattern | Description            |
-| ------- | :--------------------- |
-| `\G`    | Start of match         |
-| `^`     | Start of string        |
-| `$`     | End of string          |
-| `\A`    | Start of string        |
-| `\Z`    | End of string          |
-| `\z`    | Absolute end of string |
-| `\b`    | A word boundary        |
-| `\B`    | Non-word boundary      |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `x*` | Zero or more | Repeats the preceding item as often as possible, including not at all. |
+| `x+` | One or more | Same as x{1,}: the preceding item has to appear at least once. |
+| `x?` | Zero or one | Makes the preceding item optional; placed after another quantifier it makes that quantifier lazy. |
+| `x{n}` | Exactly n times | Needs that exact count in a row: a{2} skips the lone a in candy but takes both in caandy. |
+| `x{n,}` | At least n times | Leaves the upper limit open, so x{1,} behaves like x+. |
+| `x{n,m}` | Between n and m times | Both bounds are included and m must be at least n, as in a{1,3}. |
+| `x*?` | Lazy zero or more | Takes as few repetitions as it can, where plain x* takes as many as possible. |
+| `x+?` | Lazy one or more | Needs at least one repetition but, unlike the greedy x+, settles for the fewest it can. |
+| `x??` | Lazy optional | The lazy version of x?: it tries the item zero times before trying it once. |
+| `x{n,m}?` | Lazy counted repeat | Non-greedy form that settles for as few as n repetitions instead of reaching for m. |
+
+### Flags
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `d` | Match indices | Records the positions of substring matches in the result; read back through the hasIndices property. |
+| `g` | Global search | Looks for matches throughout the whole string rather than just one; shows up as the global property. |
+| `i` | Ignore case | Treats upper and lower case as equal; reflected in the ignoreCase property. |
+| `m` | Multiline anchors | Lets ^ and $ match at every line start and end, not just the ends of the string. |
+| `s` | Dot matches newlines | Lets the dot match line breaks too; the matching property is called dotAll. |
+| `u` | Unicode mode | Reads the pattern as Unicode code points and turns on escapes such as \u{H…H} and \p{…}. |
+| `v` | Unicode sets mode | Upgrade of the u flag with extra Unicode features; reported by the unicodeSets property. |
+| `y` | Sticky search | Anchors each attempt to the current position in the string; the property is called sticky. |
 
 ### Substitution
 
-| Pattern    | Description                     |
-| ---------- | :------------------------------ |
-| `\0`       | Complete match contents         |
-| `\1`       | Contents in capture group 1     |
-| `$1`       | Contents in capture group 1     |
-| `${foo}`   | Contents in capture group `foo` |
-| `\x20`     | Hexadecimal replacement values  |
-| `\x{06fa}` | Hexadecimal replacement values  |
-| `\t`       | Tab                             |
-| `\r`       | Carriage return                 |
-| `\n`       | Newline                         |
-| `\f`       | Form-feed                       |
-| `\U`       | Uppercase Transformation        |
-| `\L`       | Lowercase Transformation        |
-| `\E`       | Terminate any Transformation    |
+| Pattern | Description |
+| --- | --- |
+| `\0` | Complete match contents |
+| `\1` | Contents in capture group 1 |
+| `$1` | Contents in capture group 1 |
+| `${foo}` | Contents in capture group `foo` |
+| `\x20` | Hexadecimal replacement values |
+| `\x{06fa}` | Hexadecimal replacement values |
+| `\t` | Tab |
+| `\r` | Carriage return |
+| `\n` | Newline |
+| `\f` | Form-feed |
+| `\U` | Uppercase Transformation |
+| `\L` | Lowercase Transformation |
+| `\E` | Terminate any Transformation |
 
 ### Group Constructs
 
-| Pattern               | Description                           |
-| --------------------- | :------------------------------------ |
-| `(...)`               | Capture everything enclosed           |
-| <code>(a\|b)</code>   | Match either a or b                   |
-| `(?:...)`             | Match everything enclosed             |
-| `(?>...)`             | Atomic group (non-capturing)          |
-| <code>(?\|...)</code> | Duplicate subpattern group number     |
-| `(?#...)`             | Comment                               |
-| `(?'name'...)`        | Named Capturing Group                 |
-| `(?<name>...)`        | Named Capturing Group                 |
-| `(?P<name>...)`       | Named Capturing Group                 |
-| `(?imsxXU)`           | Inline modifiers                      |
-| `(?(DEFINE)...)`      | Pre-define patterns before using them |
+| Pattern | Description |
+| --- | --- |
+| `(...)` | Capture everything enclosed |
+| `(a\|b)` | Match either a or b |
+| `(?:...)` | Match everything enclosed |
+| `(?>...)` | Atomic group (non-capturing) |
+| `(?\|...)` | Duplicate subpattern group number |
+| `(?#...)` | Comment |
+| `(?'name'...)` | Named Capturing Group |
+| `(?<name>...)` | Named Capturing Group |
+| `(?P<name>...)` | Named Capturing Group |
+| `(?imsxXU)` | Inline modifiers |
+| `(?(DEFINE)...)` | Pre-define patterns before using them |
 
 ### Assertions
 
-| -                               | -                               |
-| ------------------------------- | :------------------------------ |
-| <code>(?(1)yes\|no)</code>      | Conditional statement           |
-| <code>(?(R)yes\|no)</code>      | Conditional statement           |
-| <code>(?(R#)yes\|no)</code>     | Recursive Conditional statement |
-| <code>(?(R&name\yes\|no)</code> | Conditional statement           |
-| <code>(?(?=...)yes\|no)</code>  | Lookahead conditional           |
-| <code>(?(?<=...)yes\|no)</code> | Lookbehind conditional          |
+| - | - |
+| --- | --- |
+| `(?(1)yes\|no)` | Conditional statement |
+| `(?(R)yes\|no)` | Conditional statement |
+| `(?(R#)yes\|no)` | Recursive Conditional statement |
+| `(?(R&name\yes\|no)` | Conditional statement |
+| `(?(?=...)yes\|no)` | Lookahead conditional |
+| `(?(?<=...)yes\|no)` | Lookbehind conditional |
 
 ### Lookarounds
 
-| -          | -                   |
-| ---------- | :------------------ |
-| `(?=...)`  | Positive Lookahead  |
-| `(?!...)`  | Negative Lookahead  |
+| - | - |
+| --- | --- |
+| `(?=...)` | Positive Lookahead |
+| `(?!...)` | Negative Lookahead |
 | `(?<=...)` | Positive Lookbehind |
 | `(?<!...)` | Negative Lookbehind |
 
@@ -190,213 +162,208 @@ result.
 
 ### Flags/Modifiers
 
-| Pattern | Description           |
-| ------- | :-------------------- |
-| `g`     | Global                |
-| `m`     | Multiline             |
-| `i`     | Case insensitive      |
-| `x`     | Ignore whitespace     |
-| `s`     | Single line           |
-| `u`     | Unicode               |
-| `X`     | eXtended              |
-| `U`     | Ungreedy              |
-| `A`     | Anchor                |
-| `J`     | Duplicate group names |
+| Pattern | Description |
+| --- | --- |
+| `g` | Global |
+| `m` | Multiline |
+| `i` | Case insensitive |
+| `x` | Ignore whitespace |
+| `s` | Single line |
+| `u` | Unicode |
+| `X` | eXtended |
+| `U` | Ungreedy |
+| `A` | Anchor |
+| `J` | Duplicate group names |
 
 ### Recurse
 
-| -           | -                                 |
-| ----------- | :-------------------------------- |
-| `(?R)`      | Recurse entire pattern            |
-| `(?1)`      | Recurse first subpattern          |
-| `(?+1)`     | Recurse first relative subpattern |
-| `(?&name)`  | Recurse subpattern `name`         |
-| `(?P=name)` | Match subpattern `name`           |
-| `(?P>name)` | Recurse subpattern `name`         |
+| - | - |
+| --- | --- |
+| `(?R)` | Recurse entire pattern |
+| `(?1)` | Recurse first subpattern |
+| `(?+1)` | Recurse first relative subpattern |
+| `(?&name)` | Recurse subpattern `name` |
+| `(?P=name)` | Match subpattern `name` |
+| `(?P>name)` | Recurse subpattern `name` |
 
 ### POSIX Character Classes
 
-| Character Class | Same as                                            | Meaning                        |
-| --------------- | -------------------------------------------------- | :----------------------------- |
-| `[[:alnum:]]`   | `[0-9A-Za-z]`                                      | Letters and digits             |
-| `[[:alpha:]]`   | `[A-Za-z]`                                         | Letters                        |
-| `[[:ascii:]]`   | `[\x00-\x7F]`                                      | ASCII codes 0-127              |
-| `[[:blank:]]`   | `[\t ]`                                            | Space or tab only              |
-| `[[:cntrl:]]`   | `[\x00-\x1F\x7F]`                                  | Control characters             |
-| `[[:digit:]]`   | `[0-9]`                                            | Decimal digits                 |
-| `[[:graph:]]`   | `[[:alnum:][:punct:]]`                             | Visible characters (not space) |
-| `[[:lower:]]`   | `[a-z]`                                            | Lowercase letters              |
-| `[[:print:]]`   | `[ -~] == [ [:graph:]]`                            | Visible characters             |
-| `[[:punct:]]`   | <code>[!"#$%&’()\*+,-./:;<=>?@[]^\_\`{\|}~]</code> | Visible punctuation characters |
-| `[[:space:]]`   | <code>[\t\n\v\f\r ]</code>                         | Whitespace                     |
-| `[[:upper:]]`   | `[A-Z]`                                            | Uppercase letters              |
-| `[[:word:]]`    | `[0-9A-Za-z_]`                                     | Word characters                |
-| `[[:xdigit:]]`  | `[0-9A-Fa-f]`                                      | Hexadecimal digits             |
-| `[[:<:]]`       | `[\b(?=\w)]`                                       | Start of word                  |
-| `[[:>:]]`       | `[\b(?<=\w)]`                                      | End of word                    |
+| Character Class | Same as | Meaning |
+| --- | --- | --- |
+| `[[:alnum:]]` | `[0-9A-Za-z]` | Letters and digits |
+| `[[:alpha:]]` | `[A-Za-z]` | Letters |
+| `[[:ascii:]]` | `[\x00-\x7F]` | ASCII codes 0-127 |
+| `[[:blank:]]` | `[\t ]` | Space or tab only |
+| `[[:cntrl:]]` | `[\x00-\x1F\x7F]` | Control characters |
+| `[[:digit:]]` | `[0-9]` | Decimal digits |
+| `[[:graph:]]` | `[[:alnum:][:punct:]]` | Visible characters (not space) |
+| `[[:lower:]]` | `[a-z]` | Lowercase letters |
+| `[[:print:]]` | `[ -~] == [ [:graph:]]` | Visible characters |
+| `[[:punct:]]` | `[!"#$%&’()\*+,-./:;<=>?@[]^\_\`{\|}~]` | Visible punctuation characters |
+| `[[:space:]]` | `[\t\n\v\f\r ]` | Whitespace |
+| `[[:upper:]]` | `[A-Z]` | Uppercase letters |
+| `[[:word:]]` | `[0-9A-Za-z_]` | Word characters |
+| `[[:xdigit:]]` | `[0-9A-Fa-f]` | Hexadecimal digits |
+| `[[:<:]]` | `[\b(?=\w)]` | Start of word |
+| `[[:>:]]` | `[\b(?<=\w)]` | End of word |
 
 ### Control verb
 
-| -                      | -                     |
-| ---------------------- | :-------------------- |
-| `(*ACCEPT)`            | Control verb          |
-| `(*FAIL)`              | Control verb          |
-| `(*MARK:NAME)`         | Control verb          |
-| `(*COMMIT)`            | Control verb          |
-| `(*PRUNE)`             | Control verb          |
-| `(*SKIP)`              | Control verb          |
-| `(*THEN)`              | Control verb          |
-| `(*UTF)`               | Pattern modifier      |
-| `(*UTF8)`              | Pattern modifier      |
-| `(*UTF16)`             | Pattern modifier      |
-| `(*UTF32)`             | Pattern modifier      |
-| `(*UCP)`               | Pattern modifier      |
-| `(*CR)`                | Line break modifier   |
-| `(*LF)`                | Line break modifier   |
-| `(*CRLF)`              | Line break modifier   |
-| `(*ANYCRLF)`           | Line break modifier   |
-| `(*ANY)`               | Line break modifier   |
-| `\R`                   | Line break modifier   |
-| `(*BSR_ANYCRLF)`       | Line break modifier   |
-| `(*BSR_UNICODE)`       | Line break modifier   |
-| `(*LIMIT_MATCH=x)`     | Regex engine modifier |
+| - | - |
+| --- | --- |
+| `(*ACCEPT)` | Control verb |
+| `(*FAIL)` | Control verb |
+| `(*MARK:NAME)` | Control verb |
+| `(*COMMIT)` | Control verb |
+| `(*PRUNE)` | Control verb |
+| `(*SKIP)` | Control verb |
+| `(*THEN)` | Control verb |
+| `(*UTF)` | Pattern modifier |
+| `(*UTF8)` | Pattern modifier |
+| `(*UTF16)` | Pattern modifier |
+| `(*UTF32)` | Pattern modifier |
+| `(*UCP)` | Pattern modifier |
+| `(*CR)` | Line break modifier |
+| `(*LF)` | Line break modifier |
+| `(*CRLF)` | Line break modifier |
+| `(*ANYCRLF)` | Line break modifier |
+| `(*ANY)` | Line break modifier |
+| `\R` | Line break modifier |
+| `(*BSR_ANYCRLF)` | Line break modifier |
+| `(*BSR_UNICODE)` | Line break modifier |
+| `(*LIMIT_MATCH=x)` | Regex engine modifier |
 | `(*LIMIT_RECURSION=d)` | Regex engine modifier |
-| `(*NO_AUTO_POSSESS)`   | Regex engine modifier |
-| `(*NO_START_OPT)`      | Regex engine modifier |
+| `(*NO_AUTO_POSSESS)` | Regex engine modifier |
+| `(*NO_START_OPT)` | Regex engine modifier |
 
 ## Regex examples{.cols-3}
 
 ### Characters
 
-| Pattern        | Matches                                                   |
-| -------------- | :-------------------------------------------------------- |
-| `ring` | Match ring springboard etc.         |
-| `.` | Match a, 9, + etc.       |
+| Pattern | Matches |
+| --- | --- |
+| `ring` | Match ring springboard etc. |
+| `.` | Match a, 9, + etc. |
 | `h.o` | Match hoo, h2o, h/o etc. |
-| `ring\?` | Match ring?                                    |
-| `\(quiet\)` | Match (quiet)                                  |
-| `c:\\windows` | Match c:\windows                               |
+| `ring\?` | Match ring? |
+| `\(quiet\)` | Match (quiet) |
+| `c:\\windows` | Match c:\windows |
 
 Use `\` to search for these special characters:
  `[ \ ^ $ . | ? * + ( ) { }`
 
 ### Alternatives
 
-| Pattern                   | Matches                                    |
-| ------------------------- | :----------------------------------------- |
-| <code>cat\|dog</code>     | Match cat or dog     |
-| <code>id\|identity</code> | Match id or identity |
-| <code>identity\|id</code> | Match id or identity |
+| Pattern | Matches |
+| --- | --- |
+| `cat\|dog` | Match cat or dog |
+| `id\|identity` | Match id or identity |
+| `identity\|id` | Match id or identity |
 
 Order longer to shorter when alternatives overlap
 
 ### Character classes
 
-| Pattern           | Matches                                                                |
-| ----------------- | :--------------------------------------------------------------------- |
-| `[aeiou]`         | Match any vowel                                                        |
-| `[^aeiou]`        | Match a NON vowel                                                      |
-| `r[iau]ng`        | Match ring, wrangle, sprung, etc.     |
-| `gr[ae]y`         | Match gray or grey                               |
-| `[a-zA-Z0-9]`     | Match any letter or digit                                              |
+| Pattern | Matches |
+| --- | --- |
+| `[aeiou]` | Match any vowel |
+| `[^aeiou]` | Match a NON vowel |
+| `r[iau]ng` | Match ring, wrangle, sprung, etc. |
+| `gr[ae]y` | Match gray or grey |
+| `[a-zA-Z0-9]` | Match any letter or digit |
 | `[\u3a00-\ufa99]` | Match any [Unicode Hàn (中文)](https://unicode.org/charts/unihan.html) |
 
 In `[ ]` always escape `. \ ]` and sometimes `^ - .`
 
 ### Shorthand classes
 
-| Pattern          | Meaning                                               |
-| ---------------- | :---------------------------------------------------- |
-| `\w` | "Word" character
-_(letter, digit, or underscore)_ |
-| `\d` | Digit                                                 |
-| `\s` | Whitespace
-_(space, tab, vtab, newline)_          |
-| `\W, \D, or \S` | Not word, digit, or whitespace                        |
-| `[\D\S]` | Means not digit or whitespace, both match             |
-| `[^\d\s]` | Disallow digit and whitespace                         |
+| Pattern | Meaning |
+| --- | --- |
+| `\w` | "Word" character _(letter, digit, or underscore)_ |
+| `\d` | Digit |
+| `\s` | Whitespace _(space, tab, vtab, newline)_ |
+| `\W, \D, or \S` | Not word, digit, or whitespace |
+| `[\D\S]` | Means not digit or whitespace, both match |
+| `[^\d\s]` | Disallow digit and whitespace |
 
 ### Occurrences
 
-| Pattern             | Matches                                                            |
-| ------------------- | :----------------------------------------------------------------- |
-| `colou?r`           | Match color or colour                        |
+| Pattern | Matches |
+| --- | --- |
+| `colou?r` | Match color or colour |
 | `[BW]ill[ieamy's]*` | Match Bill, Willy, William's etc. |
-| `[a-zA-Z]+`         | Match 1 or more letters                                            |
-| `\d{3}-\d{2}-\d{4}` | Match a SSN                                                        |
-| `[a-z]\w{1,7}`      | Match a UW NetID                                                   |
+| `[a-zA-Z]+` | Match 1 or more letters |
+| `\d{3}-\d{2}-\d{4}` | Match a SSN |
+| `[a-z]\w{1,7}` | Match a UW NetID |
 
 ### Greedy versus lazy
 
-| Pattern                  | Meaning                                                 |
-| ------------------------ | :------------------------------------------------------ |
-| `*  + {n,}`  
-_greedy_  | Match as much as possible                               |
-| `<.+>`                | Finds 1 big match in \<b>bold\<\/b>          |
-| `*?  +? {n,}?`  
-_lazy_ | Match as little as possible                             |
-| `<.+?>`                  | Finds 2 matches in \<b>bold\<\/b> |
+| Pattern | Meaning |
+| --- | --- |
+| `*  + {n,}` _greedy_ | Match as much as possible |
+| `<.+>` | Finds 1 big match in \<b>bold\<\/b> |
+| `*?  +? {n,}?` _lazy_ | Match as little as possible |
+| `<.+?>` | Finds 2 matches in \<b>bold\<\/b> |
 
 ### Scope
 
-| Pattern            | Meaning                                                                                 |
-| ------------------ | :-------------------------------------------------------------------------------------- |
-| `\b` | "Word" edge (next to non "word" character)                                              |
-| `\bring` | Word starts with "ring", ex ringtone                                         |
-| `ring\b` | Word ends with "ring", ex spring                                             |
+| Pattern | Meaning |
+| --- | --- |
+| `\b` | "Word" edge (next to non "word" character) |
+| `\bring` | Word starts with "ring", ex ringtone |
+| `ring\b` | Word ends with "ring", ex spring |
 | `\b9\b` | Match single digit 9, not 19, 91, 99, etc.. |
-| `\b[a-zA-Z]{6}\b` | Match 6-letter words                                                                    |
-| `\B` | Not word edge                                                                           |
-| `\Bring\B` | Match springs and wringer                                         |
-| `^\d*$` | Entire string must be digits                                                            |
-| `^[a-zA-Z]{4,20}$` | String must have 4-20 letters                                                           |
-| `^[A-Z]` | String must begin with capital letter                                                   |
-| `[\.!?"')]$` | String must end with terminal puncutation                                               |
+| `\b[a-zA-Z]{6}\b` | Match 6-letter words |
+| `\B` | Not word edge |
+| `\Bring\B` | Match springs and wringer |
+| `^\d*$` | Entire string must be digits |
+| `^[a-zA-Z]{4,20}$` | String must have 4-20 letters |
+| `^[A-Z]` | String must begin with capital letter |
+| `[\.!?"')]$` | String must end with terminal puncutation |
 
 ### Modifiers
 
-| Pattern              | Meaning                                                  |
-| -------------------- | :------------------------------------------------------- |
-| `(?i)`[a-z]\*`(?-i)` | Ignore case ON / OFF                                     |
-| `(?s)`.\*`(?-s)`     | Match multiple lines (causes . to match newline)         |
-| `(?m)`^.\*;$`(?-m)`  | ^ & $ match lines not whole string |
-| `(?x)`               | #free-spacing mode, this EOL comment ignored             |
-| `(?-x)`              | free-spacing mode OFF                                    |
-| /regex/`ismx`        | Modify mode for entire string                            |
+| Pattern | Meaning |
+| --- | --- |
+| `(?i)`[a-z]\*`(?-i)` | Ignore case ON / OFF |
+| `(?s)`.\*`(?-s)` | Match multiple lines (causes . to match newline) |
+| `(?m)`^.\*;$`(?-m)` | ^ & $ match lines not whole string |
+| `(?x)` | #free-spacing mode, this EOL comment ignored |
+| `(?-x)` | free-spacing mode OFF |
+| /regex/`ismx` | Modify mode for entire string |
 
 ### Groups
 
-| Pattern                   | Meaning                                     |
-| ------------------------- | :------------------------------------------ |
-| <code>(in\|out)put</code> | Match input or output |
-| `\d{5}(-\d{4})?`          | US zip code _("+ 4" optional)_              |
+| Pattern | Meaning |
+| --- | --- |
+| `(in\|out)put` | Match input or output |
+| `\d{5}(-\d{4})?` | US zip code _("+ 4" optional)_ |
 
 Parser tries EACH alternative if match fails after group.
  Can lead to catastrophic backtracking.
 
 ### Back references
 
-| Pattern                  | Matches                                                                     |
-| ------------------------ | :-------------------------------------------------------------------------- |
-| `(to) (be) or not \1 \2` | Match to be or not to be                                         |
-| `([^\s])\1{2}`           | Match non-space, then same twice more &nbsp; aaa, ... |
-| `\b(\w+)\s+\1\b`         | Match doubled words                                                         |
+| Pattern | Matches |
+| --- | --- |
+| `(to) (be) or not \1 \2` | Match to be or not to be |
+| `([^\s])\1{2}` | Match non-space, then same twice more &nbsp; aaa, ... |
+| `\b(\w+)\s+\1\b` | Match doubled words |
 
 ### Non-capturing group
 
-| Pattern                        | Meaning                            |
-| ------------------------------ | :--------------------------------- |
-| <code>on(?:click\|load)</code> | Faster than:
-`on(click\|load)` |
+| Pattern | Meaning |
+| --- | --- |
+| `on(?:click\|load)` | Faster than `on(click\|load)` |
 
 Use non-capturing or atomic groups when possible
 
 ### Atomic groups
 
-| Pattern                           | Meaning                                          |
-| --------------------------------- | :----------------------------------------------- |
-| <code>(?>red\|green\|blue)</code> | Faster than non-capturing                        |
-| <code>(?>id\|identity)\b</code>   | Match id, but not identity |
+| Pattern | Meaning |
+| --- | --- |
+| `(?>red\|green\|blue)` | Faster than non-capturing |
+| `(?>id\|identity)\b` | Match id, but not identity |
 
 "id" matches, but `\b` fails after atomic group, parser doesn't backtrack into group to retry 'identity'
 
@@ -404,17 +371,17 @@ If alternatives overlap, order longer to shorter.
 
 ### Lookaround
 
-| Pattern                 | Meaning                                                               |
-| ----------------------- | :-------------------------------------------------------------------- |
-| `(?= )`                 | Lookahead, if you can find ahead                                      |
-| `(?! )`                 | Lookahead,if you can not find ahead                                   |
-| `(?<= )`                | Lookbehind, if you can find behind                                    |
-| `(?<! )`                | Lookbehind, if you can NOT find behind                                |
-| `\b\w+?(?=ing\b)`       | Match warbling, string, fishing, ... |
-| `\b(?!\w+ing\b)\w+\b`   | Words NOT ending in ing                                    |
-| `(?<=\bpre).*?\b`      | Match pretend, present, prefix, ...  |
-| `\b\w{3}(?<!pre)\w*?\b` | Words NOT starting with pre                                |
-| `\b\w+(?<!ing)\b`       | Match words NOT ending in ing                              |
+| Pattern | Meaning |
+| --- | --- |
+| `(?= )` | Lookahead, if you can find ahead |
+| `(?! )` | Lookahead,if you can not find ahead |
+| `(?<= )` | Lookbehind, if you can find behind |
+| `(?<! )` | Lookbehind, if you can NOT find behind |
+| `\b\w+?(?=ing\b)` | Match warbling, string, fishing, ... |
+| `\b(?!\w+ing\b)\w+\b` | Words NOT ending in ing |
+| `(?<=\bpre).*?\b` | Match pretend, present, prefix, ... |
+| `\b\w{3}(?<!pre)\w*?\b` | Words NOT starting with pre |
+| `\b\w+(?<!ing)\b` | Match words NOT ending in ing |
 
 ### If-then-else
 
@@ -496,26 +463,26 @@ False
 
 ### Functions
 
-| Function      | Description                                                       |
-| ------------- | :---------------------------------------------------------------- |
-| `re.findall`  | Returns a list containing all matches                             |
-| `re.finditer` | Return an iterable of match objects (one for each match)          |
-| `re.search`   | Returns a Match object if there is a match anywhere in the string |
-| `re.split`    | Returns a list where the string has been split at each match      |
-| `re.sub`      | Replaces one or many matches with a string                        |
-| `re.compile`  | Compile a regular expression pattern for later use                |
-| `re.escape`   | Return string with all non-alphanumerics backslashed              |
+| Function | Description |
+| --- | --- |
+| `re.findall` | Returns a list containing all matches |
+| `re.finditer` | Return an iterable of match objects (one for each match) |
+| `re.search` | Returns a Match object if there is a match anywhere in the string |
+| `re.split` | Returns a list where the string has been split at each match |
+| `re.sub` | Replaces one or many matches with a string |
+| `re.compile` | Compile a regular expression pattern for later use |
+| `re.escape` | Return string with all non-alphanumerics backslashed |
 
 ### Flags
 
-| -      | -               | -                                            |
-| ------ | --------------- | :------------------------------------------- |
-| `re.I` | `re.IGNORECASE` | Ignore case                                  |
-| `re.M` | `re.MULTILINE`  | Multiline                                    |
-| `re.L` | `re.LOCALE`     | Make `\w`,`\b`,`\s` _locale dependent_       |
-| `re.S` | `re.DOTALL`     | Dot matches all _(including newline)_        |
-| `re.U` | `re.UNICODE`    | Make `\w`,`\b`,`\d`,`\s` _unicode dependent_ |
-| `re.X` | `re.VERBOSE`    | Readable style                               |
+| - | - | - |
+| --- | --- | --- |
+| `re.I` | `re.IGNORECASE` | Ignore case |
+| `re.M` | `re.MULTILINE` | Multiline |
+| `re.L` | `re.LOCALE` | Make `\w`,`\b`,`\s` _locale dependent_ |
+| `re.S` | `re.DOTALL` | Dot matches all _(including newline)_ |
+| `re.U` | `re.UNICODE` | Make `\w`,`\b`,`\d`,`\s` _unicode dependent_ |
+| `re.X` | `re.VERBOSE` | Readable style |
 
 ## Regex in JavaScript
 
@@ -596,7 +563,7 @@ console.log(array[1]);
 
 ### replace()
 
-```javascript{.wrap}
+```javascript
 let text = 'Do you like aPPles?';
 let regex = /apples/i;
 
@@ -620,18 +587,18 @@ console.log(result);
 
 ### Functions
 
-| -                         | -                                                                |
-| ------------------------- | :--------------------------------------------------------------- |
-| `preg_match()`            | Performs a regex match                                           |
-| `preg_match_all()`        | Perform a global regular expression match                        |
+| - | - |
+| --- | --- |
+| `preg_match()` | Performs a regex match |
+| `preg_match_all()` | Perform a global regular expression match |
 | `preg_replace_callback()` | Perform a regular expression search and replace using a callback |
-| `preg_replace()`          | Perform a regular expression search and replace                  |
-| `preg_split()`            | Splits a string by regex pattern                                 |
-| `preg_grep()`             | Returns array entries that match a pattern                       |
+| `preg_replace()` | Perform a regular expression search and replace |
+| `preg_split()` | Splits a string by regex pattern |
+| `preg_grep()` | Returns array entries that match a pattern |
 
 ### preg_replace
 
-```php{.wrap}
+```php
 $str = "Visit Microsoft!";
 $regex = "/microsoft/i";
 
@@ -719,15 +686,15 @@ System.out.println(s3);   // Outputs: false
 
 ### Pattern Fields
 
-| -                  | -                               |
-| ------------------ | :------------------------------ |
-| `CANON_EQ`         | Canonical equivalence           |
-| `CASE_INSENSITIVE` | Case-insensitive matching       |
-| `COMMENTS`         | Permits whitespace and comments |
-| `DOTALL`           | Dotall mode                     |
-| `MULTILINE`        | Multiline mode                  |
-| `UNICODE_CASE`     | Unicode-aware case folding      |
-| `UNIX_LINES`       | Unix lines mode                 |
+| - | - |
+| --- | --- |
+| `CANON_EQ` | Canonical equivalence |
+| `CASE_INSENSITIVE` | Case-insensitive matching |
+| `COMMENTS` | Permits whitespace and comments |
+| `DOTALL` | Dotall mode |
+| `MULTILINE` | Multiline mode |
+| `UNICODE_CASE` | Unicode-aware case folding |
+| `UNIX_LINES` | Unix lines mode |
 
 ### Methods
 
@@ -791,21 +758,17 @@ System.out.println(matches);
 
 ### Functions
 
-| Name               | Description                                                              |
-| ------------------ | :----------------------------------------------------------------------- |
-| `REGEXP` | Whether string matches regex                                             |
-| `REGEXP_INSTR()` | Starting index of substring matching regex
-_(NOTE: Only MySQL 8.0+)_ |
-| `REGEXP_LIKE()` | Whether string matches regex
-_(NOTE: Only MySQL 8.0+)_               |
-| `REGEXP_REPLACE()` | Replace substrings matching regex
-_(NOTE: Only MySQL 8.0+)_          |
-| `REGEXP_SUBSTR()` | Return substring matching regex
-_(NOTE: Only MySQL 8.0+)_            |
+| Name | Description |
+| --- | --- |
+| `REGEXP` | Whether string matches regex |
+| `REGEXP_INSTR()` | Starting index of substring matching regex _(NOTE: Only MySQL 8.0+)_ |
+| `REGEXP_LIKE()` | Whether string matches regex _(NOTE: Only MySQL 8.0+)_ |
+| `REGEXP_REPLACE()` | Replace substrings matching regex _(NOTE: Only MySQL 8.0+)_ |
+| `REGEXP_SUBSTR()` | Return substring matching regex _(NOTE: Only MySQL 8.0+)_ |
 
 ### REGEXP
 
-```sql{.wrap}
+```sql
 expr REGEXP pat
 ```
 
@@ -823,8 +786,9 @@ mysql> SELECT 'a' REGEXP 'A', 'a' REGEXP BINARY 'A';
 
 ### REGEXP_REPLACE
 
-```{.wrap}
+```regex
 REGEXP_REPLACE(expr, pat, repl[, pos[, occurrence[, match_type]]])
+
 ```
 
 #### Examples
@@ -838,7 +802,7 @@ abc X
 
 ### REGEXP_SUBSTR
 
-```{.wrap}
+```regex
 REGEXP_SUBSTR(expr, pat[, pos[, occurrence[, match_type]]])
 ```
 
@@ -853,7 +817,7 @@ ghi
 
 ### REGEXP_LIKE
 
-```
+```regex
 REGEXP_LIKE(expr, pat[, match_type])
 ```
 
@@ -874,7 +838,7 @@ mysql> SELECT regexp_like('a\nb\nc', '^b$', 'm');
 
 ### REGEXP_INSTR
 
-```{.wrap}
+```regex
 REGEXP_INSTR(expr, pat[, pos[, occurrence[, return_option[, match_type]]]])
 ```
 
@@ -890,3 +854,7 @@ mysql> SELECT regexp_instr('abbabba', 'b{2}', 1, 2);
 mysql> SELECT regexp_instr('abbabba', 'b{2}', 1, 3, 1);
 7
 ```
+
+## See Also
+
+- [Online regex tester](https://regex101.com/) _(regex101.com)_
