@@ -1,9 +1,9 @@
 ---
 title: Brave Browser
-intro: A visual cheat-sheet for the 64 keyboard shortcuts found in the Brave browser
+intro: Keyboard shortcuts used in the Brave browser
 tags:
-  - 
-  - 
+  - brave
+  - browser
 ---
 
 ## Keyboard Shortcuts

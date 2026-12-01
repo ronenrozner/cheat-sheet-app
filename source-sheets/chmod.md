@@ -1,16 +1,18 @@
 ---
 title: Chmod
-intro: This quick reference cheat sheet provides a brief overview of file permissions, and the operation of the chmod command
+intro: Brief overview of file permissions, and the operation of the chmod command.
 tags:
   - linux
-  - permission
+  - permissions
+  - files
+  - directories
 ---
 
 ## Getting Started
 
 ### Syntax
 
-```shell script
+```shell
 chmod [options] <permissions> <file>
 ```
 
@@ -37,17 +39,17 @@ Chmod Generator allows you to quickly and visually generate permissions in numer
 
 ### Common Permissions
 
-| Command | s         | Meaning                      |
-| ------- | --------- | ---------------------------- |
-| `400`   | r-------- | Readable by owner only       |
-| `500`   | r-x------ | Avoid Changing               |
-| `600`   | rw------- | Changeable by user           |
-| `644`   | rw-r--r-- | Read and change by user      |
-| `660`   | rw-rw---- | Changeable by user and group |
-| `700`   | rwx------ | Only user has full access    |
-| `755`   | rwxr-xr-x | Only changeable by user      |
-| `775`   | rwxrwxr-x | Sharing mode for a group     |
-| `777`   | rwxrwxrwx | Everybody can do everything  |
+| Command | s | Meaning |
+| --- | --- | --- |
+| `400` | r-------- | Readable by owner only |
+| `500` | r-x------ | Avoid Changing |
+| `600` | rw------- | Changeable by user |
+| `644` | rw-r--r-- | Read and change by user |
+| `660` | rw-rw---- | Changeable by user and group |
+| `700` | rwx------ | Only user has full access |
+| `755` | rwxr-xr-x | Only changeable by user |
+| `775` | rwxrwxr-x | Sharing mode for a group |
+| `777` | rwxrwxrwx | Everybody can do everything |
 
 ### Explains
 
@@ -71,52 +73,52 @@ d  rwx  r-x  r-x
 
 ### Permission Modes
 
-| Permission | Description             | Octal | Decimal   |
-| ---------- | ----------------------- | ----- | --------- |
-| `---`      | No Permission           | 000   | 0 (0+0+0) |
-| `--x`      | Execute                 | 001   | 1 (0+0+1) |
-| `-w-`      | Write                   | 010   | 2 (0+2+0) |
-| `-wx`      | Execute and Write       | 011   | 3 (0+2+1) |
-| `r--`      | Read                    | 100   | 4 (4+0+0) |
-| `r-x`      | Read and Execute        | 101   | 5 (4+0+1) |
-| `rw-`      | Read and Write          | 110   | 6 (4+2+0) |
-| `rwx`      | Read, Write and Execute | 111   | 7 (4+2+1) |
+| Permission | Description | Octal | Decimal |
+| --- | --- | --- | --- |
+| `---` | No Permission | 000 | 0 (0+0+0) |
+| `--x` | Execute | 001 | 1 (0+0+1) |
+| `-w-` | Write | 010 | 2 (0+2+0) |
+| `-wx` | Execute and Write | 011 | 3 (0+2+1) |
+| `r--` | Read | 100 | 4 (4+0+0) |
+| `r-x` | Read and Execute | 101 | 5 (4+0+1) |
+| `rw-` | Read and Write | 110 | 6 (4+2+0) |
+| `rwx` | Read, Write and Execute | 111 | 7 (4+2+1) |
 
 ### Objects
 
-| Who (abbr.) | Meaning            |
-| ----------- | ------------------ |
-| `u`         | `U`ser             |
-| `g`         | `G`roup            |
-| `o`         | `O`thers           |
-| `a`         | `A`ll, same as ugo |
+| Who (abbr.) | Meaning |
+| --- | --- |
+| `u` | User |
+| `g` | Group |
+| `o` | Others |
+| `a` | All, same as ugo |
 
 ### Permissions
 
-| Abbreviation | Permission    | Value |
-| ------------ | ------------- | ----- |
-| `r`          | `R`ead        | 4     |
-| `w`          | `W`rite       | 2     |
-| `x`          | E`x`ecute     | 1     |
-| `-`          | No permission | 0     |
+| Abbreviation | Permission | Value |
+| --- | --- | --- |
+| `r` | Read | 4 |
+| `w` | Write | 2 |
+| `x` | Execute | 1 |
+| `-` | No permission | 0 |
 
 ### File Types
 
-| Abbreviation | File Type       |
-| ------------ | --------------- |
-| `d`          | `D`irectory     |
-| `-`          | Regular file    |
-| `l`          | Symbolic `L`ink |
+| Abbreviation | File Type |
+| --- | --- |
+| `d` | Directory |
+| `-` | Regular file |
+| `l` | Symbolic `L`ink |
 
 ## Chmod Examples
 
 ### Operators
 
 | Symbol | Description |
-| ------ | ----------- |
-| `+`    | Add         |
-| `-`    | Remove      |
-| `=`    | Set         |
+| --- | --- |
+| `+` | Add |
+| `-` | Remove |
+| `=` | Set |
 
 ### chmod 600
 

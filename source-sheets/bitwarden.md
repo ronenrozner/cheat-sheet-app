@@ -1,7 +1,8 @@
 ---
 title: Bitwarden
-intro: Keyboard shortcuts for the Bitwarden browser extension and desktop app.
+intro: Keyboard shortcuts used in Bitwarden password manager browser extension and desktop app.
 tags:
+  - bitwarden
   - password manager
 ---
 

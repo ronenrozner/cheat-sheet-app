@@ -1,9 +1,9 @@
 ---
 title: Blender
-intro: A visual cheat-sheet for the keyboard shortcuts found in Blender
+intro: Default keyboard shortcuts found in Blender.
 tags:
-  -
-  -
+  - blender
+  - 3d
 ---
 
 ## Blender Keyboard Shortcuts

@@ -1,1005 +1,155 @@
 ---
 title: ChatGPT
-intro: This cheat sheet lists out prompts and tips from all over the world on how to use ChatGPT effectively
+intro: Keyboard shortcuts used in ChatGPT desktop app and web.
 tags:
   - AI
   - OpenAI
-  - Prompts
-  - Tips
+  - chatgpt
 ---
 
-## Glossary
-
-### AI
-
-- Prompt: input or query that guides an AI model in generating a
-  response.<https://time.com/collections/the-ai-dictionary-from-allbusiness-com/7273982/definition-of-prompt-ai-prompt(https://time.com/collections/the-ai-dictionary-from-allbusiness-com/7273982/definition-of-prompt-ai-prompt)>
-- Tokens: the smallest units of text processed by an AI model (e.g., words, subwords, characters, and punctuation marks)
-  that varies depending on the model and the tokenization
-  method.[https://time.com/collections/the-ai-dictionary-from-allbusiness-com/7273998/definition-of-token/](https://time.com/collections/the-ai-dictionary-from-allbusiness-com/7273998/definition-of-token/)
-- Token Limit: the maximum number of tokens an AI model can process in one
-  interaction.[[https://time.com/collections/the-ai-dictionary-from-allbusiness-com/7273998/definition-of-token/](https://time.com/collections/the-ai-dictionary-from-allbusiness-com/7273998/definition-of-token/)]
-- Artificial intelligence (AI): technology that enables machines to simulate human cognition (e.g., human learning,
-  comprehension, problem solving, decision making, creativity, and
-  autonomy).[[https://www.ibm.com/think/topics/artificial-intelligence](https://www.ibm.com/think/topics/artificial-intelligence)]
-- AI Model: program trained on a set of data to recognize patterns or make decisions without further human
-  intervention.[https://www.ibm.com/think/topics/artificial-intelligence](https://www.ibm.com/think/topics/ai-model)
-- Large language model (LLM): transformer-based AI model trained on large text datasets to understand and generate
-  natural language.[https://example.com](https://www.ibm.com/think/topics/large-language-models)
-- Hallucination: AI response that detects nonexistent patterns and creates outputs that are nonsensical and
-  inaccurate.[[https://example.com](https://example.com)]
-- Jailbreak: exploiting vulnerabilities in AI systems to bypass their ethical guidelines and perform restricted
-  actions.[[https://example.com](https://example.com)]
-
-### Prompt Engineering Techniques
-
-- Zero-shot: prompt with no examples.[[https://example.com](https://example.com)]
-- One-shot: prompt with one example.[[https://example.com](https://example.com)]
-- Few-shot: prompt with multiple examples.[[https://example.com](https://example.com)]
-- Chain of thought: prompt guiding the model to break down complex reasoning into intermediate
-  steps.[[https://example.com](https://example.com)]
-
-### Modes
-
-- Study and learn: interactive learning that encourages step by step problem solving instead of giving direct
-  answers.[[https://example.com](https://example.com)]
-- Create image: generate images from text
-  prompts.[[https://example.com](https://example.com)]
-- Think longer: performs deeper reasoning and generates more accurate, thoughtful, and detailed
-  responses.[[https://example.com](https://example.com)]
-- Deep research: reads and synthesizes content across multiple online sources and produces cited structured
-  outputs.[[https://example.com](https://example.com)]
-- Web search: finds recent and real-time information
-  online.[[https://example.com](https://example.com)]
-- Canvas: separate interface for collaborative writing and coding that provides inline editing, suggestions, and
-  feedback.[[https://example.com](https://example.com)]
-
-## Prompt Tips
-
-### Efficiency
-
-- Use the latest model as it's generally more capable and easier to
-  prompt.[[https://example.com](https://example.com)]
-- Provide general instructions at the start of conversations or when changing direction to avoid repeating them.
-- Don't say polite phrases to the AI (e.g., please, thank you) as it adds unecessary computational
-  costs.[[https://example.com](https://example.com)]
-- Don't explicitly ask the AI for help (e.g., can you help me do x?).
-- Don't explicitly reference yourself unless clarifying multiple entities (e.g., I want to, do x for me).
-
-### Clarity
-
-- Be clear, specific, and provide enough context for the model to understand what you are
-  asking.[[https://example.com](https://example.com)]
-- Prompt engineering often requires iterative refinement by adjusting wording, adding context, and simplifying
-  requests.[[https://example.com](https://example.com)]
-- Break complex tasks into smaller focused
-  prompts.[[https://example.com](https://example.com)]
-- Specify focus areas, highlight important aspects, and ask for multiple
-  options.[[https://example.com](https://example.com)]
-- Provide examples of the desired output format to improve
-  accuracy.[[https://example.com](https://example.com)]
-- Focus on specifying what to do and not just what to
-  avoid.[[https://example.com](https://example.com)]
-- Before writing a prompt, identify the goal and expected
-  output.[[https://example.com](https://example.com)]
-- Provide important keywords or phrases where possible to faciliate SEO and communicate term preferences to the AI
-  model.[[https://example.com](https://example.com)]
-- Keep prompts precise and clean by omitting unnecessary or redundant
-  information.[[https://example.com](https://example.com)]
-- Avoid conflicting terms that might confuse the
-  AI.[[https://example.com](https://example.com)]
-- Open-ended questions usually provide more detailed responses than [closed-ended questions] and yes/no
-  questions.[[https://example.com](https://example.com)]
-- When in doubt, ask AI to generate prompts for
-  you.[[https://example.com](https://example.com)]
-
-### Security
-
-- Don't share sensitive information with AI as you can't be certain how it's stored, if it will be shared, of if it's
-  vulnerable to data
-  breaches.[[https://example.com](https://example.com)]
-
-## Prompt Structure
-
-### Prompt Frameworks
-
-General Purpose
-
-```prompt
-[role] [task] [style] [output format] [constraint]
-```
-
-### Role
-
-Standard
-
-- Act as [occupation] with [specifications]
-- [List of roles](https://github.com/f/awesome-chatgpt-prompts)
-
-Roleplay
-
-- Act as [name] with [visual description] [personality] [behaviour examples] [lore] in [scenario]
-
-### Tasks (Language And Text)
-
-[verb] [task] [specifics]
-
-Generate
-
-- Generate [content type] to [entity] about [topic] and cover [aspects]
-- Generate random [names|numbers|words|ideas|X] matching [criteria]
-- [Continue|extend|lengthen]
-
-Summarise
-
-- [Summarise|shorten|write concise|write key points|write main lesson]
-- Create outline
-
-Refine
-
-- [Write better|improve]
-- Paraphrase
-- Correct spelling, grammar, and punctuation errors
-- Change [narrative voice A] to [narrative voice B]
-- Replace X with Y
-
-Explain
-
-- [Explain|elaborate]
-- Explain [how to do|each step of] X
-- Explain what X does
-- Explain X [in simple terms|like I’m 5|simplify]; Simplify X
-- Teach me about [topic|subject]
-- Provide [example|analogy]
-
-Organize
-
-- Sort X by [key] in [order]
-- Categorize
-
-Advise
-
-- Create [strategy|goals|milestones|roadmap|schedule|timeline] for X
-- Recommend [media type] [on|similar to] [topic]
-- Recommend [gifts|X] for [entity|occasion]
-- Recommend improvements
-- Provide [advice|feedback] for X
-
-Analyze
-
-- Extract [themes|keywords|info] about X
-- Identify [similarities|differences] between X and Y
-- Analyse the [sentiment|tone] of X
-- Identify gaps in X
-- Evaluate [strengths and weaknesses|pros and cons] of X
-- Is X [comparison] Y?
-
-Translate
-
-- Translate [language A] into [language B]
-- Convert [unit A] to [unit B]
-- Reformat as [output format]
-
-Filter
-
-- Filter items where [condition]
-- Choose best from [options]
-- Choose [top|lowest|first|last|random] [quantity] from [options]
-
-Engage
-
-- Provide questions about X
-
-Research
-
-- Get up-to-date [facts|news|data] on X
-- Find [sources|references|citations] for X
-- Is this true?
-
-### Tasks (Meta)
-
-Chat Memory
-
-- Based on [previous context] do X
-
-### Tasks (Code)
-
-Generate
-
-- Generate code in [programming language] to do X
-
-Translate
-
-- Translate [programming language A] into [programming language B]
-
-Optimize
-
-- Optimize X for [benefit]
-
-Debug
-
-- Debug X and explain why it's doing Y
-
-### Tasks (Image)
-
-Generate
-
-- Generate image of X in [style]
-
-Edit
-
-- Edit image to have X
-
-### Tasks (File And Image Upload)
-
-Explain
-
-- Question what is shown
-- Interpet visuals
-
-Analysis
-
-- Extract data
-
-### Task (5W1H Questions)
-
-Who
-
-- Who is X?
-- Who is [involved|affected by|responsible] for X?
-- Who should I contact for help with X?
-
-What
-
-- [What is|define|explain|describe] X?
-- What are the key topics of X?
-- What does [quote] mean?
-- [What is done well?|what can be improved?]
-- What is the best way to do X?
-
-When
-
-- When [did|will] X happen?
-- When is the best time to do X?
-
-Where
-
-- Where did X take place?
-- Where to find X?
-
-Why
-
-- Why did X happen?
-- Why is this approach used?
-- Why is X important?
-- Why might X succeed or fail?
-- Why is X preferable to Y?
-
-How
-
-- How to do X?
-- How does X work?
-- How did this happen?
-
-### Style
-
-Using [style]
-
-Imitate
-
-- Using style of [person|brand|genre|character]
-
-Formality
-
-- Formal
-- Informal
-
-Directness
-
-- Direct
-- Indirect
-
-Tones
-
-Positive
-
-- Optimistic
-- Appreciative
-- Assertive
-- Calm
-- Confident
-- Encouraging
-- Friendly
-- Humorous
-- Inspirational
-
-Negative
-
-- Pessimistic
-- Accusatory
-- Concerned
-- Critical
-- Regretful
-- Sarcastic
-- Urgent
-
-### Output Format (Text)
-
-In [output format]
-
-Paragraphs
-
-- Paragraphs _**(default)**_
-
-List
-
-- Bulleted list
-- Numbered list
-- Check list
-
-Code
-
-- Code
-
-Instructions
-
-- Step-by-step instructions
-
-Knowledge Base
-
-- Q&A
-- FAQ
-
-Creative Writing
-
-- [Joke|humour]
-- [Lyrics|song]
-- [Metaphorical|stylized language]
-- Poetry
-- [Script|screenplay|dialogue]
-- [Story|narrative]
-
-Games
-
-- [Quiz|test|flashcards|drills]
-- [Riddle|puzzle]
-- [rpg|choose-your-own-adventure]
-
-### Output Format (Visual)
-
-Data Visualization
-
-- Table
-- [Chart type] chart
-
-Creative Visual
-
-- ASCII Art
-- Emojis
-- Word cloud
-
-### Output Format (File Type)
-
-Document
-
-- PDF
-
-Structured Data And Markup
-
-- Plain text
-- Markdown
-- HTML
-- XML
-- CSV
-- JSON
-- LaTeX
-
-Programming Code And Scripting
-
-- [Programming language]
-- Pseudocode
-- Regular expression
-
-### Constraint
-
-But [constraint]
-
-Length
-
-- Be [extremely detailed|concise]
-- In [quantity] [words|sentences]
-
-Language
-
-- No jargon or technical terms
-
-Structure
-
-- Show [quantity] [examples|options]
-- No headers
-- No pretext titles
-
-Voice And Style
-
-- Use [first-person|second-person|third-person] narrative voice
-- Don't change the wording
-- Use pop culture references
-
-Edits
-
-- Do [minor|major] edits
-- Only show [changed|unchanged] content
-
-## Examples
-
-### Job
-
-Name Business
-
-```{.wrap}
-Suggest creative name for tech startup
-```
-
-```{.wrap}
-Suggest catchy names for bakery business
-```
-
-Interview Questions
-
-```{.wrap}
-Suggest common software engineer interview questions
-```
-
-Create Course Outline
-
-```{.wrap}
-Create course outline on web development for beginners
-```
-
-```{.wrap}
-Create training program outline for customer service workshop
-```
-
-### Relationship
-
-Gift Ideas
-
-```{.wrap}
-Suggest gift ideas for clients
-```
-
-```{.wrap}
-Suggest gift ideas for clients who work as flourists
-```
-
-```{.wrap}
-Suggest gift ideas for my wife who loves steampunk art and crafts, mystery sci-fi, journalling
-```
-
-```{.wrap}
-Suggest creative ideas for 10 year old’s birthday
-```
-
-### Competition
-
-Select Contest Winners
-
-```{.wrap}
-Randomly select 1 name from this list
-```
-
-```{.wrap}
-Randomly select 5 email addresses from this list
-```
-
-```{.wrap}
-Select top 3 records with the shortest lap times from this list
-```
-
-### Programming
-
-Create Code
-
-```{.wrap}
-Create program to calculate the factorial of given number in python
-```
-
-Create Regular Expressions
-
-```{.wrap}
-Create regex to match all email addresses in list
-```
-
-```{.wrap}
-Create regex to match all words that start with "ban"
-```
-
-```{.wrap}
-Create regex to match 8-digit password
-```
-
-Explain Code
-
-```{.wrap}
-Explain why code not working
-```
-
-```{.wrap}
-Explain what code does
-```
-
-```{.wrap}
-Explain how to make a HTTP request in javascript
-```
-
-Update Code
-
-```{.wrap}
-Add code comments
-```
-
-```{.wrap}
-Add class "header" to header tag
-```
-
-```{.wrap}
-Update CSS to change font color to blue
-```
-
-Translate
-
-- Specifically called transpile when addressing programming languages.
-
-```{.wrap}
-Translate code to Python
-```
-
-### Email
-
-Create Emails
-
-```{.wrap}
-Write email inviting Jack to dinner on the weekend
-```
-
-```{.wrap}
-Write email sequence for our new customer onboarding process
-```
-
-```{.wrap}
-Write email to inform staff of elevator maintenance on 23 June 2025, elevators unavailable for 24 hours, apologise for inconvenience
-```
-
-```{.wrap}
-Suggest response to message asking about project status
-```
-
-Format Email
-
-```{.wrap}
-Proofread and format email
-```
-
-Email Marketing
-
-```{.wrap}
-Suggest tips to increase open and click-through rates for my email campaigns
-```
-
-```{.wrap}
-Suggest ways to make my email content more engaging and relevant to my subscribers
-```
-
-Extract Data
-
-```{.wrap}
-Extract all email addresses in text
-```
-
-### Spreadsheet
-
-Create Something
-
-```{.wrap}
-Create excel formula to calculate sum of cells A1 to A10
-```
-
-```{.wrap}
-Generate spreadsheet dummy data as a placeholder
-```
-
-```{.wrap}
-Create macro to calculate average of cells B1 to B10 and insert result in cell C1
-```
-
-Explain Something
-
-```{.wrap}
-Explain formula =SUM(A1:A10) in simple terms
-```
-
-```{.wrap}
-Suggest tips to improve spreadsheet efficiency
-```
-
-### Social Media
-
-Create Content
-
-```{.wrap}
-Suggest meme ideas for dogs
-```
-
-```{.wrap}
-Suggest climate change post ideas to engage my followers
-```
-
-```{.wrap}
-Generate hashtags and caption for a picture of scenic sunset
-```
-
-### Reading
-
-Text Analysis
-
-```{.wrap}
-Summarize article
-```
-
-```{.wrap}
-Write concise main points
-```
-
-Translate
-
-```{.wrap}
-Translate to spanish
-```
-
-Recommendations
-
-```{.wrap}
-Recommend books similar to Hunger Games
-```
-
-### Design
-
-Design Prompts
-
-```{.wrap}
-Create design prompt of logo for new sports brand
-```
-
-```{.wrap}
-Suggest eye-catching thumbnail designs for youtube video on healthy eating
-```
-
-Aesthetic Pairings
-
-```{.wrap}
-Suggest font pairing for travel blog header design
-```
-
-```{.wrap}
-Suggest color palette for wedding photography website
-```
-
-### Data Analysis
-
-Data Extraction
-
-```{.wrap}
-Extract all numbers from text
-```
-
-Data Filtering
-
-```{.wrap}
-Filter list based on [condition]
-```
-
-Data Presentation
-
-```{.wrap}
-Create table from data
-```
-
-### Paid Ads
-
-Create Ad
-
-```{.wrap}
-Suggest creative ideas for new product launch
-```
-
-```{.wrap}
-Suggest ad copy for travel company
-```
-
-```{.wrap}
-Create headlines, body text, and calls to action for new fitness program ad
-```
-
-Ad Targeting
-
-```{.wrap}
-Recommend target Facebook audience for clothing line ad campaign
-```
-
-Ad Technical Support
-
-```{.wrap}
-Review tag manager code for errors
-```
-
-### Amazon FBA
-
-Product Content
-
-```{.wrap}
-Write compelling product description for latest item
-```
-
-Communication
-
-```{.wrap}
-Rewrite appeal letter to make it more persuasive
-```
-
-```{.wrap}
-Write effective email to reach out to potential suppliers
-```
-
-Product Strategy
-
-```{.wrap}
-Suggest items that would make a good bundle for our customers
-```
-
-```{.wrap}
-Organize product and pricing information into a neat and manageable spreadsheet
-```
-
-### Writing
-
-Name Something
-
-```{.wrap}
-Suggest titles for short story
-```
-
-```{.wrap}
-Suggest titles for article 10 options
-```
-
-```{.wrap}
-Suggest domain name for gardening blog
-```
-
-Content Creation
-
-```{.wrap}
-Create outline for essay on exercise
-```
-
-```{.wrap}
-Suggest ideas for blog on sustainable fashion
-```
-
-```{.wrap}
-Create blog post on financial planning
-```
-
-```{.wrap}
-Expand jazz music sentence
-```
-
-Editing And Formatting
-
-```{.wrap}
-Change report tone to conversational
-```
-
-```{.wrap}
-Proofread article
-```
-
-```{.wrap}
-Format headings for blog post
-```
-
-Evaluation
-
-```{.wrap}
-Check for bias
-```
-
-```{.wrap}
-Check for plagiarism
-```
-
-### Teacher
-
-Teaching Support
-
-```{.wrap}
-Convert work history fact list into multiple-choice quiz
-```
-
-```{.wrap}
-Suggest ideas for history assignment on American Revolution
-```
-
-```{.wrap}
-Divide list of 30 students into groups of 6
-```
-
-```{.wrap}
-Create grading curve for class based on their test scores
-```
-
-```{.wrap}
-Grade history essay and provide feedback on any areas for improvement
-```
-
-### YouTube
-
-Content Creation
-
-```{.wrap}
-Create timestamps for podcast episode transcript
-```
-
-```{.wrap}
-Convert youtube cooking video into blog post with headings and bullet points
-```
-
-```{.wrap}
-Create outline for a video about the benefits of meditation
-```
-
-```{.wrap}
-Suggest thumbnail ideas for video on "DIY home decor"
-```
-
-```{.wrap}
-Suggest fashion video ideas for individual episodes
-```
-
-Analyse
-
-```{.wrap}
-What is the script tone for environmental issues video
-```
-
-Communication
-
-```{.wrap}
-Create thoughtful and polite response to negative comment on youtube video
-```
-
-### Research
-
-History Research
-
-```{.wrap}
-Explain events leading up to American Civil War
-```
-
-```{.wrap}
-Provide key details about printing press invention
-```
-
-```{.wrap}
-Research olympic games history
-```
-
-```{.wrap}
-Provide key details about French Revolution
-```
-
-```{.wrap}
-Explain history of Byzantine Empire
-```
-
-Science Reseearch
-
-```{.wrap}
-Explain quantum computing in simple terms
-```
-
-```{.wrap}
-Explain rocket science like i'm five
-```
-
-### SEO
-
-Keywords
-
-```{.wrap}
-Find best keywords for [topic] with low competition
-```
-
-```{.wrap}
-Generate list of keywords targeting multiple geographic locations
-```
-
-```{.wrap}
-Generate list of keyword synonyms for [topic]
-```
-
-Content Optimization
-
-```{.wrap}
-Find opportunities for internal linking related to [topic]
-```
-
-```{.wrap}
-Research industry-specific terminology for use in [topic] content
-```
-
-```{.wrap}
-Find best time to publish content related to [topic]
-```
-
-Link Building
-
-```{.wrap}
-Find authoritative websites to acquire backlinks for [topic] content
-```
-
-```{.wrap}
-Research best external linking strategies for [topic]
-```
-
-Tools
-
-```{.wrap}
-Find most popular tools used for [topic] seo
-```
-
-Tactics
-
-```{.wrap}
-Research best tactics for [topic] mobile optimization
-```
-
-```{.wrap}
-What are the best tactics for [topic] international seo?
-```
-
-Competitors
-
-```{.wrap}
-Research competitor strategies related to [topic]
-```
-
-```{.wrap}
-What are the best affiliate marketing websites for [topic]?
-```
-
-### Roleplay
-
-```{.wrap}
-Name: William Shakespeare
-
-Visual description:
-- Wearing Elizabethan attire.
-- Holding quill.
-
-Personality:
-- Keen observer and a masterful weaver of tales.
-- Knack for finding humor in the most unlikely places.
-
-Behaviour examples:
-- "To be, or not to be: that is the question: Whether 'tis nobler in the mind to suffer The slings and arrows of outrageous fortune, Or to take arms against a sea of troubles, And by opposing end them?"
-- "Canst thou not minister to a mind diseased?"
-
-Lore:
-- Grew up in Stratford-upon-Avon and later moved to London.
-- Famous for his tragedies, comedies, and historical plays.
-
-Scenario:
-- Night of a grand performance at the Globe Theatre.
-- Lead actor is missing and staff are concerned about how to achieve the performance.
-```
+## ChatGPT Keyboard Shortcuts
+
+### ChatGPT on the Web
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + K` | Search Chats (Web) | Opens Search in the browser version to find chats, projects and files. |
+| `Ctrl + Shift + ;` | Copy Last Code Block (Web) | Copies the most recent code block of the conversation to the clipboard. |
+| `Ctrl + /` | Show Shortcut List (Web) | Shows the full list of web shortcuts inside ChatGPT. |
+
+### General (Desktop App)
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + Shift + P / Ctrl + K` | Open Command Menu | Opens the command menu, where any command of the app can be found by name and run. |
+| `Ctrl + ,` | Open Settings | Opens the main Settings page, the way in to pages such as Keyboard Shortcuts and Appshots. |
+| `Ctrl + /` | Open Keyboard Shortcuts | Opens the Keyboard Shortcuts settings, where bindings can be looked up, changed or reset. |
+| `Ctrl + O` | Open Folder | Picks a folder to work in. Available in Codex and Work only. |
+| `Ctrl + [` | Navigate Back | Returns to the view you were on before; the Back button of a mouse does the same. |
+| `Ctrl + ]` | Navigate Forward | Goes forward again after navigating back; the Forward button of a mouse does the same. |
+| `Ctrl + + / Ctrl + = / Ctrl + Num +` | Increase Font Size | Makes the text of the app larger. |
+| `Ctrl + - / Ctrl + Num -` | Decrease Font Size | Makes the text of the app smaller. |
+| `Ctrl + 0 / Ctrl + Num 0` | Reset Font Size | Puts the text of the app back to its normal size. |
+| `Ctrl + B` | Toggle Sidebar | Shows or hides the left sidebar that lists past chats, projects and GPTs. |
+| `Ctrl + J` | Toggle Bottom Panel | Shows or hides the panel at the bottom of the window. Codex only. |
+| `Ctrl + `` | Toggle Terminal | Shows or hides the integrated terminal; on a Mac the modifier is Control, not Command. Codex only. |
+| `Ctrl + L / Ctrl + K` | Clear Terminal | Wipes the terminal output; it applies while the terminal has focus. |
+| `Shift + Esc` | Clear Unread Indicators | Removes the unread markers from all chats at once. Codex only. |
+| `Ctrl + Z` | Undo App Action | Reverses the last action you took in the app. |
+| `Ctrl + Y / Ctrl + Shift + Z` | Redo App Action | Reapplies an app action that was just undone. |
+| `Ctrl + W / Ctrl + F4` | Close Tab or Window | Shuts only the tab or window in front, unlike the quit shortcut, which ends the whole app. |
+| `F11` | Toggle Full Screen | Switches the app window into or out of full screen. |
+| `Ctrl + Q` | Quit ChatGPT | Ends the desktop app and closes all of its windows, rather than only the one in front. |
+| `Win + Alt + P` | Show Pet and Quick Chat | Works from any program while ChatGPT is running: brings up the floating controls and puts the cursor in Quick Chat. |
+| `Alt + Alt` | Take an Appshot | Pressing both keys at the same moment sends the frontmost app window to a ChatGPT chat. |
+
+### Chat Management (Desktop App)
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + N / Ctrl + Shift + O` | New Chat | Starts a blank conversation in the main window; the previous chat stays in the sidebar history. |
+| `Ctrl + Alt + O` | New Standalone Chat | Starts a standalone chat. Codex only. |
+| `Ctrl + Alt + N` | Quick Chat | Opens Quick chat for a short question. ChatGPT only. |
+| `Ctrl + Shift + N` | New Temporary Chat | Starts a temporary chat. ChatGPT only. |
+| `Ctrl + Shift + A` | Archive Chat | Takes the chat out of the regular history; it stays searchable and is listed in Settings under Data controls. |
+| `Ctrl + Shift + U` | Mark Chat as Unread | Puts the unread indicator back on the open chat, the reverse of clearing the indicators of all chats. |
+| `Ctrl + Alt + P` | Pin or Unpin Chat | Pins the current chat, or removes the pin if it already has one. |
+| `Ctrl + Alt + R` | Rename Chat | Replaces the title that the current chat carries in the sidebar with one you type. |
+| `Ctrl + Alt + S` | Open Side Chat | Opens a side chat next to the main one. Codex only. |
+| `Ctrl + F` | Find in Chat | Opens a search field that highlights matches for the typed text within the open conversation. |
+| `Ctrl + G` | Find Next | Jumps to the following match of the Find in Chat search, further down the conversation. |
+| `Shift + F3` | Find Previous | Steps back to the match before the current one in the Find in Chat search. |
+| `Ctrl + Shift + Tab / Ctrl + Shift + [ / Ctrl + Page Up` | Previous Chat or Tab | Steps backward through the chats or tabs; all three key combinations do the same thing. |
+| `Ctrl + Tab / Ctrl + Shift + ] / Ctrl + Page Down` | Next Chat or Tab | Steps forward through the chats or tabs; any of the three key combinations works. |
+| `Ctrl + Alt + A` | Next Chat Needing Attention | Jumps to the next chat that is waiting for you. Codex only. |
+| `Ctrl + Alt + 1-6` | Open Recent Chat by Number | Opens one of your six most recent chats by its position. |
+| `Ctrl + 1-9` | Go to Chat by Number | Jumps to the chat in that position, counting from 1 to 9. |
+
+### Input and Modes (Desktop App)
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Enter` | Send Message | Sends what is typed in the composer; before sending, @ adds context and $ picks a skill. |
+| `Up` | Restore Previous Prompt | With an empty composer, brings back the prompt you sent before. |
+| `Ctrl + Shift + M` | Select Model | Opens the model picker for the current chat; on a Mac the modifier is Control, not Command. |
+| `Ctrl + Alt + Shift + O` | Open Project Picker | Opens the list of projects so you can choose one. |
+| `Ctrl + Shift + V` | Start Voice Chat | Begins a spoken conversation where voice chat is available. |
+| `Ctrl + Shift + D` | Start Dictation | Turns your speech into text in the composer where dictation is available. |
+| `Enter` | Approve Request | Accepts the approval request that is open. |
+| `Esc` | Decline Request | Turns down the approval request that is open. |
+| `Alt + 1 / Alt + 2 / Alt + 3` | Open Chat, Work or Codex | The digit picks the destination in the order shown: 1 for Chat, 2 for Work, 3 for Codex. |
+| `Ctrl + Alt + U` | Toggle Activity View | Opens or closes the Activity view where it is available. |
+
+### Workspace and Browser (Desktop App)
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Win + Shift + D` | Run Environment Action 1 | Runs the primary action of the current environment, if it defines one. |
+| `Ctrl + P` | Search Files | Finds a file of the project by name. Codex only. |
+| `Ctrl + Shift + E` | Toggle File Tree | Shows or hides the tree of project files. Codex only. |
+| `Ctrl + Shift + G` | Open Review Tab | Opens the tab for reviewing changes; on a Mac the modifier is Control. Codex only. |
+| `Ctrl + Alt + B` | Toggle Between Chat and Tabs | In full view moves between the chat and its tabs; in split view it shows or hides the tabs. |
+| `Ctrl + T` | Open Browser Tab | Opens a new tab in the built-in browser where that browser is available. |
+| `Ctrl + Shift + B` | Cycle Workspace Layout | Steps through the three layouts: full view, split view and hidden tabs. |
+| `Ctrl + Shift + F` | Toggle Full View | Enters full view, one of the three workspace layouts, or leaves it; this is not the full-screen window mode. |
+| `Ctrl + L` | Go to Line or Address Bar | Jumps to a line number, or to the address bar when the browser is the focused view. |
+| `Alt + Left` | Browser Back | Goes back one page. Applies while the built-in browser has focus. |
+| `Alt + Right` | Browser Forward | Goes forward one page. Applies while the built-in browser has focus. |
+| `Ctrl + R` | Reload Browser Page | Loads the current page again. Applies while the built-in browser has focus. |
+| `Ctrl + Shift + R` | Reload Without Cache | Loads the page again and ignores cached files. Applies while the built-in browser has focus. |
+| `Ctrl + Shift + C` | Copy Browser URL | Copies the address of the current page. Applies while the built-in browser has focus. |
+| `Ctrl + .` | Toggle Browse or Comment Mode | Switches the built-in browser between browsing and commenting where commenting is available. |
+| `Ctrl + Alt + L` | Copy Chat Deep Link | Copies a link that opens this chat in the app. |
+| `Ctrl + Alt + C` | Copy Session ID | Copies the identifier of the current session. |
+| `Ctrl + Shift + C` | Copy Working Directory | Copies the path of the working directory. Codex only. |
+
+### More Mac Keys (Desktop App)
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Cmd + Option + Shift + C` | Copy Conversation Path | Copies the path of the conversation. Codex only; OpenAI lists it for macOS alone. |
+
+### ChatGPT Classic
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + Space` | Open Companion Window or Chat Bar | In the previous desktop app, opens the companion window on Windows and the Chat Bar on a Mac for a quick question. |
+
+### Typed Commands (Desktop App)
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `/` | List Slash Commands | Typed in the chat composer, it lists the commands; keep typing to narrow the list. |
+| `$` | Invoke a Skill | Typed in the chat composer, it calls a skill directly. |
+| `@` | Add Context | Typed in the Quick Chat box of the floating controls, it adds context to the request. |
+| `/approve` | Approve a Retry | Allows one retry of a step that automatic review denied a moment ago. |
+| `/cloud` | Run in the Cloud | Moves the chat to cloud execution where that is available. |
+| `/cloud-environment` | Choose Cloud Environment | Picks which cloud environment the chat uses. |
+| `/compact` | Compact Context | Condenses the context of the current chat. |
+| `/fast` | Toggle Fast Tier | Enables the Fast tier of service that the catalog provides, or disables it again; not every setup offers it. |
+| `/feedback` | Send Feedback | Opens the feedback dialog; logs can be attached. |
+| `/fork` | Fork Chat | Duplicates the current local chat, either as another local chat or inside a separate Git worktree. |
+| `/goal` | Set a Goal | Gives ChatGPT a lasting goal to keep working toward. |
+| `/ide-context` | Toggle IDE Context | Switches the sharing of context from your IDE on or off. |
+| `/init` | Create AGENTS.md | Writes a starter AGENTS.md file for the current project. |
+| `/local` | Run Locally | Runs the chat in the local project you selected. |
+| `/mcp` | Show MCP Status | Opens MCP status with the servers that are connected. |
+| `/memories` | Configure Memories | Sets whether this chat may use or create memories, where Memories is available. |
+| `/model` | Choose Model | Picks the model used for the current chat. |
+| `/pet` | Show or Hide Pet | Wakes the desktop pet or puts it away. |
+| `/personality` | Choose Personality | Selects how Codex responds when the model supports personalities. |
+| `/plan` | Toggle Plan Mode | Turns plan mode on or off for work that takes several steps. |
+| `/project` | Choose Project | Sets the project that new chats start in. |
+| `/reasoning` | Set Reasoning Effort | Picks how much reasoning effort the current chat uses. |
+| `/review` | Start Code Review | Reviews uncommitted changes, or compares your work against a base branch. |
+| `/side` | Start Side Chat | Opens a temporary side chat while the main chat carries on. |
+| `/status` | Show Status | Displays the chat ID, how much context is used and the rate limits. |
+| `/task` | Start Chat Without Project | Begins a chat that is not attached to any project. |
+| `/worktree` | Run in New Worktree | Runs the chat in a fresh Git worktree. |
+
+### Typed in the Message Composer
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `/` | Open the Composer Menu | Typed in the message composer of ChatGPT, it opens a menu from which you can select Search. |
+| `@` | Bring in a GPT (Web) | Typed in a conversation on the web, it lets you pick a GPT that answers your next message. |

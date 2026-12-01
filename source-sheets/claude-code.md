@@ -1,881 +1,375 @@
 ---
 title: Claude Code
-intro: [Claude Code](https://code.claude.com) is an agentic AI coding tool by Anthropic — reads your codebase, edits files, runs commands, and integrates with your development tools.
+intro: Claude Code is an agentic AI coding tool by Anthropic.
 tags:
   - AI
   - CLI
   - Anthropic
   - coding
   - assistant
+  - claude
 ---
 
-## Getting Started
-
-### Installation
-
-#### macOS / Linux / WSL
-
-```bash
-curl -fsSL https://claude.ai/install.sh | bash
-```
-
-#### Windows PowerShell
-
-```powershell
-> irm https://claude.ai/install.ps1 | iex
-```
-
-#### Homebrew (macOS)
-
-```bash
-brew install --cask claude-code
-```
-
-#### WinGet (Windows)
-
-```powershell
-> winget install Anthropic.ClaudeCode
-```
-
-Native install auto-updates. Homebrew/WinGet require `brew upgrade claude-code` or `winget upgrade Anthropic.ClaudeCode` to update.
-
-Windows requires [Git for Windows](https://git-scm.com/downloads/win).
-
-### First Session
-
-```bash
-cd your-project
-claude
-```
-
-- Log in on first run (Claude Pro / Max / Team / Enterprise or Anthropic Console)
-- Type `/help` for all commands
-- Type `/resume` to continue a prior conversation
-- Press `?` to see keyboard shortcuts
-- Type `exit` or press `Ctrl+D` to quit
-
-### Key Concepts
-
-| Concept         | Description                                           |
-| --------------- | ----------------------------------------------------- |
-| Agent loop      | Claude reads, edits files, runs commands, and repeats |
-| CLAUDE.md       | Persistent instructions Claude reads every session    |
-| Auto memory     | Claude saves learnings across sessions automatically  |
-| Skills          | Custom `/commands` for reusable workflows             |
-| Hooks           | Shell scripts triggered at lifecycle events           |
-| MCP             | Connect Claude to external tools and APIs             |
-| Permission mode | Controls what Claude can do without asking            |
-
-### Common Prompts
-
-- `what does this project do?`
-- `find the bug causing the login error`
-- `write unit tests for the auth module`
-- `refactor this to use async/await`
-- `commit my changes with a descriptive message`
-- `create a PR and describe my changes`
-- `review my changes for security issues`
-- `add input validation to the signup form`
-
-## CLI Commands
-
-### Session Commands
-
-| Command                     | Description                       |
-| --------------------------- | --------------------------------- |
-| `claude`                    | Start interactive session         |
-| `claude "task"`             | Start with initial prompt         |
-| `claude -p "query"`         | Print response and exit           |
-| `claude -c`                 | Continue most recent conversation |
-| `claude -r [name]`          | Resume session by name or ID      |
-| `claude -n "name"`          | Name this session                 |
-| `claude -w [name]`          | Start in isolated git worktree    |
-| `claude update`             | Update to latest version          |
-| `claude -v`                 | Show version number               |
-| `claude doctor`             | Check installation health         |
-| `claude auto-mode defaults` | Print auto mode classifier rules  |
-| `claude agents`             | List configured subagents         |
-
-#### Auth Commands
-
-| Command                       | Description                    |
-| ----------------------------- | ------------------------------ |
-| `claude auth login`           | Sign in to account             |
-| `claude auth login --console` | Sign in with Anthropic Console |
-| `claude auth logout`          | Sign out                       |
-| `claude auth status`          | Show auth status               |
-
-#### MCP Commands
-
-| Command                    | Description                |
-| -------------------------- | -------------------------- |
-| `claude mcp list`          | List configured servers    |
-| `claude mcp add <n> <cmd>` | Add a stdio MCP server     |
-| `claude mcp get <name>`    | Show server details        |
-| `claude mcp remove <name>` | Remove a server            |
-| `claude mcp serve`         | Start Claude as MCP server |
-
-#### Plugin Commands
-
-| Command                        | Description            |
-| ------------------------------ | ---------------------- |
-| `claude plugin install <name>` | Install a plugin       |
-| `claude plugin list`           | List installed plugins |
-| `claude plugin remove <name>`  | Remove a plugin        |
-
-### Pipe Examples
-
-```bash
-# Explain a build error
-$ cat error.log | claude -p "explain the root cause"
-```
-
-```bash
-# Review changed files
-$ git diff main --name-only | claude -p "review for issues"
-```
-
-```bash
-# Analyze logs
-$ tail -200 app.log | claude -p "summarize anomalies"
-```
-
-```bash
-# Save output to file
-$ cat data.txt | claude -p "summarize this" > summary.txt
-```
-
-### Unix Integration
-
-Add Claude as a linter in `package.json`:
-
-```json{.wrap}
-{
-  "scripts": {
-    "lint:ai": "claude -p 'review changes vs main, report file:line + issue'"
-  }
-}
-```
-
-Use `--output-format` for structured output:
-
-```bash
-claude -p "analyze for bugs" --output-format json
-```
-
-## CLI Flags
-
-### Session & Mode
-
-| Flag                    | Description                               |
-| ----------------------- | ----------------------------------------- |
-| `--model <model>`       | Model alias: `sonnet`, `opus`, or full ID |
-| `--permission-mode <m>` | Set permission mode at startup            |
-| `-c, --continue`        | Load most recent conversation             |
-| `-r, --resume [id]`     | Resume by session ID or name              |
-| `-n, --name <name>`     | Name the current session                  |
-| `-w, --worktree [name]` | Create isolated git worktree              |
-| `-p, --print`           | Non-interactive print mode                |
-| `--effort <level>`      | `low` `medium` `high` `max`               |
-| `--ide`                 | Auto-connect to IDE on startup            |
-| `--verbose`             | Show full turn-by-turn output             |
-| `--debug [filter]`      | Enable debug (e.g. `"api,hooks"`)         |
-| `--fork-session`        | New ID when resuming                      |
-| `--from-pr [num]`       | Resume sessions linked to PR              |
-| `--version, -v`         | Print version number                      |
-
-### Output & Format
-
-| Flag                         | Description                     |
-| ---------------------------- | ------------------------------- |
-| `--output-format`            | `text` / `json` / `stream-json` |
-| `--input-format`             | `text` or `stream-json`         |
-| `--max-turns <n>`            | Limit agentic turns             |
-| `--max-budget-usd <n>`       | Spending cap (print mode)       |
-| `--json-schema <s>`          | Validate structured output      |
-| `--include-partial-messages` | Stream partial chunks           |
-| `--no-session-persistence`   | Don't save session to disk      |
-| `--fallback-model <m>`       | Fallback when overloaded        |
-
-### Tools & Access
-
-| Flag                                   | Description                    |
-| -------------------------------------- | ------------------------------ |
-| `--allowedTools <tools>`               | Pre-approve tools (no prompt)  |
-| `--disallowedTools <tools>`            | Deny specific tools            |
-| `--tools <list>`                       | Restrict available tools       |
-| `--add-dir <dirs>`                     | Extra directories to access    |
-| `--dangerously-skip-permissions`       | Bypass all permission checks   |
-| `--allow-dangerously-skip-permissions` | Add bypass to mode cycle       |
-| `--enable-auto-mode`                   | Add auto to Shift+Tab cycle    |
-| `--bare`                               | Minimal mode (no hooks/memory) |
-| `--mcp-config <file>`                  | Load MCP config from file      |
-| `--strict-mcp-config`                  | Only use CLI MCP config        |
-
-### System Prompt Flags
-
-| Flag                              | Behavior                      |
-| --------------------------------- | ----------------------------- |
-| `--system-prompt <text>`          | Replace entire default prompt |
-| `--system-prompt-file <file>`     | Replace from file             |
-| `--append-system-prompt <text>`   | Append to default prompt      |
-| `--append-system-prompt-file <f>` | Append from file              |
-
-Prefer `--append-*` to preserve Claude's built-in capabilities. Use `--system-prompt` only when full control is needed.
-
-## Slash Commands
-
-### Session & Context
-
-| Command            | Description                               |
-| ------------------ | ----------------------------------------- |
-| `/clear`           | Clear history (aliases: `/new`, `/reset`) |
-| `/compact [focus]` | Compact context with optional focus       |
-| `/resume [name]`   | Resume session (alias: `/continue`)       |
-| `/branch [name]`   | Fork conversation (alias: `/fork`)        |
-| `/rewind`          | Undo to checkpoint (alias: `/checkpoint`) |
-| `/diff`            | View uncommitted changes interactively    |
-| `/export [file]`   | Export conversation as plain text         |
-| `/copy [N]`        | Copy Nth-last response to clipboard       |
-| `/cost`            | Show token usage stats                    |
-| `/usage`           | Show plan limits and rate limit status    |
-| `/context`         | Visualize context window usage            |
-| `/btw <q>`         | Side question without adding to history   |
-
-### Code & Git
-
-| Command               | Description                              |
-| --------------------- | ---------------------------------------- |
-| `/plan [desc]`        | Enter plan (read-only) mode              |
-| `/security-review`    | Audit branch changes for vulnerabilities |
-| `/pr-comments [PR]`   | Fetch GitHub PR comments                 |
-| `/install-github-app` | Set up GitHub Actions integration        |
-| `/install-slack-app`  | Install Slack integration                |
-
-### Settings & Config
-
-| Command           | Description                             |
-| ----------------- | --------------------------------------- |
-| `/config`         | Open settings (alias: `/settings`)      |
-| `/model [model]`  | Change AI model                         |
-| `/effort [level]` | Set effort: `low` `medium` `high` `max` |
-| `/permissions`    | Manage allow / ask / deny rules         |
-| `/hooks`          | View configured hooks                   |
-| `/memory`         | Edit CLAUDE.md and auto memory          |
-| `/mcp`            | Manage MCP server connections           |
-| `/agents`         | Manage subagent configurations          |
-| `/skills`         | List available skills                   |
-| `/plugin`         | Manage installed plugins                |
-| `/keybindings`    | Open keybindings config file            |
-
-### Display & UI
-
-| Command           | Description                   |
-| ----------------- | ----------------------------- |
-| `/theme`          | Change color theme            |
-| `/vim`            | Toggle vim editing mode       |
-| `/color [color]`  | Set prompt bar color          |
-| `/statusline`     | Configure status line display |
-| `/stats`          | View daily usage and streaks  |
-| `/insights`       | Analyze session patterns      |
-| `/fast [on\|off]` | Toggle fast mode              |
-| `/powerup`        | Interactive feature tour      |
-| `/tasks`          | Manage background tasks       |
-| `/add-dir <path>` | Add working directory         |
-
-### Help & System
-
-| Command            | Description                       |
-| ------------------ | --------------------------------- |
-| `/help`            | Show available commands           |
-| `/init`            | Generate CLAUDE.md for project    |
-| `/doctor`          | Diagnose installation             |
-| `/voice`           | Toggle voice dictation            |
-| `/schedule [desc]` | Create cloud scheduled task       |
-| `/login`           | Sign in to account                |
-| `/logout`          | Sign out                          |
-| `/feedback`        | Submit feedback (alias: `/bug`)   |
-| `/release-notes`   | View changelog                    |
-| `/status`          | Show version, model, account info |
-
-## Keyboard Shortcuts
-
-### General Controls
-
-| Shortcut    | Description                        |
-| ----------- | ---------------------------------- |
-| `Ctrl+C`    | Cancel current input or generation |
-| `Ctrl+D`    | Exit Claude Code                   |
-| `Shift+Tab` | Cycle permission modes             |
-| `Ctrl+R`    | Reverse search command history     |
-| `Ctrl+G`    | Open prompt in text editor         |
-| `Ctrl+L`    | Redraw the screen                  |
-| `Ctrl+O`    | Toggle verbose output              |
-| `Ctrl+V`    | Paste image from clipboard         |
-| `Ctrl+B`    | Background the running command     |
-| `Ctrl+T`    | Toggle task list display           |
-| `Esc Esc`   | Rewind or summarize conversation   |
-| `Option+P`  | Switch model (macOS)               |
-| `Option+T`  | Toggle extended thinking (macOS)   |
-| `Option+O`  | Toggle fast mode (macOS)           |
-
-### Text Editing
-
-| Shortcut | Description             |
-| -------- | ----------------------- |
-| `Ctrl+K` | Delete to end of line   |
-| `Ctrl+U` | Delete to start of line |
-| `Ctrl+Y` | Paste deleted text      |
-| `Alt+Y`  | Cycle paste history     |
-| `Alt+B`  | Move back one word      |
-| `Alt+F`  | Move forward one word   |
-
-### Vim Mode
-
-Enable with `/vim` or in `/config`. `Esc` → NORMAL, `i`/`a`/`o` → INSERT.
-
-| Key             | Action                        |
-| --------------- | ----------------------------- |
-| `h j k l`       | Move left / down / up / right |
-| `w` / `b`       | Next / previous word          |
-| `0` / `$`       | Line start / end              |
-| `gg` / `G`      | Input start / end             |
-| `dd` / `yy`     | Delete / yank line            |
-| `cc` / `p`      | Change line / paste           |
-| `f{c}` / `F{c}` | Jump to character             |
-| `.`             | Repeat last change            |
-
-### Multiline & Input
-
-| Method                    | How                     |
-| ------------------------- | ----------------------- |
-| Multiline (all terminals) | `\` then `Enter`        |
-| Multiline (macOS default) | `Option+Enter`          |
-| Multiline (modern terms)  | `Shift+Enter`           |
-| Run bash directly         | `!` prefix              |
-| File path autocomplete    | `@` prefix              |
-| All commands / skills     | `/` prefix              |
-| Session picker shortcut   | `P` preview, `R` rename |
-
-macOS: set Option as Meta in terminal prefs for `Alt+*` shortcuts to work.
-
-## Permission Modes
-
-### Modes Overview
-
-| Mode                | What Claude does without asking        | Best for                             |
-| ------------------- | -------------------------------------- | ------------------------------------ |
-| `default`           | Read files only                        | Getting started, sensitive work      |
-| `acceptEdits`       | Read + edit files                      | Active coding, iteration             |
-| `plan`              | Read only, writes a plan file          | Exploration, planning before editing |
-| `auto`              | All actions with background classifier | Long tasks, fewer interruptions      |
-| `dontAsk`           | Only pre-approved tools                | Locked CI/CD environments            |
-| `bypassPermissions` | All actions except protected dirs      | Containers and VMs only              |
-
-Regardless of mode, writes to `.git`, `.vscode`, `.idea`, `.husky`, and `.claude` always prompt (except `.claude/commands`, `.claude/agents`, `.claude/skills`).
-
-#### Configure Default Mode
-
-```json
-{
-  "permissions": {
-    "defaultMode": "acceptEdits"
-  }
-}
-```
-
-#### Auto Mode Notes
-
-Requires Team / Enterprise / API plan + Claude Sonnet 4.6 or Opus 4.6. A separate classifier reviews each action before it runs and blocks actions that escalate beyond your intent. Enable at startup:
-
-```bash
-claude --enable-auto-mode
-```
-
-### Switch Modes
-
-**During a session:**
-
-Press `Shift+Tab` to cycle:
-
-```claude
-default → acceptEdits → plan → (auto)
-```
-
-**At startup:**
-
-```bash
-claude --permission-mode plan
-claude --permission-mode acceptEdits
-```
-
-**Bypass all (containers only):** {.primary}
-
-```bash
-claude --dangerously-skip-permissions
-```
-
-### Permission Rules
-
-Layer allow / deny rules on top of any mode in `.claude/settings.json`:
-
-```json
-{
-  "permissions": {
-    "allow": ["Bash(npm test)", "Bash(git log *)"],
-    "deny": ["Bash(rm -rf *)"]
-  }
-}
-```
-
-View and edit rules with `/permissions`.
-
-## Memory & CLAUDE.md
-
-### CLAUDE.md Locations
-
-| Scope          | Location                                  | Shared with            |
-| -------------- | ----------------------------------------- | ---------------------- |
-| Managed policy | System-level (IT/DevOps deployed)         | All users on machine   |
-| Project        | `./CLAUDE.md` or `./.claude/CLAUDE.md`    | Team via git           |
-| User           | `~/.claude/CLAUDE.md`                     | Personal, all projects |
-| Local          | `./CLAUDE.local.md` (add to `.gitignore`) | Personal, this project |
-
-Files in parent directories load at launch. Subdirectory files load on demand when Claude reads files there. More specific scope wins on conflict.
-
-#### Write Effective Instructions
-
-- **Size**: keep each file under 200 lines — longer files reduce adherence
-- **Specific**: `"Use 2-space indentation"` not `"format code nicely"`
-- **Structured**: use markdown headers to group related rules
-- **Consistent**: avoid conflicting instructions across files
-
-Run `/init` to auto-generate a CLAUDE.md from your codebase. Set `CLAUDE_CODE_NEW_INIT=1` for an interactive multi-phase flow that also sets up skills and hooks.
-
-#### Organize with `.claude/rules/`
-
-```text
-.claude/
-├── CLAUDE.md
-└── rules/
-    ├── code-style.md   # style guidelines
-    ├── testing.md      # test conventions
-    └── security.md     # security requirements
-```
-
-#### Path-scoped Rules
-
-```yaml
----
-paths:
-  - 'src/api/**/*.ts'
-  - 'tests/**/*.test.ts'
----
-# API Rules
-All endpoints must include input validation.
-```
-
-Rules without `paths` load every session. Rules with `paths` load only when matching files are opened.
-
-### Auto Memory
-
-Claude saves its own notes in:
-
-```claude
-~/.claude/projects/<project>/memory/
-├── MEMORY.md          # index (first 200 lines loaded)
-├── debugging.md       # topic files (loaded on demand)
-└── api-conventions.md
-```
-
-- On by default; toggle in `/memory` or set `autoMemoryEnabled: false`
-- Persists across sessions and worktrees in the same git repo
-- Machine-local — not shared across machines
-
-Disable via env:
-
-```bash
-export CLAUDE_CODE_DISABLE_AUTO_MEMORY=1
-```
-
-### Import Syntax
-
-Reference other files from CLAUDE.md:
-
-```markdown
-See @README.md for project overview.
-Build commands: @package.json
-
-# Workflows
-
-@docs/git-workflow.md
-```
-
-- Both relative and absolute paths are supported
-- Max import depth: 5 hops
-- Imported files are expanded at session start
-- HTML comments in CLAUDE.md are stripped from context
-
-## Hooks
-
-### Hook Events
-
-| Event                | When it fires                      |
-| -------------------- | ---------------------------------- |
-| `SessionStart`       | Session begins, resumes, or clears |
-| `UserPromptSubmit`   | User submits a prompt              |
-| `PreToolUse`         | Before a tool executes             |
-| `PermissionRequest`  | Before permission dialog shows     |
-| `PostToolUse`        | After tool completes successfully  |
-| `PostToolUseFailure` | After tool execution fails         |
-| `PermissionDenied`   | Auto mode classifier denies action |
-| `Stop`               | Claude finishes responding         |
-| `StopFailure`        | Turn ends due to API error         |
-| `Notification`       | Claude needs attention             |
-| `SubagentStart`      | Subagent is spawned                |
-| `SubagentStop`       | Subagent finishes                  |
-| `FileChanged`        | Watched file changes on disk       |
-| `PreCompact`         | Before context compaction          |
-| `PostCompact`        | After context compaction           |
-| `WorktreeCreate`     | Worktree being created             |
-| `WorktreeRemove`     | Worktree being removed             |
-| `InstructionsLoaded` | CLAUDE.md file loaded              |
-| `ConfigChange`       | Settings file changes              |
-| `TaskCreated`        | Task created via TaskCreate        |
-| `TaskCompleted`      | Task marked complete               |
-
-**Exit codes**: `0` = success (JSON decision), `2` = block action (stderr to model), other = non-blocking error.
-
-Use `$CLAUDE_PROJECT_DIR` to reference hook scripts relative to the project root.
-
-### Hook Types
-
-| Type      | Description                             |
-| --------- | --------------------------------------- |
-| `command` | Run shell script, reads JSON from stdin |
-| `http`    | POST JSON to an HTTP endpoint           |
-| `prompt`  | Ask Claude for a yes/no decision        |
-| `agent`   | Spawn subagent with tools to verify     |
-
-#### Auto-format After File Edits
-
-```json
-{
-  "hooks": {
-    "PostToolUse": [
-      {
-        "matcher": "Write|Edit",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "npm run lint --silent"
-          }
-        ]
-      }
-    ]
-  }
-}
-```
-
-#### Notify When Claude Needs You (macOS)
-
-```json{.wrap}
-{
-  "hooks": {
-    "Notification": [
-      {
-        "matcher": "",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "osascript -e 'display notification \"Claude needs attention\" with title \"Claude Code\"'"
-          }
-        ]
-      }
-    ]
-  }
-}
-```
-
-Config in `~/.claude/settings.json` (user) or `.claude/settings.json` (project). View hooks with `/hooks`.
-
-## MCP Servers
-
-### Add MCP Server
-
-#### Stdio server (local process)
-
-```bash
-claude mcp add my-server -- npx my-mcp-server
-```
-
-#### With environment variables
-
-```bash
-claude mcp add -e KEY=val my-server -- npx server
-```
-
-#### HTTP server
-
-```bash{.wrap}
-claude mcp add --transport http sentry https://mcp.sentry.dev/mcp
-```
-
-#### HTTP with auth header
-
-```bash{.wrap}
-claude mcp add --transport http my-api https://api.example.com/mcp --header "Authorization: Bearer $TOKEN"
-```
-
-#### JSON format
-
-```bash
-claude mcp add-json my-server '{"command":"npx","args":["my-mcp"]}'
-```
-
-#### Import from Claude Desktop
-
-```bash
-claude mcp add-from-claude-desktop
-```
-
-#### Manage servers
-
-```bash
-claude mcp list           # list all servers
-claude mcp get <name>     # show server details
-claude mcp remove <name>  # remove a server
-```
-
-Config stored in `~/.claude/settings.json` (user) or `.claude/settings.json` (project).
-
-### MCP in Session
-
-**Reference MCP resources with `@`:**
-
-```claude
-@github:repos/owner/repo/issues
-@memory:entities
-@filesystem:/path/to/file
-```
-
-**Run MCP prompts as slash commands:**
-
-```claude
-/mcp__github__search_repositories
-/mcp__memory__create_entities
-```
-
-MCP tool pattern: `mcp__<server>__<tool>`
-
-**Manage in session:**
-
-```claude
-/mcp
-```
-
-**Hook on MCP tools:**
-
-```json
-{
-  "hooks": {
-    "PreToolUse": [
-      {
-        "matcher": "mcp__memory__.*",
-        "hooks": [{ "type": "command", "command": "logger.sh" }]
-      }
-    ]
-  }
-}
-```
-
-## Worktrees & Agents
-
-### Git Worktrees
-
-Run parallel sessions in isolated branches:
-
-```bash
-# Create worktree and start Claude
-$ claude --worktree feature-auth
-$ claude -w bugfix-123
-
-# Auto-generated name
-$ claude --worktree
-```
-
-Worktrees are created at `.claude/worktrees/<name>/` and branch from `origin/HEAD`.
-
-**Auto-cleanup:** no changes → removed on exit. With changes → Claude prompts to keep or remove.
-
-Add to `.gitignore`:
-
-```claude
-.claude/worktrees/
-```
-
-#### Copy secrets to worktrees
-
-Create `.worktreeinclude` in project root:
-
-```claude
-.env
-.env.local
-config/secrets.json
-```
-
-#### Manual worktree commands
-
-```bash
-# Create with specific branch
-$ git worktree add ../project-feat -b feat
-
-# List all worktrees
-$ git worktree list
-
-# Remove when done
-$ git worktree remove ../project-feat
-```
-
-Re-sync origin HEAD after remote branch change:
-
-```bash
-git remote set-head origin -a
-```
-
-### Subagents
-
-Create in `.claude/agents/<name>.md`:
-
-```yaml
----
-name: code-reviewer
-description: Reviews code for bugs and style
-tools:
-  - Read
-  - Grep
-  - Glob
----
-You are an expert code reviewer.
-Focus on correctness and clarity.
-```
-
-Use subagents naturally in conversation:
-
-- `review the auth module for security issues`
-- `use the code-reviewer agent on api.ts`
-- `/agents` — manage agent configs
-
-**Subagent with worktree isolation:**
-
-```yaml
----
-name: parallel-worker
-isolation: worktree
-description: Works in isolated branch
----
-```
-
-**Shared auto memory for subagents** — add to frontmatter:
-
-```yaml
-autoMemoryEnabled: true
-```
-
-## Headless & Scripting
-
-### Non-interactive Mode
-
-Run Claude programmatically with `-p` / `--print`:
-
-```bash
-# Basic one-off query
-$ claude -p "what does this file do?"
-
-# Stream JSON (real-time events)
-$ claude -p "query" --output-format stream-json
-
-# JSON with full metadata
-$ claude -p "query" --output-format json
-
-# Limit turns and cost
-$ claude -p "query" --max-turns 5 --max-budget-usd 1.00
-
-# Validated structured output
-$ claude -p "query" --json-schema '{"type":"object"}'
-```
-
-#### Resume in headless mode
-
-```bash
-# Continue most recent session
-$ claude -c -p "follow-up question"
-
-# Resume named session
-$ claude -r my-session -p "continue the task"
-```
-
-#### Output formats
-
-| Format        | Use case                  |
-| ------------- | ------------------------- |
-| `text`        | Human-readable (default)  |
-| `json`        | Full metadata + cost info |
-| `stream-json` | Real-time per-turn events |
-
-#### Bare mode (faster startup)
-
-```bash
-claude --bare -p "query"
-```
-
-Skips hooks, CLAUDE.md auto-discovery, plugins, MCP, and auto memory. Sets `CLAUDE_CODE_SIMPLE=1`. Ideal for scripting.
-
-#### Session persistence
-
-```bash
-# Don't save session to disk
-$ claude -p "query" --no-session-persistence
-```
-
-### Scheduling
-
-**Create a cloud scheduled task:**
-
-```claude
-/schedule review open PRs every morning at 9am
-```
-
-**Session-scoped loop (stays open):**
-
-```claude
-/loop 5m check for new issues
-```
-
-#### GitHub Actions
-
-```yaml
-- uses: anthropics/claude-code-action@beta
-  with:
-    anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-    prompt: 'review this PR for issues and comment'
-```
-
-#### GitLab CI/CD
-
-```yaml
-claude-review:
-  script:
-    - claude -p "review changes in this MR"
-      --output-format json
-```
-
-| Scheduling option       | Runs on                  |
-| ----------------------- | ------------------------ |
-| Cloud scheduled tasks   | Anthropic infrastructure |
-| Desktop scheduled tasks | Your local machine       |
-| GitHub Actions          | CI/CD pipeline           |
-| `/loop`                 | Current CLI session only |
+## Claude Code Keyboard Shortcuts
+
+### Session controls
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + C` | Interrupt or clear the prompt | Stops a running operation; when idle, one press empties the prompt and a second quits. |
+| `Ctrl + D` | Exit the session | The first press only shows a hint; press again within 800 ms to quit. |
+| `Esc` | Stop the response or close a dialog | Work done so far is kept and queued messages go out next; on a permission prompt it declines. |
+| `Esc, Esc` | Clear the draft or rewind | With text typed it clears and saves the draft; on an empty prompt it opens the rewind menu. |
+| `Shift + Tab / Alt + M` | Cycle permission modes | Steps through default, acceptEdits and plan; Alt + M replaces it on Windows runtimes without VT input mode. |
+| `Option + P / Alt + P` | Switch model | Option + P on macOS, Alt + P on Windows and Linux; the text in your prompt stays. |
+| `Option + T / Alt + T` | Toggle extended thinking | Does nothing on models that always think; on macOS it works without setting Option as Meta. |
+| `Option + O / Alt + O` | Toggle fast mode | Option + O on macOS, Alt + O on Windows and Linux. |
+| `Ctrl + O` | Toggle transcript viewer | Shows tool calls in detail, with a timestamp and the model name on every assistant message. |
+| `Ctrl + T` | Toggle the task checklist | Shows or hides Claude's to-do list in the status area; running shells and subagents are under /tasks. |
+| `Ctrl + L` | Redraw the screen | Repaints a garbled or half-blank display without losing the prompt text or the conversation. |
+| `Cmd + K` | Redraw from a Mac terminal | Only where the terminal forwards the key; iTerm2 and Terminal.app wipe their own display and Claude Code repaints it. |
+| `Ctrl + Z` | Suspend Claude Code | Unix only: the process drops to your shell and fg brings it back. |
+| `Esc / Ctrl + C` | Cancel automatic continue | While the usage-limit wait lines show; Esc needs an empty prompt. |
+
+### Prompt input
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Enter` | Send the prompt | While Claude is working, the message is queued instead of interrupting the turn. |
+| `\, Enter` | New line with a backslash | Type a backslash and then press Enter; this works in every terminal. |
+| `Ctrl + J` | New line in any terminal | Inserts a line break without sending and needs no terminal setup. |
+| `Shift + Enter` | Insert a new line | Native in iTerm2, WezTerm, Ghostty, Kitty, Warp, Apple Terminal and Windows Terminal; other terminals need setup. |
+| `Option + Enter` | New line on macOS | Needs Option set as Meta in the macOS terminal. |
+| `Tab` | Accept autocomplete suggestion | Inserts the highlighted suggestion while the list is showing, for example a file path after @. |
+| `Esc` | Dismiss autocomplete menu | |
+| `Up` | Previous autocomplete suggestion | |
+| `Down` | Next autocomplete suggestion | |
+| `Up / Ctrl + P` | Cursor up or previous prompt | Moves within a multi-row prompt first; from the first row it recalls the previous history entry. |
+| `Down / Ctrl + N` | Cursor down or next prompt | Moves within a multi-row prompt first; from the last row it steps forward through history. |
+| `Tab / Right` | Accept prompt suggestion | Puts the suggested prompt into the input; Enter then submits it. |
+| `Ctrl + V / Cmd + V / Alt + V` | Paste image from clipboard | Cmd + V is for iTerm2 and Alt + V for Windows and WSL; an `[Image #N]` chip marks the spot. |
+| `Ctrl + G / Ctrl + X, Ctrl + E` | Open prompt in text editor | Edits the prompt in your default editor; the second form is the readline-native binding. |
+| `Ctrl + S` | Stash or restore the prompt | Sets the typed text aside and empties the prompt; pressed again on an empty prompt, it brings the text back. |
+| `Space` | Dictate by voice | Needs voice dictation enabled; hold to record, or tap after running /voice tap. |
+| `Ctrl + X, Enter` | Queue the message | Sends the draft so that it waits for the current turn to end instead of interrupting. |
+| `Ctrl + Enter / Ctrl + X, Ctrl + S` | Send queued messages now | Queued messages and the draft go out at once; terminals without extended keys need the second form. |
+| `Up` | Take back queued messages | With the cursor on the top row, queued entries return to the input for editing. |
+
+### Editing text
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + A` | Go to start of line | In a multiline prompt it stays on the same logical line. |
+| `Ctrl + E` | Go to end of line | Stays on the current logical line when the prompt has several lines. |
+| `Alt + B` | Move back one word | A word is a run of letters and digits; on macOS the terminal must send Option as Meta. |
+| `Alt + F` | Move forward one word | Lands at the end of the current word, or of the next one when between words. |
+| `Ctrl + K` | Cut to end of line | The removed text is stored and can be pasted back with Ctrl + Y. |
+| `Ctrl + U` | Cut back to line start | Repeat it to clear across lines; macOS terminals such as iTerm2 map Cmd + Backspace to it. |
+| `Ctrl + W` | Cut back to previous whitespace | One press takes out a whole path or a --flag=value token. |
+| `Option + Delete / Ctrl + Backspace` | Delete previous word | Option + Delete on macOS, Ctrl + Backspace on Windows; punctuation such as . and / ends a word. |
+| `Alt + D` | Cut to end of word | Removes up to the end of the current or next word and keeps it for Ctrl + Y. |
+| `Ctrl + D` | Delete character after cursor | Applies only while the prompt has text; on an empty prompt the same key exits. |
+| `Ctrl + Y` | Paste deleted text | Brings back whatever Ctrl + K, Ctrl + U or Ctrl + W last removed. |
+| `Alt + Y` | Cycle paste history | Press right after Ctrl + Y to step through earlier deletions; needs Option as Meta on macOS. |
+| `Ctrl + _ / Ctrl + Shift + -` | Undo last input edit | Brings back the earlier prompt text together with its cursor position. |
+
+### Typed prefixes
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `/` | Run a command or skill | At the start of the prompt it lists built-in commands, skills and plugin commands; letters filter the list. |
+| `!` | Enter shell mode | The line runs in your shell and its output joins the conversation. |
+| `@` | Mention a file path | Opens file path autocomplete; press Tab to accept a match. |
+| `:` | Insert an emoji shortcode | A full :name: inserts the emoji; two or more characters open suggestions. |
+| `?` | Toggle shortcut help panel | Only on an empty prompt; with text already typed it just inserts the character. |
+
+### History search
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + R` | Search prompt history | The classic renderer searches inline across all projects; fullscreen rendering opens a search dialog. |
+| `Ctrl + R` | Go to an older match | Pressed again during an inline search, it moves to the next older match. |
+| `Tab / Esc` | Accept match and keep editing | Inline search: the match lands in the prompt without being run. |
+| `Enter` | Run the matched prompt | Inline search: accepts the match and submits it straight away. |
+| `Ctrl + C` | Cancel history search | Puts back what you had typed before the search started. |
+| `Backspace` | Cancel an empty search | Works only when the search field has no text. |
+| `Up / Down` | Move through matches | In the fullscreen search dialog, after typing a filter. |
+| `Ctrl + S` | Cycle search scope | Fullscreen dialog only: switches between this session, this project and all projects. |
+| `Enter / Tab` | Place match in the prompt | Fullscreen search dialog; there Esc cancels instead of accepting. |
+
+### Transcript viewer
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `?` | Show transcript shortcuts | Opens the key help panel inside the viewer; needs fullscreen rendering. |
+| `{ / }` | Jump between user prompts | Previous or next prompt, like a vim paragraph motion; fullscreen rendering only. |
+| `/` | Search the transcript | Fullscreen rendering: Enter keeps the match, Esc cancels and returns to where you were. |
+| `n / N` | Next or previous match | Still works once the search bar has been closed. |
+| `j / k / Up / Down` | Scroll one line | Part of the less-style navigation that fullscreen rendering adds to transcript mode. |
+| `g / G / Home / End` | Go to top or bottom | |
+| `Ctrl + U / Ctrl + D` | Scroll half a page | |
+| `Ctrl + B / Ctrl + F / Space / b` | Scroll a full page | |
+| `Ctrl + E` | Toggle show all content | Classic renderer only; fullscreen rendering has no such toggle. |
+| `[` | Write conversation to scrollback | Puts the whole conversation into the terminal's own scrollback so native search can reach it. |
+| `v` | Open conversation in editor | Uses a temp file and the editor named in $VISUAL or $EDITOR; fullscreen rendering only. |
+| `q / Ctrl + C / Esc` | Exit transcript view | Each of the three keys is rebindable through the transcript:exit action. |
+
+### Fullscreen scrolling and selection
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Page Up / Page Down` | Scroll half a screen | Scrolls the conversation inside the app when fullscreen rendering is on. |
+| `Ctrl + Home` | Go to start of conversation | |
+| `Ctrl + End` | Go to latest message | Also switches auto-follow back on. |
+| `Scroll` | Scroll with the mouse wheel | |
+| `Drag` | Select text | Selected text is copied on mouse release unless Copy on select is turned off. |
+| `Double-click` | Select a word | Follows iTerm2 word boundaries, so a path or a URL is picked up whole. |
+| `Triple-click` | Select the line | |
+| `Shift + Left` | Extend selection left | |
+| `Shift + Right` | Extend selection right | |
+| `Shift + Up` | Extend selection up | The view scrolls with it at the top edge. |
+| `Shift + Down` | Extend selection down | The view scrolls with it at the bottom edge. |
+| `Shift + Home` | Extend selection to line start | |
+| `Shift + End` | Extend selection to line end | |
+| `Ctrl + Shift + C / Cmd + C` | Copy selected text | Needed when Copy on select is off; Cmd + C requires a terminal with the kitty keyboard protocol. |
+| `Ctrl + C` | Copy the active selection | While text is selected in fullscreen rendering it copies rather than interrupting. |
+| `Click` | Place cursor in the prompt | |
+| `Click` | Expand a collapsed tool result | Click again to collapse; the tool call and its result open together. |
+| `Cmd + Click / Ctrl + Click` | Open a link or file path | Cmd on macOS, Ctrl on Linux and Windows; a plain click does not open links. |
+
+### Permission prompts and dialogs
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Enter` | Confirm the dialog | Dialogs use the same action to accept even when they ask no yes-or-no question. |
+| `Esc` | Decline the action | On a permission prompt this answers No without a comment. |
+| `Up` | Previous dialog option | |
+| `Down` | Next dialog option | |
+| `Space` | Toggle dialog selection | |
+| `Tab` | Comment on a permission answer | With Yes or No focused it opens a comment field; a second press closes the field. |
+| `Shift + Tab` | Allow for the whole session | On file permission prompts that offer the option; with a comment field open it closes the field. |
+| `Tab` | Toggle fast mode in /fast dialog | |
+| `Ctrl + C, Ctrl + C / Ctrl + D, Ctrl + D` | Close the dialog | Either key pressed twice closes most dialogs rather than quitting; the hint after the first press says which. |
+| `Tab / Right` | Next dialog tab | Switches tabs while the tab row has focus; in /help and /sandbox it also works from the content. |
+| `Shift + Tab / Left` | Previous dialog tab | |
+| `Up / Down` | Move between tab row and content | A list inside the tab answers keys only while it has focus. |
+| `Down / j / Ctrl + N` | Next list option | Applies to generic lists such as the /model picker and the rewind menu. |
+| `Up / k / Ctrl + P` | Previous list option | |
+| `Page Up` | Page up through options | |
+| `Page Down` | Page down through options | |
+| `Home` | First list option | |
+| `End` | Last list option | |
+| `Enter` | Accept list selection | |
+| `Esc` | Cancel list selection | |
+
+### Attachments and footer items
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Right` | Next attachment | Applies to image attachments shown in select dialogs. |
+| `Left` | Previous attachment | |
+| `Backspace / Delete` | Remove selected attachment | |
+| `Down / Esc` | Leave attachment navigation | |
+| `Right` | Next footer item | The footer holds the task, team, diff and artifact indicators. |
+| `Left` | Previous footer item | |
+| `Up` | Move up in footer | At the top it deselects the footer item. |
+| `Down` | Move down in footer | |
+| `Enter` | Open selected footer item | Opens it even when Enter is rebound in the Chat context. |
+| `Esc` | Clear footer selection | Deselects the row, for example in the subagent panel, instead of interrupting Claude. |
+
+### Pickers and settings panels
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Left` | Lower effort in model picker | |
+| `Right` | Raise effort in model picker | |
+| `s` | Use model for this session only | Acts on the model highlighted in the picker. |
+| `Left` | Lower effort on the slider | The slider opens when /effort is run with no arguments; needs v2.1.284 or later. |
+| `Right` | Raise effort on the slider | |
+| `Tab` | Toggle ultracode | Only when the /effort slider offers ultracode; the switch covers this session. |
+| `s` | Use effort for this session only | |
+| `Space` | Toggle plugin selection | |
+| `i` | Install selected plugins | |
+| `f` | Favorite the selected plugin | Favorites are listed close to the top of the Installed tab. |
+| `/` | Search settings | Puts the settings panel into search mode. |
+| `Enter / Space` | Change the selected setting | Opens a submenu when the setting has one. |
+| `r` | Retry loading usage data | Available after the usage data failed to load. |
+| `Esc` | Close the settings panel | Each change is saved the moment you make it, so closing loses nothing. |
+| `Ctrl + T` | Toggle syntax highlighting | Only inside the /theme picker; decides whether code in responses is coloured. |
+
+### Background tasks and shell mode
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + B / Ctrl + X, Ctrl + B` | Background the running task | Moves a running Bash command or agent to the background; tmux users press Ctrl + B twice. |
+| `Ctrl + X, Ctrl + K` | Stop all background subagents | Press twice within 3 seconds to confirm; it also turns off artifact auto-replies for the session. |
+| `Left` | Background session and open agent view | Only on an empty prompt; the session keeps running, and in an attached session the same press detaches. |
+| `Esc / Backspace / Ctrl + U` | Leave shell mode | Works on an empty prompt after the ! prefix switched the input to shell mode. |
+| `Tab` | Complete a shell command | In shell mode, finishes a partial command from earlier ! commands in the project. |
+
+### Reviewing diffs
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + Up / Ctrl + Up` | Scroll file list up | Diff panel in fullscreen rendering, once the changed-file list overflows. |
+| `Alt + Down / Ctrl + Down` | Scroll file list down | |
+| `Ctrl + X, B` | Cycle the comparison base | Goes from this session to all uncommitted changes, then to everything since the branch split. |
+| `Up / Down` | Select a changed file | Diff dialog of the classic renderer; inside an open diff the same keys scroll. |
+| `Enter` | Open the file's diff | |
+| `Page Up / Page Down` | Scroll an open diff | |
+| `Esc` | Back to list or close dialog | |
+| `Tab` | Focus the source picker | Then pick Current or a turn view; inside a file's diff, Tab reaches the ask button instead. |
+
+### Earlier diff viewer
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Left` | Previous diff source | This viewer opens outside fullscreen rendering only after the cc-plugin-diff mod is disabled. |
+| `Right` | Next diff source | |
+| `Up / k` | Previous file or line up | Moves through the file list, or scrolls one line in the detail view. |
+| `Down / j` | Next file or line down | |
+| `Page Up` | Half viewport up | |
+| `Page Down` | Half viewport down | |
+| `Shift + Space / b` | Full viewport up | |
+| `Space` | Full viewport down | |
+| `g / Home` | Top of the diff | |
+| `Shift + G / End` | Bottom of the diff | |
+| `Esc` | Close viewer or return to list | From the detail view it goes back to the file list first. |
+
+### Side question overlay
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Space / Enter / Esc` | Dismiss the answer | Closes the /btw overlay; running /btw with no question reopens it. |
+| `Up / Down` | Scroll the answer | |
+| `Shift + Left / [` | Show older side answers | The bracket is for terminals that do not report Shift with arrow keys; needs v2.1.257 or later. |
+| `Shift + Right / ]` | Return toward current answer | |
+| `Tab / Shift + Tab` | Cycle through side answers | |
+| `c` | Copy answer as Markdown | Copies the raw source text, which mouse selection of the wrapped terminal output would not give. |
+| `f` | Fork into a subagent | The fork inherits the conversation plus this exchange and has full tool access; local sessions only. |
+| `x` | Clear earlier side questions | |
+| `Left` | Detach to agent view | Only in an attached background session; the side question keeps running. |
+
+### Agent view
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Up / Down` | Move between rows | |
+| `Page Up / Page Down` | Move a screenful of rows | |
+| `Home / End` | First or last row | |
+| `Enter` | Attach or submit input | Attaches to the selected session, or sends the input's text when it is not a filter. |
+| `Right` | Attach to selected session | |
+| `Alt + 1-9` | Attach to session 1 to 9 | Counts within the focused session's directory. |
+| `Space` | Toggle the peek panel | |
+| `Tab` | Browse subagents or apply suggestion | On an empty input it lists all subagents; otherwise it applies the highlighted suggestion. |
+| `Shift + Enter` | New line in dispatch input | |
+| `Ctrl + J` | New line in dispatch input | |
+| `Ctrl + Enter` | Dispatch and attach at once | Only in terminals where the ? overlay lists the key. |
+| `Ctrl + G` | Edit dispatch prompt in editor | Opens $VISUAL or $EDITOR; it follows the chat:externalEditor binding. |
+| `Ctrl + S` | Switch session grouping | Groups sessions by state or by directory. |
+| `Ctrl + T` | Pin or unpin session | |
+| `Ctrl + F` | Find sessions by name | |
+| `Ctrl + R` | Rename selected session | |
+| `Alt + Up / Alt + Down` | Jump between group headers | Ctrl with the same arrows is bound as well by default. |
+| `Shift + Up / Shift + Down` | Reorder selected session | |
+| `Ctrl + X` | Stop or delete session | The first press stops the session; a second within two seconds deletes it. |
+| `Esc` | Close peek, clear input or exit | After backgrounding a session with the Left key, the final press returns to that conversation. |
+| `Ctrl + C` | Clear input or exit | One press empties the input; two presses leave agent view. |
+| `?` | Show agent view shortcuts | |
+
+### Vim mode switching
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Esc / Ctrl + [` | Enter NORMAL mode | From INSERT or VISUAL; with vim mode on, Esc no longer cancels the input. |
+| `i` | Insert before cursor | |
+| `I` | Insert at line start | |
+| `a` | Insert after cursor | |
+| `A` | Insert at line end | |
+| `o` | Open line below | |
+| `O` | Open line above | |
+| `v` | Character-wise selection | Starts VISUAL mode; motions then extend the selection. |
+| `V` | Line-wise selection | |
+
+### Vim normal mode navigation
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `h / j / k / l` | Cursor left, down, up, right | |
+| `Space` | Move one character right | |
+| `w` | Next word | |
+| `e` | End of word | |
+| `b` | Previous word | |
+| `0` | Start of line | |
+| `^` | First non-blank character | |
+| `$` | End of line | |
+| `gg` | Start of input | |
+| `G` | Start of last line | |
+| `f{char}` | Find character forward | The cursor lands on the next occurrence of the typed character. |
+| `F{char}` | Find character backward | |
+| `t{char}` | Jump before next character | Stops one position short of the match. |
+| `T{char}` | Jump after previous character | |
+| `;` | Repeat last character jump | |
+| `,` | Repeat character jump in reverse | |
+| `j / k / Up / Down` | Browse prompt history | Only when the cursor sits at the start or end of the input and has nowhere left to go. |
+| `/` | Open history search | Acts like Ctrl + R; the empty search shows a hint for reaching the command menu instead. |
+| `?` | Show the help menu | |
+
+### Vim normal mode editing
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `x` | Delete character | |
+| `r{char}` | Replace character under cursor | |
+| `s` | Substitute character | Removes the character under the cursor and switches to INSERT mode; needs v2.1.211 or later. |
+| `S` | Substitute line | Empties the line and switches to INSERT mode; needs v2.1.211 or later. |
+| `dd` | Delete line | |
+| `D` | Delete to line end | |
+| `dw / de / db` | Delete by word motion | The second letter is the motion: w for a word, e to its end, b backward. |
+| `df{char} / dt{char}` | Delete through or up to character | df removes the matched character too, dt stops just before it. |
+| `dj / dk` | Delete line and its neighbour | dj takes the line below as well, dk the line above. |
+| `dgg / dG` | Delete to first or last line | |
+| `d0 / c0 / y0` | Operate back to line start | Deletes, changes or yanks from the cursor to the line start; needs v2.1.281 or later. |
+| `cc` | Change line | |
+| `C` | Change to line end | |
+| `cw / ce / cb` | Change by word motion | |
+| `yy / Y` | Yank line | Yank means copy; both forms take the whole line. |
+| `yw / ye / yb` | Yank by word motion | |
+| `p` | Paste after cursor | |
+| `P` | Paste before cursor | |
+| `>>` | Indent line | |
+| `<<` | Dedent line | |
+| `J` | Join lines | |
+| `u` | Undo last change | |
+| `.` | Repeat last change | |
+
+### Vim text objects
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `iw / aw` | Inner or around word | Used after an operator such as d, c or y. |
+| `iW / aW` | Inner or around WORD | A WORD is delimited by whitespace only. |
+| `i" / a"` | Inside or around double quotes | |
+| `i' / a'` | Inside or around single quotes | |
+| `i( / a(` | Inside or around parentheses | |
+| `i[ / a[` | Inside or around brackets | |
+| `i{ / a{` | Inside or around braces | |
+
+### Vim visual mode
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `d / x` | Delete selection | |
+| `y` | Yank selection | |
+| `c / s` | Change selection | |
+| `p` | Replace selection from register | |
+| `r{char}` | Replace selected characters | Every character in the selection becomes the typed one. |
+| `~ / u / U` | Change case of selection | ~ toggles case, u makes lowercase and U uppercase. |
+| `> / <` | Indent or dedent the selection | |
+| `J` | Join selected lines | |
+| `o` | Swap cursor and anchor | |
+| `iw / aw` | Select a text object | Any text object from the NORMAL mode list selects that span here. |
+| `v / V` | Switch selection type or exit | Block-wise selection with Ctrl + V is not supported. |
 
 ## Also see
 

@@ -1,6 +1,6 @@
 ---
 title: Curl
-intro: This [Curl](https://github.com/curl/curl) cheat sheet contains commands and examples of some common Curl tricks.
+intro: Curl commands and examples of some common Curl tricks.
 tags:
   - url
   - request
@@ -23,11 +23,6 @@ tags:
 - SMB
 - SMTP
 - etc...
-
----
-
-- [Curl GitHub source repository](https://github.com/curl/curl) _(github.com)_
-- [Curl Official Website](https://curl.se/) _(curl.se)_
 
 ### Options
 
@@ -102,13 +97,7 @@ tags:
 -k, --insecure # For self-signed certificates
 ```
 
-#### Install
-
-```bash
-apk add --update curl # install in alpine linux
-```
-
-## Example
+## Examples
 
 ### CURL GET/HEAD
 
@@ -267,3 +256,8 @@ curl -K file
 curl --config file
 $HOME/.curlrc # default configuration file on UNIX-like systems
 ```
+
+## See Also
+
+- [Curl GitHub source repository](https://github.com/curl/curl) _(github.com)_
+- [Curl Official Website](https://curl.se/) _(curl.se)_

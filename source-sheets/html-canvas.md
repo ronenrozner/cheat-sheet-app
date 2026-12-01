@@ -1,6 +1,6 @@
 ---
 title: HTML Canvas
-intro: This HTML  Canvas quick reference cheat sheet lists the common HTML5  Canvas design tags in readable layout.
+intro: This HTML Canvas quick reference cheat sheet lists the common HTML5  Canvas design tags in readable layout.
 tags:
   - web
 ---
