@@ -1,6 +1,6 @@
 ---
 title: Adobe XD
-intro: A visual cheat-sheet for the 97 keyboard shortcuts found in Adobe XD
+intro: Keyboard shortcuts used in Adobe XD
 tags:
   -
   -

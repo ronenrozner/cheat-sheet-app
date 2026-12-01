@@ -1,6 +1,6 @@
 ---
 title: 1Password
-intro: A cheat sheet for 1password's keyboard shortcuts in Mac, Windows, iOS, Linux.
+intro: Keyboard shortcuts used in 1Password for Mac, Windows, iOS, Linux.
 tags:
   - tools
   - password manager

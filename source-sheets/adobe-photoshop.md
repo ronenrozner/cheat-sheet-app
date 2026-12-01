@@ -1,6 +1,6 @@
 ---
 title: Adobe Photoshop
-intro: A visual cheat-sheet for the 283 keyboard shortcuts found in Adobe Photoshop
+intro: Keyboard shortcuts used in Adobe Photoshop
 tags:
   -
   -
@@ -344,11 +344,11 @@ tags:
 
 | Shortcut | Action |
 | --- | --- |
-| `Shift` `Enter`   | Apply value and keep text box active                    |
-| `Tab`             | Show/Hide all panels                                    |
-| `Shift` `Tab`     | Show/Hide all panels except the toolbox and options bar |
-| `Enter`           | Highlight options bar (select tool first)               |
-| `Shift` `Up/Down` | Increase/decrease selected values by 10                 |
+| `Shift` `Enter` | Apply value and keep text box active |
+| `Tab` | Show/Hide all panels |
+| `Shift` `Tab` | Show/Hide all panels except the toolbox and options bar |
+| `Enter` | Highlight options bar (select tool first) |
+| `Shift` `Up/Down` | Increase/decrease selected values by 10 |
 
 ### Use adjustment layers
 
@@ -364,10 +364,10 @@ tags:
 
 | Shortcut | Action |
 | --- | --- |
-| `,/.`             | Select previous/next brush size        |
-| `Shift` `,/.`     | Select first/last brush                |
-| `Caps Lock`       | Display precise cross hair for brushes |
-| `Shift` `Alt` `P` | Toggle airbrush option                 |
+| `,/.` | Select previous/next brush size |
+| `Shift` `,/.` | Select first/last brush |
+| `Caps Lock` | Display precise cross hair for brushes |
+| `Shift` `Alt` `P` | Toggle airbrush option |
 
 ### Use the Clone Source panel
 

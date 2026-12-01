@@ -1,6 +1,6 @@
 ---
 title: Adobe Lightroom CC
-intro: A visual cheat-sheet for the 251 keyboard shortcuts found in Adobe Lightroom CC
+intro: Keyboard shortcuts used in Adobe Lightroom CC
 tags:
   -
   -

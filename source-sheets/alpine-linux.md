@@ -1,6 +1,6 @@
 ---
 title: Alpine Linux
-intro: A comprehensive cheatsheet for Alpine Linux, covering package management, system administration, networking, and more.
+intro: Alpine Linux cheatsheet, covering package management, system administration, networking, and more.
   Alpine Linux is a security-oriented, lightweight Linux distribution based on musl libc and busybox.
 tags:
   - linux

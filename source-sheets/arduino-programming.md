@@ -1,6 +1,10 @@
 ---
 title: Arduino Programming
-intro: Ardunio programming cheat-sheet for I/O programming and  ardunio board programming.
+intro: Ardunio programming cheat-sheet for I/O programming and ardunio board programming.
+tags:
+- arduino
+- dev
+- IoT
 ---
 
 ## Getting Started
