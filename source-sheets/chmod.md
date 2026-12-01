@@ -242,7 +242,7 @@ find /var/www/html -type d -exec chmod 755 {} \;
 
 ```shell script
 chmod -R 644 /your_path
-find /path -type d -exec chmod 755 {} \;
+find /path -type d -exec chmod 755 {} \
 find /path -type f -exec chmod 644 {} \;
 ```
 
@@ -250,4 +250,3 @@ find /path -type f -exec chmod 644 {} \;
 
 - [Modify File Permissions with chmod](https://www.linode.com/docs/guides/modify-file-permissions-with-chmod/)
 - [Command Substitution](https://tldp.org/LDP/abs/html/commandsub.html)
- 

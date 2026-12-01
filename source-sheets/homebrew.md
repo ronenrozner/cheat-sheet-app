@@ -201,13 +201,15 @@ brew uninstall <formula>
 
 ### Cleanup
 
-Remove older versions of installed formulae.
+Remove older versions of insta
+lled formulae.
 
 ```bash
 brew cleanup
 ```
 
-Remove older versions of specified formula.
+Remove older ve
+rsions of specified formula.
 
 ```bash
 brew cleanup <formula>
@@ -218,6 +220,7 @@ Display all formula that will be removed (dry run)
 ```bash
 brew cleanup -n
 ```
+
 ## See Also
 
 - [brew.sh](https://brew.sh/) _(Official Website)_

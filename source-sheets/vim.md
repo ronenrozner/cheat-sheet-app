@@ -21,11 +21,11 @@ tags:
 
 ## Motions
 
-| Shortcut        | Description                          |
-| --------------- | ------------------------------------ |
+| Shortcut              | Description                    |
+| --------------------- | ------------------------------ |
 | `h` / `j` / `k` / `l` | Arrow keys                     |
-| `<C-u>` / `<C-d>`  | Half-page up/down                 |
-| `<C-b>` / `<C-f>`  | Page up/down                      |
+| `<C-u>` / `<C-d>`     | Half-page up/down              |
+| `<C-b>` / `<C-f>`     | Page up/down                   |
 
 ### Words
 
@@ -51,11 +51,11 @@ tags:
 
 ### Document
 
-| Shortcut | Description                    |
-| -------- | ------------------------------ |
-| `gg` / `G` | First / Last line            |
+| Shortcut    | Description                 |
+| ----------- | ----------------------------|
+| `gg` / `G`  | First / Last line           |
 | `:n` / `nG` | Go to line `n`              |
-| `{` / `}` | Next / Previous empty line    |
+| `{` / `}`   | Next / Previous empty line  |
 
 ### Window
 
@@ -78,42 +78,42 @@ tags:
 
 ## Normal Mode
 
-| Shortcut  | Description                          |
-| --------- | ------------------------------------ |
-| `r`       | Replace one character                |
-| `R`       | Enter Replace mode                   |
-| `u` / `3u` | Undo changes 1 / 3 times            |
-| `U`       | Undo changes on one line             |
-| `J`       | Join with next line                  |
-| `<C-r>` / `5<C-r>` | Redo changes 1 / 5 times    |
+| Shortcut   | Description                          |
+| ---------- | ------------------------------------ |
+| `r`        | Replace one character                |
+| `R`        | Enter Replace mode                   |
+| `u` / `3u` | Undo changes 1 / 3 times             |
+| `U`        | Undo changes on one line             |
+| `J`        | Join with next line                  |
+| `<C-r>` / `5<C-r>` | Redo changes 1 / 5 times     |
 
 ## Cut and Paste
 
-| Shortcut | Description                         |
-| -------- | ----------------------------------- |
-| `x`      | Delete character (Cut)              |
-| `p` / `P` | Paste after / before               |
-| `xp`     | Swap two characters                 |
-| `D`      | Delete to end of line (Cut)         |
-| `dw`     | Delete word (Cut)                   |
-| `dd`     | Delete line (Cut)                   |
-| `ddp`    | Swap two lines                      |
-| `yy`     | Yank line (Copy)                    |
-| `"*p` / `"+p` | Paste from system clipboard    |
-| `"*y` / `"+y` | Paste to system clipboard      |
-| `dx`     | Delete selection (Cut)              |
-| `ds`     | Replace selection                   |
-| `dy`     | Yank selection (Copy)               |
+| Shortcut  | Description                         |
+| --------- | ----------------------------------- |
+| `x`       | Delete character (Cut)              |
+| `p` / `P` | Paste after / before                |
+| `xp`      | Swap two characters                 |
+| `D`       | Delete to end of line (Cut)         |
+| `dw`      | Delete word (Cut)                   |
+| `dd`      | Delete line (Cut)                   |
+| `ddp`     | Swap two lines                      |
+| `yy`      | Yank line (Copy)                    |
+| `"*p` / `"+p` | Paste from system clipboard     |
+| `"*y` / `"+y` | Paste to system clipboard       |
+| `dx`      | Delete selection (Cut)              |
+| `ds`      | Replace selection                   |
+| `dy`      | Yank selection (Copy)               |
 
 ## Repeating
 
-| Shortcut | Description                              |
-| -------- | ---------------------------------------- |
-| `.`      | Repeat last command                      |
-| `;`      | Repeat latest `f`, `t`, `F` or `T`       |
+| Shortcut | Description                                 |
+| -------- | ------------------------------------------- |
+| `.`      | Repeat last command                         |
+| `;`      | Repeat latest `f`, `t`, `F` or `T`          |
 | `,`      | Repeat latest `f`, `t`, `F` or `T` reversed |
-| `&`      | Repeat last `:s`                         |
-| `@:`     | Repeat a command-line command            |
+| `&`      | Repeat last `:s`                            |
+| `@:`     | Repeat a command-line command               |
 
 ## Visual Mode
 
@@ -291,19 +291,19 @@ tags:
 
 ## Replace
 
-| Shortcut        | Description                          |
-| --------------- | ------------------------------------ |
-| `:s/old/new`    | Replace first                        |
-| `:s/old/new/g`  | Replace all                          |
-| `:s/\vold/new/g`| Replace all with regex               |
-| `:s/old/new/gc` | Replace all (Confirm)                |
-| `:s/old/new/i`  | Ignore case, replace first           |
-| `:2,6s/old/new/g` | Replace between lines 2-6          |
-| `:%s/old/new`   | Replace first (whole file)           |
-| `:%s/old/new/g` | Replace all (whole file)             |
-| `:%s/old/new/gc`| Replace all (Confirm)                |
-| `:%s/old/new/gi`| Replace all (ignore case)            |
-| `:%s/\vold/new/g`| Replace all with regex (whole file) |
+| Shortcut          | Description                          |
+| ----------------- | ------------------------------------ |
+| `:s/old/new`      | Replace first                        |
+| `:s/old/new/g`    | Replace all                          |
+| `:s/\vold/new/g`  | Replace all with regex               |
+| `:s/old/new/gc`   | Replace all (Confirm)                |
+| `:s/old/new/i`    | Ignore case, replace first           |
+| `:2,6s/old/new/g` | Replace between lines 2-6            |
+| `:%s/old/new`     | Replace first (whole file)           |
+| `:%s/old/new/g`   | Replace all (whole file)             |
+| `:%s/old/new/gc`  | Replace all (Confirm)                |
+| `:%s/old/new/gi`  | Replace all (ignore case)            |
+| `:%s/\vold/new/g` | Replace all with regex (whole file)  |
 
 ### Ranges
 
@@ -321,15 +321,15 @@ tags:
 
 ### Global command
 
-| Shortcut      | Description                          |
-| ------------- | ------------------------------------ |
-| `:g/foo/d`    | Delete lines containing foo          |
-| `:g!/foo/d`   | Delete lines not containing foo      |
-| `:g/^\s*$/d`  | Delete all blank lines               |
-| `:g/foo/t$`   | Copy lines containing foo to EOF     |
-| `:g/foo/m$`   | Move lines containing foo to EOF     |
-| `:g/^/m0`     | Reverse a file                       |
-| `:g/^/t.`     | Duplicate every line                 |
+| Shortcut      | Description                                        |
+| ------------- | -------------------------------------------------- |
+| `:g/foo/d`    | Delete lines containing foo                        |
+| `:g!/foo/d`   | Delete lines not containing foo                    |
+| `:g/^\s*$/d`  | Delete all blank lines                             |
+| `:g/foo/t$`   | Copy lines containing foo to EOF                   |
+| `:g/foo/m$`   | Move lines containing foo to EOF                   |
+| `:g/^/m0`     | Reverse a file                                     |
+| `:g/^/t.`     | Duplicate every line                               |
 | `:v/foo/d`    | Delete lines not containing foo (also `:g!/foo/d`) |
 
 ### Flags
@@ -343,16 +343,16 @@ tags:
 
 ### Substitute expression (magic)
 
-| Shortcut | Description                          |
-| -------- | ------------------------------------ |
-| `&` / `\0` | Replace with the whole matched     |
-| `\1...` / `\9` | Replace with group 0-9         |
-| `\u`     | Uppercase next letter                |
-| `\U`     | Uppercase following characters       |
-| `\l`     | Lowercase next letter                |
-| `\L`     | Lowercase following characters       |
-| `\e`     | End of `\u`, `\U`, `\l` and `\L`     |
-| `\E`     | End of `\u`, `\U`, `\l` and `\L`     |
+| Shortcut   | Description                          |
+| ---------- | ------------------------------------ |
+| `&` / `\0` | Replace with the whole matched       |
+| `\1...` / `\9` | Replace with group 0-9           |
+| `\u`       | Uppercase next letter                |
+| `\U`       | Uppercase following characters       |
+| `\l`       | Lowercase next letter                |
+| `\L`       | Lowercase following characters       |
+| `\e`       | End of `\u`, `\U`, `\l` and `\L`     |
+| `\E`       | End of `\u`, `\U`, `\l` and `\L`     |
 
 ## Editing
 
@@ -415,9 +415,9 @@ tags:
 
 | Shortcut | Description                              |
 | -------- | ---------------------------------------- |
-| `%`      | Nearest / matching `{[()]}`             |
-| `[(` / `[`  | Previous `(` or `{`                    |
-| `])` / `]`  | Next `)` or `}`                        |
+| `%`      | Nearest / matching `{[()]}`              |
+| `[(` / `[`  | Previous `(` or `{`                   |
+| `])` / `]`  | Next `)` or `}`                       |
 | `[m`     | Previous method start                    |
 | `[M`     | Previous method end                      |
 
@@ -432,40 +432,40 @@ tags:
 
 | Shortcut        | Description                          |
 | --------------- | ------------------------------------ |
-| `:tag Classname`| Jump to first definition            |
+| `:tag Classname`| Jump to first definition             |
 | `<C-]`          | Jump to definition                   |
-| `g]`             | See all definitions                  |
-| `<C-t>`          | Go back to last tag                  |
-| `<C-o> <C-i>`    | Back / forward                       |
-| `:tselect Classname` | Find definitions of Classname |
+| `g]`            | See all definitions                  |
+| `<C-t>`         | Go back to last tag                  |
+| `<C-o> <C-i>`   | Back / forward                       |
+| `:tselect Classname` | Find definitions of Classname   |
 | `:tjump Classname`   | Find definitions (auto-select 1st) |
 
 ## Marks
 
 | Shortcut | Description                              |
 | -------- | ---------------------------------------- |
-| `` `^ ``  | Last position of cursor in insert mode  |
-| `` `.` ``  | Last change in current buffer          |
-| `` `; ``  | Back to line where jumped from          |
-| `` `` ``   | Back to position where jumped from      |
-| `` `0 ``  | In last file edited                      |
-| `` `; ``  | Last exited current buffer               |
-| `` ` `` `` | Back to position in current buffer      |
-| `` `[ ``  | To beginning of previously changed/yanked text |
-| `` `] ``  | To end of previously changed/yanked text |
-| `` `< ``  | To beginning of last visual selection    |
-| `` `> ``  | To end of last visual selection          |
+| `` `^ `` | Last position of cursor in insert mode   |
+| `` `.` ``| Last change in current buffer            |
+| `` `; `` | Back to line where jumped from           |
+| `` `` `` | Back to position where jumped from       |
+| `` `0 `` | In last file edited                      |
+| `` `; `` | Last exited current buffer               |
+| `` ` `` `| Back to position in current buffer       |
+| `` `[ `` | To beginning of previously changed/yanked text |
+| `` `] `` | To end of previously changed/yanked text |
+| `` `< `` | To beginning of last visual selection    |
+| `` `> `` | To end of last visual selection          |
 | `ma`     | Mark this cursor position as `a`         |
-| `` `a ``  | Jump to the cursor position `a`         |
-| `` 'a ``  | Jump to the beginning of line of mark `a` |
+| `` `a `` | Jump to the cursor position `a`          |
+| `` 'a `` | Jump to the beginning of line of mark `a` |
 | `d'a`    | Delete from current line to line of mark `a` |
-| `` d`a `` | Delete from current position to mark `a` |
+| `` d`a ``| Delete from current position to mark `a` |
 | `c'a`    | Change text from current line to line of `a` |
-| `` y`a `` | Yank text from current position to mark `a` |
+| `` y`a ``| Yank text from current position to mark `a` |
 | `:marks` | List all current marks                   |
-| `:delm a`    | Delete mark `a`                        |
-| `:delm a-d`  | Delete marks a, b, c, d               |
-| `:delm abc`  | Delete marks a, b, c                  |
+| `:delm a`   | Delete mark `a`                       |
+| `:delm a-d` | Delete marks a, b, c, d               |
+| `:delm abc` | Delete marks a, b, c                  |
 
 ## Misc command-lines
 

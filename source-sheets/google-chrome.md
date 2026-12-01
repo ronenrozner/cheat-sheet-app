@@ -2,8 +2,6 @@
 title: Google Chrome
 intro: A visual cheat-sheet for the 65 keyboard shortcuts found in Google Chrome
 tags:
-  - 
-  - 
 ---
 
 ## Keyboard Shortcuts
@@ -60,9 +58,9 @@ tags:
 | `(type)` `Tab`   | Search using a different search engine                            |
 | `Ctrl` `Enter`   | Add `www.` and `.com` to a site name, and open in the current tab |
 | `Alt` `Enter`    | Open a new tab and perform a Google search                        |
-| `Ctrl` `L`       | Jump to the address bar                                        |
-| `Ctrl` `K`       | Search from anywhere on the page                              |
-| `Shift` `Delete` | Remove predictions from your address bar                      |
+| `Ctrl` `L`       | Jump to the address bar                                           |
+| `Ctrl` `K`       | Search from anywhere on the page                                  |
+| `Shift` `Delete` | Remove predictions from your address bar                          |
 
 ### Webpage shortcuts
 

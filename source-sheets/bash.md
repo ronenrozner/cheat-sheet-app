@@ -1,8 +1,10 @@
 ---
 title: Bash
 intro: Common Bash command-line shortcuts and built-in patterns.
-tags: [shell, terminal, linux]
-categories: [Keyboard Shortcuts]
+tags:
+- shell
+- terminal
+- linux
 ---
 
 ## Navigation & History

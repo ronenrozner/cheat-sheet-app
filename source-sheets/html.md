@@ -282,15 +282,6 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 </audio>
 ```
 
-
-### HTML5 Ruby
-
-```html
-<ruby>
-  汉 <rp>(</rp><rt>hàn</rt><rp>)</rp> 字 <rp>(</rp><rt>zì</rt><rp>)</rp>
-</ruby>
-```
-
 ### HTML5 kdi
 
 ```html
@@ -429,11 +420,9 @@ See: [The Description List element](https://developer.mozilla.org/en-US/docs/Web
   <input type="submit" value="Login" />
   <br />
   <input type="checkbox" id="ck" name="ck" />
-  <label for="ck">Remember me</label>
+  <label for="ck"ber me</label>
 </form>
 ```
-
-The HTML `<form>` element is used to collect and send information to an external source.
 
 ### Form Attribute
 
@@ -441,10 +430,12 @@ The HTML `<form>` element is used to collect and send information to an external
 | ---------- | ---------------------------------------- |
 | `name`     | Name of form for scripting               |
 | `action`   | URL of form script                       |
-| `method`   | HTTP method, `POST` / `GET` _(default)_        |
-| `enctype`  | Media type, See [enctype](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/enctype)  |
+| `method`   | HTTP method, `POST` / `GET` _(default)_  |
+| `enctype`  | Media type                               |
 | `onsubmit` | Runs when the form was submit            |
 | `onreset`  | Runs when the form was reset             |
+
+See: [enctype](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/enctype)
 
 ### Label tags
 
@@ -599,17 +590,17 @@ Also see:
 ### Input types
 
 |                   |                            |
-| ----------------- | ---------------------------|
-| `type="checkbox"` | Checkbox |
-| `type="radio"`    | Radio button |
-| `type="file"`     | File browser and selector   |
-| `type="hidden"`   | Hidden text   |
-| `type="text"`     | Text input     |
-| `type="password"` | Password input |
-| `type="image"`    | Image |
-| `type="reset"`    | Reset button |
-| `type="button"`   | Button |
-| `type="submit"`   | Submit button  |
+| ----------------- | -------------------------- |
+| `type="checkbox"` | Checkbox                   |
+| `type="radio"`    | Radio button               |
+| `type="file"`     | File browser and selector  |
+| `type="hidden"`   | Hidden text                |
+| `type="text"`     | Text input                 |
+| `type="password"` | Password input             |
+| `type="image"`    | Image                      |
+| `type="reset"`    | Reset button               |
+| `type="button"`   | Button                     |
+| `type="submit"`   | Submit button              |
 
 #### New Input Types in HTML5
 

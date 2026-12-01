@@ -83,7 +83,7 @@ variable "egress_dsg" {
 
 ### Loops
 
-count, for_each, [for( o in var.list: o.id])
+`count, for_each, [for( o in var.list: o.id])`
 
 ```syntax
 # creating multiple EC2 instances using count
