@@ -9,7 +9,7 @@ tags:
 
 ### People
 
-| - | - |
+| | |
 | --- | --- |
 | :smile: | `:smile:` |
 | :laughing: | `:laughing:` |
@@ -191,7 +191,7 @@ tags:
 
 ### Symbols
 
-| - | - |
+| | |
 | --- | --- |
 | :one: | `:one:` |
 | :two: | `:two:` |
@@ -387,7 +387,7 @@ tags:
 
 ### Objects
 
-| - | - |
+| | |
 | --- | --- |
 | :bamboo: | `:bamboo:` |
 | :gift_heart: | `:gift_heart:` |
@@ -652,7 +652,7 @@ tags:
 
 ### Places
 
-| - | - |
+| | |
 | --- | --- |
 | :house: | `:house:` |
 | :house_with_garden: | `:house_with_garden:` |
@@ -763,7 +763,7 @@ tags:
 
 ### Nature
 
-| - | - |
+| | |
 | --- | --- |
 | :sunny: | `:sunny:` |
 | :umbrella: | `:umbrella:` |
