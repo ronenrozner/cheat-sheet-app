@@ -1,474 +1,380 @@
 ---
 title: Emacs
-intro: |
-  [Emacs](https://www.gnu.org/software/emacs) is the extensible, customizable, self-documenting real time display text editor.
-  This reference was made for Emacs 27.
+intro: Keyboard shortcuts used in Emacs, the extensible, customizable, self-documenting real time display text editor.
 tags:
   - editor
   - text
-  - shortcut
 ---
 
-## Getting started
+## Emacs Keyboard Shortcuts
 
-### Starting Emacs
+### Files and buffers
 
-To enter Emacs, just type its name:
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, Ctrl + F` | Open a file | Prompts for a name in the minibuffer and shows the file in a buffer, which is called visiting it. |
+| `Ctrl + X, Ctrl + S` | Save the buffer | Writes the current buffer to the file it is visiting. |
+| `Ctrl + X, S` | Save all modified buffers | Asks, buffer by buffer, whether to write each one that has unsaved changes. |
+| `Ctrl + X, I` | Insert a file | Copies another file's text into the current buffer at the cursor, without visiting that file. |
+| `Ctrl + X, Ctrl + V` | Visit a different file | Kills the current buffer and opens the file you name in its place, for when the wrong one was opened. |
+| `Ctrl + X, Ctrl + W` | Save as another file | Prompts for a file name, writes the buffer there and visits that file from then on. |
+| `Ctrl + X, Ctrl + Q` | Toggle read-only | Switches the current buffer between read-only and writable. |
+| `Ctrl + X, B` | Switch to another buffer | Prompts for a buffer name with completion; an unused name creates a new empty buffer. |
+| `Ctrl + X, Ctrl + B` | List buffers | Opens a window listing every buffer with its size, mode and visited file. |
+| `Ctrl + X, K` | Kill a buffer | Prompts for the buffer to close, defaulting to the current one, and asks first if it has unsaved changes. |
+| `Ctrl + Z` | Minimize or suspend Emacs | Minimizes the frame on a graphical display; in a text terminal it suspends the program and returns to the shell. |
+| `Ctrl + X, Ctrl + C` | Quit Emacs | Offers to save each modified file buffer first, then ends the session. |
 
-```shell
-emacs
-```
+### Getting help
 
----
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + H / F1` | Open the help system | A prefix key: the character typed next chooses what kind of help to show. |
+| `Ctrl + H, T` | Start the tutorial | Opens the interactive lesson the card recommends to first-time users. |
+| `Ctrl + X, 1` | Close the help window | Makes the window you are editing fill the frame again; the same command as in Multiple windows. |
+| `Ctrl + Alt + V` | Scroll the help window | Scrolls the other window, so help text can be read without leaving the buffer being edited. |
+| `Ctrl + H, A` | Search commands by keyword | Lists every command whose name matches the word or regexp you type. |
+| `Ctrl + H, K` | Describe a key | Press any key sequence afterwards to read the documentation of the command bound to it. |
+| `Ctrl + H, F` | Describe a function | Prompts for a function or command name and shows its documentation in a help window. |
+| `Ctrl + H, M` | Describe current modes | Documents the major mode and the active minor modes, including their special key bindings. |
 
-| -           | -                      |
-| ----------- | :--------------------- |
-| `C-z`       | Suspend Emacs          |
-| `C-x` `C-c` | Exit Emacs permanently |
+### Error recovery
 
-### Global Description
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + G` | Cancel a command | Stops a running command, or discards a half-typed key sequence or numeric argument. |
+| `Alt + X, recover-session` | Recover a crashed session | Lists interrupted sessions and restores their files from the auto-save data. |
+| `Ctrl + X, U / Ctrl + _ / Ctrl + /` | Undo last change | Repeat it to step further back through earlier changes in the buffer. |
+| `Alt + X, revert-buffer` | Revert buffer to file | Rereads the visited file from disk and discards unsaved edits, after asking for confirmation. |
+| `Ctrl + L` | Redraw the display | The same key that recenters the line; it also repaints the display when stray output has corrupted it. |
 
-| -         | -                                           |
-| --------- | :------------------------------------------ |
-| `C-<key>` | Means hold the control, and press `<key>`   |
-| `M-<key>` | Means press the Esc once, and press `<key>` |
+### Incremental search
 
-NOTICE: This cheatsheet follows the above rules.
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + S` | Search forward | Finds matches as you type; press it again to jump to the next match. |
+| `Ctrl + R` | Search backward | Looks toward the start of the buffer as you type; press again for the previous match. |
+| `Ctrl + Alt + S` | Regexp search forward | Reads the typed text as a regular expression instead of literal characters. |
+| `Ctrl + Alt + R` | Regexp search backward | Incremental regular-expression search toward the beginning of the buffer. |
+| `Alt + P` | Previous search string | During a search, recalls an earlier entry from the search ring. |
+| `Alt + N` | Next search string | During a search, moves forward again through the search ring. |
+| `Enter` | End the search | Leaves the cursor at the match that was found. |
+| `Backspace` | Undo last search character | Removes the most recently typed character and returns to the earlier match. |
+| `Ctrl + G` | Abort the search | Returns to where the search began; while a search is failing, it first removes only the unmatched characters. |
 
 ### Motion
 
-| Backward  | Forward   | Entity to move over            |
-| --------- | --------- | :----------------------------- |
-| `C-b`     | `C-f`     | Haracter                       |
-| `M-b`     | `M-f`     | Word                           |
-| `C-p`     | `C-n`     | Line                           |
-| `C-a`     | `C-e`     | Line beginning _(or end)_      |
-| `M-a`     | `M-e`     | Sentence                       |
-| `M-{`     | `M-}`     | Paragraph                      |
-| `C-x` `[` | `C-x` `]` | Page                           |
-| `C-M-b`   | `C-M-f`   | Sexp                           |
-| `C-M-a`   | `C-M-e`   | Function                       |
-| `M-<`     | `M->`     | Buffer beginning _(or end)_    |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + B` | Back one character | The Left arrow key behaves the same, except in right-to-left paragraphs. |
+| `Ctrl + F` | Forward one character | The Right arrow key behaves the same, except in right-to-left paragraphs. |
+| `Alt + B` | Back one word | Moves to the start of the word before the cursor. |
+| `Alt + F` | Forward one word | Moves to the end of the current or next word. |
+| `Ctrl + P` | Previous line | Moves up one screen line, keeping the column where possible, as the Up arrow does. |
+| `Ctrl + N` | Next line | Moves down one screen line, keeping the column where possible, as the Down arrow does. |
+| `Ctrl + A` | Go to line start | The Home key runs the same command. |
+| `Ctrl + E` | Go to line end | The End key runs the same command. |
+| `Alt + A` | Back one sentence | Moves to the start of the current sentence, or of the one before if already there. |
+| `Alt + E` | Forward one sentence | Moves to the end of the current sentence. |
+| `Alt + {` | Back one paragraph | Moves to the beginning of the current or preceding paragraph. |
+| `Alt + }` | Forward one paragraph | Moves to the end of the current or following paragraph. |
+| `Ctrl + X, [` | Back one page | Moves to the preceding page boundary, which is a formfeed character in the text. |
+| `Ctrl + X, ]` | Forward one page | Moves to the next formfeed character, the page separator. |
+| `Ctrl + Alt + B` | Back over an expression | Moves backward across one balanced expression, such as a parenthesized group, string or symbol. |
+| `Ctrl + Alt + F` | Forward over an expression | Moves forward across one balanced expression; what counts depends on the major mode's syntax. |
+| `Ctrl + Alt + A` | Go to function start | Moves to the beginning of the current or preceding function definition. |
+| `Ctrl + Alt + E` | Go to function end | Moves to the end of the current or following function definition. |
+| `Alt + <` | Go to buffer start | Sets the mark at the old position first, so you can jump back. |
+| `Alt + >` | Go to buffer end | Leaves the mark at the old position before moving to the last character. |
+| `Ctrl + V` | Scroll forward one screen | Shows the next windowful of text, keeping a couple of lines for continuity. |
+| `Alt + V` | Scroll back one screen | Shows the windowful of text before the one displayed. |
+| `Ctrl + X, <` | Scroll text left | Moves the text in the window leftward, revealing columns further to the right. |
+| `Ctrl + X, >` | Scroll text right | Moves the text in the window rightward, back toward the first column. |
+| `Ctrl + L` | Recenter the current line | Scrolls the window so the line is centered; pressing again moves it to the top, then the bottom. |
+| `Alt + G, G` | Go to line number | Prompts for a line number and moves to the start of that line. |
+| `Alt + G, C` | Go to character position | Prompts for a number and moves to that position, counted from the buffer's start. |
+| `Alt + M` | Go to first non-blank character | Moves to the first character on the line that is not a space or tab. |
 
-### Case Change
+### Killing and deleting
 
-| -           | -                |
-| ----------- | :--------------- |
-| `M-u`       | Uppercase word   |
-| `M-l`       | Lowercase word   |
-| `M-c`       | Capitalize word  |
-| `C-x` `C-u` | Uppercase region |
-| `C-x` `C-l` | Lowercase region |
-
-### Files
-
-| -           | -                                                |
-| ----------- | :----------------------------------------------- |
-| `C-x` `C-f` | Read a file into Emacs                           |
-| `C-x` `C-s` | Save a file back to disk                         |
-| `C-x` `s`   | Save all files                                   |
-| `C-x` `i`   | Insert contents of another file into this buffer |
-| `C-x` `C-v` | Replace this file with your file                 |
-| `C-x` `C-w` | Write buffer to a specified file                 |
-| `C-x` `C-q` | Toggle read-only status of buffer                |
-
-### Error Recovery
-
-| -                           | -                                          |
-| --------------------------- | :----------------------------------------- |
-| `C-g`                       | Abort partially typed or executing command |
-| `M-x` recover-session       | Recover files lost by a system crash       |
-| `C-x` `u` `C-_` `C-/`       | Undo an unwanted change                    |
-| `M-x` revert-buffer         | Restore a buffer to its original contents  |
-| `C-l`                       | Redraw garbaged screen                     |
-
-### Transposing
-
-| -           | -                    |
-| ----------- | :------------------- |
-| `C-t`       | Transpose characters |
-| `M-t`       | Transpose words      |
-| `C-x` `C-t` | Transpose lines      |
-| `C-M-t`     | Transpose sexps      |
-
-#### Scroll
-
-| -         | -                                              |
-| --------- | :--------------------------------------------- |
-| `C-v`     | Scroll to next screen                          |
-| `M-v`     | Scroll to previous screen                      |
-| `C-x` `<` | Scroll left                                    |
-| `C-x` `>` | Scroll right                                   |
-| `C-l`     | Scroll current line to center, top, bottom     |
-
-#### Goto
-
-| -         | -                   |
-| --------- | :------------------ |
-| `M-g` `g` | Goto line           |
-| `M-g` `c` | Goto char           |
-| `M-m`     | Back to indentation |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Backspace` | Delete previous character | Deleted text is not saved in the kill ring, so it cannot be yanked back. |
+| `Ctrl + D` | Delete next character | Removes the character under the cursor without saving it to the kill ring. |
+| `Alt + Backspace` | Kill word backward | Kills from the cursor back to the start of the word. |
+| `Alt + D` | Kill word forward | Kills from the cursor to the end of the word. |
+| `Alt + 0, Ctrl + K` | Kill to line start | The zero argument makes the line-kill command remove the text before the cursor instead. |
+| `Ctrl + K` | Kill to line end | On an empty line or at a line's end it removes the line break instead. |
+| `Ctrl + X, Backspace` | Kill sentence backward | Kills back to the beginning of the sentence. |
+| `Alt + K` | Kill sentence forward | Kills from the cursor through the end of the sentence. |
+| `Alt + -, Ctrl + Alt + K` | Kill expression backward | A negative argument reverses the expression-kill command, so it removes the balanced expression before the cursor. |
+| `Ctrl + Alt + K` | Kill expression forward | Kills the balanced expression that follows the cursor. |
+| `Ctrl + W` | Kill region | Cuts the text between the mark and the cursor and saves it in the kill ring. |
+| `Alt + W` | Copy region | Saves the region in the kill ring without removing it from the buffer. |
+| `Alt + Z` | Zap to character | Type a character next: everything up to and including where it appears again is killed. |
+| `Ctrl + Y` | Yank last kill | Pastes the most recently killed or copied text at the cursor. |
+| `Alt + Y` | Yank earlier kill | Right after a yank, swaps the pasted text for the entry before it in the kill ring. |
 
 ### Marking
 
-| -                 | -                       |
-| ----------------- | :---------------------- |
-| `C-@`     `C-SPC` | Uet mark here           |
-| `C-x` `C-x`       | Exchange point and mark |
-| `M-@`             | Set mark arg words away |
-| `M-h`             | Mark paragraph          |
-| `C-x` `C-p`       | Mark page               |
-| `C-M-@`           | Mark sexp               |
-| `C-M-h`           | Mark function           |
-| `C-x` `h`         | Mark entire buffer      |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + @ / Ctrl + Space` | Set the mark | Starts a region at the cursor; moving the cursor then extends the selection. |
+| `Ctrl + X, Ctrl + X` | Swap point and mark | Jumps to the other end of the region and reactivates it. |
+| `Alt + @` | Mark next word | Puts the mark at the end of the next word without moving the cursor; an argument sets the word count. |
+| `Alt + H` | Mark paragraph | Selects the paragraph around or after the cursor, with the cursor at its beginning. |
+| `Ctrl + X, Ctrl + P` | Mark page | Selects the current page, the text between two formfeed characters. |
+| `Ctrl + Alt + @` | Mark expression | Sets the mark after the next balanced expression and leaves the cursor in place. |
+| `Ctrl + Alt + H` | Mark function | Selects the whole function definition around the cursor. |
+| `Ctrl + X, H` | Select entire buffer | Puts the cursor at the beginning and the mark at the end of the buffer. |
 
-### Killing and Deleting
+### Query replace
 
-| Backward      | Forward | Entity to kill           |
-| ------------- | ------- | :----------------------- |
-| `DEL`         | `C-d`   | Character _(delete)_     |
-| `M-DEL`       | `M-d`   | Word                     |
-| `M-0` `C-k`   | `C-k`   | Line  _(to end of)_      |
-| `C-x` `DEL`   | `M-k`   | Sentence                 |
-| `M--` `C-M-k` | `C-M-k` | Sexp                     |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + %` | Query replace | Prompts for the text to find and its replacement, then asks at each match. |
+| `Alt + X, query-replace-regexp` | Query replace with regexp | Asks the same questions, but the search text is a regular expression. |
+| `Space / Y` | Replace and continue | Answer at a match: accepts the replacement and moves to the next match. |
+| `,` | Replace and stay | Makes the replacement but stays on it so the result can be checked. |
+| `Backspace / N` | Skip this match | Leaves the match unchanged and moves to the next one. |
+| `!` | Replace all remaining | Changes every later match without asking again. |
+| `^` | Go back one match | Returns to the match before this one, in case it was answered wrongly. |
+| `Enter` | Stop replacing | Ends the command and leaves the remaining matches as they are. |
+| `Ctrl + R` | Enter a recursive edit | Pauses the questions so you can edit the text around the match by hand. |
+| `Ctrl + Alt + C` | Exit the recursive edit | Returns to the interrupted command, such as the next replacement question. |
 
-#### Killing
+### Multiple windows
 
-| -          | -                                    |
-| ---------- | :----------------------------------- |
-| `C-W`      | Kill region C-w                      |
-| `M-w`      | Copy region to kill ring             |
-| `M-z` char | Kill through next occurrence of char |
-| `C-y`      | Yank back last thing killed          |
-| `M-y`      | Replace last yank with previous kill |
-
-### Getting Help
-
-| -         | -                                        |
-| --------- | :--------------------------------------- |
-| `C-x` `1` | Remove help window                       |
-| `C-M-v`   | Scroll help window                       |
-| `C-h` `a` | Apropos: show commands matching a string |
-| `C-h` `k` | Describe the function a key runs         |
-| `C-h` `f` | Describe a function                      |
-| `C-h` `m` | Get mode-specific information            |
-
-The help system is simple. Type `C-h` (or `F1`) and follow the directions. If you are a first-time user, type `C-h` `t`
-for a tutorial.
-
-### Multiple Windows
-
-When two commands are shown, the second is a similar command for a frame instead of a window.
-
-| -               | -               | -                                   |
-| --------------- | --------------- | :---------------------------------- |
-| `C-x` `5` `1`   | `C-x` `1`       | Delete all other windows            |
-| `C-x` `5` `2`   | `C-x` `2`       | Split window, above and below       |
-| `C-x` `5` `0`   | `C-x` `0`       | Delete this window                  |
-| `C-x` `3`       |                 | Split window, side by side          |
-| `C-M-v`         |                 | Scroll other window                 |
-| `C-x` `5` `o`   | `C-x` `o`       | Switch cursor to another window     |
-| `C-x` `5` `b`   | `C-x` `4` `b`   | Select buffer in other window       |
-| `C-x` `5` `C-o` | `C-x` `4` `C-o` | Display buffer in other window      |
-| `C-x` `5` `f`   | `C-x` `4` `f`   | Find file in other window           |
-| `C-x` `5` `r`   | `C-x` `4` `r`   | Find file read-only in other window |
-| `C-x` `5` `d`   | `C-x` `4` `d`   | Run Dired in other window           |
-| `C-x` `5` `.`   | `C-x` `4` `.`   | Find tag in other window            |
-| `C-x` `^`       |                 | Grow window taller                  |
-| `C-x` `{`       |                 | Shrink window narrower              |
-| `C-x` `}`       |                 | Grow window wider                   |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, 1` | Delete other windows | Makes the selected window fill the whole frame. |
+| `Ctrl + X, 5, 1` | Delete other frames | Closes every frame on the terminal except the selected one. |
+| `Ctrl + X, 2` | Split window below | Divides the selected window into two, one above the other, both showing the same buffer. |
+| `Ctrl + X, 5, 2` | Create a new frame | Opens another frame, the frame-level counterpart of splitting a window. |
+| `Ctrl + X, 0` | Delete this window | Closes the selected window; its buffer stays open and its space goes to neighbouring windows. |
+| `Ctrl + X, 5, 0` | Delete this frame | Closes the selected frame, which fails with an error when it is the only one. |
+| `Ctrl + X, 3` | Split window right | Divides the selected window into two placed left and right. |
+| `Ctrl + Alt + V` | Scroll the other window | Scrolls the next window forward without selecting it. |
+| `Ctrl + X, O` | Switch to another window | Moves the cursor to the next window in cyclic order. |
+| `Ctrl + X, 5, O` | Switch to another frame | Selects the next frame and raises it. |
+| `Ctrl + X, 4, B` | Switch buffer in other window | Prompts for a buffer and shows it in another window, which becomes selected. |
+| `Ctrl + X, 5, B` | Switch buffer in other frame | Prompts for a buffer and selects it in a different frame. |
+| `Ctrl + X, 4, Ctrl + O` | Show buffer in other window | Displays the chosen buffer in another window but keeps the current window selected. |
+| `Ctrl + X, 5, Ctrl + O` | Show buffer in other frame | Displays the chosen buffer in another frame without switching to it. |
+| `Ctrl + X, 4, F` | Open file in other window | Prompts for a file name and visits it in another window. |
+| `Ctrl + X, 5, F` | Open file in other frame | Prompts for a file name and visits it in a different frame. |
+| `Ctrl + X, 4, R` | Open file read-only, other window | Visits the named file in another window with editing switched off. |
+| `Ctrl + X, 5, R` | Open file read-only, other frame | Visits the named file in a different frame with editing switched off. |
+| `Ctrl + X, 4, D` | Open Dired in other window | Prompts for a directory and lists it with the Dired file manager in another window. |
+| `Ctrl + X, 5, D` | Open Dired in other frame | Prompts for a directory and lists it with Dired in a different frame. |
+| `Ctrl + X, 4, .` | Find definition in other window | Looks up the identifier at the cursor and shows where it is defined in another window. |
+| `Ctrl + X, 5, .` | Find definition in other frame | Looks up the identifier at the cursor and shows its definition in a different frame. |
+| `Ctrl + X, ^` | Make window taller | Adds one line to the selected window's height; a numeric argument gives the line count. |
+| `Ctrl + X, {` | Make window narrower | Takes one column from the selected window's width. |
+| `Ctrl + X, }` | Make window wider | Adds one column to the selected window's width. |
 
 ### Formatting
 
-| -           | -                                        |
-| ----------- | :--------------------------------------- |
-| `TAB`       | Indent current line (mode-dependent)     |
-| `C-M-\`     | Indent region (mode-dependent)           |
-| `C-M-q`     | Indent sexp (mode-dependent)             |
-| `C-x` `TAB` | Indent region rigidly arg columns        |
-| `M-;`       | Indent for comment                       |
-| `C-o`       | Insert newline after point               |
-| `C-M-o`     | Move rest of line vertically down        |
-| `C-x` `C-o` | Delete blank lines around point          |
-| `M-^`       | Join line with previous (with arg, next) |
-| `M-\`       | Delete all white space around point      |
-| `M-SPC`     | Put exactly one space at point           |
-| `M-q`       | Fill paragraph                           |
-| `C-x` `f`   | Set fill column to arg                   |
-| `C-x` `.`   | Set prefix each line starts with         |
-| `M-o`       | Set face                                 |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Tab` | Indent current line | Indents according to the major mode, for example to the right depth in program code. |
+| `Ctrl + Alt + \` | Indent region | Re-indents every line of the region as Tab would. |
+| `Ctrl + Alt + Q` | Indent expression | Re-indents all lines inside the balanced expression that starts at the cursor. |
+| `Ctrl + X, Tab` | Indent region rigidly | Shifts the region's lines sideways as a block; without an argument, Left and Right then adjust it. |
+| `Alt + ;` | Insert or align comment | Adds a comment at the comment column or realigns an existing one; with an active region it comments or uncomments the region. |
+| `Ctrl + O` | Open a new line | Inserts a line break after the cursor, which stays where it is. |
+| `Ctrl + Alt + O` | Split line vertically | Moves the text after the cursor to a new line, indented to the same column. |
+| `Ctrl + X, Ctrl + O` | Delete blank lines | Reduces a run of blank lines to one; on a single blank line it removes that line. |
+| `Alt + ^` | Join with previous line | Merges the line into the one above, leaving one space; with an argument it joins the following line. |
+| `Alt + \` | Delete horizontal space | Removes all spaces and tabs on both sides of the cursor. |
+| `Alt + Space` | Collapse spaces to one | Leaves a single space at the cursor; repeated presses delete all spacing, then restore the original. |
+| `Alt + Q` | Fill paragraph | Rewraps the paragraph's lines to fit within the fill column. |
+| `Ctrl + X, F` | Set fill column | Uses the numeric argument as the new line width for filling. |
+| `Ctrl + X, .` | Set fill prefix | Takes the text from the line's start up to the cursor as the prefix for filled lines. |
 
-### Info
+### Changing case and transposing
 
-| -         | -                                           |
-| --------- | :------------------------------------------ |
-| `C-h` `i` | Enter the Info documentation reader         |
-| `C-h` `S` | Find specified function or variable in Info |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + U` | Uppercase word | Converts from the cursor to the end of the word and moves past it. |
+| `Alt + L` | Lowercase word | Converts the rest of the word to lower case and moves past it. |
+| `Alt + C` | Capitalize word | Makes the first letter of the following word upper case and the rest lower case. |
+| `Ctrl + X, Ctrl + U` | Uppercase region | Disabled by default: the first use asks for confirmation and offers to enable it. |
+| `Ctrl + X, Ctrl + L` | Lowercase region | Converts the text between cursor and mark; like its uppercase twin it asks before first use. |
+| `Ctrl + T` | Transpose characters | Swaps the character before the cursor with the one under it; at a line's end, the last two. |
+| `Alt + T` | Transpose words | Swaps the word before the cursor with the word after it, leaving punctuation between them in place. |
+| `Ctrl + X, Ctrl + T` | Transpose lines | Swaps the current line with the one above it. |
+| `Ctrl + Alt + T` | Transpose expressions | Swaps the balanced expressions before and after the cursor. |
 
-#### Moving within a node
+### The minibuffer
 
-| -     | -                 |
-| ----- | :---------------- |
-| `SPC` | Scroll forward    |
-| `DEL` | Scroll reverse    |
-| `b`   | Beginning of node |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Tab` | Complete input | Fills in as much of the name as the matching candidates share. |
+| `Space` | Complete one word | Completes only up to the next hyphen or space; not available when reading file names. |
+| `Enter` | Submit the input | Sends the minibuffer text to the command, completing it first where a full match is required. |
+| `?` | List completions | Opens a window showing every candidate that matches the text typed so far. |
+| `Alt + P` | Previous history entry | Brings back an earlier input of the same kind into the minibuffer. |
+| `Alt + N` | Next history entry | Moves to a later input; past the newest entry it offers the command's default values. |
+| `Alt + R` | Search history backward | Prompts for a regexp and recalls the nearest earlier entry that matches it. |
+| `Alt + S` | Search history forward | Prompts for a regexp and recalls the next later entry that matches it. |
+| `Ctrl + G` | Cancel the minibuffer | Leaves the prompt and abandons the command that was asking for input. |
+| `Ctrl + X, Esc, Esc` | Repeat last minibuffer command | Shows the earlier command as Lisp text to edit, then runs it again on Enter. |
+| `F10` | Open the menu bar | Gives keyboard access to the menus; the card points it out for text terminals. |
 
-#### Moving between nodes
+### Spell check
 
-| -   | -                                      |
-| --- | :------------------------------------- |
-| `n` | Next node                              |
-| `p` | Previous node                          |
-| `u` | Move up                                |
-| `m` | Select menu item by name               |
-| `n` | Select nth menu item by number (1–9)   |
-| `f` | Follow cross reference (return with l) |
-| `l` | Return to last node you saw            |
-| `d` | Return to directory node               |
-| `t` | Go to top node of Info file            |
-| `g` | Go to any node by name                 |
-
-#### Other
-
-| -   | -                                |
-| --- | :------------------------------- |
-| `h` | Run Info tutorial                |
-| `i` | Look up a subject in the indices |
-| `s` | Search nodes for regexp          |
-| `q` | Quit Info                        |
-
-### Minibuffer
-
-The following keys are defined in the minibuffer.
-
-| -     | -                                       |
-| ----- | :-------------------------------------- |
-| `TAB` | Complete as much as possible            |
-| `SPC` | Complete up to one word                 |
-| `RET` | Complete and execute                    |
-| `?`   | Show possible completions               |
-| `M-p` | Fetch previous minibuffer input         |
-| `M-n` | Fetch later minibuffer input or default |
-| `M-r` | Regexp search backward through history  |
-| `M-s` | Regexp search forward through history   |
-| `C-g` | Abort command                           |
-
-Type `C-x` `ESC` `ESC` to edit and repeat the last command that used the minibuffer. Type `F10` to activate menu bar
-items on text terminals.
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + $` | Check word spelling | Offers corrections when the word at the cursor is misspelled; with an active region it checks every word there. |
+| `Alt + X, ispell-region` | Check region spelling | Steps through each misspelled word between cursor and mark. |
+| `Alt + X, ispell-buffer` | Check buffer spelling | Runs the checker from the start of the buffer to its end. |
+| `Alt + X, flyspell-mode` | Toggle Flyspell mode | Highlights misspelled words while you type, without interrupting the typing. |
 
 ### Tags
 
-| -                        | -                                          |
-| ------------------------ | :----------------------------------------- |
-| `M-.`                    | Find a tag (a definition)                  |
-| `C-u` `M-.`              | Find next occurrence of tag                |
-| `M-x` visit-tags-table   | Specify a new tags file                    |
-| `M-x` tags-search        | Regexp search on all files in tags table   |
-| `M-x` tags-query-replace | Run query-replace on all the files         |
-| `M-,`                    | Continue last tags search or query-replace |
-
-### Rectangles
-
-| -             | -                                   |
-| ------------- | :---------------------------------- |
-| `C-x` `r` `r` | Copy rectangle to register          |
-| `C-x` `r` `k` | Kill rectangle                      |
-| `C-x` `r` `y` | Yank rectangle                      |
-| `C-x` `r` `o` | Open rectangle, shifting text right |
-| `C-x` `r` `c` | Blank out rectangle                 |
-| `C-x` `r` `t` | Prefix each line with a string      |
-
-### Keyboard Macros
-
-| -                         | -                                   |
-| ------------------------- | :---------------------------------- |
-| `C-x` `(`                 | Start defining a keyboard macro     |
-| `C-x` `)`                 | End keyboard macro definition       |
-| `C-x` `e`                 | Execute last-defined keyboard macro |
-| `C-u` `C-x` `(`           | Append to last keyboard macro       |
-| `M-x` name-last-kbd-macro | Name last keyboard macro            |
-| `M-x` insert-kbd-macro    | Insert Lisp definition in buffer    |
-
-### Buffers
-
-| -           | -                     |
-| ----------- | :-------------------- |
-| `C-x` `b`   | Select another buffer |
-| `C-x` `C-b` | List all buffers      |
-| `C-x` `k`   | Kill a buffer         |
-
-## Emacs Search
-
-### Regex (common)
-
-| -             | -                                            |
-| ------------- | :------------------------------------------- |
-| `.` `(dot)`   | Any single character except a newline        |
-| `*`           | Zero or more repeats                         |
-| `+`           | One or more repeats                          |
-| `?`           | Zero or one repeat                           |
-| `\`           | Quote special characters                     |
-| `\c`          | Quote regular expression special character c |
-| `\|`          | Alternative (“or”)                           |
-| `\(...\)`     | Grouping                                     |
-| `\(:?...\)`   | Shy grouping                                 |
-| `\(:NUM...\)` | Explicit numbered grouping                   |
-| `\n`          | Same text as nth group                       |
-| `\b`          | At word break                                |
-| `\B`          | Not at word break                            |
-
-### Regex (entry)
-
-| Start | End   | Entity |
-| ----- | ----- | :----- |
-| `^`   | `$`   | Line   |
-| `\<`  | `\>`  | Word   |
-| `\_<` | `\_>` | Symbol |
-| `\‘`  | `\’`  | Buffer |
-
-### Regex (conflict)
-
-| These   | Others   | class                     |
-| ------- | -------- | :------------------------ |
-| `[...]` | `[^...]` | Explicit set              |
-| `\w`    | `\W`     | Word-syntax character     |
-| `\sc`   | `\Sc`    | Character with syntax c   |
-| `\cc`   | `\Cc`    | Character with category c |
-
-### Incremental Search
-
-| -       | -                                 |
-| ------- | :-------------------------------- |
-| `C-s`   | Search forward                    |
-| `C-r`   | Search backward                   |
-| `C-M-s` | Regular expression search         |
-| `C-M-r` | Reverse regular expression search |
-| `M-p`   | Select previous search string     |
-| `M-n`   | Select next later search string   |
-| `RET`   | Exit incremental search           |
-| `DEL`   | Undo effect of last character     |
-| `C-g`   | Abort current search              |
-
-Use `C-s` or `C-r` again to repeat the search in either direction. If Emacs is still searching, `C-g` cancels only the
-part not matched.
-
-### Query Replace
-
-| -            | -                                    |
-| ------------ | :----------------------------------- |
-| `M-%`        | Interactively replace a text string  |
-| `M-x` regexp | Using regular expressions            |
-| `SPC` / `y`  | Replace this one, go on to next      |
-| `,`          | Replace this one, don’t move         |
-| `DEL` / `n`  | Skip to next without replacing       |
-| `!`          | Replace all remaining matches        |
-| `^`          | Back up to the previous match        |
-| `RET`        | Exit query-replace                   |
-| `C-r`        | Enter recursive edit (C-M-c to exit) |
-
-## Misc
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + .` | Find a definition | Jumps to the place where the identifier at the cursor is defined. |
+| `Alt + X, visit-tags-table` | Select a tags table | Prompts for the TAGS file that later tag commands should use. |
+| `Alt + X, tags-search` | Search tagged files | Looks for a regexp through every file named in the tags table, stopping at the first match. |
+| `Alt + X, tags-query-replace` | Query replace in tagged files | Runs a regexp query-replace across every file in the tags table. |
 
 ### Shells
 
-| -           | -                                      |
-| ----------- | :------------------------------------- |
-| `M-!`       | Execute a shell command                |
-| `M-&`       | Execute a shell command asynchronously |
-| `M-`        | Run a shell command on the region      |
-| `C-u` `M-`  | Filter region through a shell command  |
-| `M-x` shell | Start a shell in window shell          |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + !` | Run a shell command | Reads one command line in the minibuffer and shows its output in the echo area or a buffer. |
+| `Alt + &` | Run shell command in background | Starts the command without waiting for it; output collects in a separate buffer. |
+| `Alt + \|` | Pipe region to shell command | Sends the region's text to the command as its input and displays the output. |
+| `Ctrl + U, Alt + \|` | Filter region through command | With the prefix argument, the command's output replaces the region in the buffer. |
+| `Alt + X, shell` | Open an interactive shell | Starts a subshell whose input and output go through a buffer named *shell*. |
 
-### International Character Sets
+### Rectangles and registers
 
-| -                          | -                                  |
-| -------------------------- | :--------------------------------- |
-| `C-x` `RET` `l`            | specify principal language         |
-| `M-x` list-input-methods   | show all input methods             |
-| `C-\`                      | enable or disable input method     |
-| `C-x` `RET` `c`            | set coding system for next command |
-| `M-x` list-coding-systems  | show all coding systems            |
-| `M-x` prefer-coding-system | choose preferred coding system     |
-
-### Registers
-
-| -               | -                                    |
-| --------------- | :----------------------------------- |
-| `C-x` `r` `s`   | Save region in register              |
-| `C-x` `r` `i`   | Insert register contents into buffer |
-| `C-x` `r` `SPC` | Save value of point in register      |
-| `C-x` `r` `j`   | Jump to point saved in register      |
-
-### Miscellaneous
-
-| -          | -                 |
-| ---------- | :---------------- |
-| `C-u` num  | Numeric argument  |
-| `M--`      | Negative argument |
-| `C-q` char | Quoted insert     |
-
-### Commands Dealing with Emacs Lisp
-
-| -                  | -                                  |
-| ------------------ | :--------------------------------- |
-| `C-x` `C-e`        | Eval sexp before point             |
-| `C-M-x`            | Eval current defun                 |
-| `M-x` eval-region  | Eval region                        |
-| `M-:`              | Read and eval minibuffer           |
-| `M-x` load-library | Load a Lisp library from load-path |
-
-### Simple Customization
-
-| -                 | -                             |
-| ----------------- | :---------------------------- |
-| `M-x` `customize` | customize variables and faces |
-
-Making global key bindings in Emacs Lisp:
-
-```{.wrap}
-(global-set-key (kbd "C-c g") ’search-forward)
-(global-set-key (kbd "M-#") ’query-replace-regexp)
-```
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, R, R` | Copy rectangle to register | Prompts for a register name and stores the rectangle between mark and cursor in it. |
+| `Ctrl + X, R, K` | Kill rectangle | Removes the rectangle whose corners are the mark and the cursor, saving it for a later rectangle yank. |
+| `Ctrl + X, R, Y` | Yank rectangle | Inserts the last killed rectangle with its upper left corner at the cursor. |
+| `Ctrl + X, R, O` | Open rectangle | Fills the marked rectangle with blanks and pushes its former contents to the right. |
+| `Ctrl + X, R, C` | Clear rectangle | Overwrites everything inside the rectangle with spaces. |
+| `Ctrl + X, R, T` | Replace rectangle with string | Replaces the rectangle's contents on every line with the text typed at the prompt. |
+| `Ctrl + X, R, S` | Copy region to register | Prompts for a register name, a single character, and stores the region's text there. |
+| `Ctrl + X, R, I` | Insert register | Prompts for a register and inserts the text it holds at the cursor. |
+| `Ctrl + X, R, Space` | Save position to register | Records the cursor's place, and its buffer, under a register name. |
+| `Ctrl + X, R, J` | Jump to register | Returns to a position stored earlier, switching buffers if necessary. |
 
 ### Abbrevs
 
-| -                 | -                                        |
-| ----------------- | :--------------------------------------- |
-| `C-x` `a` `g`     | Add global abbrev                        |
-| `C-x` `a` `l`     | Add mode-local abbrev                    |
-| `C-x` `a` `i` `g` | Add global expansion for this abbrev     |
-| `C-x` `a` `i` `l` | Add mode-local expansion for this abbrev |
-| `C-x` `a` `e`     | Explicitly expand abbrev                 |
-| `M-/`             | Expand previous word dynamically         |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, A, G` | Add global abbrev | Uses the word before the cursor as the expansion and prompts for the abbreviation, valid in all modes. |
+| `Ctrl + X, A, L` | Add mode abbrev | Defines an abbreviation for the word before the cursor that applies only in the current major mode. |
+| `Ctrl + X, A, I, G` | Define word as global abbrev | Treats the word before the cursor as the abbreviation and prompts for its expansion. |
+| `Ctrl + X, A, I, L` | Define word as mode abbrev | Prompts for the expansion of the word before the cursor, for the current major mode only. |
+| `Ctrl + X, A, E` | Expand abbrev | Expands the abbreviation before the cursor, even when Abbrev mode is off. |
+| `Alt + /` | Dynamic abbrev expansion | Completes the word before the cursor from words elsewhere in the buffer; repeat for other candidates. |
 
-### Spelling Check
+### Commands and arguments
 
-| -                   | -                                     |
-| ------------------- | :------------------------------------ |
-| `M-$`               | Check spelling of current word        |
-| `M-x` ispell-region | Check spelling of all words in region |
-| `M-x` ispell-buffer | Check spelling of entire buffer       |
-| `M-x` flyspell-mode | Toggle on-the-fly spell checking      |
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Alt + X` | Execute a named command | Type the command's name in the minibuffer, with completion available, and finish with Enter. |
+| `Ctrl + U` | Numeric argument | Type digits after it to give the next command a count; alone it means four. |
+| `Alt + -` | Negative argument | Gives the next command an argument of minus one, usually reversing its direction. |
+| `Ctrl + Q` | Quoted insert | Inserts the next character typed literally, so control characters can be put in the text. |
 
-### Writing Commands
+### Keyboard macros
 
-#### Syntax
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, (` | Start recording a macro | From here on, the keys you type are both executed and stored as the macro. |
+| `Ctrl + X, )` | Stop recording the macro | Ends the definition without running the macro. |
+| `Ctrl + X, E` | Run the last macro | Replays the most recent macro; if one is still being recorded, it ends the recording first. |
+| `Ctrl + U, Ctrl + X, (` | Append to the last macro | With the prefix argument, recording adds further keys onto the end of the previous macro. |
+| `Alt + X, name-last-kbd-macro` | Name the last macro | Turns the macro into a command with the name you type, valid for the current session. |
+| `Alt + X, insert-kbd-macro` | Insert macro as Lisp | Writes Lisp code defining a named macro into the buffer, for saving in an init file. |
 
-```lisp
-(defun command-name (args)
-"documentation" (interactive "template")
-body)
-```
+### Emacs Lisp and customization
 
-#### Example
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, Ctrl + E` | Evaluate previous expression | Evaluates the Lisp expression that ends just before the cursor and shows its value in the echo area. |
+| `Ctrl + Alt + X` | Evaluate current defun | Evaluates the top-level form that contains the cursor or follows it, such as a function definition. |
+| `Alt + X, eval-region` | Evaluate region | Evaluates every Lisp expression between the cursor and the mark. |
+| `Alt + :` | Evaluate an expression | Reads a single Lisp expression in the minibuffer and prints its value in the echo area. |
+| `Alt + X, load-library` | Load a Lisp library | Prompts for a library name and looks for it in the directories of load-path. |
+| `Alt + X, customize` | Open the customization buffer | Shows groups of user options and faces whose values can be edited and saved. |
 
-```lisp
-(defun this-line-to-top-of-window (line)
-    "Reposition current line to top of window.
-With prefix argument LINE, put point on LINE."
-    (interactive "P")
-    (recenter (if (null line)
-                  0
-              (prefix-numeric-value line))))
-```
+### International character sets
 
-The interactive spec says how to read arguments interactively. Type `C-h` `f` interactive `RET` for more details.
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + X, Enter, L` | Set language environment | Prompts for a language name and adjusts default coding systems and input method for it. |
+| `Alt + X, list-input-methods` | List input methods | Displays every supported input method with a short description. |
+| `Ctrl + \` | Toggle input method | Turns the selected input method on or off; the first use prompts for one. |
+| `Ctrl + X, Enter, C` | One-off coding system | Prompts for a coding system that applies only to the command typed immediately after. |
+| `Alt + X, list-coding-systems` | List coding systems | Displays every supported coding system with a short description. |
+| `Alt + X, prefer-coding-system` | Prefer a coding system | Moves the named coding system to the front of the priority list used when reading files. |
+
+### Info reader
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `Ctrl + H, I` | Open the Info reader | Shows the directory of installed manuals in Info mode. |
+| `Ctrl + H, Shift + S` | Look up symbol in Info | Finds the manual entry for a symbol, choosing the manual by the current major mode. |
+| `Space` | Scroll forward | Pages down inside the node and continues into the next node at its end. |
+| `Backspace` | Scroll backward | Pages up inside the node and steps to the preceding node at its top. |
+| `B` | Go to node start | Jumps back to the top of the node being read. |
+| `N` | Next node | Goes to the following node on the same level of the manual. |
+| `P` | Previous node | Goes to the preceding node on the same level. |
+| `U` | Up one level | Goes to the parent node, usually the menu that lists this one. |
+| `M` | Pick a menu item by name | Prompts with completion for a subtopic listed in the node's menu. |
+| `1` | Pick menu item 1 to 9 | A digit key opens the menu entry with that position in the node's menu. |
+| `F` | Follow a cross reference | Prompts for the name of a reference in the node and jumps to it. |
+| `L` | Go back in history | Returns to the node visited just before this one. |
+| `D` | Go to the directory node | Shows the top-level list of all installed manuals. |
+| `T` | Go to the manual's top node | Jumps to the first node of the manual being read. |
+| `G` | Go to a node by name | Prompts for a node name, which may include a manual's file name in parentheses. |
+| `H` | Start the Info tutorial | Opens the introductory lesson on using the Info reader. |
+| `I` | Search the index | Prompts for a topic and jumps to the node its index entry points to. |
+| `S` | Search the manual | Looks for the typed text through the whole manual, starting from the current node. |
+| `Q` | Quit Info | Hides the Info buffer and brings back the buffer you were working in. |
+
+### Regular expression syntax
+
+| Shortcut | Action | Description |
+| --- | --- | --- |
+| `.` | Any single character | Typed in a regexp prompt, matches one character of any kind other than a line break. |
+| `*` | Repeat zero or more times | Postfix operator: matches the preceding expression as many times as possible, including none. |
+| `+` | Repeat one or more times | Like the star operator, but the preceding expression must match at least once. |
+| `?` | Optional match | The preceding expression may match once or be absent. |
+| `\` | Quote a special character | Placed before a special character such as the dot or star, makes it match itself. |
+| `\\` | Either alternative | Matches either the expression on its left or the one on its right. |
+| `\( ... \)` | Capturing group | Groups a sub-expression for repetition or alternation and records what it matched. |
+| `\(?: ... \)` | Shy group | Groups without recording the match, so it does not count toward numbered groups. |
+| `\(?NUM: ... \)` | Explicitly numbered group | Records the match under the group number written in place of NUM. |
+| `\N` | Back reference to a group | With a digit in place of N, matches the same text that group matched. |
+| `\b` | Word boundary | Matches the empty string at the beginning or end of a word. |
+| `\B` | Not a word boundary | Matches the empty string anywhere except at the edge of a word. |
+| `^` | Start of line | Matches the empty string at the beginning of a line. |
+| `$` | End of line | Matches the empty string at the end of a line. |
+| `\<` | Start of word | Matches the empty string where a word begins. |
+| `\>` | End of word | Matches the empty string where a word ends. |
+| `\_<` | Start of symbol | Matches the empty string where a symbol begins, as the major mode defines symbols. |
+| `\_>` | End of symbol | Matches the empty string where a symbol ends. |
+| `\` | Start of buffer | Matches the empty string at the very beginning of the buffer or string. |
+| `\'` | End of buffer | Matches the empty string at the very end of the buffer or string. |
+| `[ ... ]` | Character set | Matches any one of the characters listed between the brackets. |
+| `[^ ... ]` | Complemented character set | Matches any one character that is not listed between the brackets. |
+| `\w` | Word character | Matches any character that the syntax table classes as part of a word. |
+| `\W` | Non-word character | Matches any character that is not a word constituent. |
+| `\sC` | Character of a syntax class | C is a one-character code for the class, such as w for word constituents or - for whitespace. |
+| `\SC` | Character outside a syntax class | Matches any character whose syntax class is not the one C names. |
+| `\cC` | Character of a category | C is a one-character category code; g, for example, stands for Greek characters. |
+| `\CC` | Character outside a category | Matches any character that does not belong to the category C names. |
+
+## Also See
+
+- [Emacs](https://www.gnu.org/software/emacs)

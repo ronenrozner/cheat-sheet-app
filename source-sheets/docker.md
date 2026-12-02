@@ -1,12 +1,12 @@
 ---
 title: Docker
-intro: This is a quick reference cheat sheet for Docker. And you can find the most common Docker commands here.
+intro: Docker quick reference cheat sheet.
 tags:
   - container
   - virtual
 ---
 
-## Docker Keyboard Shortcuts
+## Docker -Getting Started
 
 ### Running containers
 

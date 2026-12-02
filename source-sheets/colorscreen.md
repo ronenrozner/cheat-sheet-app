@@ -1,13 +1,13 @@
 ---
 title: ColorScreen
-intro: A quick reference collection of full-screen color pages, monitor tests, prank screens, screensavers, and timers.
+intro: A quick reference for ColorScreen, a professional online large full screen background page.
 tags:
   - Tool
   - Display
   - Productivity
 ---
 
-## Overview
+## ColorScreen Overview
 
 ### What is ColorScreen?
 
@@ -16,8 +16,6 @@ tags:
 - **Utilities**: Pure color pages, monitor diagnostics, prank screens, screensavers, and timers.
 - **Features**: System-level fullscreen support, local storage for settings, static web app.
 - **Use Cases**: Bias lighting, display testing (dead pixels/bleed), streaming backdrops, and productivity timing.
-
-[Visit ColorScreen.co](https://colorscreen.co/) {.link-arrow}
 
 ## Tools Directory
 

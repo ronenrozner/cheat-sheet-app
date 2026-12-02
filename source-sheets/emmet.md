@@ -6,10 +6,9 @@ tags:
   - coding
   - html
   - css
-  - abbr
 ---
 
-## Getting started
+## Emmet -Getting started
 
 Let us start to improve your development to the speed of light.
 
@@ -18,9 +17,9 @@ Let us start to improve your development to the speed of light.
 - [Emmet for Coda](https://emmet.io/download/coda/) _(emmet.io)_
 - [Emmet for Atom](https://github.com/emmetio/emmet-atom#readme) _(github.com)_
 
-## Emmet Syntax
+### Emmet Syntax
 
-### Multiplication: \*
+#### Multiplication: \*
 
 `ul>li\*5`
 
@@ -34,7 +33,7 @@ Let us start to improve your development to the speed of light.
 </ul>
 ```
 
-### Child: >
+#### Child: >
 
 `nav>ul>li`
 
@@ -46,7 +45,7 @@ Let us start to improve your development to the speed of light.
 </nav>
 ```
 
-### Custom attributes
+#### Custom attributes
 
 `p[title="Hello world"]`
 
@@ -66,7 +65,7 @@ Let us start to improve your development to the speed of light.
 <div a="value1" b="value2"></div>
 ```
 
-### Text: {}
+#### Text: {}
 
 `a{Click me}`
 
@@ -80,7 +79,7 @@ Let us start to improve your development to the speed of light.
 <p>Click <a href="">here</a> to continue</p>
 ```
 
-### ID and CLASS attributes
+#### ID and CLASS attributes
 
 `#header`
 
@@ -106,7 +105,7 @@ Let us start to improve your development to the speed of light.
 <p class="class1 class2 class3"></p>
 ```
 
-### Implicit tag names
+#### Implicit tag names
 
 `.class`
 
@@ -138,7 +137,7 @@ Let us start to improve your development to the speed of light.
 </table>
 ```
 
-### Sibling: +
+#### Sibling: +
 
 `div+p+bq`
 
@@ -148,7 +147,7 @@ Let us start to improve your development to the speed of light.
 <blockquote></blockquote>
 ```
 
-### Climb-up: ^
+#### Climb-up: ^
 
 `div+div>p>span+em^bq`
 
@@ -170,7 +169,7 @@ Let us start to improve your development to the speed of light.
 <blockquote></blockquote>
 ```
 
-### Grouping: ()
+#### Grouping: ()
 
 `div>(header>ul>li\*2>a)+footer>p`
 
@@ -208,7 +207,7 @@ Let us start to improve your development to the speed of light.
 </footer>
 ```
 
-### Indexing: $
+#### Indexing: $
 
 `ul>li.item$\*3`
 

@@ -8,7 +8,7 @@ tags:
   - directories
 ---
 
-## Getting Started
+## CHMOD Getting Started
 
 ### Syntax
 

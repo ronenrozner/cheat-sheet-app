@@ -6,7 +6,7 @@ tags:
   - dev
 ---
 
-## Keyboard Shortcuts
+## Android Studio Keyboard Shortcuts
 
 ### General
 

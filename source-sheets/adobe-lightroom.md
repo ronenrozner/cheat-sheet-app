@@ -6,7 +6,7 @@ tags:
   -
 ---
 
-## Keyboard Shortcuts
+## Adobe Lightroom CC Keyboard Shortcuts
 
 ### Working with panels
 

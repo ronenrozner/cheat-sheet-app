@@ -7,7 +7,7 @@ tags:
   - style
 ---
 
-## Getting Started
+## CSS3 -Getting Started
 
 ### Introduction
 
@@ -37,7 +37,7 @@ CSS is rich in capabilities and is more than simply laying out pages.
 <p style="color: blue; font-size: 18px;">Blue, 18-point text</p>
 ```
 
-### Add class
+#### Add class
 
 ```html
 <div class="classname"></div>
@@ -46,7 +46,7 @@ CSS is rich in capabilities and is more than simply laying out pages.
 
 Support multiple classes on one element.
 
-### !important
+#### !important
 
 ```css
 .post-title {
@@ -56,7 +56,7 @@ Support multiple classes on one element.
 
 Overrides all previous styling rules.
 
-### Selector
+#### Selector
 
 ```css
 h1 {
@@ -69,9 +69,7 @@ div > p {
 }
 ```
 
-See: [Selectors](#css-selectors)
-
-### Text color
+#### Text color
 
 ```css
 color: #2a2aff;
@@ -80,9 +78,7 @@ color: rgb(34, 12, 64, 0.6);
 color: hsla(30 100% 50% / 0.6);
 ```
 
-See: [Colors](#css-colors)
-
-### Background
+#### Background
 
 ```css
 background-color: blue;
@@ -90,9 +86,7 @@ background-image: url('nyan-cat.gif');
 background-image: url('../image.png');
 ```
 
-See: [Backgrounds](#css-backgrounds)
-
-### Font
+#### Font
 
 ```css
 .page-title {
@@ -102,9 +96,7 @@ See: [Backgrounds](#css-backgrounds)
 }
 ```
 
-See: [Fonts](#css-fonts)
-
-### Position
+#### Position
 
 ```css
 .box {
@@ -116,7 +108,7 @@ See: [Fonts](#css-fonts)
 
 See also: [Position](https://learn-the-web.algonquindesign.ca/topics/css-layout-cheat-sheet/)
 
-### Animation
+#### Animation
 
 ```css
 animation: 300ms linear 0s infinite;
@@ -124,18 +116,16 @@ animation: 300ms linear 0s infinite;
 animation: bounce 300ms linear infinite;
 ```
 
-See: [Animation](#css-animation)
-
-### Comment
+#### Comment
 
 ```css
 /* This is a single line comment */
 
-/* This is a 
+/* This is a
    multi-line comment */
 ```
 
-### Flex layout
+#### Flex layout
 
 ```css
 div {
@@ -148,9 +138,7 @@ div {
 }
 ```
 
-See: [Flexbox](#css-flexbox) | [Flex Tricks](#css-flexbox-tricks)
-
-### Grid layout
+#### Grid layout
 
 ```css
 #container {
@@ -165,9 +153,7 @@ See: [Flexbox](#css-flexbox) | [Flex Tricks](#css-flexbox-tricks)
 }
 ```
 
-See: [Grid Layout](#css-grid-layout)
-
-### Variable & Counter
+#### Variable & Counter
 
 ```css
 counter-set: subsection;
@@ -182,11 +168,7 @@ element {
 }
 ```
 
-See: [Dynamic content](#css-dynamic-content)
-
-## CSS Selectors
-
-### Examples
+### CSS Selectors
 
 #### Groups Selector
 
@@ -231,137 +213,145 @@ p:first-child {
 }
 ```
 
-### Basic
+#### Basic
 
-|              |                             |
-| ------------ | --------------------------- |
-| `*`          | All elements                |
-| `div`        | All div tags                |
-| `.classname` | All elements with class     |
-| `#idname`    | Element with ID             |
-| `div,p`      | All divs and paragraphs     |
-| `#idname *`  | All elements inside #idname |
+| Selector | Description |
+| --- | --- |
+| `*` | All elements |
+| `div` | All div tags |
+| `.classname` | All elements with class |
+| `#idname` | Element with ID |
+| `div,p` | All divs and paragraphs |
+| `#idname *` | All elements inside `#idname` |
 
-See also: [Type](https://developer.mozilla.org/en-US/docs/Web/CSS/Type_selectors) /
-[Class](https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors) /
-[ID](https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors) /
-[Universal](https://developer.mozilla.org/en-US/docs/Web/CSS/Universal_selectors) selectors
+See also:
 
-### Combinators
+- [Type](https://developer.mozilla.org/en-US/docs/Web/CSS/Type_selectors)
+- [Class](https://developer.mozilla.org/en-US/docs/Web/CSS/Class_selectors)
+- [ID](https://developer.mozilla.org/en-US/docs/Web/CSS/ID_selectors)
+- [Universal selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Universal_selectors)
 
-| Selector        | Description                           |
-| --------------- | ------------------------------------- |
-| `div.classname` | Div with certain classname            |
-| `div#idname`    | Div with certain ID                   |
-| `div p`         | Paragraphs inside divs                |
-| `div > p`       | All p tags _one level deep in div_    |
-| `div + p`       | P tags immediately after div          |
-| `div ~ p`       | P tags preceded by div                |
+#### Combinators
 
-See also: [Adjacent](https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_sibling_combinator) /
-[Sibling](https://developer.mozilla.org/en-US/docs/Web/CSS/General_sibling_combinator) /
-[Child](https://developer.mozilla.org/en-US/docs/Web/CSS/Child_combinator) selectors
+| Selector | Description |
+| --- | --- |
+| `div.classname` | Div with certain classname |
+| `div#idname` | Div with certain ID |
+| `div p` | Paragraphs inside divs |
+| `div > p` | All p tags _one level deep in div_ |
+| `div + p` | P tags immediately after div |
+| `div ~ p` | P tags preceded by div |
 
-### Attribute selectors
+See also:
 
-|                      |                             |
-| -------------------- | ----------------------------|
-| `a[target]`          | With a target attribute     |
-| `a[target="_blank"]` | Open in new tab             |
-| `a[href^="/index"]`  | Starts with /index          |
-| `[class="chair"]`    | Starts with chair           |
-| `[class*="chair"]`   | containing chair            |
-| `[title~="chair"]`   | Contains the word chair     |
-| `a[href$=".doc"]`    | Ends with .doc              |
-| `[type="button"]`    | Specified type              |
+- [Adjacent](https://developer.mozilla.org/en-US/docs/Web/CSS/Adjacent_sibling_combinator)
+- [Sibling](https://developer.mozilla.org/en-US/docs/Web/CSS/General_sibling_combinator)
+- [Child selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Child_combinator)
+
+#### Attribute selectors
+
+| Selector | Description |
+| --- | --- |
+| `a[target]` | With a target attribute |
+| `a[target="_blank"]` | Open in new tab |
+| `a[href^="/index"]` | Starts with /index |
+| `[class="chair"]` | Starts with chair |
+| `[class*="chair"]` | containing chair |
+| `[title~="chair"]` | Contains the word chair |
+| `a[href$=".doc"]` | Ends with .doc |
+| `[type="button"]` | Specified type |
 
 See also: [Attribute selectors](https://developer.mozilla.org/en-US/docs/Web/CSS/Attribute_selectors)
 
-### User action pseudo classes
+#### User action pseudo classes
 
-| | |
-| ------------ | ----------------------- |
+| Action | Description |
+| --- | --- |
 | `a:link` | Link in normal state |
 | `a:active` | Link in clicked state |
 | `a:hover` | Link with mouse over it |
 | `a:visited` | Visited link |
 
-### Pseudo classes
+#### Pseudo classes
 
-|                   |                                                                                         |
-| ----------------- | --------------------------------------------------------------------------------------- |
-| `p::after`        | Add content after p                                                                     |
-| `p::before`       | Add content before p                                                                    |
-| `p::first-letter` | First letter in p                                                                       |
-| `p::first-line`   | First line in p                                                                         |
-| `::selection`     | Selected by user                                                                        |
-| `::placeholder`   | [Placeholder](https://developer.mozilla.org/en-US/docs/Web/CSS/::placeholder) attribute |
-| `:root`           | Documents root element                                                                  |
-| `:target`         | Highlight active anchor                                                                 |
-| `div:empty`       | Element with no children                                                                |
-| `p:lang(en)`      | P with en language attribute                                                            |
-| `:not(span)`      | Element that's not a span                                                               |
+| Class | Description |
+| --- | --- |
+| `p::after` | Add content after p |
+| `p::before` | Add content before p |
+| `p::first-letter` | First letter in p |
+| `p::first-line` | First line in p |
+| `::selection` | Selected by user |
+| `::placeholder` | Placeholder attribute |
+| `:root` | Documents root element |
+| `:target` | Highlight active anchor |
+| `div:empty` | Element with no children |
+| `p:lang(en)` | P with en language attribute |
+| `:not(span)` | Element that's not a span |
 
-### Input pseudo classes
+See Also: [Placeholder](https://developer.mozilla.org/en-US/docs/Web/CSS/::placeholder)
 
-|                       |                                                                                             |
-| --------------------- | ------------------------------------------------------------------------------------------- |
-| `input:checked`       | Checked inputs                                                                              |
-| `input:disabled`      | Disabled inputs                                                                             |
-| `input:enabled`       | Enabled inputs                                                                              |
-| `input:focus`         | Input has focus                                                                             |
-| `input:in-range`      | Value in range                                                                              |
-| `input:out-of-range`  | Input value out of range                                                                    |
-| `input:valid`         | Input with valid value                                                                      |
-| `input:invalid`       | Input with invalid value                                                                    |
-| `input:optional`      | No required attribute                                                                       |
-| `input:required`      | Input with required attribute                                                               |
-| `input:read-only`     | With readonly attribute                                                                     |
-| `input:read-write`    | No readonly attribute                                                                       |
-| `input:indeterminate` | With [indeterminate](https://developer.mozilla.org/en-US/docs/Web/CSS/:indeterminate) state |
+#### Input pseudo classes
 
-### Structural pseudo classes
+| Input | Description |
+| --- | --- |
+| `input:checked` | Checked inputs |
+| `input:disabled` | Disabled inputs |
+| `input:enabled` | Enabled inputs |
+| `input:focus` | Input has focus |
+| `input:in-range` | Value in range |
+| `input:out-of-range` | Input value out of range |
+| `input:valid` | Input with valid value |
+| `input:invalid` | Input with invalid value |
+| `input:optional` | No required attribute |
+| `input:required` | Input with required attribute |
+| `input:read-only` | With readonly attribute |
+| `input:read-write` | No readonly attribute |
+| `input:indeterminate` | With indeterminate state |
 
-|                         |                            |
-| ----------------------- | -------------------------- |
-| `p:first-child`         | First child                |
-| `p:last-child`          | Last child                 |
-| `p:first-of-type`       | First of some type         |
-| `p:last-of-type`        | Last of some type          |
-| `p:nth-child(2)`        | Second child of its parent |
-| `p:nth-child(3n42)`     | Nth-child (an + b) formula |
-| `p:nth-last-child(2)`   | Second child from behind   |
-| `p:nth-of-type(2)`      | Second p of its parent     |
-| `p:nth-last-of-type(2)` | ...from behind             |
-| `p:only-of-type`        | Unique of its parent       |
-| `p:only-child`          | Only child of its parent   |
+See Also: [indeterminate](https://developer.mozilla.org/en-US/docs/Web/CSS/:indeterminate)
 
-## CSS Fonts
+#### Structural pseudo classes
 
-### Properties
+| Class | Description |
+| --- | --- |
+| `p:first-child` | First child |
+| `p:last-child` | Last child |
+| `p:first-of-type` | First of some type |
+| `p:last-of-type` | Last of some type |
+| `p:nth-child(2)` | Second child of its parent |
+| `p:nth-child(3n42)` | Nth-child (an + b) formula |
+| `p:nth-last-child(2)` | Second child from behind |
+| `p:nth-of-type(2)` | Second p of its parent |
+| `p:nth-last-of-type(2)` | ...from behind |
+| `p:only-of-type` | Unique of its parent |
+| `p:only-child` | Only child of its parent |
 
-| Property           | Description                                                              |
-| ------------------ | ------------------------------------------------------------------------ |
-| `font-family:`     | Specifies the font family.                                               |
-| `font-size:`       | Specifies the font size and the line-height.                             |
-| `letter-spacing:`  | Increases or decreases the space between characters in a text.           |
-| `line-height:`     | Specifies the height of a line.                                          |
-| `font-weight:`     | sets how thick or thin characters in text should be displayed.           |
-| `font-style:`      | specifies the font style for a text.                                     |
-| `text-decoration:` | property specifies the decoration added to text.                         |
-| `text-align:`      | specifies the horizontal alignment of text in an element.                |
-| `text-transform:`  | controls the capitalization of text.                                     |
+### CSS Fonts
+
+#### Properties
+
+| Property | Description |
+| --- | --- |
+| `font-family:` | Specifies the font family. |
+| `font-size:` | Specifies the font size and the line-height. |
+| `letter-spacing:` | Increases or decreases the space between characters in a text. |
+| `line-height:` | Specifies the height of a line. |
+| `font-weight:` | sets how thick or thin characters in text should be displayed. |
+| `font-style:` | specifies the font style for a text. |
+| `text-decoration:` | property specifies the decoration added to text. |
+| `text-align:` | specifies the horizontal alignment of text in an element. |
+| `text-transform:` | controls the capitalization of text. |
 
 See also: [Font](https://developer.mozilla.org/en-US/docs/Web/CSS/font)
 
-### Shorthand
+#### Shorthand
 
-|         | style    | weight | size (required) |     | line-height | family            |
-| ------- | -------- | ------ | --------------- | --- | ----------- | ----------------- |
-| `font:` | `italic` | `400`  | `14px`          | `/` | `1.5`       | `sans-serif`      |
-|         | style    | weight | size (required) |     | line-height | family (required) |
+| | style | weight | size (required) | | line-height | family |
+| --- | --- | --- | --- | --- | --- | --- |
+| `font:` | `italic` | `400` | `14px` | `/` | `1.5` | `sans-serif` |
+| | style | weight | size (required) | | line-height | family (required) |
 
-### Example
+##### Example
 
 ```css
 font-family: Arial, sans-serif;
@@ -369,7 +359,7 @@ font-size: 12pt;
 letter-spacing: 0.02em;
 ```
 
-### Case
+#### Case
 
 ```css
 /* Hello */
@@ -382,7 +372,7 @@ text-transform: uppercase;
 text-transform: lowercase;
 ```
 
-### @font-face
+#### @font-face
 
 ```css
 @font-face {
@@ -391,9 +381,9 @@ text-transform: lowercase;
 }
 ```
 
-## CSS Colors
+### CSS Colors
 
-### Named color
+#### Named color
 
 ```css
 color: red;
@@ -402,7 +392,7 @@ color: tan;
 color: rebeccapurple;
 ```
 
-### Hexadecimal color
+#### Hexadecimal color
 
 ```css
 color: #090;
@@ -411,7 +401,7 @@ color: #090a;
 color: #009900aa;
 ```
 
-### rgb() Colors
+#### rgb() Colors
 
 ```css
 color: rgb(34, 12, 64, 0.6);
@@ -422,7 +412,7 @@ color: rgb(34 12 64 / 60%);
 color: rgba(34.6 12 64 / 30%);
 ```
 
-### HSL Colors
+#### HSL Colors
 
 ```css
 color: hsl(30, 100%, 50%, 0.6);
@@ -433,7 +423,7 @@ color: hsl(30 100% 50% / 60%);
 color: hsla(30.2 100% 50% / 60%);
 ```
 
-### Other
+#### Other
 
 ```css
 color: inherit;
@@ -444,33 +434,29 @@ color: transparent;
 color: currentcolor; /* keyword */
 ```
 
-## CSS Backgrounds
+### CSS Backgrounds
 
-### Properties
+#### Properties
 
-| Property      | Description   |
-| ------------- | ------------- |
+| Property | Description |
+| --- | --- |
 | `background:` | _(Shorthand)_ |
+| `background-color:` | Colors |
+| `background-image:` | url(...) |
+| `background-position:` | left/center/right/top/center/bottom |
+| `background-size:` | cover X Y |
+| `background-clip:` | border-box/padding-box/content-box |
+| `background-repeat:` | no-repeat/repeat-x/repeat-y |
+| `background-attachment:` | scroll/fixed/local |
 
-\| `background-color:` | See: [Colors](#css-colors) | | `background-image:` | url(...) | | `background-position:` |
-left/center/right  
-top/center/bottom | | `background-size:` | cover X Y | | `background-clip:` |
-border-box  
-padding-box  
-content-box | | `background-repeat:` | no-repeat  
-repeat-x  
-repeat-y | |
-`background-attachment:` | scroll/fixed/local | {.left-text}
+#### Shorthand
 
-### Shorthand
+| | color | image | positionX | positionY | | size | repeat | attachment |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `background:` | `#ff0` | `url(a.jpg)` | `left` | `top` | `/` | `100px` `auto` | `no-repeat` | `fixed;` |
+| `background:` | `#abc` | `url(b.png)` | `center` | `center` | `/` | `cover` | `repeat-x` | `local;` |
 
-|               | color  | image        | positionX | positionY |     | size           | repeat      | attachment |
-| ------------- | ------ | ------------ | --------- | --------- | --- | -------------- | ----------- | ---------- |
-| `background:` | `#ff0` | `url(a.jpg)` | `left`    | `top`     | `/` | `100px` `auto` | `no-repeat` | `fixed;`   |
-| `background:` | `#abc` | `url(b.png)` | `center`  | `center`  | `/` | `cover`        | `repeat-x`  | `local;`   |
-|               | color  | image        | posX      | posY      |     | size           | repeat      | attach..   |
-
-### Examples
+##### Examples
 
 ```css{.wrap}
 background: url(img_man.jpg) no-repeat center;
@@ -488,9 +474,9 @@ background: linear-gradient(
 );
 ```
 
-## CSS The Box Model
+### CSS The Box Model
 
-### Maximums/Minimums
+#### Maximums/Minimums
 
 ```css
 .column {
@@ -499,12 +485,14 @@ background: linear-gradient(
 }
 ```
 
-See also: [max-width](https://developer.mozilla.org/en-US/docs/Web/CSS/max-width) /
-[min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width) /
-[max-height](https://developer.mozilla.org/en-US/docs/Web/CSS/max-height) /
-[min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)
+See also:
 
-### Margin / Padding
+- [max-width](https://developer.mozilla.org/en-US/docs/Web/CSS/max-width)
+- [min-width](https://developer.mozilla.org/en-US/docs/Web/CSS/min-width)
+- [max-height](https://developer.mozilla.org/en-US/docs/Web/CSS/max-height)
+- [min-height](https://developer.mozilla.org/en-US/docs/Web/CSS/min-height)
+
+#### Margin / Padding
 
 ```css
 .block-one {
@@ -513,10 +501,12 @@ See also: [max-width](https://developer.mozilla.org/en-US/docs/Web/CSS/max-width
 }
 ```
 
-See also: [Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) /
-[Padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
+See also:
 
-### Box-sizing
+- [Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
+- [Padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding)
+
+#### Box-sizing
 
 ```css
 .container {
@@ -526,7 +516,7 @@ See also: [Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) /
 
 See also: [Box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/Box-sizing)
 
-### Visibility
+#### Visibility
 
 ```css
 .invisible-elements {
@@ -536,7 +526,7 @@ See also: [Box-sizing](https://developer.mozilla.org/en-US/docs/Web/CSS/Box-sizi
 
 See also: [Visibility](https://developer.mozilla.org/en-US/docs/Web/CSS/visibility)
 
-### Auto keyword
+#### Auto keyword
 
 ```css
 div {
@@ -546,7 +536,7 @@ div {
 
 See also: [Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
 
-### Overflow
+#### Overflow
 
 ```css
 .small-block {
@@ -556,32 +546,31 @@ See also: [Margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin)
 
 See also: [Overflow](https://developer.mozilla.org/en-US/docs/Web/CSS/overflow)
 
-## CSS Animation
+### CSS Animation
 
-### Shorthand
+#### Shorthand
 
-|              | name     | duration | timing-function | delay   | count      | direction           | fill-mode | play-state |
-| ------------ | -------- | -------- | --------------- | ------- | ---------- | ------------------- | --------- | ---------- |
-| `animation:` | `bounce` | `300ms`  | `linear`        | `100ms` | `infinite` | `alternate-reverse` | `both`    | `reverse`  |
-|              | name     | duration | timing-function | delay   | count      | direction           | fill-mode | play-state |
+| | name | duration | timing-function | delay | count | direction | fill-mode | play-state |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `animation:` | `bounce` | `300ms` | `linear` | `100ms` | `infinite` | `alternate-reverse` | `both` | `reverse` |
 
-### Properties
+#### Properties
 
-| Property                     | Value                                                  |
-| ---------------------------- | ------------------------------------------------------ |
-| `animation:`                 | _(shorthand)_                                          |
-| `animation-name:`            | \<name>                                                |
-| `animation-duration:`        | \<time>ms                                              |
-| `animation-timing-function:` | ease / linear / ease-in / ease-out / ease-in-out       |
-| `animation-delay:`           | \<time>ms                                              |
-| `animation-iteration-count:` | infinite / \<number>                                   |
-| `animation-direction:`       | normal / reverse / alternate / alternate-reverse       |
-| `animation-fill-mode:`       | none / forwards / backwards / both / initial / inherit |
-| `animation-play-state:`      | normal / reverse / alternate / alternate-reverse       |
+| Property | Value |
+| --- | --- |
+| `animation:` | _(shorthand)_ |
+| `animation-name:` | \<name> |
+| `animation-duration:` | \<time>ms |
+| `animation-timing-function:` | ease / linear / ease-in / ease-out / ease-in-out |
+| `animation-delay:` | \<time>ms |
+| `animation-iteration-count:` | infinite / \<number> |
+| `animation-direction:` | normal / reverse / alternate / alternate-reverse |
+| `animation-fill-mode:` | none / forwards / backwards / both / initial / inherit |
+| `animation-play-state:` | normal / reverse / alternate / alternate-reverse |
 
 See also: [Animation](https://developer.mozilla.org/en-US/docs/Web/CSS/animation)
 
-### Example
+##### Example
 
 ```css
 /* @keyframes duration | timing-function | delay |
@@ -601,15 +590,17 @@ animation: bounce 300ms linear infinite alternate-reverse;
 animation: bounce 300ms linear 2s infinite alternate-reverse forwards normal;
 ```
 
-### Javascript Event
+#### Javascript Event
 
 ```js
 .one('webkitAnimationEnd oanimationend msAnimationEnd animationend')
 ```
 
-## CSS Flexbox
+### CSS Flexbox
 
-### Simple example
+####
+
+##### Examples
 
 ```css
 .container {
@@ -623,73 +614,57 @@ animation: bounce 300ms linear 2s infinite alternate-reverse forwards normal;
 }
 ```
 
-### Container
+#### Container
 
+```css
 .container {
+  display: flex;
+  display: inline-flex;
 
-```css
-display: flex;
-display: inline-flex;
-```
+  flex-direction: row; /* ltr - default */
+  flex-direction: row-reverse; /* rtl */
+  flex-direction: column; /* top-bottom */
+  flex-direction: column-reverse; /* bottom-top */
 
-```css
-flex-direction: row; /* ltr - default */
-flex-direction: row-reverse; /* rtl */
-flex-direction: column; /* top-bottom */
-flex-direction: column-reverse; /* bottom-top */
-```
+  flex-wrap: nowrap; /* one-line */
+  flex-wrap: wrap; /* multi-line */
 
-```css
-flex-wrap: nowrap; /* one-line */
-flex-wrap: wrap; /* multi-line */
-```
+  align-items: flex-start; /* vertical-align to top */
+  align-items: flex-end; /* vertical-align to bottom */
+  align-items: center; /* vertical-align to center */
+  align-items: stretch; /* same height on all (default) */
 
-```css
-align-items: flex-start; /* vertical-align to top */
-align-items: flex-end; /* vertical-align to bottom */
-align-items: center; /* vertical-align to center */
-align-items: stretch; /* same height on all (default) */
-```
-
-```css
-justify-content: flex-start; /* [xxx        ] */
-justify-content: center; /* [    xxx    ] */
-justify-content: flex-end; /* [        xxx] */
-justify-content: space-between; /* [x    x    x] */
-justify-content: space-around; /* [ x   x   x ] */
-justify-content: space-evenly; /* [  x  x  x  ] */
-```
-
+  justify-content: flex-start; /* [xxx        ] */
+  justify-content: center; /* [    xxx    ] */
+  justify-content: flex-end; /* [        xxx] */
+  justify-content: space-between; /* [x    x    x] */
+  justify-content: space-around; /* [ x   x   x ] */
+  justify-content: space-evenly; /* [  x  x  x  ] */
 }
+```
 
-### Child
+#### Child
 
+```css
 .container > div {
+  /* This: */
+  flex: 1 0 auto;
 
-```css
-/* This: */
-flex: 1 0 auto;
+  /* Is equivalent to this: */
+  flex-grow: 1;
+  flex-shrink: 0;
+  flex-basis: auto;
 
-/* Is equivalent to this: */
-flex-grow: 1;
-flex-shrink: 0;
-flex-basis: auto;
-```
+  order: 1;
 
-```css
-order: 1;
-```
-
-```css
-align-self: flex-start; /* left */
-margin-left: auto; /* right */
-```
-
+  align-self: flex-start; /* left */
+  margin-left: auto; /* right */
 }
+```
 
-## CSS Flexbox Tricks
+### CSS Flexbox Tricks
 
-### Vertical center
+#### Vertical center
 
 ```css
 .container {
@@ -703,7 +678,7 @@ margin-left: auto; /* right */
 }
 ```
 
-### Vertical center (2)
+#### Vertical center (2)
 
 ```css
 .container {
@@ -717,7 +692,7 @@ margin-left: auto; /* right */
 }
 ```
 
-### Reordering
+#### Reordering
 
 ```css
 .container > .top {
@@ -729,7 +704,7 @@ margin-left: auto; /* right */
 }
 ```
 
-### Mobile layout
+#### Mobile layout
 
 ```css
 .container {
@@ -748,7 +723,7 @@ margin-left: auto; /* right */
 
 A fixed-height top bar and a dynamic-height content area.
 
-### Table-like
+#### Table-like
 
 ```css
 .container {
@@ -769,7 +744,7 @@ A fixed-height top bar and a dynamic-height content area.
 
 This creates columns that have different widths, but size accordingly according to the circumstances.
 
-### Vertical
+#### Vertical
 
 ```css
 .container {
@@ -779,7 +754,7 @@ This creates columns that have different widths, but size accordingly according 
 
 Vertically-center all items.
 
-### Left and right
+#### Left and right
 
 ```css
 .menu > .left {
@@ -790,9 +765,9 @@ Vertically-center all items.
 }
 ```
 
-## CSS Grid Layout
+### CSS Grid Layout
 
-### Grid Template Columns
+#### Grid Template Columns
 
 ```css
 #grid-container {
@@ -802,7 +777,7 @@ Vertically-center all items.
 }
 ```
 
-### fr Relative Unit
+#### fr Relative Unit
 
 ```css
 .grid {
@@ -812,7 +787,7 @@ Vertically-center all items.
 }
 ```
 
-### Grid Gap
+#### Grid Gap
 
 ```css
 /*The distance between rows is 20px*/
@@ -823,7 +798,7 @@ Vertically-center all items.
 }
 ```
 
-### CSS Block Level Grid
+#### CSS Block Level Grid
 
 ```css
 #grid-container {
@@ -831,13 +806,13 @@ Vertically-center all items.
 }
 ```
 
-### CSS grid-row
+#### CSS grid-row
 
 CSS syntax:
 
 - grid-row: grid-row-start / grid-row-end;
 
-#### Example
+##### Example
 
 ```css
 .item {
@@ -845,7 +820,7 @@ CSS syntax:
 }
 ```
 
-### CSS Inline Level Grid
+#### CSS Inline Level Grid
 
 ```css
 #grid-container {
@@ -853,7 +828,7 @@ CSS syntax:
 }
 ```
 
-### minmax() Function
+#### minmax() Function
 
 ```css{.wrap}
 .grid {
@@ -862,7 +837,7 @@ CSS syntax:
 }
 ```
 
-### grid-row-start & grid-row-end
+#### grid-row-start & grid-row-end
 
 CSS syntax:
 
@@ -870,14 +845,14 @@ CSS syntax:
 
 - grid-row-end: auto|row-line|span n;
 
-#### Example
+##### Example
 
 ```css
 grid-row-start: 2;
 grid-row-end: span 2;
 ```
 
-### CSS grid-row-gap
+#### CSS grid-row-gap
 
 ```css
 grid-row-gap: length;
@@ -885,7 +860,7 @@ grid-row-gap: length;
 
 Any legal length value, like px or %. 0 is the default value
 
-### CSS grid-area
+#### CSS grid-area
 
 ```css
 .item1 {
@@ -893,7 +868,7 @@ Any legal length value, like px or %. 0 is the default value
 }
 ```
 
-### Justify Items
+#### Justify Items
 
 ```css
 #container {
@@ -905,7 +880,7 @@ Any legal length value, like px or %. 0 is the default value
 }
 ```
 
-### CSS grid-template-areas
+#### CSS grid-template-areas
 
 ```css
 .item {
@@ -919,7 +894,7 @@ Any legal length value, like px or %. 0 is the default value
 }
 ```
 
-### Justify Self
+#### Justify Self
 
 ```css
 #grid-container {
@@ -934,7 +909,7 @@ Any legal length value, like px or %. 0 is the default value
 
 The grid items are positioned to the right (end) of the row.
 
-### Align Items
+#### Align Items
 
 ```css
 #container {
@@ -946,9 +921,9 @@ The grid items are positioned to the right (end) of the row.
 }
 ```
 
-## CSS Dynamic Content
+### CSS Dynamic Content
 
-### Variable
+#### Variable
 
 Define CSS Variable
 
@@ -970,7 +945,7 @@ Variable Usage
 
 See also: [CSS Variable](https://developer.mozilla.org/en-US/docs/Web/CSS/--*)
 
-### Counter
+#### Counter
 
 ```css
 /* Set "my-counter" to 0 */
@@ -994,7 +969,7 @@ counter-reset: my-counter;
 
 See also: [Counter set](https://developer.mozilla.org/en-US/docs/Web/CSS/counter-set)
 
-### Using counters
+#### Using counters
 
 ```css
 body {
@@ -1019,9 +994,9 @@ li::before {
 }
 ```
 
-## CSS 3 tricks
+### CSS 3 tricks
 
-### Scrollbar smooth
+#### Scrollbar smooth
 
 ```css
 html {
@@ -1029,9 +1004,9 @@ html {
 }
 ```
 
-## Modern CSS
+### Modern CSS
 
-### container queries(size)
+#### container queries(size)
 
 ```css
 .element-wrap {
@@ -1045,7 +1020,7 @@ html {
 }
 ```
 
-### container qeries(style)
+#### container qeries(style)
 
 ```css
 .container {
@@ -1071,7 +1046,7 @@ html {
 }
 ```
 
-### container units
+#### container units
 
 - The units are cqw (“container query width”),
 - cqh (“container query height”),
@@ -1094,7 +1069,7 @@ h2 {
 }
 ```
 
-### the :has() pseudo selector
+#### the :has() pseudo selector
 
 ```css
 figure:has(figcaption) {
@@ -1103,7 +1078,7 @@ figure:has(figcaption) {
 }
 ```
 
-### nesting
+#### nesting
 
 ```css
 .cards {
@@ -1118,9 +1093,7 @@ figure:has(figcaption) {
 }
 ```
 
-###
-
-### scoping
+#### scoping
 
 ```css
 @scope {
@@ -1142,7 +1115,7 @@ figure:has(figcaption) {
 }
 ```
 
-### cascade layers
+#### cascade layers
 
 ```css
 /* Specify the order to apply styles in cascade */
@@ -1161,7 +1134,7 @@ figure:has(figcaption) {
 }
 ```
 
-### logical properties
+#### logical properties
 
 ```css
 button {
@@ -1183,7 +1156,7 @@ button {
 }
 ```
 
-### p3 colors
+#### p3 colors
 
 ```html
 <div class="container">
@@ -1247,7 +1220,7 @@ button {
 </div>
 ```
 
-### color mixing
+#### color mixing
 
 ```css
 .swatch {
@@ -1270,7 +1243,7 @@ button {
 }
 ```
 
-### margin trim
+#### margin trim
 
 ```css
 .container {
@@ -1284,7 +1257,7 @@ button {
 }
 ```
 
-### text wrapping
+#### text wrapping
 
 ```css
 .balance {
@@ -1304,7 +1277,7 @@ main {
 }
 ```
 
-### subgrid
+#### subgrid
 
 ```css
 .grid {

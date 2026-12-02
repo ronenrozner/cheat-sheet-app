@@ -6,7 +6,7 @@ tags:
   -
 ---
 
-## Keyboard Shortcuts
+## Affinity Designer Keyboard Shortcuts
 
 ### Designer Persona
 

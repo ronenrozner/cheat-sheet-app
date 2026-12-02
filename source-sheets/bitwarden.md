@@ -6,9 +6,9 @@ tags:
   - password manager
 ---
 
-## Browser Extension
+## Bitwarden keyboard shortcuts
 
-### General
+### Browser Extension -General
 
 | To do this | Press |
 | --- | --- |
@@ -32,9 +32,7 @@ When a login uses Bitwarden Authenticator for TOTP, autofilling also copies the 
 - **Safari:** Update macOS keyboard shortcuts. Reassigning **Show/Hide Sidebar** may be needed for autofill.
 - **Firefox:** Update the extension shortcut settings in Firefox.
 
-## Desktop App
-
-### General
+### Desktop App -General
 
 | To do this | Press |
 | --- | --- |

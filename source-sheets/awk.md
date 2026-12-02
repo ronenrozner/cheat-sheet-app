@@ -1,13 +1,13 @@
 ---
 title: Awk
-intro: A quick reference cheat sheet for the GNU awk, which covers commonly used awk expressions and commands.
+intro: A quick reference cheat sheet for the GNU Awk, which covers commonly used expressions and commands.
 tags:
   - bash
   - text
   - script
 ---
 
-## Getting Started
+## Awk -Getting Started
 
 ### Invoking awk
 

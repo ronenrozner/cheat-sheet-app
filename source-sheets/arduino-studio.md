@@ -1,5 +1,5 @@
 ---
-title: Arduino IDE
+title: Arduino Studio
 intro: Keyboard shortcuts used in the Arduino Studio IDE.
 tags:
   -

@@ -6,7 +6,7 @@ tags:
   -
 ---
 
-## Keyboard Shortcuts
+## Adobe Photoshop Keyboard Shortcuts
 
 ### Popular shortcuts
 

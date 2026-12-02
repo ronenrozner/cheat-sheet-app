@@ -7,7 +7,7 @@ tags:
   - dev tools
 ---
 
-## Keyboard Shortcuts
+## Chrome dev tools keyboard shortcuts
 
 ### Opening DevTools
 

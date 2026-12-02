@@ -8,9 +8,9 @@ tags:
   - container
 ---
 
-## Package Management (apk)
+## Alpine Linux
 
-### Basic Package Operations
+### Package Management (apk)
 
 ```bash
 # Update package index
@@ -48,9 +48,9 @@ apk add package1 package2 package3
 apk cache clean
 ```
 
-## System Administration
+### System Administration
 
-### Service Management (OpenRC)
+#### Service Management (OpenRC)
 
 ```bash
 # Start a service
@@ -72,7 +72,7 @@ rc-update del <service-name> default
 rc-status
 ```
 
-### System Information
+#### System Information
 
 ```bash
 # Show system information
@@ -91,7 +91,7 @@ ps aux
 uptime
 ```
 
-### Network Configuration
+#### Network Configuration
 
 ```bash
 # Show network interfaces
@@ -110,7 +110,7 @@ ip route show
 vi /etc/network/interfaces
 ```
 
-### User Management
+#### User Management
 
 ```bash
 # Add a new user
@@ -129,9 +129,9 @@ deluser <username>
 cat /etc/passwd
 ```
 
-## File System Operations
+### File System Operations
 
-### Basic File Operations
+#### Basic File Operations
 
 ```bash
 # Create directory
@@ -153,9 +153,9 @@ chmod <permissions> <file>
 chown <user>:<group> <file>
 ```
 
-## Container Operations
+### Container Operations
 
-### Docker Support
+#### Docker Support
 
 ```bash
 # Install Docker
@@ -168,9 +168,9 @@ rc-service docker start
 rc-update add docker default
 ```
 
-## System Maintenance
+### System Maintenance
 
-### Disk Operations
+#### Disk Operations
 
 ```bash
 # Check disk space
@@ -186,7 +186,7 @@ mount /dev/<device> /mnt/<mountpoint>
 umount /mnt/<mountpoint>
 ```
 
-### Backup and Restore
+#### Backup and Restore
 
 ```bash
 # Create tar archive
@@ -199,9 +199,9 @@ tar -xzf backup.tar.gz
 lbu package /media/backup.apkovl.tar.gz
 ```
 
-## Tips and Tricks
+### Tips and Tricks
 
-### Common Configuration Files
+#### Common Configuration Files
 
 - `/etc/apk/repositories` - Package repositories
 - `/etc/network/interfaces` - Network configuration
@@ -222,7 +222,7 @@ env
 echo "export VARIABLE=value" >> ~/.profile
 ```
 
-### System Logs
+#### System Logs
 
 ```bash
 # View system logs
@@ -235,9 +235,9 @@ dmesg
 tail -f /var/log/messages
 ```
 
-## Security
+### Security
 
-### Firewall (using iptables)
+#### Firewall (using iptables)
 
 ```bash
 # Install iptables
@@ -253,7 +253,7 @@ iptables -A INPUT -p tcp --dport 22 -j ACCEPT
 /etc/init.d/iptables restart
 ```
 
-### SSH Configuration
+#### SSH Configuration
 
 ```bash
 # Generate SSH key
@@ -266,9 +266,7 @@ ssh-copy-id user@remote-server
 vi /etc/ssh/sshd_config
 ```
 
-## Troubleshooting
-
-### Common Commands
+### Troubleshooting Common Commands
 
 ```bash
 # Check system logs for errors

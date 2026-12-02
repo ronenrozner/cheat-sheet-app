@@ -6,7 +6,7 @@ tags:
   - browser
 ---
 
-## Keyboard Shortcuts
+## Brave Keyboard Shortcuts
 
 ### Tabs and Windows
 

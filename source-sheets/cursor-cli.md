@@ -1,14 +1,15 @@
 ---
-title: Cursor AI
+title: Cursor /Grok Build
 intro: Cursor AI coding agent.
 tags:
   - AI
   - agent
   - cursor
   - coding
+  - grok
 ---
 
-## Cursor AI Keyboard Shortcuts
+## Cursor AI coding agent Keyboard Shortcuts
 
 ### General
 

@@ -6,7 +6,7 @@ tags:
   -games
 ---
 
-## Keyboard Shortcuts
+## Apex Legends Keyboard Shortcuts
 
 ### Movement
 

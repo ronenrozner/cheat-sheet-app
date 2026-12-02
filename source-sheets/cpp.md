@@ -3,7 +3,7 @@ title: C++
 intro: C++ quick reference cheat sheet that provides basic syntax and methods.
 ---
 
-## Getting Started
+## C++ Getting Started
 
 ### hello.cpp
 
@@ -11,17 +11,17 @@ intro: C++ quick reference cheat sheet that provides basic syntax and methods.
 #include <iostream>
 
 int main() {
-    std::cout << "Hello CheatSheets\n";
+    std::cout << "Hello World\n";
     return 0;
 }
 ```
 
 Compiling and running
 
-```shell script
+```shell
 $ g++ hello.cpp -o hello
 $ ./hello
-Hello CheatSheets
+Hello World
 ```
 
 ### Variables
@@ -34,8 +34,7 @@ char yes = 'Y';       // Character
 std::string s = "ME"; // String (text)
 bool isRight = true;  // Boolean
 
-// Constants
-const float RATE = 0.8;
+const float RATE = 0.8; // Constants
 ```
 
 ---
@@ -47,15 +46,15 @@ std::cout << age;     // Print 25
 
 ### Primitive Data Types
 
-| Data Type | Size           | Range               |
-| --------- | -------------- | ------------------- |
-| `int`     | 4 bytes        | -2^31^ ^to^ 2^31^-1 |
-| `float`   | 4 bytes        | _N/A_               |
-| `double`  | 8 bytes        | _N/A_               |
-| `char`    | 1 byte         | -128 ^to^ 127       |
-| `bool`    | 1 byte         | true / false        |
-| `void`    | _N/A_          | _N/A_               |
-| `wchar_t` | 2 ^or^ 4 bytes | 1 wide character    |
+| Data Type | Size | Range |
+| --- | --- | --- |
+| `int` | 4 bytes | -2^31^ ^to^ 2^31^-1 |
+| `float` | 4 bytes | _N/A_ |
+| `double` | 8 bytes | _N/A_ |
+| `char` | 1 byte | -128 ^to^ 127 |
+| `bool` | 1 byte | true / false |
+| `void` | _N/A_ | _N/A_ |
+| `wchar_t` | 2 ^or^ 4 bytes | 1 wide character |
 
 ### User Input
 
@@ -95,8 +94,6 @@ if (a == 10) {
 }
 ```
 
-See: [Conditionals](#c-conditionals)
-
 ### Loops
 
 ```cpp
@@ -104,8 +101,6 @@ for (int i = 0; i < 10; i++) {
     std::cout << i << "\n";
 }
 ```
-
-See: [Loops](#c-loops)
 
 ### Functions
 
@@ -119,11 +114,9 @@ int main() {  // main function
 }
 
 void hello() { // Defining
-    std::cout << "Hello CheatSheets!\n";
+    std::cout << "Hello World!\n";
 }
 ```
-
-See: [Functions](#c-functions)
 
 ### References
 
@@ -164,11 +157,11 @@ int main()
 }
 ```
 
-Namespaces allow global identifiers under a name
+Namespaces allow global identifiers under a name.
 
-## C++ Arrays
+### C++ Arrays
 
-### Declaration
+#### Declaration
 
 ```cpp
 std::array<int, 3> marks; // Definition
@@ -184,7 +177,7 @@ std::array<int, 3> marks = {92, 97};
 std::cout << marks[2]; // Outputs: 0
 ```
 
-### Manipulation
+#### Manipulation
 
 ```cpp
 ┌─────┬─────┬─────┬─────┬─────┬─────┐
@@ -208,7 +201,7 @@ marks[1] = 99;
 std::cin >> marks[2];
 ```
 
-### Displaying
+#### Displaying
 
 ```cpp
 char ref[5] = {'R', 'e', 'f'};
@@ -224,7 +217,7 @@ for (int i = 0; i < sizeof(ref); ++i) {
 }
 ```
 
-### Multidimensional
+#### Multidimensional
 
 ```cpp
      j0   j1   j2   j3   j4   j5
@@ -249,9 +242,9 @@ for (int i = 0; i < 2; ++i) {
 // Outputs: 1 2 3 4 5 6 6 5 4 3 2 1
 ```
 
-## C++ Conditionals
+### C++ Conditionals
 
-### If Clause
+#### If Clause
 
 ```cpp
 if (a == 10) {
@@ -276,7 +269,7 @@ else
 // Outputs: even
 ```
 
-### Else if Statement
+#### Else if Statement
 
 ```cpp
 int score = 99;
@@ -302,45 +295,45 @@ else
 
 #### Relational Operators
 
-|          |                              |
-| -------- | ---------------------------- |
-| `a == b` | a is equal to b              |
-| `a != b` | a is NOT equal to b          |
-| `a < b`  | a is less than b             |
-| `a > b`  | a is greater b               |
+| | |
+| --- | --- |
+| `a == b` | a is equal to b |
+| `a != b` | a is NOT equal to b |
+| `a < b` | a is less than b |
+| `a > b` | a is greater b |
 | `a <= b` | a is less than or equal to b |
-| `a >= b` | a is greater or equal to b   |
+| `a >= b` | a is greater or equal to b |
 
 #### Assignment Operators
 
-| Example  | Equivalent to    |
-| -------- | ---------------- |
-| `a += b` | _Aka_ a = a + b  |
-| `a -= b` | _Aka_ a = a - b  |
+| Example | Equivalent to |
+| --- | --- |
+| `a += b` | _Aka_ a = a + b |
+| `a -= b` | _Aka_ a = a - b |
 | `a *= b` | _Aka_ a = a \* b |
-| `a /= b` | _Aka_ a = a / b  |
-| `a %= b` | _Aka_ a = a % b  |
+| `a /= b` | _Aka_ a = a / b |
+| `a %= b` | _Aka_ a = a % b |
 
 #### Logical Operators
 
-| Example                     | Meaning                |
-| --------------------------- | ---------------------- |
-| `exp1 && exp2`              | Both are true _(AND)_  |
-| `exp1` \|\| `exp2`          | Either is true _(OR)_  |
-| `!exp`                      | `exp` is false _(NOT)_ |
+| Example | Meaning |
+| --- | --- |
+| `exp1 && exp2` | Both are true _(AND)_ |
+| `exp1` \|\| `exp2` | Either is true _(OR)_ |
+| `!exp` | `exp` is false _(NOT)_ |
 
 #### Bitwise Operators
 
-| Operator            | Description             |
-| ------------------- | ----------------------- |
-| `a & b`             | Binary AND              |
-| `a` \| `b`          | Binary OR               |
-| `a ^ b`             | Binary XOR              |
-| `~ a`               | Binary One's Complement |
-| `a << b`            | Binary Shift Left       |
-| `a >> b`            | Binary Shift Right      |
+| Operator | Description |
+| --- | --- |
+| `a & b` | Binary AND |
+| `a` \| `b` | Binary OR |
+| `a ^ b` | Binary XOR |
+| `~ a` | Binary One's Complement |
+| `a << b` | Binary Shift Left |
+| `a >> b` | Binary Shift Right |
 
-### Ternary Operator
+#### Ternary Operator
 
 ```cpp
            ┌── True ──┐
@@ -371,7 +364,7 @@ if (x > y) {
 std::cout << max << std::endl;
 ```
 
-### Switch Statement
+#### Switch Statement
 
 ```cpp
 int num = 2;
@@ -394,9 +387,9 @@ switch (num) {
 }
 ```
 
-## C++ Loops
+### C++ Loops
 
-### While
+#### While
 
 ```cpp
 int i = 0;
@@ -407,7 +400,7 @@ while (i < 6) {
 // Outputs: 012345
 ```
 
-### Do-while
+#### Do-while
 
 ```cpp
 int i = 1;
@@ -418,7 +411,7 @@ do {
 // Outputs: 12345
 ```
 
-### Continue statements
+#### Continue statements
 
 ```cpp
 for (int i = 0; i < 10; i++) {
@@ -429,7 +422,7 @@ for (int i = 0; i < 10; i++) {
 } // Outputs: 13579
 ```
 
-### Infinite loop
+#### Infinite loop
 
 ```cpp
 while (true) { // true or 1
@@ -453,7 +446,7 @@ for(int i = 1; i > 0; i++) {
 }
 ```
 
-### for_each (Since C++11)
+#### for_each (Since C++11)
 
 ```cpp
 #include <iostream>
@@ -469,7 +462,7 @@ int main()
 }
 ```
 
-### Range-based (Since C++11)
+#### Range-based (Since C++11)
 
 ```cpp
 for (int n : {1, 2, 3, 4, 5}) {
@@ -481,7 +474,7 @@ for (int n : {1, 2, 3, 4, 5}) {
 ---
 
 ```cpp
-std::string hello = "CheatSheets.zip";
+std::string hello = "Hello";
 for (char c: hello)
 {
     std::cout << c << " ";
@@ -513,9 +506,9 @@ for (int i = 0, j = 2; i < 3; i++, j--){
 // Outputs: i=0,j=2;i=1,j=1;i=2,j=0;
 ```
 
-## C++ Functions
+### C++ Functions
 
-### Arguments & Returns
+#### Arguments & Returns
 
 ```cpp
 #include <iostream>
@@ -531,7 +524,7 @@ int main() {
 
 `add` is a function taking 2 ints and returning int
 
-### Overloading
+#### Overloading
 
 ```cpp
 void fun(string a, string b) {
@@ -545,7 +538,7 @@ void fun(int a) {
 }
 ```
 
-### Built-in Functions
+#### Built-in Functions
 
 ```cpp
 #include <iostream>
@@ -557,9 +550,9 @@ int main() {
 }
 ```
 
-## C++ Classes & Objects
+### C++ Classes & Objects
 
-### Defining a Class
+#### Defining a Class
 
 ```cpp
 class MyClass {
@@ -570,7 +563,7 @@ class MyClass {
 
 ```
 
-### Creating an Object
+#### Creating an Object
 
 ```cpp
 MyClass myObj;  // Create an object of MyClass
@@ -583,7 +576,7 @@ cout << myObj.myString << endl;      // Output "Hello"
 
 ```
 
-### Constructors
+#### Constructors
 
 ```cpp
 class MyClass {
@@ -603,7 +596,7 @@ cout << myObj.myString << endl;      // Output ""
 
 ```
 
-### Destructors
+#### Destructors
 
 ```cpp
 class MyClass {
@@ -628,7 +621,7 @@ MyClass myObj;  // Create an object of MyClass
 
 ```
 
-### Class Methods
+#### Class Methods
 
 ```cpp
 class MyClass {
@@ -644,7 +637,7 @@ MyClass myObj;  // Create an object of MyClass
 myObj.myMethod();  // Call the method
 ```
 
-### Access Modifiers
+#### Access Modifiers
 
 ```cpp
 class MyClass {
@@ -663,7 +656,7 @@ myObj.z = 75;  // Not allowed (protected)
 
 ```
 
-### Getters and Setters
+#### Getters and Setters
 
 ```cpp
 class MyClass {
@@ -684,7 +677,7 @@ cout << myObj.getMyNum() << endl;  // Output 15
 
 ```
 
-### Inheritance
+#### Inheritance
 
 ```cpp
 class Vehicle {
@@ -705,9 +698,9 @@ myCar.honk();  // Output "Tuut, tuut!"
 cout << myCar.brand + " " + myCar.model << endl;  // Output "Ford Mustang"
 ```
 
-## C++ Preprocessor
+### C++ Preprocessor
 
-### Preprocessor
+#### Preprocessor
 
 - [if](https://en.cppreference.com/w/cpp/preprocessor/conditional)
 - [elif](https://en.cppreference.com/w/cpp/preprocessor/conditional)
@@ -728,14 +721,14 @@ cout << myCar.brand + " " + myCar.model << endl;  // Output "Ford Mustang"
 - [import](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/import&action=edit&redlink=1)
 - [module](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/module&action=edit&redlink=1)
 
-### Includes
+#### Includes
 
 ```cpp
 #include "iostream"
 #include <iostream>
 ```
 
-### Defines
+#### Defines
 
 ```cpp
 #define FOO
@@ -744,7 +737,7 @@ cout << myCar.brand + " " + myCar.model << endl;  // Output "Ford Mustang"
 #undef FOO
 ```
 
-### If
+#### If
 
 ```cpp
 #ifdef DEBUG
@@ -756,7 +749,7 @@ cout << myCar.brand + " " + myCar.model << endl;  // Output "Ford Mustang"
 #endif
 ```
 
-### Error
+#### Error
 
 ```cpp
 #if VERSION == 2.0
@@ -765,50 +758,50 @@ cout << myCar.brand + " " + myCar.model << endl;  // Output "Ford Mustang"
 #endif
 ```
 
-### Macro
+#### Macro
 
 ```cpp
 #define DEG(x) ((x) * 57.29)
 ```
 
-### Token concat
+#### Token concat
 
 ```cpp
 #define DST(name) name##_s name##_t
 DST(object);   #=> object_s object_t;
 ```
 
-### Stringification
+#### Stringification
 
 ```cpp
 #define STR(name) #name
 char * a = STR(object);   #=> char * a = "object";
 ```
 
-### file and line
+#### file and line
 
 ```cpp
 #define LOG(msg) console.log(__FILE__, __LINE__, msg)
 #=> console.log("file.txt", 3, "hey")
 ```
 
-## Miscellaneous
+### Miscellaneous
 
-### Escape Sequences
+#### Escape Sequences
 
-| Escape Sequences | Characters            |
-| ---------------- | --------------------- |
-| `\b`             | Backspace             |
-| `\f`             | Form feed             |
-| `\n`             | Newline               |
-| `\r`             | Return                |
-| `\t`             | Horizontal tab        |
-| `\v`             | Vertical tab          |
-| `\\`             | Backslash             |
-| `\'`             | Single quotation mark |
-| `\"`             | Double quotation mark |
-| `\?`             | Question mark         |
-| `\0`             | Null Character        |
+| Escape Sequences | Characters |
+| --- | --- |
+| `\b` | Backspace |
+| `\f` | Form feed |
+| `\n` | Newline |
+| `\r` | Return |
+| `\t` | Horizontal tab |
+| `\v` | Vertical tab |
+| `\\` | Backslash |
+| `\'` | Single quotation mark |
+| `\"` | Double quotation mark |
+| `\?` | Question mark |
+| `\0` | Null Character |
 
 ### Keywords
 
@@ -933,12 +926,10 @@ char * a = STR(object);   #=> char * a = "object";
 - [\_\_has_cpp_attribute](https://en.cppreference.com/w/cpp/feature_test)
 - [export](https://en.cppreference.com/w/cpp/keyword/export)
 - [import](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/import&action=edit&redlink=1)
-- [module](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/module&action=edit&redlink=1) {.marker-none
-  .cols-2}
+- [module](https://en.cppreference.com/mwiki/index.php?title=cpp/keyword/module&action=edit&redlink=1)
 
 ## Also see
 
 - [C++ Infographics & Cheat Sheets](https://hackingcpp.com/cpp/cheat_sheets.html) _(hackingcpp.com)_
-
 - [C++ reference](https://en.cppreference.com/w/) _(cppreference.com)_
 - [C++ Language Tutorials](http://www.cplusplus.com/doc/tutorial/) _(cplusplus.com)_

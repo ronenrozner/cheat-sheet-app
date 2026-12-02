@@ -1,12 +1,13 @@
 ---
 title: Zoom
-intro: Zoom keyboard shortcuts. Desktop app on Windows, macOS and Linux.
+intro: Keyboard shortcuts used in Zoom desktop app on Windows, macOS and Linux.
 tags:
-  -
-  -
+  - zoom
+  - chat
+  - meeting
 ---
 
-## Keyboard Shortcuts
+## Zoom Keyboard Shortcuts
 
 ### Meeting audio and video
 

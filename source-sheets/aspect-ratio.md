@@ -9,7 +9,7 @@ tags:
   - resolutions
 ---
 
-## Introduction
+## Aspect Ratio -Introduction
 
 - The aspect ratio is the ratio between the width and height of the screen or image
 - It's usually written as two numbers separated by a colon or "x", ex: 16:9 or 16x9

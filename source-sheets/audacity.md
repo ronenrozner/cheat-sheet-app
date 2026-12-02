@@ -9,7 +9,7 @@ tags:
   - recording
 ---
 
-## Keyboard Shortcuts
+## Audacity Keyboard Shortcuts
 
 ### File
 

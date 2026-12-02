@@ -6,7 +6,7 @@ tags:
   -
 ---
 
-## Keyboard Shortcuts
+## Airtable Keyboard Shortcuts
 
 ### General
 

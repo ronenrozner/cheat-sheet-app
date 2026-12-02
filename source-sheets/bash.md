@@ -8,7 +8,7 @@ tags:
 - bash
 ---
 
-## Bash / Shell Keyboard Shortcuts
+## Bash Shell Keyboard Shortcuts
 
 ### Cursor movement
 

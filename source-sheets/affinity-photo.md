@@ -6,7 +6,7 @@ tags:
   -
 ---
 
-## Keyboard Shortcuts
+## Affinity Photo Keyboard Shortcuts
 
 ### Editing
 

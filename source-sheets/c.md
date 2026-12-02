@@ -3,7 +3,7 @@ title: C
 intro: C quick reference cheat sheet that provides basic syntax and methods.
 ---
 
-## Getting Started
+## C language Getting Started
 
 ### hello.c
 

@@ -6,7 +6,7 @@ tags:
   -
 ---
 
-## Keyboard Shortcuts
+## Bitbucket Keyboard Shortcuts
 
 ### All pages
 
