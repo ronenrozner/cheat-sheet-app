@@ -12,9 +12,12 @@ describe('renderMarkdown', () => {
     expect(html).toContain('Hello world.');
   });
 
-  it('renders code fences with a class (highlight.js)', async () => {
-    const html = await renderMarkdown('```js\nconst x = 1;\n```');
-    expect(html).toContain('hljs');
+  it('renders code fences as preformatted highlighted code blocks', async () => {
+    const html = await renderMarkdown('```c\nint main(void) {\n  return 0;\n}\n```');
+    const document = new DOMParser().parseFromString(html, 'text/html');
+    const code = document.querySelector('pre > code.hljs.language-c');
+
+    expect(code?.textContent).toContain('int main(void) {\n  return 0;\n}');
   });
 
   it('renders inline code', async () => {

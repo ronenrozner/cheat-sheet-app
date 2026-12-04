@@ -16,15 +16,33 @@ import DOMPurify from 'dompurify';
 const renderer = new marked.Renderer();
 renderer.code = (token: { text: string; lang?: string }): string => {
   const language = token.lang?.split(' ')[0];
-  if (language && hljs.getLanguage(language)) {
+  const highlightedLanguage = language && hljs.getLanguage(language) ? language : undefined;
+  let code = escapeHtml(token.text);
+
+  if (highlightedLanguage) {
     try {
-      return hljs.highlight(token.text, { language }).value;
+      code = hljs.highlight(token.text, { language: highlightedLanguage }).value;
     } catch {
-      return token.text;
+      // Use the escaped source when syntax highlighting fails.
     }
   }
-  return token.text;
+
+  const className = highlightedLanguage ? `hljs language-${highlightedLanguage}` : 'hljs';
+  return `<pre><code class="${className}">${code}</code></pre>\n`;
 };
+
+function escapeHtml(text: string): string {
+  return text.replace(/[&<>"']/g, (character) => {
+    const entities: Record<string, string> = {
+      '&': '&amp;',
+      '<': '&lt;',
+      '>': '&gt;',
+      '"': '&quot;',
+      "'": '&#39;',
+    };
+    return entities[character] ?? character;
+  });
+}
 
 /**
  * Render Markdown to a sanitized HTML string.
