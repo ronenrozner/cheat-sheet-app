@@ -41,6 +41,8 @@ beforeEach(() => {
     const bodies: Record<string, string> = {
       vim: '# Vim\n\nSome vim text.',
       git: '# Git\n\nSome git text.',
+      tables:
+        '# Tables\n\n| Command | Description |\n| --- | --- |\n| `git status` | Show the worktree status. |',
     };
     return bodies[slug] ?? null;
   };
@@ -48,7 +50,7 @@ beforeEach(() => {
   invoke.mockImplementation(async (cmd: string, args: unknown) => {
     switch (cmd) {
       case 'list_sheets':
-        return [{ slug: 'vim' }, { slug: 'git' }];
+        return [{ slug: 'vim' }, { slug: 'git' }, { slug: 'tables' }];
       case 'get_settings':
         return fakeSettings;
       case 'set_settings':
@@ -122,6 +124,25 @@ describe('App sheet switching', () => {
     const iframe = root.querySelector('iframe.sheet-view') as HTMLIFrameElement;
     expect(iframe.srcdoc).toContain('Git');
     expect(iframe.srcdoc).not.toContain('Vim');
+  });
+
+  it('renders tables with equal cells and inner borders only', async () => {
+    inst = mount(App, {
+      target: root,
+      props: { load: fakeLoad },
+    });
+
+    await flush();
+
+    const tablesBtn = root.querySelectorAll('button.sheet-item')[2];
+    (tablesBtn as HTMLElement).click();
+    await flush();
+
+    const iframe = root.querySelector('iframe.sheet-view') as HTMLIFrameElement;
+    expect(iframe.srcdoc).toContain('<table>');
+    expect(iframe.srcdoc).toContain('table-layout: fixed');
+    expect(iframe.srcdoc).toContain('th + th,\n      td + td');
+    expect(iframe.srcdoc).toContain('border: 0');
   });
 
   it('updates search query and match count when the user types', async () => {

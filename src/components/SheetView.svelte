@@ -32,6 +32,45 @@
 
   let iframe: HTMLIFrameElement | undefined;
 
+  const sheetStyles = `
+    <style>
+      body {
+        margin: 1rem;
+      }
+
+      table {
+        width: 100%;
+        table-layout: fixed;
+        border-collapse: collapse;
+        border: 0;
+      }
+
+      th,
+      td {
+        box-sizing: border-box;
+        padding: 0.5rem;
+        overflow-wrap: anywhere;
+        border: 0;
+        background: transparent;
+        color: inherit;
+        font: inherit;
+        font-weight: inherit;
+        text-align: left;
+        vertical-align: top;
+      }
+
+      th + th,
+      td + td {
+        border-left: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+      }
+
+      thead + tbody > tr:first-child > *,
+      tr + tr > * {
+        border-top: 1px solid color-mix(in srgb, currentColor 30%, transparent);
+      }
+    </style>
+  `;
+
   // Rendered HTML (sanitized).
   let html: string = $state('');
   // Error / empty message.
@@ -94,6 +133,10 @@
     };
   }
 
+  let srcdoc = $derived(
+    `<!doctype html><html><head>${sheetStyles}</head><body>${html || message || ''}</body></html>`
+  );
+
   // Re-render whenever the slug or query changes.
   $effect(() => {
     void render(slug, query);
@@ -105,7 +148,7 @@
   bind:this={iframe}
   class="sheet-view"
   title={slug}
-  srcdoc={html || message}
+  {srcdoc}
   sandbox="allow-same-origin"
   onload={onIframeLoad}
 ></iframe>
