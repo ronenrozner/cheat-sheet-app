@@ -126,7 +126,7 @@ describe('App sheet switching', () => {
     expect(iframe.srcdoc).not.toContain('Vim');
   });
 
-  it('renders tables with equal cells and inner borders only', async () => {
+  it('sizes table columns from their content and uses inner borders only', async () => {
     inst = mount(App, {
       target: root,
       props: { load: fakeLoad },
@@ -140,7 +140,7 @@ describe('App sheet switching', () => {
 
     const iframe = root.querySelector('iframe.sheet-view') as HTMLIFrameElement;
     expect(iframe.srcdoc).toContain('<table>');
-    expect(iframe.srcdoc).toContain('table-layout: fixed');
+    expect(iframe.srcdoc).toContain('table-layout: auto');
     expect(iframe.srcdoc).toContain('th + th,\n      td + td');
     expect(iframe.srcdoc).toContain('border: 0');
   });
