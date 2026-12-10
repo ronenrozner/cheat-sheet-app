@@ -12,19 +12,19 @@ tags:
 
 ### Usage
 
-Search standard output (i.e. a stream of text)
+- Search standard output (i.e. a stream of text):
 
 ```shell
 grep [options] search_string
 ```
 
-Search for an exact string in file:
+- Search for an exact string in file:
 
 ```shell
 grep [options] search_string path/to/file
 ```
 
-Print lines in myfile.txt containing the string "mellon"
+- Print lines in `myfile.txt` containing the string `"mellon"`:
 
 ```shell
 grep 'mellon' myfile.txt

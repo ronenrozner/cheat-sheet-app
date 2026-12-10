@@ -1,12 +1,12 @@
 ---
 title: Homebrew
-intro: This is a quick reference cheat sheet to getting started with homebrew.
+intro: Reference cheat sheet to getting started with Homebrew.
 tags:
   - packages manager
   - macos
 ---
 
-## Getting Started
+## Homebrew -Getting Started
 
 ### Install
 
@@ -24,13 +24,13 @@ Install Homebrew :
 
 ### Commands
 
-|                            |                                        |
-| -------------------------- | -------------------------------------- |
-| `brew install git`         | Install a package                      |
-| `brew uninstall git`       | Uninstall a package                    |
-| `brew upgrade git`         | Upgrade package                        |
-| `brew unlink git`          | Unlink                                 |
-| `brew link git`            | Link                                   |
+| Commands | Description |
+| :--- | :--- |
+| `brew install git` | Install a package |
+| `brew uninstall git` | Uninstall a package |
+| `brew upgrade git` | Upgrade package |
+| `brew unlink git` | Unlink |
+| `brew link git` | Link |
 | `brew list --versions git` | List the installed versions of package |
 
 ### Help
@@ -201,15 +201,13 @@ brew uninstall <formula>
 
 ### Cleanup
 
-Remove older versions of insta
-lled formulae.
+Remove older versions of installed formulae.
 
 ```bash
 brew cleanup
 ```
 
-Remove older ve
-rsions of specified formula.
+Remove older versions of specified formula.
 
 ```bash
 brew cleanup <formula>
@@ -223,4 +221,4 @@ brew cleanup -n
 
 ## See Also
 
-- [brew.sh](https://brew.sh/) _(Official Website)_
+- [brew.sh](https://brew.sh/)

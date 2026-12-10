@@ -7,7 +7,7 @@ tags:
   - html5
 ---
 
-## Getting Started
+## HTML -Getting Started
 
 ### hello.html
 
@@ -48,7 +48,7 @@ Or try it out in the [jsfiddle](https://jsfiddle.net/Fechin/1e4wz20b/)
 
 See: [The Paragraph element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/p)
 
-### HTML link
+### HTML links
 
 ```html
 <a href="https://quickref.me">QuickRef</a>
@@ -59,11 +59,11 @@ See: [The Paragraph element](https://developer.mozilla.org/en-US/docs/Web/HTML/E
 
 ---
 
-|          |                                                                 |
-| -------- | --------------------------------------------------------------- |
-| `href`   | The URL that the hyperlink points to                            |
-| `rel`    | Relationship of the linked URL                                  |
-| `target` | Link target location: `_self`, `_blank`, `_top`, `_parent`      |
+| | |
+| :--- | :--- |
+| `href` | The URL that the hyperlink points to |
+| `rel` | Relationship of the linked URL |
+| `target` | Link target location: `_self`, `_blank`, `_top`, `_parent` |
 
 See: [The \<a> Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/a#attributes)
 
@@ -81,13 +81,13 @@ See: [The \<a> Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Ele
 
 ---
 
-|           |                                          |
-| --------- | ---------------------------------------- |
-| `src`     | Required, Image location _(URL \| Path)_ |
-| `alt`     | Describe of the image                    |
-| `width`   | Width of the image                       |
-| `height`  | Height of the image                      |
-| `loading` | How the browser should load              |
+| | |
+| :--- | :--- |
+| `src` | Required, Image location _(URL \| Path)_ |
+| `alt` | Describe of the image |
+| `width` | Width of the image |
+| `height` | Height of the image |
+| `loading` | How the browser should load |
 
 See: [The Image Embed element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/img)
 
@@ -126,13 +126,13 @@ You should only have one h1 on your page
 
 ### Section Divisions
 
-|                 |                                      |
-| --------------- | ------------------------------------ |
-| `<div></div>`   | Division or Section of Page Content  |
+| | |
+| :--- | :--- |
+| `<div></div>` | Division or Section of Page Content |
 | `<span></span>` | Section of text within other content |
-| `<p></p>`       | Paragraph of Text                    |
-| `<br>`          | Line Break                           |
-| `<hr>`          | Basic Horizontal Line                |
+| `<p></p>` | Paragraph of Text |
+| `<br>` | Line Break |
+| `<hr>` | Basic Horizontal Line |
 
 These are the tags used to divide your page up into sections
 
@@ -224,40 +224,40 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 
 ### HTML5 Tags
 
-|                                                                                    |                                        |
-| ---------------------------------------------------------------------------------- | -------------------------------------- |
-| [article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article)       | Content that’s independent             |
-| [aside](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside)           | Secondary content                      |
-| [audio](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio)           | Embeds a sound, or an audio stream     |
-| [bdi](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/bdi)               | The Bidirectional Isolate element      |
-| [canvas](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas)         | Draw graphics via JavaScript           |
-| [data](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/data)             | Machine readable content               |
-| [datalist](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist)     | A set of pre-defined options           |
-| [details](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details)       | Additional information                 |
-| [dialog](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog)         | A dialog box or sub-window             |
-| [embed](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/embed)           | Embeds external application            |
-| [figcaption](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figcaption) | A caption or legend for a figure       |
-| [figure](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure)         | A figure illustrated                   |
-| [footer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer)         | Footer or least important              |
-| [header](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header)         | Masthead or important information      |
-| [main](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main)             | The main content of the document       |
-| [mark](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark)             | Text highlighted                       |
-| [meter](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter)           | A scalar value within a known range    |
-| [nav](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav)               | A section of navigation links          |
-| [output](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/output)         | The result of a calculation            |
-| [picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture)       | A container for multiple image sources |
-| [progress](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress)     | The completion progress of a task      |
-| [rp](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/rp)                 | Provides fall-back parenthesis         |
-| [rt](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/rt)                 | Defines the pronunciation of character |
-| [ruby](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ruby)             | Represents a ruby annotation           |
-| [section](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section)       | A group in a series of related content |
-| [source](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/source)         | Resources for the media elements       |
-| [summary](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/summary)       | A summary for the \<details> element   |
-| [template](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template)     | Defines the fragments of HTML          |
-| [time](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time)             | A time or date                         |
-| [track](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track)           | Text tracks for the media elements     |
-| [video](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video)           | Embeds video                           |
-| [wbr](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/wbr)               | A line break opportunity               |
+| | |
+| :--- | :--- |
+| [article](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/article) | Content that’s independent |
+| [aside](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/aside) | Secondary content |
+| [audio](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/audio) | Embeds a sound, or an audio stream |
+| [bdi](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/bdi) | The Bidirectional Isolate element |
+| [canvas](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/canvas) | Draw graphics via JavaScript |
+| [data](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/data) | Machine readable content |
+| [datalist](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/datalist) | A set of pre-defined options |
+| [details](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/details) | Additional information |
+| [dialog](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog) | A dialog box or sub-window |
+| [embed](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/embed) | Embeds external application |
+| [figcaption](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figcaption) | A caption or legend for a figure |
+| [figure](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/figure) | A figure illustrated |
+| [footer](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/footer) | Footer or least important |
+| [header](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/header) | Masthead or important information |
+| [main](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/main) | The main content of the document |
+| [mark](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/mark) | Text highlighted |
+| [meter](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meter) | A scalar value within a known range |
+| [nav](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/nav) | A section of navigation links |
+| [output](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/output) | The result of a calculation |
+| [picture](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/picture) | A container for multiple image sources |
+| [progress](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/progress) | The completion progress of a task |
+| [rp](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/rp) | Provides fall-back parenthesis |
+| [rt](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/rt) | Defines the pronunciation of character |
+| [ruby](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/ruby) | Represents a ruby annotation |
+| [section](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/section) | A group in a series of related content |
+| [source](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/source) | Resources for the media elements |
+| [summary](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/summary) | A summary for the \<details> element |
+| [template](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template) | Defines the fragments of HTML |
+| [time](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/time) | A time or date |
+| [track](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/track) | Text tracks for the media elements |
+| [video](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/video) | Embeds video |
+| [wbr](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/wbr) | A line break opportunity |
 
 ### HTML5 Video
 
@@ -331,38 +331,38 @@ See: [The Inline Frame element](https://developer.mozilla.org/en-US/docs/Web/HTM
 
 ### HTML Table Tags
 
-| Tag                                                                               | Description                      |
-| --------------------------------------------------------------------------------- | -------------------------------- |
-| [\<table>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table)       | Defines a table                  |
-| [\<th>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th)             | Defines a header cell in a table |
-| [\<tr>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tr)             | Defines a row in a table         |
-| [\<td>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td)             | Defines a cell in a table        |
-| [\<caption>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/caption)   | Defines a table caption          |
-| [\<colgroup>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/colgroup) | Defines a group of columns       |
-| [\<col>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/col)           | Defines a column within a table  |
-| [\<thead>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/thead)       | Groups the header content        |
-| [\<tbody>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tbody)       | Groups the body content          |
-| [\<tfoot>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tfoot)       | Groups the footer content        |
+| Tag | Description |
+| :--- | :--- |
+| [\<table>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/table) | Defines a table |
+| [\<th>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th) | Defines a header cell in a table |
+| [\<tr>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tr) | Defines a row in a table |
+| [\<td>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td) | Defines a cell in a table |
+| [\<caption>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/caption) | Defines a table caption |
+| [\<colgroup>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/colgroup) | Defines a group of columns |
+| [\<col>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/col) | Defines a column within a table |
+| [\<thead>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/thead) | Groups the header content |
+| [\<tbody>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tbody) | Groups the body content |
+| [\<tfoot>](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/tfoot) | Groups the footer content |
 
 ### \<td> Attributes
 
-| Attribute | Description                                   |
-| --------- | --------------------------------------------- |
-| `colspan` | Number of columns a cell should span          |
+| Attribute | Description |
+| :--- | :--- |
+| `colspan` | Number of columns a cell should span |
 | `headers` | One or more header cells a cell is related to |
-| `rowspan` | Number of rows a cell should span             |
+| `rowspan` | Number of rows a cell should span |
 
 See: [td\#Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/td#attributes)
 
 ### \<th> Attributes
 
-| Attribute                                                                        | Description                                   |
-| -------------------------------------------------------------------------------- | --------------------------------------------- |
-| `colspan`                                                                        | Number of columns a cell should span          |
-| `headers`                                                                        | One or more header cells a cell is related to |
-| `rowspan`                                                                        | Number of rows a cell should span             |
-| `abbr`                                                                           | Description of the cell's content             |
-| [scope](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th#attr-scope) | The header element relates to                 |
+| Attribute | Description |
+| :--- | :--- |
+| `colspan` | Number of columns a cell should span |
+| `headers` | One or more header cells a cell is related to |
+| `rowspan` | Number of rows a cell should span |
+| `abbr` | Description of the cell's content |
+| [scope](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th#attr-scope) | The header element relates to |
 
 See: [th\#Attributes](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/th#attributes)
 
@@ -426,14 +426,14 @@ See: [The Description List element](https://developer.mozilla.org/en-US/docs/Web
 
 ### Form Attribute
 
-| Attribute  | Description                              |
-| ---------- | ---------------------------------------- |
-| `name`     | Name of form for scripting               |
-| `action`   | URL of form script                       |
-| `method`   | HTTP method, `POST` / `GET` _(default)_  |
-| `enctype`  | Media type                               |
-| `onsubmit` | Runs when the form was submit            |
-| `onreset`  | Runs when the form was reset             |
+| Attribute | Description |
+| :--- | :--- |
+| `name` | Name of form for scripting |
+| `action` | URL of form script |
+| `method` | HTTP method, `POST` / `GET` _(default)_ |
+| `enctype` | Media type |
+| `onsubmit` | Runs when the form was submit |
+| `onreset` | Runs when the form was reset |
 
 See: [enctype](https://developer.mozilla.org/en-US/docs/Web/API/HTMLFormElement/enctype)
 
@@ -589,40 +589,40 @@ Also see:
 
 ### Input types
 
-|                   |                            |
-| ----------------- | -------------------------- |
-| `type="checkbox"` | Checkbox                   |
-| `type="radio"`    | Radio button               |
-| `type="file"`     | File browser and selector  |
-| `type="hidden"`   | Hidden text                |
-| `type="text"`     | Text input                 |
-| `type="password"` | Password input             |
-| `type="image"`    | Image                      |
-| `type="reset"`    | Reset button               |
-| `type="button"`   | Button                     |
-| `type="submit"`   | Submit button              |
+| | |
+| :--- | :--- |
+| `type="checkbox"` | Checkbox |
+| `type="radio"` | Radio button |
+| `type="file"` | File browser and selector |
+| `type="hidden"` | Hidden text |
+| `type="text"` | Text input |
+| `type="password"` | Password input |
+| `type="image"` | Image |
+| `type="reset"` | Reset button |
+| `type="button"` | Button |
+| `type="submit"` | Submit button |
 
 #### New Input Types in HTML5
 
-|  Type                   | Description                     |
-| ----------------------- | ------------------------------- |
-| `type="color"`          | Color selector and viewer       |
-| `type="date"`           | Date selector                   |
-| `type="time"`           | Time selector                   |
-| `type="month"`          | Month selector                  |
-| `type="datetime-local"` | Date and Time selector (local)  |
-| `type="week"`           | Week selector                   |
-| `type="email"`          | Email address input             |
-| `type="tel"`            | Telephone number input          |
-| `type="url"`            | URL input                       |
-| `type="number"`         | Number selector                 |
-| `type="search"`         | Search term input               |
-| `type="range"`          | Range slider                    |
+| Type | Description |
+| :--- | :--- |
+| `type="color"` | Color selector and viewer |
+| `type="date"` | Date selector |
+| `type="time"` | Time selector |
+| `type="month"` | Month selector |
+| `type="datetime-local"` | Date and Time selector (local) |
+| `type="week"` | Week selector |
+| `type="email"` | Email address input |
+| `type="tel"` | Telephone number input |
+| `type="url"` | URL input |
+| `type="number"` | Number selector |
+| `type="search"` | Search term input |
+| `type="range"` | Range slider |
 
 ### Input CSS selectors
 
-|               |                           |
-| ------------- | ------------------------- |
+| | |
+| :--- | :--- |
 | `input:focus` | When its keyboard focused |
 
 ## HTML meta Tags

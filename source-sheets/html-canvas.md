@@ -1,11 +1,12 @@
 ---
 title: HTML Canvas
-intro: This HTML Canvas quick reference cheat sheet lists the common HTML5  Canvas design tags in readable layout.
+intro: This HTML Canvas reference cheat sheet lists the common HTML5  Canvas design tags in readable layout.
 tags:
   - web
+  - html5
 ---
 
-## Getting Started
+## HTML Canvas -Getting Started
 
 ### Basic Setup
 
@@ -34,9 +35,9 @@ const canvas = document.getElementById('myCanvas');
 const ctx = canvas.getContext('2d');
 ```
 
-## Drawing Shapes
+### Drawing Shapes
 
-### Rectangles
+#### Rectangles
 
 ```js
 ctx.fillStyle = 'red';
@@ -49,9 +50,9 @@ ctx.strokeRect(200, 10, 150, 100); // x, y, width, height
 ctx.clearRect(15, 15, 30, 30); // x, y, width, height
 ```
 
-## Paths
+### Paths
 
-### Lines
+#### Lines
 
 ```js
 ctx.beginPath();
@@ -62,7 +63,7 @@ ctx.closePath(); // Connects the end point to the start point
 ctx.stroke();
 ```
 
-### Circles
+#### Circles
 
 ```js
 ctx.beginPath();
@@ -72,7 +73,7 @@ ctx.fill();
 ctx.stroke();
 ```
 
-### Arcs
+#### Arcs
 
 ```js
 ctx.beginPath();
@@ -80,9 +81,9 @@ ctx.arc(150, 150, 75, 0, Math.PI); // x, y, radius, startAngle, endAngle
 ctx.stroke();
 ```
 
-## Bezier and Quadratic Curves
+### Bezier and Quadratic Curves
 
-### Quadratic Curve
+#### Quadratic Curve
 
 ```js
 ctx.beginPath();
@@ -91,7 +92,7 @@ ctx.quadraticCurveTo(200, 100, 400, 250); // cpX, cpY, endX, endY
 ctx.stroke();
 ```
 
-### Bezier Curve
+#### Bezier Curve
 
 ```js
 ctx.beginPath();
@@ -100,7 +101,7 @@ ctx.bezierCurveTo(150, 100, 350, 500, 450, 300); // cp1X, cp1Y, cp2X, cp2Y, endX
 ctx.stroke();
 ```
 
-### Text
+#### Text
 
 ```js
 ctx.font = '30px Arial';
@@ -110,7 +111,7 @@ ctx.fillText('Hello Canvas', 10, 50); // text, x, y
 ctx.strokeText('Hello Canvas', 10, 100); // text, x, y
 ```
 
-### Images
+#### Images
 
 ```js
 const img = new Image();
@@ -122,32 +123,32 @@ img.onload = () => {
 };
 ```
 
-## Transformations
+### Transformations
 
-### Translation
+#### Translation
 
 ```js
 ctx.translate(100, 100); // x, y
 ctx.fillRect(0, 0, 50, 50);
 ```
 
-### Rotation
+#### Rotation
 
 ```js
 ctx.rotate((Math.PI / 180) * 45); // Angle in radians
 ctx.fillRect(100, 100, 50, 50);
 ```
 
-### Scaling
+#### Scaling
 
 ```js
 ctx.scale(2, 2); // x, y
 ctx.fillRect(50, 50, 50, 50);
 ```
 
-## Gradients
+### Gradients
 
-### Linear Gradient
+#### Linear Gradient
 
 ```js
 const linearGradient = ctx.createLinearGradient(0, 0, 200, 0); // x0, y0, x1, y1
@@ -157,7 +158,7 @@ ctx.fillStyle = linearGradient;
 ctx.fillRect(10, 10, 200, 100);
 ```
 
-### Radial Gradient
+#### Radial Gradient
 
 ```js
 const radialGradient = ctx.createRadialGradient(75, 50, 5, 90, 60, 100); // x0, y0, r0, x1, y1, r1
@@ -167,7 +168,7 @@ ctx.fillStyle = radialGradient;
 ctx.fillRect(10, 10, 200, 100);
 ```
 
-### Patterns
+#### Patterns
 
 ```js
 const img = new Image();
@@ -179,7 +180,7 @@ img.onload = () => {
 };
 ```
 
-### Shadows
+#### Shadows
 
 ```js
 ctx.shadowColor = 'rgba(0, 0, 0, 0.5)';
@@ -191,9 +192,9 @@ ctx.fillStyle = 'red';
 ctx.fillRect(100, 100, 100, 100);
 ```
 
-## Compositing
+### Compositing
 
-### Global Alpha
+#### Global Alpha
 
 ```js
 ctx.globalAlpha = 0.5;
@@ -204,7 +205,7 @@ ctx.fillStyle = 'blue';
 ctx.fillRect(150, 150, 100, 100);
 ```
 
-### Global Composite Operation
+#### Global Composite Operation
 
 ```js
 ctx.globalCompositeOperation = 'source-over'; // Default
@@ -216,7 +217,7 @@ ctx.fillStyle = 'blue';
 ctx.fillRect(150, 150, 100, 100);
 ```
 
-### Animations
+#### Animations
 
 ```js
 let x = 0;

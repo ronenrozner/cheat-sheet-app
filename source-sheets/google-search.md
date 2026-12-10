@@ -1,21 +1,24 @@
 ---
 title: Google Search
-intro: This quick reference cheat sheet of Google advanced search operators.
+intro: A quick reference cheat sheet for Google Search advanced operators.
+tags:
+ - google
+ - search
 ---
 
-## Google Search advanced search operators
+## Google Search Advanced Operators
 
 ### Advanced Search Operators
 
 | Operator | Description | Category |
 | :--- | :--- | :--- |
-| `""` | Allows searching for a specific phrase - exact match search. Individual word prevents synonyms | Basic,Mail |
+| `" "` | Allows searching for a specific phrase - exact match search. Individual word prevents synonyms | Basic,Mail |
 | `OR`/`AND` | Boolean search function for OR searches as Google defaults to AND between words - must be all caps | Basic,Mail |
 | `\` | Implements OR | Basic |
 | `()` | Allows grouping of operators and helps dictate order | Basic,Mail |
 | `-` | Excludes a word from results | Basic,Mail |
 | `*` | Acts as a wildcard and will match any word or phrase | Basic |
-| `#..#` | # represents a number in this instance. Use to find numbers in a series. | Basic |
+| `#..#` | `#` represents a number in this instance. Use to find numbers in a series. | Basic |
 | `$` | Allows for search of USD | Basic |
 | `€` | Allows for search of Euro | Basic |
 | `in` | Allows searches for unit conversion (currency, unit or measure) | Basic |
