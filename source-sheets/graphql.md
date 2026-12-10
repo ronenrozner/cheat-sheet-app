@@ -6,7 +6,7 @@ tags:
   - API
 ---
 
-## Getting Started
+## GraphQL -Getting Started
 
 ### Overview
 
@@ -17,46 +17,44 @@ tags:
 - GraphQL syntax can express complex entity relations
 - Libraries to implement GraphQL in [different languages](https://graphql.org/code/)
 
-[GraphQL](https://graphql.org/) {.link-arrow}
-
 ### Schema
 
-|                |                                  |
-| -------------- | -------------------------------- |
-| `schema`       | GraphQL schema definition        |
-| `query`        | Read and traverse data           |
-| `mutation`     | Modify data or trigger an action |
+| | |
+| :--- | :--- |
+| `schema` | GraphQL schema definition |
+| `query` | Read and traverse data |
+| `mutation` | Modify data or trigger an action |
 | `subscription` | Run a query when an event occurs |
 
 ### Built-in Scalar Types
 
-|           |                                              |
-| --------- | -------------------------------------------- |
-| `Int`     | Signed 32‐bit integer                        |
-| `Float`   | Signed double-precision floating-point value |
-| `String`  | UTF‐8 character sequence                     |
-| `Boolean` | true or false                                |
-| `ID`      | A Unique identifier                          |
+| | |
+| :--- | :--- |
+| `Int` | Signed 32‐bit integer |
+| `Float` | Signed double-precision floating-point value |
+| `String` | UTF‐8 character sequence |
+| `Boolean` | true or false |
+| `ID` | A Unique identifier |
 
 ### Type Definitions
 
-|             |                   |
-| ----------- | ----------------- |
-| `scalar`    | Scalar Type       |
-| `type`      | Object Type       |
-| `interface` | Interface Type    |
-| `union`     | Union Type        |
-| `enum`      | Enum Type         |
-| `input`     | Input Object Type |
+| | |
+| :--- | :--- |
+| `scalar` | Scalar Type |
+| `type` | Object Type |
+| `interface` | Interface Type |
+| `union` | Union Type |
+| `enum` | Enum Type |
+| `input` | Input Object Type |
 
 ### Type Modifiers
 
-|              |                                   |
-| ------------ | --------------------------------- |
-| `String`     | Nullable String                   |
-| `String!`    | Non-null String                   |
-| `[String]`   | List of nullable Strings          |
-| `[String]!`  | Non-null list of nullable Strings |
+| | |
+| :--- | :--- |
+| `String` | Nullable String |
+| `String!` | Non-null String |
+| `[String]` | List of nullable Strings |
+| `[String]!` | Non-null list of nullable Strings |
 | `[String!]!` | Non-null list of non-null Strings |
 
 ### Input Arguments
@@ -87,7 +85,7 @@ type Query {
 
 #### Input with multiple arguments and default values
 
-```js{.wrap}
+```js
 type Query {
     users(limit: Int = 10, sort: String): [User]
 }
@@ -167,7 +165,7 @@ Union of one or more Objects
 
 ### Enums
 
-```js{.wrap}
+```js
 enum USER_STATE {
     NOT_FOUND
     ACTIVE
@@ -182,4 +180,5 @@ type Root {
 
 ## Also see
 
-- [GraphQL Schema Language Cheat Sheet](https://github.com/sogko/graphql-schema-language-cheat-sheet) _(github.com)_
+- [GraphQL](https://graphql.org/)
+- [GraphQL Schema Language Cheat Sheet](https://github.com/sogko/graphql-schema-language-cheat-sheet)

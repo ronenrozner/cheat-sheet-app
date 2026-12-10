@@ -1,6 +1,6 @@
 ---
 title: Grep
-intro: A quick reminder for using the command line program Grep.
+intro: Cheat sheet for using the command line program Grep.
 tags:
   - egrep
   - search
@@ -8,89 +8,89 @@ tags:
   - text
 ---
 
-## Getting Started
+## Grep -Getting Started
 
 ### Usage
 
 Search standard output (i.e. a stream of text)
 
-```shell script
+```shell
 grep [options] search_string
 ```
 
 Search for an exact string in file:
 
-```shell script
+```shell
 grep [options] search_string path/to/file
 ```
 
 Print lines in myfile.txt containing the string "mellon"
 
-```shell script
+```shell
 grep 'mellon' myfile.txt
 ```
 
 ### Wildcards
 
-### Option examples
+#### Option examples
 
-| Option | Example                                   | Operation                                            |
-| ------ | ----------------------------------------- | ---------------------------------------------------- |
-| `-i`   | grep -i ^DA demo.txt                      | Forgets about case sensitivity                       |
-| `-w`   | grep -w "of" demo.txt                     | Search only for the full word                        |
-| `-A`   | grep -A 3 'Exception' error.log           | Display 3 lines after matching string                |
-| `-B`   | grep -B 4 'Exception' error.log           | Display 4 lines before matching string               |
-| `-C`   | grep -C 5 'Exception' error.log           | Display 5 lines around matching string               |
-| `-r`   | grep -r 'cheatsheets.zip' /var/log/nginx/ | Recursive search _(within subdirs)_                  |
-| `-v`   | grep -v 'warning' /var/log/syslog         | Return all lines which don't match the pattern       |
-| `-e`   | grep -e '^al' filename                    | Use regex _(lines starting with 'al')_               |
-| `-E`   | grep -E 'ja(s\|cks)on' filename           | Extended regex _(lines containing jason or jackson)_ |
-| `-c`   | grep -c 'error' /var/log/syslog           | Count the number of matches                          |
-| `-l`   | grep -l 'robot' /var/log/\*               | Print the name of the file(s) of matches             |
-| `-o`   | grep -o search_string filename            | Only show the matching part of the string            |
-| `-n`   | grep -n "go" demo.txt                     | Show the line numbers of the matches                 |
+| Option | Example | Operation |
+| :--- | :--- | :--- |
+| `-i` | `grep -i ^DA demo.txt` | Forgets about case sensitivity |
+| `-w` | `grep -w "of" demo.txt` | Search only for the full word |
+| `-A` | `grep -A 3 'Exception' error.log` | Display 3 lines after matching string |
+| `-B` | `grep -B 4 'Exception' error.log` | Display 4 lines before matching string |
+| `-C` | `grep -C 5 'Exception' error.log` | Display 5 lines around matching string |
+| `-r` | `grep -r 'cheatsheets.zip' /var/log/nginx/` | Recursive search _(within subdirs)_ |
+| `-v` | `grep -v 'warning' /var/log/syslog` | Return all lines which don't match the pattern |
+| `-e` | `grep -e '^al' filename` | Use regex _(lines starting with 'al')_ |
+| `-E` | `grep -E 'ja(s\|cks)on' filename` | Extended regex _(lines containing jason or jackson)_ |
+| `-c` | `grep -c 'error' /var/log/syslog` | Count the number of matches |
+| `-l` | `grep -l 'robot' /var/log/\*` | Print the name of the file(s) of matches |
+| `-o` | `grep -o search_string filename` | Only show the matching part of the string |
+| `-n` | `grep -n "go" demo.txt` | Show the line numbers of the matches |
 
-### Wildcards
+#### Wildcards
 
-|          |                                        |
-| ---------| -------------------------------------- |
-| .        | Any character.                         |
-| `?`      | Optional and can only occur once.      |
-| `*`      | Optional and can occur more than once. |
-| `+`      | Required and can occur more than once. |
+| | |
+| :--- | :--- |
+| `.` | Any character. |
+| `?` | Optional and can only occur once. |
+| `*` | Optional and can occur more than once. |
+| `+` | Required and can occur more than once. |
 
-### Quantifiers
+#### Quantifiers
 
-|          |                                              |
-| ---------| -------------------------------------------- |
-| `{n}`    | Previous item appears exactly n times.       |
-| `{n,}`   | Previous item appears n times or more.       |
-| `{,m}`   | Previous item appears n times maximum.       |
-| `{n,m}`  | Previous item appears between n and m times. |
+| | |
+| :--- | :--- |
+| `{n}` | Previous item appears exactly n times. |
+| `{n,}` | Previous item appears n times or more. |
+| `{,m}` | Previous item appears n times maximum. |
+| `{n,m}` | Previous item appears between n and m times. |
 
-### POSIX
+#### POSIX
 
-|                 |                                           |
-| --------------- | ----------------------------------------- |
-| `[:alpha:]`     | Any lower and upper case letter.          |
-| `[:digit:]`     | Any number.                               |
-| `[:alnum:]`     | Any lower and upper case letter or digit. |
-| `[:space:]`     | Any whitespace.                           |
+| | |
+| :--- | :--- |
+| `[:alpha:]` | Any lower and upper case letter. |
+| `[:digit:]` | Any number. |
+| `[:alnum:]` | Any lower and upper case letter or digit. |
+| `[:space:]` | Any whitespace. |
 
-### Character
+#### Character
 
-|                  |                                           |
-| ---------------- | ----------------------------------------- |
-| `[A-Z­a-z]`       | Any lower and upper case letter.          |
-| `[0-9]`          | Any number.                               |
-| `[0-9­A-Z­a-z]`    | Any lower and upper case letter or digit. |
+| | |
+| :--- | :--- |
+| `[A-Z­a-z]` | Any lower and upper case letter. |
+| `[0-9]` | Any number. |
+| `[0-9­A-Z­a-z]` | Any lower and upper case letter or digit. |
 
-### Position
+#### Position
 
-|      |                    |
-| ---- | ------------------ |
-| `^`  | Beginning of line. |
-| `$`  | End of line.       |
-| `^$` | Empty line.        |
-| `\<` | Start of word.     |
-| `\>` | End of word.       |
+| | |
+| :--- | :--- |
+| `^` | Beginning of line. |
+| `$` | End of line. |
+| `^$` | Empty line. |
+| `\<` | Start of word. |
+| `\>` | End of word. |
