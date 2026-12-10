@@ -2,7 +2,7 @@
 '''Normalize Markdown tables in the given files.
 
 Each table header row is rewritten as "| a | b |".
-Each separator row is rewritten as "| --- | --- |".
+Each separator row is rewritten as "| :--- | :--- |".
 Files are changed in place.
 
 Cheat Sheet App
@@ -36,7 +36,7 @@ def normalize(path):
         if lines[i].startswith("|") and SEP_RE.match(lines[i + 1]):
             ncols = len(cells(lines[i]))
             lines[i] = "| " + " | ".join(cells(lines[i])) + " |"
-            lines[i + 1] = "| " + " | ".join(["---"] * ncols) + " |"
+            lines[i + 1] = "| " + " | ".join([":---"] * ncols) + " |"
             changed += 1
             i += 2
         else:
