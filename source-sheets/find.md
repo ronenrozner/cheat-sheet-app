@@ -1,13 +1,14 @@
 ---
 title: Find
-intro: This is a quick reference list of cheatsheet for linux find command, contains common options and examples.
+intro: Quick reference cheatsheet for Linux find command, contains common options and examples.
 tags:
   - search
   - file
   - directory
+  - linux
 ---
 
-## Getting Started
+## Linux Find -Getting Started
 
 ### Usage
 
@@ -25,44 +26,44 @@ find . -name "json_*"
 
 ---
 
-### Option Examples
+### Use examples
 
-| Option      | Example                                    | Description                                 |
-| ----------- | ------------------------------------------ | ------------------------------------------- |
-| `-type`     | find . -type d                             | Find only directories                       |
-| `-name`     | find . -type f -name "\*.txt"              | Find file by name                           |
-| `-iname`    | find . -type f -iname "hello"              | Find file by name (case-insensitive)        |
-| `-size`     | find . -size +1G                           | Find files larger than 1G                   |
-| `-user`     | find . -type d -user jack                  | Find jack's file                            |
-| `-regex`    | find /var -regex '.\*/tmp/.\*[0-9]\*.file' | Using Regex with find.                      |
-| `-maxdepth` | find . -maxdepth 1 -name "a.txt"           | In the current directory and subdirectories |
-| `-mindepth` | find / -mindepth 3 -maxdepth 5 -name pass  | Between sub-directory level 2 and 4         |
+| Option | Command | Description |
+| --- | --- | --- |
+| `-type` | `find . -type d` | Find only directories |
+| `-name` | `find . -type f -name "\*.txt"` | Find file by name |
+| `-iname` | `find . -type f -iname "hello"` | Find file by name (case-insensitive) |
+| `-size` | `find . -size +1G` | Find files larger than 1G |
+| `-user` | `find . -type d -user jack` | Find jack's file |
+| `-regex` | ``find /var -regex '.\*/tmp/.\*[0-9]\*.file'`` | Using Regex with find. |
+| `-maxdepth` | `find . -maxdepth 1 -name "a.txt"` | In the current directory and subdirectories |
+| `-mindepth` | `find / -mindepth 3 -maxdepth 5 -name pass` | Between sub-directory level 2 and 4 |
 
-### Type
+### Object Types
 
-|           |                      |
-| --------- | -------------------- |
-| `-type d` | Directory            |
-| `-type f` | File                 |
-| `-type l` | Symbolic link        |
-| `-type b` | Buffered block       |
+| Option | Type |
+| --- | --- |
+| `-type d` | Directory |
+| `-type f` | File |
+| `-type l` | Symbolic link |
+| `-type b` | Buffered block |
 | `-type c` | Unbuffered character |
-| `-type p` | Named pipe           |
-| `-type s` | Socket               |
+| `-type p` | Named pipe |
+| `-type s` | Socket |
 
-### Size
+### Object Size
 
-|           |                           |
-| --------- | ------------------------- |
+| Option | Example |
+| --- | --- |
 | `-size b` | 512-byte blocks (default) |
-| `-size c` | Bytes                     |
-| `-size k` | Kilobytes                 |
-| `-size M` | Megabytes                 |
-| `-size G` | Gigabytes                 |
-| `-size T` | Terabytes _(only BSD)_    |
-| `-size P` | Petabytes _(only BSD)_    |
+| `-size c` | Bytes |
+| `-size k` | Kilobytes |
+| `-size M` | Megabytes |
+| `-size G` | Gigabytes |
+| `-size T` | Terabytes _(only BSD)_ |
+| `-size P` | Petabytes _(only BSD)_ |
 
-### Size +/-
+#### Examples: Size +/-
 
 Find all bigger than 10MB files
 
@@ -90,7 +91,7 @@ find / -size +100M -size -1G
 
 The `+` and `-` prefixes signify greater than and less than, as usual.
 
-### Names
+#### Examples: Names
 
 Find files using name in current directory
 
@@ -128,7 +129,7 @@ Find all php files in directory
 find . -type f -name "*.php"
 ```
 
-### Permissions
+#### Examples: Permissions
 
 Find the files whose permissions are 777.
 
@@ -166,7 +167,7 @@ Find Executable files.
 find / -perm /a=x
 ```
 
-### Owners and Groups
+#### Examples: Owners and Groups
 
 Find single file based on user
 
@@ -192,7 +193,7 @@ Find particular files of user
 find /home -user tecmint -iname "*.txt"
 ```
 
-### Multiple filenames
+#### Examples: Multiple filenames
 
 ```shell script
 find . -type f \( -name "*.sh" -o -name "*.txt" \)
@@ -200,7 +201,7 @@ find . -type f \( -name "*.sh" -o -name "*.txt" \)
 
 Find files with `.sh` and `.txt` extensions
 
-### Multiple dirs
+#### Examples: Multiple dirs
 
 ```shell script
 find /opt /usr /var -name foo.scala -type f
@@ -208,7 +209,7 @@ find /opt /usr /var -name foo.scala -type f
 
 Find files with multiple dirs
 
-### Empty
+#### Examples: Empty
 
 ```shell script
 find . -type d -empty
@@ -220,34 +221,32 @@ Delete all empty files in a directory
 find . -type f -empty -delete
 ```
 
-## Find Date and Time
+### Find Date and Time
 
-### Means
-
-| Option  | Description                                          |
-| ------- | ---------------------------------------------------- |
-| `atime` | access time (last time file opened)                  |
+| Option | Description |
+| --- | --- |
+| `atime` | access time (last time file opened) |
 | `mtime` | modified time (last time file contents was modified) |
-| `ctime` | changed time (last time file inode was changed)      |
+| `ctime` | changed time (last time file inode was changed) |
 
-#### Example
+#### Examples
 
-| Option          | Description                                                |
-| --------------- | ---------------------------------------------------------- |
-| `-mtime +0`     | Modified greater than 24 hours ago                         |
-| `-mtime 0`      | Modified between now and 1 day ago                         |
-| `-mtime -1`     | Modified less than 1 day ago (same as `-mtime 0`)          |
-| `-mtime 1`      | Modified between 24 and 48 hours ago                       |
-| `-mtime +1`     | Modified more than 48 hours ago                            |
-| `-mtime +1w`    | Last modified more than 1 week ago                         |
-| `-atime 0`      | Last accessed between now and 24 hours ago                 |
-| `-atime +0`     | Accessed more than 24 hours ago                            |
-| `-atime 1`      | Accessed between 24 and 48 hours ago                       |
-| `-atime +1`     | Accessed more than 48 hours ago                            |
-| `-atime -1`     | Accessed less than 24 hours ago (same as `-atime 0`)       |
+| Option | Description |
+| --- | --- |
+| `-mtime +0` | Modified greater than 24 hours ago |
+| `-mtime 0` | Modified between now and 1 day ago |
+| `-mtime -1` | Modified less than 1 day ago (same as `-mtime 0`) |
+| `-mtime 1` | Modified between 24 and 48 hours ago |
+| `-mtime +1` | Modified more than 48 hours ago |
+| `-mtime +1w` | Last modified more than 1 week ago |
+| `-atime 0` | Last accessed between now and 24 hours ago |
+| `-atime +0` | Accessed more than 24 hours ago |
+| `-atime 1` | Accessed between 24 and 48 hours ago |
+| `-atime +1` | Accessed more than 48 hours ago |
+| `-atime -1` | Accessed less than 24 hours ago (same as `-atime 0`) |
 | `-ctime -6h30m` | File status changed within the last 6 hours and 30 minutes |
 
-### Examples
+#### Use examples
 
 Find last 50 days modified files
 
@@ -285,9 +284,9 @@ find accessed files in last 1 hour
 find / -amin -60
 ```
 
-## Find and
+### Find and
 
-### Find and delete
+#### Find and delete
 
 Find and remove multiple files
 
@@ -313,7 +312,7 @@ Find specific files and delete
 find / -type f -name *.mp3 -size +10m -exec rm {} \;
 ```
 
-### Find and replace
+#### Find and replace
 
 Find all files and modify the content `const` to `let`
 
@@ -327,7 +326,7 @@ Find readable and writable files and modify the content `old` to `new`
 find ./ -type f -readable -writable -exec sed -i "s/old/new/g" {} \;
 ```
 
-### Find and rename
+#### Find and rename
 
 Find and suffix (added `.bak`)
 
@@ -341,7 +340,7 @@ Find and rename extension (`.html` => `.gohtml`)
 find ./ -depth -name "*.html" -exec sh -c 'mv "$1" "${1%.html}.gohtml"' _ {} \;
 ```
 
-### Find and move
+#### Find and move
 
 ```shell script
 find . -name '*.mp3' -exec mv {} /tmp/music \;
@@ -349,7 +348,7 @@ find . -name '*.mp3' -exec mv {} /tmp/music \;
 
 Find and move it to a specific directory (`/tmp/music`)
 
-### Find and copy
+#### Find and copy
 
 ```shell script
 find . -name '*2020*.xml' -exec cp -r "{}" /tmp/backup \;
@@ -357,7 +356,7 @@ find . -name '*2020*.xml' -exec cp -r "{}" /tmp/backup \;
 
 Find matching files and copy to a specific directory (`/tmp/backup`)
 
-### Find and concatenate
+#### Find and concatenate
 
 Merge all csv files in the download directory into `merged.csv`
 
@@ -371,7 +370,7 @@ Merge all sorted csv files in the download directory into `merged.csv`
 find download -type f -iname '*.csv' | sort | xargs cat > merged.csv
 ```
 
-### Find and sort
+#### Find and sort
 
 Find and sort in ascending
 
@@ -385,7 +384,7 @@ find and sort descending
 find . -type f | sort -r
 ```
 
-### Find and chmod
+#### Find and chmod
 
 Find files and set permissions to 644.
 
@@ -399,7 +398,7 @@ Find directories and set permissions to 755.
 find / -type d -perm 777 -print -exec chmod 755 {} \;
 ```
 
-### Find and compress
+#### Find and compress
 
 Find all `.java` files and compress it into `java.tar`
 

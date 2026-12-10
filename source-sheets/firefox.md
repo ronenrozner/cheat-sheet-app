@@ -1,12 +1,13 @@
 ---
 title: Firefox
-intro: A visual cheat-sheet for the 116 keyboard shortcuts found in Firefox
+intro: Keyboard shortcuts used in Firefox.
 tags:
-  -
-  -
+  - firefox
+  - browser
+  - mozilla
 ---
 
-## Keyboard Shortcuts
+## Firefox Keyboard Shortcuts
 
 ### Navigation
 
