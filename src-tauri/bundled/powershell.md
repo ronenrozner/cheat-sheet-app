@@ -5,8 +5,6 @@ tags: [shell, windows, scripting]
 categories: [Keyboard Shortcuts]
 ---
 
-# PowerShell
-
 ## Console Shortcuts
 
 | Key            | Action                              |
