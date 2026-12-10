@@ -6,7 +6,7 @@ tags:
  - version control
 ---
 
-## Git Keyboard Shortcuts
+## Git shortcuts and workflow
 
 ### Setup and configuration
 

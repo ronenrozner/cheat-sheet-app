@@ -5,9 +5,10 @@ intro: A quick reference to Github Actions for the automation of software workfl
 tags:
   - Github
   - CICD
+  - actions
 ---
 
-## Getting Started
+## Github Actions -Getting Started
 
 ### Introduction
 
@@ -60,18 +61,18 @@ jobs:
 
 ### Workflow Syntax Descriptions
 
-| Line                  | Description                                                                                                                                                                   |
-| :-------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `name:`               | Sets the name of the GitHub Actions workflow. It's a label used for identifying the workflow in the repository.                                                               |
-| `run-name:`           | Sets a custom name for the run, using a GitHub context `${{ github.actor }}` to include the name of the user who initiated the run.                                           |
-| `on:`                 | Specifies the event that triggers the workflow. In this case, the workflow is triggered on any `push` event to the repository.                                                |
-| `jobs:`               | Defines a group of jobs that will be executed as part of the workflow. Each job runs independently in the workflow.                                                           |
-| `check-bats-version:` | Identifier for a specific job within the workflow. This job is named `check-bats-version`.                                                                                    |
-| `runs-on:`            | Specifies the type of machine to run the job on. Here, it's set to run on the latest version of Ubuntu.                                                                       |
-| `steps:`              | Contains a sequence of tasks (steps) that will be executed as part of the job.                                                                                                |
-| `uses:`               | Used to specify an action to include as part of a step. For example, `actions/checkout@v4` checks out the repository, and `actions/setup-node@v3` sets up a Node environment. |
-| `with:`               | Specifies additional parameters for the action. It's used in conjunction with `uses` to configure the action.                                                                 |
-| `node-version:`       | Contains parameter under `with`, specifying the version of Node.js to be set up by the `setup-node` action. In this case, it's set to version '14'.                           |
+| Line | Description |
+| :--- | :--- |
+| `name:` | Sets the name of the GitHub Actions workflow. It's a label used for identifying the workflow in the repository. |
+| `run-name:` | Sets a custom name for the run, using a GitHub context `${{ github.actor }}` to include the name of the user who initiated the run. |
+| `on:` | Specifies the event that triggers the workflow. In this case, the workflow is triggered on any `push` event to the repository. |
+| `jobs:` | Defines a group of jobs that will be executed as part of the workflow. Each job runs independently in the workflow. |
+| `check-bats-version:` | Identifier for a specific job within the workflow. This job is named `check-bats-version`. |
+| `runs-on:` | Specifies the type of machine to run the job on. Here, it's set to run on the latest version of Ubuntu. |
+| `steps:` | Contains a sequence of tasks (steps) that will be executed as part of the job. |
+| `uses:` | Used to specify an action to include as part of a step. For example, `actions/checkout@v4` checks out the repository, and `actions/setup-node@v3` sets up a Node environment. |
+| `with:` | Specifies additional parameters for the action. It's used in conjunction with `uses` to configure the action. |
+| `node-version:` | Contains parameter under `with`, specifying the version of Node.js to be set up by the `setup-node` action. In this case, it's set to version '14'. |
 
 ### Events
 
@@ -91,37 +92,37 @@ jobs:
 
 ### Event Triggers
 
-| Event Name                    | Description                                     |
-| :---------------------------- | :---------------------------------------------- |
-| `push`                        | Triggers on a push to the repository.           |
-| `pull_request`                | Triggers on pull request events.                |
-| `pull_request_review`         | Triggers on pull request review events.         |
-| `pull_request_review_comment` | Triggers on comments on pull request reviews.   |
-| `pull_request_target`         | For workflows in forked repositories.           |
-| `fork`                        | Triggers when a repository is forked.           |
-| `issue_comment`               | Triggers on issue and PR comments.              |
-| `issues`                      | Triggers on issue events.                       |
-| `label`                       | Triggers on label events.                       |
-| `milestone`                   | Triggers on milestone events.                   |
-| `deployment`                  | Triggers on deployment.                         |
-| `deployment_status`           | Triggers on deployment status updates.          |
-| `public`                      | Triggers when repo goes from private to public. |
-| `repository_dispatch`         | Triggers on a custom repository event.          |
-| `schedule`                    | Triggers on a defined schedule.                 |
-| `workflow_dispatch`           | Allows manual triggering of the workflow.       |
-| `workflow_run`                | Triggers on the completion of another workflow. |
-| `create`                      | Triggers when a branch or tag is created.       |
-| `delete`                      | Triggers when a branch or tag is deleted.       |
-| `page_build`                  | Triggers on GitHub Pages build events.          |
-| `release`                     | Triggers on release events.                     |
-| `watch`                       | Triggers when someone stars the repo.           |
-| `registry_package`            | Triggers on registry package events.            |
-| `status`                      | Triggers on status updates to a Git commit.     |
-| `project`                     | Triggers on project board events.               |
-| `project_card`                | Triggers on project card events.                |
-| `project_column`              | Triggers on project column events.              |
-| `member`                      | Triggers on collaborator events.                |
-| `gollum`                      | Triggers on wiki page updates.                  |
+| Event Name | Description |
+| :--- | :--- |
+| `push` | Triggers on a push to the repository. |
+| `pull_request` | Triggers on pull request events. |
+| `pull_request_review` | Triggers on pull request review events. |
+| `pull_request_review_comment` | Triggers on comments on pull request reviews. |
+| `pull_request_target` | For workflows in forked repositories. |
+| `fork` | Triggers when a repository is forked. |
+| `issue_comment` | Triggers on issue and PR comments. |
+| `issues` | Triggers on issue events. |
+| `label` | Triggers on label events. |
+| `milestone` | Triggers on milestone events. |
+| `deployment` | Triggers on deployment. |
+| `deployment_status` | Triggers on deployment status updates. |
+| `public` | Triggers when repo goes from private to public. |
+| `repository_dispatch` | Triggers on a custom repository event. |
+| `schedule` | Triggers on a defined schedule. |
+| `workflow_dispatch` | Allows manual triggering of the workflow. |
+| `workflow_run` | Triggers on the completion of another workflow. |
+| `create` | Triggers when a branch or tag is created. |
+| `delete` | Triggers when a branch or tag is deleted. |
+| `page_build` | Triggers on GitHub Pages build events. |
+| `release` | Triggers on release events. |
+| `watch` | Triggers when someone stars the repo. |
+| `registry_package` | Triggers on registry package events. |
+| `status` | Triggers on status updates to a Git commit. |
+| `project` | Triggers on project board events. |
+| `project_card` | Triggers on project card events. |
+| `project_column` | Triggers on project column events. |
+| `member` | Triggers on collaborator events. |
+| `gollum` | Triggers on wiki page updates. |
 
 ### Jobs
 
@@ -383,4 +384,4 @@ jobs:
 
 ## Also see
 
-- [Github Actions Documentation](https://docs.github.com/en/actions)_(docs.github.com/en/actions)_
+- [Github Actions Documentation](https://docs.github.com/en/actions)

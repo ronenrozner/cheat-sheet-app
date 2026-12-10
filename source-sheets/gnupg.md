@@ -1,21 +1,23 @@
 ---
 title: GnuPG
-categories:
-  - Linux Command
+Intro: GPG cheat sheet for Windows, Linux and Mac.
+tags:
+  - Linux
+  - gpg
+  - pgp
 ---
 
-## Getting Started
+## GnuPG -Getting Started
 
-### Software
+### Installation
 
 Gpg4win and the GPG Suite have OS-specific features.
 
-- [GnuPG](https://gnupg.org/)
+- [GnuPG](https://gnupg.org/) (Linux)
 - [Gpg4win](https://www.gpg4win.org/) (Windows)
 - [GPG Suite](https://gpgtools.org/) (macOS)
 
-Sometimes GPG keys are referred as PGP keys. They're interchangeable, as they follow the
-[OpenPGP Standard](https://www.rfc-editor.org/rfc/rfc9580.html).
+Sometimes GPG keys are referred as PGP keys. They're interchangeable, as they follow the [OpenPGP Standard](https://www.rfc-editor.org/rfc/rfc9580.html).
 
 ### Create a key-pair
 
@@ -71,9 +73,9 @@ Delete your secret key:
 gpg --delete-secret-key <ID>
 ```
 
-## Encryption
+### Encryption
 
-### Symmetric
+#### Symmetric
 
 Encrypt with a passphrase:
 
@@ -101,7 +103,7 @@ gpg <FILE>
 
 **Note:** Choose a strong passphrase! The encryption is only as strong as your passphrase.
 
-### Asymmetric
+#### Asymmetric
 
 Encrypt using public-private key encryption:
 
@@ -139,7 +141,7 @@ Decrypt with your private key:
 gpg <FILE>
 ```
 
-Replace `<RECIPIENT>` with your intended recipient's [imported public key](#importing-a-public-key) ID.
+Replace `<RECIPIENT>` with your intended recipient's imported public key.
 
 ### Importing a public key
 
@@ -161,9 +163,9 @@ Don't forget to sign the imported key:
 gpg --sign-key <ID>
 ```
 
-## Commit Signing
+### Commit Signing
 
-### Local Git Setup
+#### Local Git Setup
 
 Enable GPG signing:
 
@@ -204,9 +206,9 @@ gpg --export --armor <ID>
 
 **Note:** Platforms, like GitHub, may ask you to verify the email you set in Git and GnuPG.
 
-## Windows: Add to Startup Apps
+### Windows: Add to Startup Apps
 
-### PowerShell Commands
+#### PowerShell Commands
 
 When you do a full restart, the GPG agent might not automatically start. Add the GnuPG's IPC tool to Startup Apps using
 PowerShell:

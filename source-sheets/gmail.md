@@ -1,141 +1,155 @@
 ---
 title: Gmail
-intro: A visual cheat-sheet for the 90 keyboard shortcuts found on Gmail
+intro: Keyboard shortcuts used in Gmail
 tags:
-  - 
-  - 
+  - gmail
+  - email
 ---
 
-## Compose and Chat
+## Gmail Keyboard Shortcuts
 
-| Shortcut           | Action                                   |
-| ------------------ | ---------------------------------------- |
-| `P`                | Previous message in an open conversation |
-| `N`                | Next message in an open conversation     |
-| `Shift` `Esc`      | Focus main window                        |
-| `Esc`              | Focus latest chat or compose             |
-| `Ctrl` `.`         | Advance to the next chat or compose      |
-| `Ctrl` `,`         | Advance to the previous chat or compose  |
-| `Ctrl` `Enter`     | Send                                     |
-| `Ctrl` `Shift` `C` | Add cc recipients                        |
-| `Ctrl` `Shift` `B` | Add bcc recipients                       |
-| `Ctrl` `Shift` `F` | Access custom from                       |
-| `Ctrl` `K`         | Insert a link                            |
-| `Cmd` `;`          | Go to next misspelled word (Mac only)    |
-| `Ctrl` `M`         | Open spelling suggestions                |
+- Keyboard shortcuts in Gmail are switched off by default. Open Settings, See all settings, and on the General tab set Keyboard shortcuts to on. Until you do, the single-letter keys and two-key sequences in the five sections from Actions to Application do nothing; Google repeats the warning above each of those tables. Formatting keys in the compose window work either way, and on a Mac most `Ctrl` combinations take `Cmd`.
 
-## Formatting Text
+### Compose & chat
 
-| Shortcut           | Action             |
-| ------------------ | ------------------ |
-| `Ctrl` `Shift` `5` | Previous font      |
-| `Ctrl` `Shift` `6` | Next font          |
-| `Ctrl` `Shift` `-` | Decrease font size |
-| `Ctrl` `Shift` `+` | Increase font size |
-| `Ctrl` `B`         | Bold               |
-| `Ctrl` `I`         | Italics            |
-| `Ctrl` `U`         | Underline          |
-| `Ctrl` `Shift` `7` | Numbered list      |
-| `Ctrl` `Shift` `8` | Bulleted list      |
-| `Ctrl` `Shift` `9` | Quote              |
-| `Ctrl` `[`         | Indent less        |
-| `Ctrl` `]`         | Indent more        |
-| `Ctrl` `Shift` `L` | Align left         |
-| `Ctrl` `Shift` `E` | Align center       |
-| `Ctrl` `Shift` `R` | Align right        |
-| `Ctrl` `\`         | Remove formatting  |
+- The navigation shortcuts are not available while a message is being composed or replied to; the compose window has its own formatting set.
+- Google gives most compose shortcuts in a Cmd form and a Ctrl form, but writes the two keys that switch between chat and compose windows with Ctrl alone.
 
-## Actions
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Previous message in conversation | `P` | `P` |
+| Next message in conversation | `N` | `N` |
+| Focus main window | `Shift+Esc` | `Shift+Esc` |
+| Focus most recent chat or compose | `Esc` | `Esc` |
+| Next chat or compose | `Ctrl+.` | `Ctrl+.` |
+| Previous chat or compose | `Ctrl+,` | `Ctrl+,` |
+| Send | `Ctrl+Enter` | `Cmd+Return` |
+| Add cc recipients | `Ctrl+Shift+C` | `Cmd+Shift+C` |
+| Add bcc recipients | `Ctrl+Shift+B` | `Cmd+Shift+B` |
+| Access custom from | `Ctrl+Shift+F` | `Cmd+Shift+F` |
+| Insert a link | `Ctrl+K` | `Cmd+K` |
+| Open spelling suggestions | `Ctrl+M` | `Cmd+M` |
+| Next spelling error | `Ctrl+'` | — |
+| Previous spelling error | `Ctrl+;` | — |
+| Discard draft | `Ctrl+Shift+D` | `Cmd+Shift+D` |
+| Accept Smart Compose suggestion | `Tab` | `Tab` |
 
-| Shortcut    | Action                                          |
-| ----------- | ----------------------------------------------- |
-| `,`         | Move focus to toolbar                           |
-| `X`         | Select conversation                             |
-| `S`         | Toggle star or rotate among superstars          |
-| `E`         | Archive                                         |
-| `M`         | Mute conversation                               |
-| `Shift` `1` | Report as spam                                  |
-| `Shift` `3` | Delete                                          |
-| `R`         | Reply                                           |
-| `Shift` `R` | Reply in a new window                           |
-| `A`         | Reply all                                       |
-| `Shift` `A` | Reply all in a new window                       |
-| `F`         | Forward                                         |
-| `Shift` `F` | Forward in a new window                         |
-| `Shift` `N` | Update conversation                             |
-| `]/[`       | Archive conversation and go to previous or next |
-| `Z`         | Undo last action                                |
-| `Shift` `I` | Mark as read                                    |
-| `Shift` `U` | Mark as unread                                  |
-| `Shift` `-` | Mark unread from the selected message           |
-| `=`         | Mark as important                               |
-| `-`         | Mark as not important                           |
-| `B`         | Snooze                                          |
-| `;`         | Expand entire conversation                      |
-| `Shift` `;` | Collapse entire conversation                    |
-| `Shift` `T` | Add conversation to tasks                       |
+### Formatting text
 
-## Hangouts
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Previous font | `Ctrl+Shift+5` | `Cmd+Shift+5` |
+| Next font | `Ctrl+Shift+6` | `Cmd+Shift+6` |
+| Decrease text size | `Ctrl+Shift+-` | `Cmd+Shift+-` |
+| Increase text size | `Ctrl+Shift++` | `Cmd+Shift++` |
+| Bold | `Ctrl+B` | `Cmd+B` |
+| Italics | `Ctrl+I` | `Cmd+I` |
+| Underline | `Ctrl+U` | `Cmd+U` |
+| Numbered list | `Ctrl+Shift+7` | `Cmd+Shift+7` |
+| Bulleted list | `Ctrl+Shift+8` | `Cmd+Shift+8` |
+| Quote | `Ctrl+Shift+9` | `Cmd+Shift+9` |
+| Indent less | `Ctrl+[` | `Cmd+[` |
+| Indent more | `Ctrl+]` | `Cmd+]` |
+| Align left | `Ctrl+Shift+L` | `Cmd+Shift+L` |
+| Align center | `Ctrl+Shift+E` | `Cmd+Shift+E` |
+| Align right | `Ctrl+Shift+R` | `Cmd+Shift+R` |
+| Remove formatting | `Ctrl+\` | `Cmd+\` |
+| Undo typing | `Ctrl+Z` | `Cmd+Z` |
+| Redo typing | `Ctrl+Y` | `Cmd+Y` |
 
-| Shortcut | Action                         |
-| -------- | ------------------------------ |
-| `H` `M`  | Show menu                      |
-| `H` `A`  | Show archived hangouts         |
-| `H` `I`  | Show hangout requests          |
-| `H` `C`  | Focus on the conversation list |
-| `H` `P`  | Open phone                     |
+### Actions
 
-## Jumping
+- Google marks this table, and the Jumping, Thread list selection, Navigation and Application tables, as working only after keyboard shortcuts are turned on in Gmail settings.
 
-| Shortcut           | Action                                                              |
-| ------------------ | ------------------------------------------------------------------- |
-| `G` `I`            | Go to inbox                                                         |
-| `G` `S`            | Go to starred conversations                                         |
-| `G` `B`            | Go to snoozed conversations                                         |
-| `G` `T`            | Go to sent messages                                                 |
-| `S` `D`            | Go to drafts                                                        |
-| `G` `A`            | Go to all mail                                                      |
-| `Ctrl` `Alt` `,/.` | Switch between the calendar, keep, and tasks sidebar and your inbox |
-| `G` `K`            | Go to tasks                                                         |
-| `G` `L`            | Go to label                                                         |
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Move focus to toolbar | `,` | `,` |
+| Select conversation | `X` | `X` |
+| Toggle star or cycle superstars | `S` | `S` |
+| Archive | `E` | `E` |
+| Mute conversation | `M` | `M` |
+| Report as spam | `!` | `!` |
+| Delete | `#` | `#` |
+| Reply | `R` | `R` |
+| Reply in new window | `Shift+R` | `Shift+R` |
+| Reply all | `A` | `A` |
+| Reply all in new window | `Shift+A` | `Shift+A` |
+| Forward | `F` | `F` |
+| Forward in new window | `Shift+F` | `Shift+F` |
+| Update conversation | `Shift+N` | `Shift+N` |
+| Archive and go to previous/next | `]` or `[` | `]` or `[` |
+| Undo last action | `Z` | `Z` |
+| Mark as read | `Shift+I` | `Shift+I` |
+| Mark as unread | `Shift+U` | `Shift+U` |
+| Mark as unread from here | `_` | `_` |
+| Mark as important | `+` or `=` | `+` or `=` |
+| Mark as not important | `-` | `-` |
+| Snooze | `B` | `B` |
+| Expand entire conversation | `;` | `;` |
+| Collapse entire conversation | `:` | `:` |
+| Add conversation to Tasks | `Shift+T` | `Shift+T` |
+| Remove label | `Y` | `Y` |
 
-## Threadlist Selection
+### Jumping
 
-| Shortcut        | Action                         |
-| --------------- | ------------------------------ |
-| `Shift` `8` `A` | Select all conversations       |
-| `Shift` `8` `N` | Deselect all conversations     |
-| `Shift` `8` `R` | Select read conversations      |
-| `Shift` `8` `U` | Select unread conversations    |
-| `Shift` `8` `S` | Select starred conversations   |
-| `Shift` `8` `T` | Select unstarred conversations |
+- `G` followed by a letter is a sequence, not a chord: press `G`, let go, then press the second key within 3 seconds. The `*` selection keys work the same way.
 
-## Navigation
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Go to Inbox | `G` then `I` | `G` then `I` |
+| Go to Starred conversations | `G` then `S` | `G` then `S` |
+| Go to Snoozed conversations | `G` then `B` | `G` then `B` |
+| Go to Sent messages | `G` then `T` | `G` then `T` |
+| Go to Drafts | `G` then `D` | `G` then `D` |
+| Go to All mail | `G` then `A` | `G` then `A` |
+| Switch between side panel and inbox | `Ctrl+Alt+,` or `Ctrl+Alt+.` | `Cmd+Option+,` or `Cmd+Option+.` |
+| Go to Tasks | `G` then `K` | `G` then `K` |
+| Go to label | `G` then `L` | `G` then `L` |
 
-| Shortcut                | Action                       |
-| ----------------------- | ---------------------------- |
-| `G` `N`                 | Go to next page              |
-| `G` `P`                 | Go to previous page          |
-| `U`                     | Back to threadlist           |
-| `K`                     | Newer conversation           |
-| `J`                     | Older conversation           |
-| `Enter`                 | Open conversation            |
-| \` `(backtick)`         | Go to next inbox section     |
-| `~`                     | Go to previous inbox section |
+### Threadlist selection
 
-## Application
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Select all conversations | `*` then `A` | `*` then `A` |
+| Deselect all conversations | `*` then `N` | `*` then `N` |
+| Select read conversations | `*` then `R` | `*` then `R` |
+| Select unread conversations | `*` then `U` | `*` then `U` |
+| Select starred conversations | `*` then `S` | `*` then `S` |
+| Select unstarred conversations | `*` then `T` | `*` then `T` |
 
-| Shortcut | Action                      |
-| -------- | --------------------------- |
-| `C`      | Compose                     |
-| `D`      | Compose in a new tab        |
-| `/`      | Search mail                 |
-| `G`      | Search chat contacts        |
-| `.`      | Open more actions menu      |
-| `V`      | Open move to menu           |
-| `L`      | Open label as menu          |
-| `?`      | Open keyboard shortcut help |
+### Navigation
+
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Go to next page | `G` then `N` | `G` then `N` |
+| Go to previous page | `G` then `P` | `G` then `P` |
+| Back to threadlist | `U` | `U` |
+| Newer conversation | `K` | `K` |
+| Older conversation | `J` | `J` |
+| Open conversation | `O` or `Enter` | `O` or `Return` |
+| Next Inbox section | ``` | ``` |
+| Previous Inbox section | `~` | `~` |
+
+### Application
+
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Compose | `C` | `C` |
+| Compose in new tab | `D` | `D` |
+| Search mail | `/` | `/` |
+| Search chat contacts | `Q` | `Q` |
+| Open "more actions" menu | `.` | `.` |
+| Open "move to" menu | `V` | `V` |
+| Open "label as" menu | `L` | `L` |
+| Open keyboard shortcut help | `?` | `?` |
+| Open context menu | `Shift+F10` | — |
+
+### Mac only
+
+| Action | Windows | Mac |
+| --- | --- | --- |
+| Next misspelled word | — | `Cmd+;` |
 
 ## Also see
 
-- [Keyboard shortcuts for Gmail](https://support.google.com/mail/answer/6594?hl=en) _(support.google.com)_
+- [Keyboard shortcuts for Gmail](https://support.google.com/mail/answer/6594?hl=en)

@@ -5,7 +5,7 @@ tags:
   - Go
 ---
 
-## Getting Started
+## Go -Getting Started
 
 ### hello.go
 
@@ -82,9 +82,9 @@ if true {
 }
 ```
 
-## Go Basic types
+### Go Basic types
 
-### Strings
+#### Strings
 
 ```go
 s1 := "Hello" + "World"
@@ -101,7 +101,7 @@ fmt.Println(string(s1[0:5]))
 
 Strings are of type `string`.
 
-### Numbers
+#### Numbers
 
 ```go
 num := 3         // int
@@ -122,7 +122,7 @@ fmt.Println("x + 4 =", x + 4)
 fmt.Println("x * 4 =", x * 4)
 ```
 
-### Booleans
+#### Booleans
 
 ```go
 isTrue   := true
@@ -139,7 +139,7 @@ fmt.Println(true || false)  // true
 fmt.Println(!true)          // false
 ```
 
-### Arrays
+#### Arrays
 
 ```go
 ┌────┬────┬────┬────┬─────┬─────┐
@@ -185,7 +185,7 @@ for i := 0; i < 2; i++ {
 fmt.Println("2d: ", twoDimension)
 ```
 
-### Pointers
+#### Pointers
 
 ```go
 func main () {
@@ -206,7 +206,7 @@ a := new(int)
 *a = 234
 ```
 
-### Slices
+#### Slices
 
 ```go
 s := make([]string, 3)
@@ -223,7 +223,7 @@ fmt.Println(s[1:3])
 slice := []int{2, 3, 4}
 ```
 
-### Constants
+#### Constants
 
 ```go
 const s string = "constant"
@@ -233,7 +233,7 @@ const d = 3e20 / n
 fmt.Println(d)
 ```
 
-### Type conversions
+#### Type conversions
 
 ```go
 i := 90
@@ -254,9 +254,9 @@ s := strconv.Itoa(i)
 fmt.Println(s) // Outputs: 90
 ```
 
-## Go Strings
+### Go Strings
 
-### Strings function
+#### Strings function
 
 ```go
 package main
@@ -280,7 +280,7 @@ func main() {
 }
 ```
 
-### fmt.Printf
+#### fmt.Printf
 
 ```go
 package main
@@ -323,34 +323,32 @@ func main() {
 
  fmt.Fprintf(os.Stderr, "an %s\n", "error")
 }
-
 ```
 
 See also: [fmt](https://go.dev/pkg/fmt/)
 
-### Function examples
+#### Function examples
 
-| Example                       | Result      |
-| ----------------------------- | ----------- |
-| Contains("test", "es")        | true        |
-| Count("test", "t")            | 2           |
-| HasPrefix("test", "te")       | true        |
-| HasSuffix("test", "st")       | true        |
-| Index("test", "e")            | 1           |
-| Join([]string{"a", "b"}, "-") | a-b         |
-| Repeat("a", 5)                | aaaaa       |
-| Replace("foo", "o", "0", -1)  | f00         |
-| Replace("foo", "o", "0", 1)   | f0o         |
-| Split("a-b-c-d-e", "-")       | [a b c d e] |
-| ToLower("TEST")               | test        |
-| ToUpper("test")               | TEST        |
+| Function | Result |
+| :--- | :--- |
+| `Contains("test", "es")` | true |
+| `Count("test", "t")` | 2 |
+| `HasPrefix("test", "te")` | true |
+| `HasSuffix("test", "st")` | true |
+| `Index("test", "e")` | 1 |
+| `Join([]string{"a", "b"}, "-")` | a-b |
+| `Repeat("a", 5)` | aaaaa |
+| `Replace("foo", "o", "0", -1)` | f00 |
+| `Replace("foo", "o", "0", 1)` | f0o |
+| `Split("a-b-c-d-e", "-")` | [a b c d e] |
+| `ToLower("TEST")` | test |
+| `ToUpper("test")` | TEST |
 
-## Go Flow control
+### Go Flow control
 
-### Conditional
+#### Conditional
 
 ```go
-
 a := 10
 
 if a > 20 {
@@ -362,7 +360,7 @@ if a > 20 {
 }
 ```
 
-### Statements in if
+#### Statements in if
 
 ```go
 x := "hello go!"
@@ -376,15 +374,14 @@ if count := len(x); count > 0 {
 ---
 
 ```go
-
 if _, err := doThing(); err != nil {
     fmt.Println("Uh oh")
 }
 ```
 
-### Switch
+#### Switch
 
-```go{.wrap}
+```go
 x := 42.0
 switch x {
 case 0:
@@ -401,7 +398,7 @@ default:
 
 See: [Switch](https://github.com/golang/go/wiki/Switch)
 
-### For loop
+#### For loop
 
 ```go
 for i := 0; i <= 10; i++ {
@@ -409,9 +406,9 @@ for i := 0; i <= 10; i++ {
 }
 ```
 
-### For-Range loop
+#### For-Range loop
 
-```go{.wrap}
+```go
 nums := []int{2, 3, 4}
 sum := 0
 for _, num := range nums {
@@ -420,7 +417,7 @@ for _, num := range nums {
 fmt.Println("sum:", sum)
 ```
 
-### While loop
+#### While loop
 
 ```go
 i := 1
@@ -430,7 +427,7 @@ for i <= 3 {
 }
 ```
 
-### Continue keyword
+#### Continue keyword
 
 ```go
 for i := 0; i <= 5; i++ {
@@ -441,7 +438,7 @@ for i := 0; i <= 5; i++ {
 }
 ```
 
-### Break keyword
+#### Break keyword
 
 ```go
 for {
@@ -450,9 +447,9 @@ for {
 }
 ```
 
-## Go Structs & Maps
+### Go Structs & Maps
 
-### Defining
+#### Defining
 
 ```go
 package main
@@ -475,7 +472,7 @@ func main() {
 
 See: [Structs](https://tour.go.dev/moretypes/2)
 
-### Literals
+#### Literals
 
 ```go
 v := Vertex{X: 1, Y: 2}
@@ -487,7 +484,7 @@ v := Vertex{X: 1}
 
 You can also put field names.
 
-### Maps
+#### Maps
 
 ```go
 m := make(map[string]int)
@@ -509,7 +506,7 @@ n := map[string]int{"foo": 1, "bar": 2}
 fmt.Println(n) // => map[bar:2 foo:1]
 ```
 
-### Pointers to structs
+#### Pointers to structs
 
 ```go
 v := &Vertex{1, 2}
@@ -518,9 +515,9 @@ v.X = 2
 
 Doing `v.X` is the same as doing `(*v).X`, when `v` is a pointer.
 
-## Go Functions
+### Go Functions
 
-### Multiple arguments
+#### Multiple arguments
 
 ```go
 func plus(a int, b int) int {
@@ -533,7 +530,7 @@ fmt.Println(plus(1, 2))
 fmt.Println(plusPlus(1, 2, 3))
 ```
 
-### Multiple return
+#### Multiple return
 
 ```go
 func vals() (int, int) {
@@ -545,7 +542,7 @@ fmt.Println(a)    // => 3
 fmt.Println(b)    // => 7
 ```
 
-### Function literals
+#### Function literals
 
 ```go
 r1, r2 := func() (string, string) {
@@ -557,7 +554,7 @@ r1, r2 := func() (string, string) {
 fmt.Println(r1, r2)
 ```
 
-### Naked returns
+#### Naked returns
 
 ```go
 func split(sum int) (x, y int) {
@@ -573,7 +570,7 @@ fmt.Println(y)   // => 10
 
 Note that using naked returns hurts readability.
 
-### Variadic functions
+#### Variadic functions
 
 ```go
 func sum(nums ...int) {
@@ -591,7 +588,7 @@ nums := []int{1, 2, 3, 4}
 sum(nums...)  // => [1 2 3 4] 10
 ```
 
-### init function
+#### init function
 
 ```go
 import --> const --> var --> init()
@@ -613,7 +610,7 @@ func main() {
 }
 ```
 
-### Functions as values
+#### Functions as values
 
 ```go
 func main() {
@@ -626,7 +623,7 @@ func main() {
 }
 ```
 
-### Closures 1
+#### Closures (1)
 
 ```go
 func scope() func() int{
@@ -639,7 +636,7 @@ func scope() func() int{
 fmt.Println(scope()())
 ```
 
-### Closures 2
+#### Closures (2)
 
 ```go
 func outer() (func() int, int) {
@@ -656,9 +653,9 @@ fmt.Println(inner()) // => 200
 fmt.Println(val)     // => 101
 ```
 
-## Go Packages
+### Go Packages
 
-### Importing
+#### Importing
 
 ```go
 import "fmt"
@@ -676,7 +673,7 @@ import (
 
 See: [Importing](https://tour.go.dev/basics/1)
 
-### Aliases
+#### Aliases
 
 ```go
 import r "math/rand"
@@ -697,7 +694,7 @@ import (
 r.Intn()
 ```
 
-### Packages
+#### Packages
 
 ```go
 package main
@@ -709,7 +706,7 @@ package internal
 
 See: [Internal packages](https://go.dev/doc/go1.4#internalpackages)
 
-### Exporting names
+#### Exporting names
 
 ```go
 // Begin with a capital letter
@@ -720,9 +717,9 @@ func Hello () {
 
 See: [Exported names](https://tour.go.dev/basics/3)
 
-## Go Concurrency
+### Go Concurrency
 
-### Goroutines
+#### Goroutines
 
 ```go
 package main
@@ -753,7 +750,7 @@ func main() {
 
 See: [Goroutines](https://tour.go.dev/concurrency/1), [Channels](https://tour.go.dev/concurrency/2)
 
-### WaitGroup
+#### WaitGroup
 
 ```go
 package main
@@ -784,7 +781,7 @@ func main() {
 
 See: [WaitGroup](https://go.dev/pkg/sync/#WaitGroup)
 
-### Closing channels
+#### Closing channels
 
 ```go
 ch <- 1
@@ -811,7 +808,7 @@ v, ok := <- ch
 
 See: [Range and close](https://tour.go.dev/concurrency/4)
 
-### Buffered channels
+#### Buffered channels
 
 ```go
 ch := make(chan int, 2)
@@ -824,9 +821,9 @@ ch <- 3
 
 See: [Buffered channels](https://tour.go.dev/concurrency/3)
 
-## Go Error control
+### Go Error control
 
-### Deferring functions
+#### Deferring functions
 
 ```go
 func main() {
@@ -837,7 +834,7 @@ func main() {
 }
 ```
 
-### Lambda defer
+#### Lambda defer
 
 ```go
 func main() {
@@ -852,7 +849,7 @@ func main() {
 
 The defer func uses current value of d, unless we use a pointer to get final value at end of main.
 
-### Defer
+#### Defer
 
 ```go
 func main() {
@@ -863,9 +860,9 @@ func main() {
 
 See: [Defer, panic and recover](https://blog.go.dev/defer-panic-and-recover)
 
-## Go Methods
+### Go Methods
 
-### Receivers
+#### Receivers
 
 ```go
 type Vertex struct {
@@ -886,7 +883,7 @@ v.Abs()
 
 See: [Methods](https://tour.go.dev/methods/1)
 
-### Mutation
+#### Mutation
 
 ```go
 func (v *Vertex) Scale(f float64) {
@@ -903,9 +900,9 @@ v.Scale(0.5)
 
 See: [Pointer receivers](https://tour.go.dev/methods/4)
 
-## Go Interfaces
+### Go Interfaces
 
-### A basic interface
+#### A basic interface
 
 ```go
 type Shape interface {
@@ -914,7 +911,7 @@ type Shape interface {
 }
 ```
 
-### Struct
+#### Struct
 
 ```go
 type Rectangle struct {
@@ -924,7 +921,7 @@ type Rectangle struct {
 
 Struct `Rectangle` implicitly implements interface `Shape` by implementing all of its methods.
 
-### Methods
+#### Methods
 
 ```go
 func (r Rectangle) Area() float64 {
@@ -938,9 +935,9 @@ func (r Rectangle) Perimeter() float64 {
 
 The methods defined in `Shape` are implemented in `Rectangle`.
 
-### Interface example
+#### Interface example
 
-```go{.wrap}
+```go
 func main() {
   var r Shape = Rectangle{Length: 3, Width: 4}
   fmt.Printf("Type of r: %T, Area: %v, Perimeter: %v.", r, r.Area(), r.Perimeter())
@@ -948,9 +945,9 @@ func main() {
 
 ```
 
-## Go generics
+### Go generics
 
-### example 1
+#### example 1
 
 ```go
 // comparable represents types that can be compared.
@@ -982,10 +979,9 @@ func main() {
 
 ```
 
-### example 2
+#### example 2
 
 ```go
-
 // Pair[T, U] represents a generic pair of values.
 type Pair[T, U any] struct {
  First  T
@@ -1005,9 +1001,9 @@ func main() {
 
 ```
 
-## Go File I/O
+### Go File I/O
 
-### Reading a File
+#### Reading a File
 
 Read the contents of a file into memory.
 
@@ -1018,7 +1014,7 @@ if err != nil {
 }
 ```
 
-### Writing to a File
+#### Writing to a File
 
 Write data to a file with specific permissions (e.g., 0644 for read-write).
 
@@ -1026,9 +1022,9 @@ Write data to a file with specific permissions (e.g., 0644 for read-write).
 err := os.WriteFile("file.txt", []byte("Hello, Go!"), 0644)
 ```
 
-## Go Testing
+### Go Testing
 
-### Unit Test
+#### Unit Test
 
 Unit Test: A basic unit test follows the below naming convention and uses t.Errorf() to report failures.
 
@@ -1041,7 +1037,7 @@ func TestAdd(t *testing.T) {
 }
 ```
 
-### Unit Test
+#### Unit Test
 
 Benchmark: Benchmark tests measure performance, using b.N to control iterations.
 
@@ -1053,9 +1049,9 @@ func BenchmarkAdd(b *testing.B) {
 }
 ```
 
-## Go JSON Handling
+### Go JSON Handling
 
-### JSON Encoding
+#### JSON Encoding
 
 Convert a Go struct to JSON.
 
@@ -1063,7 +1059,7 @@ Convert a Go struct to JSON.
 data, _ := json.Marshal(person)
 ```
 
-### JSON Decoding
+#### JSON Decoding
 
 Parse JSON data into a Go struct.
 
@@ -1071,9 +1067,9 @@ Parse JSON data into a Go struct.
 json.Unmarshal(data, &person)
 ```
 
-## Go Server
+### Go Server
 
-### net/http (Standard Library)
+#### net/http (Standard Library)
 
 ```go
 package main
@@ -1096,7 +1092,7 @@ func main() {
 
 ```
 
-### gorilla/mux
+#### gorilla/mux
 
 ```go
 package main
@@ -1120,7 +1116,7 @@ func main() {
 
 ```
 
-### chi
+#### chi
 
 ```go
 package main
@@ -1143,7 +1139,7 @@ func main() {
 }
 ```
 
-### gin
+#### gin
 
 ```go
 package main
@@ -1164,7 +1160,7 @@ func main() {
 }
 ```
 
-### fiber
+#### fiber
 
 ```go
 package main
@@ -1185,7 +1181,7 @@ func main() {
 }
 ```
 
-### beego
+#### beego
 
 ```go
 package main
@@ -1205,9 +1201,9 @@ func main() {
 
 ```
 
-## Miscellaneous
+### Miscellaneous
 
-### Keywords
+#### Keywords
 
 - `break`
 - `default`
@@ -1236,7 +1232,7 @@ func main() {
 - `var`
 - `iota`
 
-### Operators and punctuation
+#### Operators and punctuation
 
 |       |       |       |       |       |       |       |       |       |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
@@ -1249,11 +1245,11 @@ func main() {
 
 ## Also see
 
-- [Devhints](https://devhints.io/go) _(devhints.io)_
-- [A tour of Go](https://tour.go.dev/welcome/1) _(tour.go.dev)_
-- [Go wiki](https://github.com/golang/go/wiki/) _(github.com)_
-- [Effective Go](https://go.dev/doc/effective_go) _(go.dev)_
-- [Go by Example](https://gobyexample.com/) _(gobyexample.com)_
-- [Awesome Go](https://awesome-go.com/) _(awesome-go.com)_
-- [JustForFunc Youtube](https://www.youtube.com/channel/UC_BzFbxG2za3bp5NRRRXJSw) _(youtube.com)_
-- [Style Guide](https://github.com/golang/go/wiki/CodeReviewComments) _(github.com)_
+- [Devhints](https://devhints.io/go)
+- [A tour of Go](https://tour.go.dev/welcome/1)
+- [Go wiki](https://github.com/golang/go/wiki/)
+- [Effective Go](https://go.dev/doc/effective_go)
+- [Go by Example](https://gobyexample.com/)
+- [Awesome Go](https://awesome-go.com/)
+- [JustForFunc Youtube](https://www.youtube.com/channel/UC_BzFbxG2za3bp5NRRRXJSw)
+- [Style Guide](https://github.com/golang/go/wiki/CodeReviewComments)
