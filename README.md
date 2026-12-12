@@ -2,6 +2,8 @@
 
 ### This is an AI-Assisted project
 
+![Cheat Sheet's main window](images/screenshot-main.png)
+
 CheatSheet is a desktop cheat-sheet HUD. Press one global hotkey and get a fast overlay with your pinned cheat sheet, a sheet list, search, themes, and settings.
 
 It is built with **Tauri v2**, **Rust**, **SvelteKit**, and **Svelte 5**. The app is Linux-first, but the build is configured for all Tauri desktop targets.
