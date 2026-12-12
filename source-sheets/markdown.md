@@ -1,6 +1,6 @@
 ---
 title: Markdown
-intro: A simple quick reference to common Markdown syntax.
+intro: A quick reference to common Markdown syntax.
 tags:
   - md
   - markup
@@ -8,9 +8,10 @@ tags:
   - format
 ---
 
-## Headings
+## Markdown Syntax
 
-<!-- prettier-ignore -->
+### Headings
+
 ````markdown
 # Heading 1
 ## Heading 2
@@ -22,7 +23,6 @@ tags:
 
 Setext headings:
 
-<!-- prettier-ignore -->
 ```markdown
 Heading 1
 =========
@@ -31,9 +31,8 @@ Heading 2
 ---------
 ```
 
-## Text
+### Text
 
-<!-- prettier-ignore -->
 ```markdown
 *italic* or _italic_
 **bold** or __bold__
@@ -42,9 +41,8 @@ Heading 2
 `inline code`
 ```
 
-## Paragraphs and breaks
+### Paragraphs and breaks
 
-<!-- prettier-ignore -->
 ```markdown
 A paragraph has one or more lines.
 
@@ -54,20 +52,18 @@ Use an HTML break:<br>
 or end a line with a backslash.
 ```
 
-## Blockquotes
+### Blockquotes
 
-<!-- prettier-ignore -->
 ```markdown
 > This is a blockquote.
 >
 > > This is nested.
 ```
 
-## Lists
+### Lists
 
-### Unordered list
+#### Unordered list
 
-<!-- prettier-ignore -->
 ```markdown
 - First item
 - Second item
@@ -77,9 +73,8 @@ or end a line with a backslash.
 
 `*` and `+` can also be used as list markers.
 
-### Ordered list
+#### Ordered list
 
-<!-- prettier-ignore -->
 ```markdown
 1. First item
 2. Second item
@@ -87,17 +82,15 @@ or end a line with a backslash.
    2. Another nested item
 ```
 
-### Task list
+#### Task list
 
-<!-- prettier-ignore -->
 ```markdown
 - [ ] Not done
 - [x] Done
 ```
 
-## Links
+### Links
 
-<!-- prettier-ignore -->
 ```markdown
 [QuickRef](https://quickref.me/markdown)
 <https://quickref.me/markdown>
@@ -107,9 +100,8 @@ or end a line with a backslash.
 [quickref]: https://quickref.me/markdown
 ```
 
-## Images
+### Images
 
-<!-- prettier-ignore -->
 ```markdown
 ![Alt text](/images/example.png)
 
@@ -120,20 +112,18 @@ or end a line with a backslash.
 [logo]: /images/example.png "Optional title"
 ```
 
-## Horizontal rules
+### Horizontal rules
 
-<!-- prettier-ignore -->
 ```markdown
 ---
 ***
 ___
 ```
 
-## Code
+### Code
 
-### Fenced code block
+#### Fenced code block
 
-<!-- prettier-ignore -->
 ````markdown
 ```javascript
 console.log('Hello, world!');
@@ -142,7 +132,6 @@ console.log('Hello, world!');
 
 Use a language after the opening fence for syntax highlighting. Tildes work too:
 
-<!-- prettier-ignore -->
 ````markdown
 ~~~css
 .button {
@@ -151,18 +140,16 @@ Use a language after the opening fence for syntax highlighting. Tildes work too:
 ~~~
 ````
 
-### Indented code block
+#### Indented code block
 
-<!-- prettier-ignore -->
 ```markdown
     Four spaces create an indented code block.
 ```
 
-### Escaping fences
+#### Escaping fences
 
 Wrap a fenced example with a longer fence or a different fence character:
 
-<!-- prettier-ignore -->
 `````markdown
 ````markdown
 ```bash
@@ -171,9 +158,8 @@ echo "Hello"
 ````
 `````
 
-## Tables
+### Tables
 
-<!-- prettier-ignore -->
 ```markdown
 | Left | Center | Right |
 | :--- | :----: | ----: |
@@ -183,7 +169,7 @@ echo "Hello"
 
 Alignment markers are optional. Use `:---`, `:---:`, and `---:` for left, center, and right alignment.
 
-## Escaping characters
+### Escaping characters
 
 Prefix Markdown punctuation with a backslash when it should appear as plain text.
 
@@ -202,11 +188,10 @@ Prefix Markdown punctuation with a backslash when it should appear as plain text
 | Period `.`           | `\.`          |
 | Exclamation mark `!` | `\!`          |
 
-## HTML
+### HTML
 
 Most Markdown renderers allow inline HTML when Markdown alone is not enough.
 
-<!-- prettier-ignore -->
 ```html
 <kbd>Ctrl</kbd> + <kbd>C</kbd>
 <mark>Highlighted text</mark>
