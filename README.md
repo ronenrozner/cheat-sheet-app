@@ -21,6 +21,60 @@ It is built with **Tauri v2**, **Rust**, **SvelteKit**, and **Svelte 5**. The ap
 - Tray and single-instance support.
 - Local files only by default.
 
+## Project layout
+
+```text
+src/                 SvelteKit frontend and app UI
+src/components/      Svelte components
+src/lib/             Frontend helpers, settings bridge, search, themes, i18n
+src-tauri/           Rust backend and Tauri config
+static/themes/       Bundled theme JSON files
+source-sheets/       Source Markdown cheat sheets
+tests/               Vitest tests
+docs/                Specs and project documentation
+tasks/               Plan and task tracking
+```
+
+## User data
+
+Default config file:
+
+```text
+~/.config/cheatsheet/config.json
+```
+
+Default sheet directory:
+
+```text
+~/cheatsheets
+```
+
+The app keeps an existing `dataDir` value. It does not move your sheets automatically.
+
+## Themes
+
+Bundled theme source files live in:
+
+```text
+static/themes/
+```
+
+Built theme assets for packaged/static output live in:
+
+```text
+dist/themes/
+```
+
+See [`THEMES.md`](THEMES.md) for the theme JSON format and customization notes.
+
+## Sheets
+
+Sheets are Markdown files. The app renders the selected sheet inside the overlay and supports search in the current sheet.
+
+The repository includes source sheet material in `source-sheets/`.
+
+Creating or editing sheets is done manually, using your favorite text editor. See [`EDITING-CS.md`](EDITING-CS.md) for sheet syntax.
+
 ## Status
 
 **This project is in active development**. The About dialog shows a date-based version in `yyyy.m.d` format, for example `2026.9.29`. Release bundle metadata uses the Windows-safe `yy.m.d` format, for example `26.9.29`.
@@ -31,7 +85,7 @@ Useful project documents:
 - [`tasks/plan.md`](tasks/plan.md) — implementation plan.
 - [`tasks/todo.md`](tasks/todo.md) — task list.
 - [`THEMES.md`](THEMES.md) — theme format and custom theme notes.
-- [`source-sheets/editing-cheat-sheets.md`](source-sheets/editing-cheat-sheets.md) — Sheet format and syntax.
+- [`EDITING-CS.md`](EDITING-CS.md) — Sheet format and syntax.
 
 ## Requirements
 
@@ -204,60 +258,6 @@ Format the repository:
 ```sh
 npm run format
 ```
-
-## Project layout
-
-```text
-src/                 SvelteKit frontend and app UI
-src/components/      Svelte components
-src/lib/             Frontend helpers, settings bridge, search, themes, i18n
-src-tauri/           Rust backend and Tauri config
-static/themes/       Bundled theme JSON files
-source-sheets/       Source Markdown cheat sheets
-tests/               Vitest tests
-docs/                Specs and project documentation
-tasks/               Plan and task tracking
-```
-
-## User data
-
-Default config file:
-
-```text
-~/.config/cheatsheet/config.json
-```
-
-Default sheet directory:
-
-```text
-~/cheatsheets
-```
-
-The app keeps an existing `dataDir` value. It does not move your sheets automatically.
-
-## Themes
-
-Bundled theme source files live in:
-
-```text
-static/themes/
-```
-
-Built theme assets for packaged/static output live in:
-
-```text
-dist/themes/
-```
-
-See [`THEMES.md`](THEMES.md) for the theme JSON format and customization notes.
-
-## Sheets
-
-Sheets are Markdown files. The app renders the selected sheet inside the overlay and supports search in the current sheet.
-
-The repository includes source sheet material in `source-sheets/`.
-
-Creating or editing sheets is done manually, using your favorite text editor. See [`source-sheets/editing-cheat-sheets.md`](source-sheets/editing-cheat-sheets.md) for sheet syntax.
 
 ## License
 
