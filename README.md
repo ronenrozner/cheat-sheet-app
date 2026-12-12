@@ -1,12 +1,12 @@
 ## CheatSheet
 
-![Cheat Sheet's main window](images/screenshot-main.png)
-
 **This is an AI-Assisted project**
 
-CheatSheet is a desktop cheat-sheet HUD. Press one global hotkey and get a fast overlay with your pinned cheat sheet, a sheet list, search, themes, and settings.
+![Cheat Sheet's main window](images/screenshot-main.png)
 
-It is built with **Tauri v2**, **Rust**, **SvelteKit**, and **Svelte 5**. The app is Linux-first, but the build is configured for all Tauri desktop targets.
+**CheatSheet** is a desktop cheat-sheet HUD. Press one global hotkey and get a fast overlay with your pinned cheat sheet, a sheet list, search, themes, and settings.
+
+It is built with Tauri v2, Rust, SvelteKit, and Svelte 5. The app is Linux-first, but full-featured on Windows and Mac as well.
 
 ### Features
 
@@ -18,8 +18,9 @@ It is built with **Tauri v2**, **Rust**, **SvelteKit**, and **Svelte 5**. The ap
 - Settings window.
 - Theme selector with bundled JSON themes.
 - Custom sheet directory support.
-- Tray and single-instance support.
+- Tray icon and Always-On-Top support.
 - Local files only by default.
+- Open default editor for on-the-spot editing of cheat sheets.
 
 ### Project layout
 
@@ -85,11 +86,11 @@ See [`THEMES.md`](THEMES.md) for the theme JSON format and customization notes.
 
 ### Cheat Sheets
 
-Sheets are Markdown files. The app renders the selected sheet inside the overlay and supports search in the current sheet.
+Cheat Sheets are Markdown files. The app renders the selected sheet inside the overlay and supports search in the current sheet.
 
 The repository includes source sheet material in `source-sheets/`.
 
-Creating or editing sheets is done manually, using your favorite text editor. See [`EDITING-CS.md`](EDITING-CS.md) for sheet syntax.
+Creating or editing sheets is done manually, using your favorite text editor. The system default editor can also be launched from the HUD for on-the-spot cheat sheet edits. See [`EDITING-CS.md`](EDITING-CS.md) for sheet syntax.
 
 ### Project Status
 
