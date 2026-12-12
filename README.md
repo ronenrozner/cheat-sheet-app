@@ -1,14 +1,14 @@
-# CheatSheet
-
-### This is an AI-Assisted project
+## CheatSheet
 
 ![Cheat Sheet's main window](images/screenshot-main.png)
+
+**This is an AI-Assisted project**
 
 CheatSheet is a desktop cheat-sheet HUD. Press one global hotkey and get a fast overlay with your pinned cheat sheet, a sheet list, search, themes, and settings.
 
 It is built with **Tauri v2**, **Rust**, **SvelteKit**, and **Svelte 5**. The app is Linux-first, but the build is configured for all Tauri desktop targets.
 
-## Features
+### Features
 
 - Global hotkey overlay.
 - Pinned sheet on open.
@@ -21,7 +21,7 @@ It is built with **Tauri v2**, **Rust**, **SvelteKit**, and **Svelte 5**. The ap
 - Tray and single-instance support.
 - Local files only by default.
 
-## Project layout
+### Project layout
 
 ```text
 src/                 SvelteKit frontend and app UI
@@ -35,23 +35,39 @@ docs/                Specs and project documentation
 tasks/               Plan and task tracking
 ```
 
-## User data
+### Configuration / User Data
 
-Default config file:
+#### Default config file
+
+Linux/MacOS
 
 ```text
 ~/.config/cheatsheet/config.json
 ```
 
-Default sheet directory:
+Windows
+
+```text
+%USERPROFILE%/.config/cheatsheet/config.json
+```
+
+#### Default sheet directory
+
+Linux/MacOS
 
 ```text
 ~/cheatsheets
 ```
 
+Windows
+
+```text
+%USERPROFILE%/cheatsheets
+```
+
 The app keeps an existing `dataDir` value. It does not move your sheets automatically.
 
-## Themes
+### Themes
 
 Bundled theme source files live in:
 
@@ -67,7 +83,7 @@ dist/themes/
 
 See [`THEMES.md`](THEMES.md) for the theme JSON format and customization notes.
 
-## Sheets
+### Cheat Sheets
 
 Sheets are Markdown files. The app renders the selected sheet inside the overlay and supports search in the current sheet.
 
@@ -75,7 +91,7 @@ The repository includes source sheet material in `source-sheets/`.
 
 Creating or editing sheets is done manually, using your favorite text editor. See [`EDITING-CS.md`](EDITING-CS.md) for sheet syntax.
 
-## Status
+### Project Status
 
 **This project is in active development**. The About dialog shows a date-based version in `yyyy.m.d` format, for example `2026.9.29`. Release bundle metadata uses the Windows-safe `yy.m.d` format, for example `26.9.29`.
 
@@ -87,9 +103,9 @@ Useful project documents:
 - [`THEMES.md`](THEMES.md) — theme format and custom theme notes.
 - [`EDITING-CS.md`](EDITING-CS.md) — Sheet format and syntax.
 
-## Requirements
+### Requirements
 
-### Common requirements
+#### Common requirements
 
 - Node.js and npm.
 - Rust `1.85` or newer.
@@ -101,7 +117,7 @@ Install JavaScript dependencies:
 npm install
 ```
 
-### Linux requirements
+#### Linux requirements
 
 On Debian or Ubuntu, install the WebKit and GTK packages that Tauri needs:
 
@@ -114,7 +130,7 @@ sudo apt install \
 
 Other Linux distributions need the equivalent WebKitGTK and GTK development packages.
 
-### Windows requirements
+#### Windows requirements
 
 Windows needs:
 
@@ -125,7 +141,7 @@ Windows needs:
 
 The default hotkey uses the Tauri global shortcut plugin. On Windows it maps to the Win32 hotkey API.
 
-## Development
+### Development
 
 Run the frontend only:
 
@@ -141,7 +157,7 @@ npm run tauri dev
 
 The Tauri dev command starts Vite and opens the app window.
 
-## Build
+### Build
 
 Build the frontend only:
 
@@ -171,7 +187,7 @@ src-tauri/target/release/bundle/
 
 The exact files depend on the operating system. For example, Linux can produce AppImage, deb, and rpm bundles.
 
-## Updater releases
+### Updater releases
 
 The About tab uses the Tauri v2 updater. The app reads a static manifest from:
 
@@ -233,7 +249,7 @@ cargo tauri build
 
 The npm Tauri CLI and the Rust Tauri CLI run the same Tauri app.
 
-## Quality checks
+### Quality checks
 
 Run tests:
 
@@ -259,7 +275,7 @@ Format the repository:
 npm run format
 ```
 
-## License
+### License
 
 The app source code is licensed under Apache-2.0. See [`LICENSE`](LICENSE).
 
@@ -267,6 +283,6 @@ The app source code is licensed under Apache-2.0. See [`LICENSE`](LICENSE).
 
 Some bundled or source sheet material can have separate upstream license notices. See [`NOTICE`](NOTICE).
 
-## Thanks
+### Thanks
 
 Christopher Murphy (**Splode**), developer of the beautiful [Pomotroid](https://github.com/Splode/pomotroid) app, the inspiration for CheatSheet.
