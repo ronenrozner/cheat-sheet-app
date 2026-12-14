@@ -7,7 +7,7 @@ tags:
   - htmx
 ---
 
-## Getting Started
+## HTMX -Getting Started
 
 ### CDN Import
 
