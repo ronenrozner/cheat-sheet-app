@@ -6,7 +6,7 @@ tags:
   - Android
 ---
 
-## Introduction to Kotlin
+## Kotlin -Getting Started
 
 ### main()
 
@@ -19,7 +19,7 @@ fun main() {
 
 The main() function is the starting point of every Kotlin program and must be included in the code before execution
 
-### Print statement
+#### Print statement
 
 ```kotlin
 println("Greetings, earthling!")
@@ -33,7 +33,7 @@ Take me to your leader.
 */
 ```
 
-### Notes
+#### Notes
 
 ```kotlin
 // this is a single line comment
@@ -46,7 +46,7 @@ many
 */
 ```
 
-### Execution order
+#### Execution order
 
 ```kotlin
 fun main() {
@@ -56,22 +56,22 @@ fun main() {
 }
 ```
 
-## Data Types and Variables
+### Data Types and Variables
 
-### Mutable variables
+#### Mutable variables
 
 ```kotlin
 var age = 25
 age = 26
 ```
 
-### Immutable variables
+#### Immutable variables
 
 ```kotlin
 val goldenRatio = 1.618
 ```
 
-### Type inference
+#### Type inference
 
 ```kotlin
 // The following variables are assigned a literal value inside double quotes
@@ -80,7 +80,7 @@ val goldenRatio = 1.618
 var color = "Purple"
 ```
 
-### String concatenation
+#### String concatenation
 
 ```kotlin
 var streetAddress = "123 Main St."
@@ -90,7 +90,7 @@ println(streetAddress + " " + cityState)
 // Print: 123 Main St. Brooklyn, NY
 ```
 
-### String Templates
+#### String Templates
 
 ```kotlin
 var address = "123 Main St."
@@ -98,7 +98,7 @@ println("The address is $address")
 // prints: The address is 123 Main St.
 ```
 
-### Built-in Properties and Functions
+#### Built-in Properties and Functions
 
 ```kotlin
 var monument = "the Statue of Liberty"
@@ -109,7 +109,7 @@ println(monument. length)
 // print: 21
 ```
 
-### Character escape
+#### Character escape
 
 ```kotlin{.wrap}
 print("\"Excellent!\" I cried. \"Elementary,\" said he.")
@@ -125,7 +125,7 @@ print("\"Excellent!\" I cried. \"Elementary,\" said he.")
 - `\\` inserts a backslash
 - `\$` inserts a dollar sign
 
-### Arithmetic Operators
+#### Arithmetic Operators
 
 ```kotlin
 5 + 7  // 12
@@ -137,7 +137,7 @@ print("\"Excellent!\" I cried. \"Elementary,\" said he.")
 
 `+` addition, `-` subtraction, `*` multiplication, `/` division, and `%` modulus
 
-### Order of operations
+#### Order of operations
 
 ```kotlin
 5 + 8 *2 /4 -3 // 6
@@ -147,7 +147,7 @@ print("\"Excellent!\" I cried. \"Elementary,\" said he.")
 6 -3 % 2 + 2   // 7
 ```
 
-### Enhanced assignment operator
+#### Enhanced assignment operator
 
 ```kotlin
 var batteryPercentage = 80
@@ -159,7 +159,7 @@ batteryPercentage = batteryPercentage + 10
 batteryPercentage += 10
 ```
 
-### Increment and decrement operators
+#### Increment and decrement operators
 
 ```kotlin
 var year = 2019
@@ -167,7 +167,7 @@ year++   // 2020
 year--   // 2019
 ```
 
-### Math library
+#### Math library
 
 ```kotlin
 Math.pow(2.0, 3.0) // 8.0
@@ -176,9 +176,9 @@ Math.max(10, 12)   // 12
 Math. round(13.7)  // 14
 ```
 
-## Conditional Expression
+### Conditional Expression
 
-### If expression
+#### If expression
 
 ```kotlin
 var morning = true
@@ -189,7 +189,7 @@ if (morning) {
 // Print: Rise and shine!
 ```
 
-### Else-expression
+#### Else-expression
 
 ```kotlin
 var rained = false
@@ -202,7 +202,7 @@ if (rained) {
 // print: The plant needs watering!
 ```
 
-### Else-If expressions
+#### Else-If expressions
 
 ```kotlin
 var age = 65
@@ -218,7 +218,7 @@ if (age < 18 ) {
 // print: you are considered senior
 ```
 
-### Comparison Operators
+#### Comparison Operators
 
 ```kotlin
 var myAge = 19
@@ -231,7 +231,7 @@ myAge >= cousinAge // true
 myAge <= sisterAge // false
 ```
 
-### Logical Operators
+#### Logical Operators
 
 ```kotlin
 var humid = true
@@ -246,7 +246,7 @@ println(humid || raining)
 // print: true
 ```
 
-### AND operator: &&
+#### AND operator: &&
 
 ```kotlin
 var humid = true
@@ -264,7 +264,7 @@ println(sunny && raining) // false
 println(shorts && sunny)  // false
 ```
 
-### Or operator:||
+#### Or operator:||
 
 ```kotlin
 var late = true
@@ -282,7 +282,7 @@ println(underslept || late)    // true
 println(checkEmails || underslept) // false
 ```
 
-### NOT operator
+#### NOT operator
 
 ```kotlin
 var hungry = true
@@ -292,7 +292,7 @@ println(!hungry) // false
 println(!full)   // true
 ```
 
-### Evaluation order
+#### Evaluation order
 
 ```kotlin
 !true && (false || true) // false
@@ -309,7 +309,7 @@ then, true || evaluates to false and eventually returns true
 */
 ```
 
-### Nested conditions
+#### Nested conditions
 
 ```kotlin
 var studied = true
@@ -328,7 +328,7 @@ if (wellRested) {
 // print: You should be ready for the exam!
 ```
 
-### When expression
+#### When expression
 
 ```kotlin
 var grade = "A"
@@ -342,7 +342,7 @@ when (grade) {
 // print: Great job!
 ```
 
-### Range operator
+#### Range operator
 
 ```kotlin{.wrap}
 var height = 46 // inches
@@ -353,7 +353,7 @@ if (height in 1..53) {
 // Prints: Sorry, you must be at least 54 inches to ride the roller coaster
 ```
 
-### Equality Operators
+#### Equality Operators
 
 ```kotlin
 var myAge = 22
@@ -363,9 +363,9 @@ myAge == sisterAge // false
 myAge != sisterAge // true
 ```
 
-## Null-Safety
+### Null-Safety
 
-### Nullable vs Not-Nullable
+#### Nullable vs Not-Nullable
 
 ```kotlin
 var a: String = "Kotlin" // a can never be null
@@ -374,7 +374,7 @@ var b: String? = "Kotlin" // b can be null
 b = null // ok
 ```
 
-### Safe-Calls
+#### Safe-Calls
 
 ```kotlin
 val a = "Kotlin"
@@ -384,13 +384,13 @@ println(b?.length) // b?.length returns the length of b, or null if b is null
 println(a?.length) // Unnecessary safe call
 ```
 
-### Chaining Safe-Calls
+#### Chaining Safe-Calls
 
 ```kotlin
 bob?.department?.head?.name // chain returns null if any property is null
 ```
 
-### Elvis Operator
+#### Elvis Operator
 
 ```kotlin
 val l = b?.length ?: -1 // if b is null, return the default value -1
@@ -398,27 +398,27 @@ val l = b?.length ?: -1 // if b is null, return the default value -1
 val l: Int = if (b != null) b.length else -1
 ```
 
-### Not Null Assertion Operator
+#### Not Null Assertion Operator
 
 ```kotlin
 val l = b!!.length // throws a NullPointerException, if b is null
 ```
 
-## Collections
+### Collections
 
-### Immutable list
+#### Immutable list
 
 ```kotlin{.wrap}
 var programmingLanguages = listOf("C#", "Java", "Kotlin", "Ruby")
 ```
 
-### Mutable List
+#### Mutable List
 
 ```kotlin{.wrap}
 var fruits = mutableListOf("Orange", "Apple", "Banana", "Mango")
 ```
 
-### Access List
+#### Access List
 
 ```kotlin{.wrap}
 var cars = listOf("BMW", "Ferrari", "Volvo", "Tesla")
@@ -426,7 +426,7 @@ var cars = listOf("BMW", "Ferrari", "Volvo", "Tesla")
 println(cars[2]) // Prints: Volvo
 ```
 
-### Size Attribute
+#### Size Attribute
 
 ```kotlin{.wrap}
 var worldContinents = listOf("Asia", "Africa", "North America", "South America", "Antarctica", "Europe", "Australia")
@@ -434,7 +434,7 @@ var worldContinents = listOf("Asia", "Africa", "North America", "South America",
 println(worldContinents.size) // Prints: 7
 ```
 
-### List Manipulation
+#### List Manipulation
 
 ```kotlin{.wrap}
 var seas = listOf("Black Sea", "Caribbean Sea", "North Sea")
@@ -445,19 +445,19 @@ seas.add("Baltic Sea") // Error: cannot write to immutable list
 // The add() function can only be called on mutable lists, so the code above throws an error
 ```
 
-### Immutable Sets
+#### Immutable Sets
 
 ```kotlin{.wrap}
 var primaryColors = setOf("Red", "Blue", "Yellow")
 ```
 
-### Mutable Sets
+#### Mutable Sets
 
 ```kotlin{.wrap}
 var womenInTech = mutableSetOf("Ada Lovelace", "Grace Hopper", "Radia Perlman", "Sister Mary Kenneth Keller")
 ```
 
-### Access Collection Elements
+#### Access Collection Elements
 
 ```kotlin{.wrap}
 var companies = setOf("Facebook", "Apple", "Netflix", "Google")
@@ -470,19 +470,19 @@ println(companies.elementAtOrNull(4))
 // Prints: null
 ```
 
-### Immutable Map
+#### Immutable Map
 
 ```kotlin{.wrap}
 var averageTemp = mapOf("winter" to 35,  "spring" to 60,  "summer" to 85, "fall" to 55)
 ```
 
-### Mutable Mapping
+#### Mutable Mapping
 
 ```kotlin{.wrap}
 var europeanDomains = mutableMapOf("Germany" to "de", "Slovakia" to "sk", "Hungary" to "hu", "Norway" to "no")
 ```
 
-### Retrieve map keys and values
+#### Retrieve map keys and values
 
 ```kotlin{.wrap}
 var oscarWinners = mutableMapOf("Parasite" to "Bong Joon-ho", "Green Book" to "Jim Burke", "The Shape Of Water" to "Guillermo del Toro")
@@ -496,7 +496,7 @@ println(oscarWinners["Parasite"])
 // Prints: Bong Joon-ho
 ```
 
-### Add and remove map entries
+#### Add and remove map entries
 
 ```kotlin{.wrap}
 var worldCapitals = mutableMapOf("United States" to "Washington D.C.", "Germany" to "Berlin", "Mexico" to "Mexico City", "France" to "Paris")
@@ -510,9 +510,9 @@ println(worldCapitals)
 // Prints: {United States=Washington D.C., Mexico=Mexico City, France=Paris, Brazil=Brasilia}
 ```
 
-## Function
+### Functions
 
-### Function
+#### Function
 
 ```kotlin
 fun greet() {
@@ -525,7 +525,7 @@ fun main() {
 }
 ```
 
-### Function Parameters
+#### Function Parameters
 
 ```kotlin{.wrap}
 fun birthday(name: String, age: Int) {
@@ -540,7 +540,7 @@ fun main() {
 }
 ```
 
-### Default Parameters
+#### Default Parameters
 
 ```kotlin{.wrap}
 fun favoriteLanguage(name: String, language: String = "Kotlin") {
@@ -556,7 +556,7 @@ fun main() {
 }
 ```
 
-### Named Parameters
+#### Named Parameters
 
 ```kotlin{.wrap}
 fun findMyAge(currentYear: Int, birthYear: Int) {
@@ -572,7 +572,7 @@ fun main() {
 }
 ```
 
-### Return Statement
+#### Return Statement
 
 ```kotlin{.wrap}
 //Return type is declared outside the parentheses
@@ -590,7 +590,7 @@ println("The area is $myArea.")
 }
 ```
 
-### Single expression function
+#### Single expression function
 
 ```kotlin{.wrap}
 fun fullName(firstName: String, lastName: String) = "$firstName $lastName"
@@ -603,7 +603,7 @@ fun main() {
 }
 ```
 
-### Function Literals
+#### Function Literals
 
 ```kotlin{.wrap}
 fun main() {
@@ -620,9 +620,9 @@ return num1 *num2
 }
 ```
 
-## Class
+### Class
 
-### Class Example
+#### Class Example
 
 ```kotlin
 //class with properties containing default values
@@ -636,7 +636,7 @@ class Student {
 class Student
 ```
 
-### Class Instance
+#### Class Instance
 
 ```kotlin
 // Class
@@ -658,7 +658,7 @@ fun main() {
 }
 ```
 
-### Primary Constructor
+#### Primary Constructor
 
 ```kotlin{.wrap}
 class Student(val name: String, val gpa: Double, val semester: String, val estimatedGraduationYear: Int)
@@ -676,7 +676,7 @@ fun main() {
 }
 ```
 
-### Initialization Block
+#### Initialization Block
 
 ```kotlin{.wrap}
 class Student(val name: String, val gpa: Double, val semester: String, val estimatedGraduationYear: Int) {
@@ -691,7 +691,7 @@ fun main() {
 }
 ```
 
-### Member Function
+#### Member Function
 
 ```kotlin{.wrap}
 class Student(val name: String, val gpa: Double, val semester: String, val estimatedGraduationYear: Int) {
@@ -723,4 +723,4 @@ fun main() {
 
 ## See Also
 
-- [Kotlin Language Official Documentation](https://kotlinlang.org/) _(kotlinlang.org)_
+- [Kotlin Language](https://kotlinlang.org/)
