@@ -1,31 +1,31 @@
 ---
 title: Jira
-intro: A visual cheat-sheet for the 44 keyboard shortcuts found in Jira
+intro: Keyboard shortcuts used in Jira.
 tags:
-  -
+  - jira
   -
 ---
 
-## Keyboard Shortcuts
+## Jira Keyboard Shortcuts
 
 ## Global shortcuts
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `C` | Create a work item | Starts a new work item from whichever Jira page is open. |
 | `/` | Open quick search | Puts the cursor in the search field, which also shows recent boards, spaces and filters. |
 | `/, Enter` | Start an advanced search | |
 | `.` | Open quick actions | Brings up a list of actions that jump to particular Jira screens. |
 | `?` | Show keyboard shortcuts | Opens the shortcut dialog, which lists the keys for your operating system and browser. |
-| `Ctrl + K` | Open command palette | Stays closed while the cursor is in a field such as a search bar. |
+| `Ctrl+K` | Open command palette | Stays closed while the cursor is in a field such as a search bar. |
 | `/` | Search items in command palette | Typed first in the palette's search bar, it switches from commands to work items, spaces, boards and filters. |
-| `Ctrl + [` | Show or hide the sidebar | Part of the new navigation; opens a collapsed sidebar or closes an open one. |
+| `Ctrl+[` | Show or hide the sidebar | Part of the new navigation; opens a collapsed sidebar or closes an open one. |
 | `Up / Down` | Reorder sidebar items | Works in Customize sidebar, where the same entries can also be dragged. |
 
 ## Work item actions
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `O` | Open selected work item | Acts on the highlighted work item, for example after moving to it with J or K. |
 | `A` | Assign work item | Hands the work item to another person; I gives it to you instead. |
 | `I` | Assign to me | Makes you the assignee in one keypress. |
@@ -38,7 +38,7 @@ tags:
 ## Navigating work items
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `J` | Next work item | Moves the highlight down one work item; in the backlog its details show on the right. |
 | `K` | Previous work item | Steps back to the work item before the current one, for example among those opened from the List view. |
 | `N` | Next column | Jumps the highlight across to the following board column. |
@@ -51,10 +51,10 @@ tags:
 ## Board and backlog
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `1` | Go to backlog | Works anywhere inside a space without opening the command palette. |
-| `S + T` | Send to top | Ranks the selected work item first in the column it is in; ranking must be enabled. |
-| `S + B` | Send to bottom | Ranks the selected work item last in the column it is in. |
+| `S+T` | Send to top | Ranks the selected work item first in the column it is in; ranking must be enabled. |
+| `S+B` | Send to bottom | Ranks the selected work item last in the column it is in. |
 | `V` | Toggle version panel | A backlog view setting; the key opens the panel or closes it again. |
 | `E` | Toggle epic panel | Listed under backlog view settings; the panel is where upcoming work is planned by epic. |
 | `-` | Toggle all swimlanes | Listed under Board and backlog for team-managed software spaces; Atlassian's page prints the key as a dash. |
@@ -64,7 +64,7 @@ tags:
 ## List view
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `Tab` | Move between view elements | Outside a cell it steps through the parts of the List view. |
 | `Arrow keys` | Move between cells | While a cell is being edited, the same keys step through its elements. |
 | `Home` | Go to start of row | Jumps to the first cell of the row you are on. |
@@ -73,14 +73,14 @@ tags:
 | `Page Down` | Page down through list | |
 | `Enter` | Confirm value and move down | Saves what you typed in the cell and puts focus on the cell underneath. |
 | `Tab` | Confirm value and move right | Saves the cell and goes to the neighbouring field in the same row; it also confirms multi-value cells. |
-| `Ctrl + Enter` | Confirm multiple values | An alternative to Tab when the cell being edited holds more than one value. |
+| `Ctrl+Enter` | Confirm multiple values | An alternative to Tab when the cell being edited holds more than one value. |
 | `Delete` | Remove a selected value | Works while a cell is in edit mode and one of its values is highlighted. |
 
 ## Plan timeline
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
-| `Ctrl + F` | Filter plan by keyword | Plan shortcuts belong to Jira Cloud Premium and Enterprise and must be enabled in settings first. |
+| :--- | :--- | :--- |
+| `Ctrl+F` | Filter plan by keyword | Plan shortcuts belong to Jira Cloud Premium and Enterprise and must be enabled in settings first. |
 | `T` | Jump to today | Scrolls the plan's timeline so the current date sits in the middle. |
 | `A` | Open Fields menu | Use the menu to add a column to the plan or take one away. |
 | `W` | Show weeks | Sets the plan's timeline range to weeks. |
@@ -93,34 +93,34 @@ tags:
 ## Text formatting
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
-| `Ctrl + B` | Bold | Works in descriptions, comments and other rich text fields while the cursor is in the editor. |
-| `Ctrl + I` | Italic | |
-| `Ctrl + U` | Underline | |
-| `Ctrl + Shift + S` | Strikethrough | |
-| `Ctrl + Shift + M` | Code | Inline monospace; the Markdown route is wrapping the words in backticks. |
-| `Ctrl + \` | Clear formatting | |
+| :--- | :--- | :--- |
+| `Ctrl+B` | Bold | Works in descriptions, comments and other rich text fields while the cursor is in the editor. |
+| `Ctrl+I` | Italic | |
+| `Ctrl+U` | Underline | |
+| `Ctrl+Shift+S` | Strikethrough | |
+| `Ctrl+Shift+M` | Code | Inline monospace; the Markdown route is wrapping the words in backticks. |
+| `Ctrl+\` | Clear formatting | |
 
 ## Editing rich text
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
-| `Ctrl + Z` | Undo | |
-| `Ctrl + Shift + Z` | Redo | |
-| `Ctrl + Shift + V` | Paste plain text | Pastes the clipboard content without the formatting it was copied with. |
-| `Ctrl + Shift + K` | Insert link | |
-| `Ctrl + Alt + Z` | View changes | |
+| :--- | :--- | :--- |
+| `Ctrl+Z` | Undo | |
+| `Ctrl+Shift+Z` | Redo | |
+| `Ctrl+Shift+V` | Paste plain text | Pastes the clipboard content without the formatting it was copied with. |
+| `Ctrl+Shift+K` | Insert link | |
+| `Ctrl+Alt+Z` | View changes | |
 
 ## Lists and inserts
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `Tab` | Indent list item | |
-| `Shift + Tab` | Outdent list item | |
-| `Ctrl + Shift + 7` | Numbered list | |
-| `Ctrl + Shift + 8` | Bulleted list | |
-| `Ctrl + Shift + 9` | Quote | |
-| `Ctrl + Shift + -` | Divider | |
+| `Shift+Tab` | Outdent list item | |
+| `Ctrl+Shift+7` | Numbered list | |
+| `Ctrl+Shift+8` | Bulleted list | |
+| `Ctrl+Shift+9` | Quote | |
+| `Ctrl+Shift+-` | Divider | |
 | `/` | Open quick insert | The slash command: one menu for code, images, tables and other content in a rich text field. |
 | `:` | Insert emoji | |
 | `@` | Mention a person | |
@@ -128,7 +128,7 @@ tags:
 ## Markdown autoformatting
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `**text** / __text__` | Bold as you type | Typed Markdown converts to formatted content as you go in any rich text field. |
 | `*text* / _text_` | Italic as you type | |
 | `~~text~~` | Strikethrough as you type | |
@@ -144,7 +144,7 @@ tags:
 ## Data Center global shortcuts
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `G, D` | Go to dashboard | Press G, release it, then press D; the pair is a sequence, not a chord. |
 | `G, P` | Browse projects | |
 | `G, I` | Find issues | |
@@ -152,13 +152,13 @@ tags:
 | `G, S` | Go to object search | |
 | `P, ?` | Plans shortcut help | |
 | `P, V` | View plans page | |
-| `Alt + S` | Submit form | An access key: the captured dialog shows Alt, and Atlassian says the modifier changes with browser and operating system. |
-| `Ctrl + Enter` | Submit description or comment | Saves the text while the cursor is still in the editor. |
+| `Alt+S` | Submit form | An access key: the captured dialog shows Alt, and Atlassian says the modifier changes with browser and operating system. |
+| `Ctrl+Enter` | Submit description or comment | Saves the text while the cursor is still in the editor. |
 
 ## Data Center issue navigation
 
 | Shortcut | Action | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | `O / Enter` | View selected issue | |
 | `Z` | Toggle full-screen issue view | |
 | `[` | Dock or undock filters panel | |
@@ -175,4 +175,3 @@ tags:
 ## Also see
 
 - [Keyboard shortcuts for Atlassian's Jira](https://confluence.atlassian.com/agile066/jira-agile-user-s-guide/using-keyboard-shortcuts)
-  _(confluence.atlassian.com)_

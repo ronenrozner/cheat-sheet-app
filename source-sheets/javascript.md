@@ -1,6 +1,6 @@
 ---
 title: JavaScript
-intro: A complete JavaScript quick reference for beginners. Contains the most important concepts, functions, methods, and more. 
+intro: A JavaScript quick reference for beginners. Contains the most important concepts, functions, methods, and more.
 tags:
   - js
   - web
@@ -1564,6 +1564,7 @@ const jsonObj = {
   "level": 4
 };
 ```
+
 ### XMLHttpRequest
 
 ```javascript

@@ -1,16 +1,16 @@
 ---
 title: JSON
-intro: This is a quick reference cheat sheet for understanding and writing JSON format configuration files.
+intro: A quick reference cheat sheet for understanding and writing JSON format configuration files.
 tags:
   - config
   - format
 ---
 
-## Getting Started
+## JSON Getting Started
 
 ### Introduction
 
-[JSON](https://json.org/) is a lightweight text-based open standard designed for human-readable data interchange.
+JSON is a lightweight text-based open standard designed for human-readable data interchange.
 
 - JSON stands for JavaScript Object Notation
 - JSON is easy to read and write.
@@ -37,36 +37,36 @@ tags:
 
 ### Types
 
-| Type      | Description                             |
-| --------- | :-------------------------------------- |
-| `Number`  | Double precision floating-point         |
-| `String`  | Series of characters                    |
-| `Boolean` | `true` or `false`                       |
-| `Array`   | Ordered sequence of values              |
-| `Value`   | String, Number, Boolean, null etc       |
-| `Object`  | Unordered collection of key/value pairs |
-| `null`    | Null or Empty                           |
+| Type | Description |
+| :--- | :--- |
+| `Number` | Double precision floating-point |
+| `String` | Series of characters |
+| `Boolean` | `true` or `false` |
+| `Array` | Ordered sequence of values |
+| `Value` | String, Number, Boolean, null etc |
+| `Object` | Unordered collection of key/value pairs |
+| `null` | Null or Empty |
 
-### String
+#### String
 
-|      |                            |
-| ---- | :------------------------- |
-| `\"` | Double quote               |
-| `\\` | Backslash                  |
-| `\/` | Forward slash              |
-| `\b` | Backspace                  |
-| `\f` | Form feed                  |
-| `\n` | Newline                    |
-| `\r` | Carriage return            |
-| `\t` | Tab                        |
+| | |
+| :--- | :--- |
+| `\"` | Double quote |
+| `\\` | Backslash |
+| `\/` | Forward slash |
+| `\b` | Backspace |
+| `\f` | Form feed |
+| `\n` | Newline |
+| `\r` | Carriage return |
+| `\t` | Tab |
 | `\u` | Trailed by four hex digits |
 
-#### Examples
+##### Examples
 
 ```json{.wrap}
 {
-  "url": "https://cheatsheets.zip",
-  "msg": "Hi,\n\"CheatSheets.zip\"",
+  "url": "https://github.com/",
+  "msg": "Hi,\n\"CheatSheet App\"",
   "intro": "Share quick reference and cheat sheet for developers."
 }
 ```
@@ -79,15 +79,15 @@ tags:
 
 Have to be delimited by double quotes
 
-### Number
+#### Number
 
-| Type       | Description                            |
-| ---------- | :------------------------------------- |
-| `Integer`  | Digits 1-9, 0 and positive or negative |
-| `Fraction` | Fractions like 0.3, 3.9                |
-| `Exponent` | Exponent like e, e+, e-, E, E+, E      |
+| Type | Description |
+| :--- | :--- |
+| `Integer` | Digits 1-9, 0 and positive or negative |
+| `Fraction` | Fractions like 0.3, 3.9 |
+| `Exponent` | Exponent like e, e+, e-, E, E+, E |
 
-#### Examples
+##### Examples
 
 ```json
 {
@@ -107,7 +107,7 @@ Have to be delimited by double quotes
 
 In JSON you can use only Decimal Literals
 
-### Objects
+#### Objects
 
 ```json
 {
@@ -124,7 +124,7 @@ In JSON you can use only Decimal Literals
 
 Multiple key/value pairs separated by a comma
 
-### Arrays
+#### Arrays
 
 ```json
 [1, 2, 3, 4, 5]
@@ -132,7 +132,7 @@ Multiple key/value pairs separated by a comma
 
 Begins with `[` and ends with `]`
 
-### Array of objects
+#### Array of objects
 
 ```json
 {
@@ -143,7 +143,7 @@ Begins with `[` and ends with `]`
 }
 ```
 
-### Object of arrays
+#### Object of arrays
 
 ```json
 {
@@ -153,7 +153,7 @@ Begins with `[` and ends with `]`
 }
 ```
 
-### 2D Array
+#### 2D Array
 
 ```json
 {
@@ -166,7 +166,7 @@ Begins with `[` and ends with `]`
 }
 ```
 
-### Object of objects
+#### Object of objects
 
 ```json
 {
@@ -181,7 +181,7 @@ Begins with `[` and ends with `]`
 }
 ```
 
-### Nested
+#### Nested
 
 ```json
 {
@@ -198,9 +198,9 @@ Begins with `[` and ends with `]`
 }
 ```
 
-## Access JSON in JavaScript
+### Access JSON in JavaScript
 
-### Access Object
+#### Access Object
 
 ```javascript
 let myObject = {
@@ -213,17 +213,15 @@ let myObject = {
 };
 ```
 
----
+| | |
+| :--- | :--- |
+| `myObject.name` | "Jason" |
+| `myObject["name"]` | "Jason" |
+| `myObject.age` | 39 |
+| `myObject.other` | undefined |
+| `myObject[0]` | undefined |
 
-|                    |           |
-| ------------------ | :-------- |
-| `myObject.name`    | "Jason"   |
-| `myObject["name"]` | "Jason"   |
-| `myObject.age`     | 39        |
-| `myObject.other`   | undefined |
-| `myObject[0]`      | undefined |
-
-### Access Nested
+#### Access Nested
 
 ```javascript
 let myObject = {
@@ -240,17 +238,15 @@ let myObject = {
 };
 ```
 
----
+| | |
+| :--- | :--- |
+| `myObject.ref.age` | 2 |
+| `myObject["ref"]["age"]` | 2 |
+| `myObject.jdoe` | ["Jason", "Doe", 39 ...] |
+| `myObject.jsmith[3]` | "F" |
+| `myObject[1]` | undefined |
 
-|                          |                          |
-| ------------------------ | :----------------------- |
-| `myObject.ref.age`       | 2                        |
-| `myObject["ref"]["age"]` | 2                        |
-| `myObject.jdoe`          | ["Jason", "Doe", 39 ...] |
-| `myObject.jsmith[3]`     | "F"                      |
-| `myObject[1]`            | undefined                |
-
-### Access Array of Objects
+#### Access Array of Objects
 
 ```javascript
 let myArray = [
@@ -281,32 +277,28 @@ let myArray = [
 ];
 ```
 
----
+| | |
+| :--- | :--- |
+| `myArray[0]` | {"name": "Jason", ...} |
+| `myArray[1].name` | "Tom" |
+| `myArray[1][2]` | 42 |
+| `myArray[3]` | undefined |
+| `myArray[3].gender` | TypeError: Cannot read... |
 
-|                     |                            |
-| ------------------- | :------------------------- |
-| `myArray[0]`        | `{`"name": "Jason", ...`}` |
-| `myArray[1].name`   | "Tom"                      |
-| `myArray[1][2]`     | 42                         |
-| `myArray[3]`        | undefined                  |
-| `myArray[3].gender` | TypeError: Cannot read...  |
-
-### Access Array
+#### Access Array
 
 ```javascript
 let myArray = ['Jason', 'Doe', 39, 'M', 70000, true];
 ```
 
----
-
-|              |           |
-| ------------ | :-------- |
-| `myArray[1]` | "Doe"     |
-| `myArray[5]` | true      |
+| | |
+| :--- | :--- |
+| `myArray[1]` | "Doe" |
+| `myArray[5]` | true |
 | `myArray[6]` | undefined |
 
 ## Also see
 
-- [JSON](https://www.json.org/json-en.html) _(json.org)_
-- [JSON Editor Online](http://jsoneditoronline.org/) _(jsoneditoronline.org)_
-- [Convert JSON Array to Markdown Table, CSV and more](https://tableconvert.com/json-to-markdown) _(tableconvert.com)_
+- [JSON](https://www.json.org/json-en.html)
+- [JSON Editor Online](http://jsoneditoronline.org/)
+- [Convert JSON Array to Markdown Table, CSV and more](https://tableconvert.com/json-to-markdown)

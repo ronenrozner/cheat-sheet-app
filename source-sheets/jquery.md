@@ -1,11 +1,11 @@
 ---
 title: jQuery
-intro: This quick reference cheat sheet JQuery 3.x for beginners and experienced devs.
+intro: A quick reference cheat sheet for JQuery 3.x for beginners and experienced devs.
 tags:
-  
+
 ---
 
-## Getting Started
+## JQuery -Getting Started
 
 ### Including jQuery
 
@@ -57,7 +57,7 @@ $(function () {
 });
 ```
 
-## jQuery Selectors
+### jQuery Selectors
 
 Selectors select (capture) DOM elements to manipulate them.
 
@@ -69,13 +69,13 @@ $('button').click(() => {
 });
 ```
 
-### Combining selectors
+#### Combining selectors
 
 ```javascript
 $('selector1, selector2, ...selectorN');
 ```
 
-### Element selectors
+#### Element selectors
 
 ```javascript
 $('p')              // all <p> elements
@@ -88,7 +88,7 @@ $('*')               // all elements
 'prev ~ siblings'    // following siblings
 ```
 
-### Attribute selectors
+#### Attribute selectors
 
 ```javascript
 '[href]'             // elements with an href attribute
@@ -102,7 +102,7 @@ $('*')               // all elements
 '[href*="#"]'        // value contains substring
 ```
 
-### Filter selectors
+#### Filter selectors
 
 ```javascript
 $('li:first-child')  // first <li> child
@@ -116,7 +116,7 @@ $('img:even')        // even images
 $('.myClass:visible')// visible elements with class
 ```
 
-## jQuery Attributes
+### jQuery Attributes
 
 Set/get HTML attributes, properties, and CSS.
 
@@ -128,7 +128,7 @@ $('h2').css({
 });
 ```
 
-### Classes
+#### Classes
 
 ```javascript
 $('.button').addClass('active');
@@ -136,7 +136,7 @@ $('.button').removeClass('active');
 $('.choice').toggleClass('highlighted');
 ```
 
-### Attributes
+#### Attributes
 
 ```javascript
 $('input').attr('type');   // get
@@ -144,21 +144,21 @@ $('input').attr('type', 'text'); // set
 $('input').removeAttr('type');   // remove
 ```
 
-### Data (jQuery data())
+#### Data (jQuery data())
 
 ```javascript
 $('div').data('key');       // get stored value
 $('div').data('key', 'val'); // set stored value
 ```
 
-### CSS
+#### CSS
 
 ```javascript
 $('p').css('color');        // get
 $('p').css('color', 'red'); // set
 ```
 
-### Dimensions
+#### Dimensions
 
 ```javascript
 $('img').width();           // content width
@@ -169,16 +169,16 @@ $('img').outerWidth();      // content + padding + border
 $('img').outerHeight();     // content + padding + border
 ```
 
-### Offset
+#### Offset
 
 ```javascript
 $('img').offset();          // { top, left } relative to document
 $('img').position();        // { top, left } relative to parent
 ```
 
-## jQuery Manipulation
+### jQuery Manipulation
 
-### Removing
+#### Removing
 
 ```javascript
 $('p').remove();            // remove from DOM (keeps data)
@@ -186,13 +186,13 @@ $('p').empty();             // remove children
 $('p').detach();            // remove, keeping data for reinsertion
 ```
 
-### Copying
+#### Copying
 
 ```javascript
 $('p').clone();             // create a copy
 ```
 
-### Insertion — Inside
+#### Insertion — Inside
 
 ```javascript
 $('p').append('<b>New</b>');        // append to end of <p>
@@ -201,7 +201,7 @@ $('b').after('<i>text</i>');        // insert after <b>
 $('b').before('<i>text</i>');       // insert before <b>
 ```
 
-### Insertion — Around
+#### Insertion — Around
 
 ```javascript
 $('span').wrap('<p></p>');          // wrap each <span> in <p>
@@ -209,16 +209,16 @@ $('span').wrapAll('<p></p>');       // wrap all <span> in one <p>
 $('span').wrapInner('<b></b>');     // wrap children of <span> in <b>
 ```
 
-### Replacement
+#### Replacement
 
 ```javascript
 $('p').replaceAll('div');           // replace all <div> with <p>
 $('div').replaceWith('<p>...</p>'); // replace <div> with <p>
 ```
 
-## jQuery Traversing
+### jQuery Traversing
 
-### Filtering
+#### Filtering
 
 ```javascript
 $('li').first();    // first matched
@@ -228,7 +228,7 @@ $('li').filter('.red'); // elements matching selector
 $('li').not('.red');// elements NOT matching selector
 ```
 
-### Tree Traversal
+#### Tree Traversal
 
 ```javascript
 $('p').parent();            // direct parent
@@ -241,16 +241,16 @@ $('p').next();              // next sibling
 $('p').prev();              // previous sibling
 ```
 
-### Miscellaneous
+#### Miscellaneous
 
 ```javascript
 $('div').index();           // position of <div>
 $('div').index('#special'); // position relative to selector
 ```
 
-## jQuery Events
+### jQuery Events
 
-### Examples
+#### Examples
 
 ```javascript
 // Mouse event
@@ -269,7 +269,7 @@ $('#scroll-area').on('scroll', () => {
 });
 ```
 
-### Event object
+#### Event object
 
 ```javascript
 $('#menu').on('click', event => {
@@ -279,7 +279,7 @@ $('#menu').on('click', event => {
 });
 ```
 
-### Method chaining
+#### Method chaining
 
 ```javascript
 $('#menu-btn').on('mouseenter', () => {
@@ -289,7 +289,7 @@ $('#menu-btn').on('mouseenter', () => {
 });
 ```
 
-### Mouse events
+#### Mouse events
 
 ```javascript
 .click(fn)          // click
@@ -301,7 +301,7 @@ $('#menu-btn').on('mouseenter', () => {
 .mousemove(fn)      // mouse moved over
 ```
 
-### Keyboard events
+#### Keyboard events
 
 ```javascript
 .keydown(fn)        // key pressed
@@ -309,7 +309,7 @@ $('#menu-btn').on('mouseenter', () => {
 .keypress(fn)       // key pressed (repeatable)
 ```
 
-### Form events
+#### Form events
 
 ```javascript
 .submit(fn)         // form submitted
@@ -318,16 +318,16 @@ $('#menu-btn').on('mouseenter', () => {
 .blur(fn)           // element blurred
 ```
 
-### Document loading
+#### Document loading
 
 ```javascript
 $(document).ready(fn);   // DOM loaded
 $(window).load(fn);      // page (and assets) fully loaded
 ```
 
-## jQuery Effects
+### jQuery Effects
 
-### Fading
+#### Fading
 
 ```javascript
 $('#menu').fadeIn();          // show
@@ -336,7 +336,7 @@ $('#menu').fadeTo(400, 0.5);  // fade to opacity
 $('#menu').fadeToggle();      // toggle
 ```
 
-### Sliding
+#### Sliding
 
 ```javascript
 $('#menu').slideDown();   // slide down (reveal)
@@ -344,7 +344,7 @@ $('#menu').slideUp();     // slide up (hide)
 $('#menu').slideToggle(); // toggle
 ```
 
-### Custom (animate)
+#### Custom (animate)
 
 ```javascript
 $('#menu').animate({
@@ -356,9 +356,9 @@ $('#menu').animate({
 });
 ```
 
-## jQuery Ajax
+### jQuery Ajax
 
-### $.ajax
+#### $.ajax
 
 ```javascript
 $.ajax({
@@ -374,7 +374,7 @@ $.ajax({
   });
 ```
 
-### Shorthand methods
+#### Shorthand methods
 
 ```javascript
 $.get(url, data, callback);      // GET request
@@ -383,7 +383,7 @@ $.getJSON(url, data, callback);  // GET, expects JSON
 $.load(url, data, callback);     // load HTML via GET
 ```
 
-### Global event handlers
+#### Global event handlers
 
 ```javascript
 $(document).ajaxSuccess(function () { /* ... */ });
@@ -392,9 +392,9 @@ $(document).ajaxStart(function () { /* ... */ });
 $(document).ajaxStop(function () { /* ... */ });
 ```
 
-## Miscellaneous
+### Miscellaneous
 
-### jQuery Object
+#### jQuery Object
 
 ```javascript
 $.isArray(obj);       // check array
@@ -402,14 +402,14 @@ $.isFunction(obj);    // check function
 $.trim('  text  ');   // trim whitespace
 ```
 
-### Utilities
+#### Utilities
 
 ```javascript
 $.each(array, function (i, v) { /* ... */ }); // iterate
 $.extend({}, obj1, obj2);  // merge objects
 ```
 
-### $.when (multiple deferreds)
+#### $.when (multiple deferreds)
 
 ```javascript
 $.when($.get('a.js'), $.get('b.js')).then(function () {
@@ -417,7 +417,7 @@ $.when($.get('a.js'), $.get('b.js')).then(function () {
 });
 ```
 
-### Deferred
+#### Deferred
 
 ```javascript
 var dfd = $.Deferred();
@@ -428,5 +428,4 @@ dfd.promise();          // return promise
 
 ## See Also
 
-- [jQuery](https://jquery.com/) _(JQuery)_
-  
+- [jQuery](https://jquery.com/)

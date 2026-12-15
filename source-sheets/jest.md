@@ -2,13 +2,12 @@
 title: Jest Cheat Sheet
 categories:
   - Testing
+  - JavaScript
 ---
 
----
+## Jest -Getting Started
 
-## A Quick Overview to Jest
-
-Jest is a delightful JavaScript testing framework maintained by Facebook. It is widely used for **unit testing**, **integration testing**, and even **end-to-end testing** in modern JavaScript and Node.js applications. Jest comes with a powerful set of features, including a built-in test runner, assertion library, mocking utilities, snapshot testing, and test coverage reporting.
+Jest is a JavaScript testing framework maintained by Facebook. It is widely used for **unit testing**, **integration testing**, and even **end-to-end testing** in modern JavaScript and Node.js applications. Jest comes with a powerful set of features, including a built-in test runner, assertion library, mocking utilities, snapshot testing, and test coverage reporting.
 
 This guide targets **Jest v20** and gives a concise yet practical overview of how to use it effectively.
 
@@ -25,9 +24,7 @@ This guide targets **Jest v20** and gives a concise yet practical overview of ho
 - **Timer mocks**: Test time-based behavior like `setTimeout()` and `setInterval()`.
 - **Async testing**: Write tests that handle Promises or `async/await`.
 
----
-
-### 🚀 Quick Start
+### Quick Start
 
 ```bash
 npm install --save-dev jest babel-jest
@@ -47,11 +44,7 @@ Run your tests:
 npm test -- --watch
 ```
 
-📖 See: [Getting Started](https://jestjs.io/docs/getting-started)
-
----
-
-## ✍️ Writing Tests
+### Writing Tests
 
 ```js
 describe('My work', () => {
@@ -65,11 +58,9 @@ describe('My work', () => {
 - **test** or **it**: Define individual test cases.
 - **expect**: Make assertions.
 
-🔄 `it()` is an alias for `test()`.
+`it()` is an alias for `test()`.
 
----
-
-## 🔧 Setup Hooks
+### Setup Hooks
 
 Use these for setup/teardown routines:
 
@@ -80,9 +71,7 @@ beforeAll(() => { ... });
 afterAll(() => { ... });
 ```
 
----
-
-## 🎯 Focusing or Skipping Tests
+### Focusing or Skipping Tests
 
 **Focusing tests:**
 
@@ -98,21 +87,17 @@ describe.skip(...);
 it.skip(...); // or xit()
 ```
 
----
+### Optional CLI Flags
 
-## 🏁 Optional CLI Flags
-
-| Flag                  | Description                             |
-| --------------------- | --------------------------------------- |
-| `--coverage`          | Show test coverage summary              |
+| Flag | Description |
+| :--- | :--- |
+| `--coverage` | Show test coverage summary |
 | `--detectOpenHandles` | Detect unclosed handles (e.g., sockets) |
-| `--runInBand`         | Run tests serially (useful for CI)      |
+| `--runInBand` | Run tests serially (useful for CI) |
 
----
+### Expectations (Matchers)
 
-## ✅ Expectations (Matchers)
-
-### Basic
+#### Basic
 
 ```js
 expect(value).not.toBe(value);
@@ -120,16 +105,16 @@ expect(value).toEqual(value);
 expect(value).toBeTruthy();
 ```
 
-> Note: `toEqual` performs deep equality.
+`toEqual` performs deep equality.
 
-### Snapshots
+#### Snapshots
 
 ```js
 expect(value).toMatchSnapshot();
 expect(value).toMatchInlineSnapshot();
 ```
 
-> Inline snapshots require Prettier.
+Inline snapshots require Prettier.
 
 ### Errors
 
@@ -180,11 +165,9 @@ expect.any(Constructor);
 expect.assertions(1);
 ```
 
----
+### Async Tests
 
-## ⏱️ Async Tests
-
-### Promises
+#### Promises
 
 ```js
 test('resolves correctly', () => {
@@ -194,7 +177,7 @@ test('resolves correctly', () => {
 });
 ```
 
-### Async/Await
+#### Async/Await
 
 ```js
 test('awaits correctly', async () => {
@@ -203,11 +186,7 @@ test('awaits correctly', async () => {
 });
 ```
 
-📖 See: [Jest Async Testing](https://jestjs.io/docs/asynchronous)
-
----
-
-## 📸 Snapshot Testing
+### Snapshot Testing
 
 ```js
 it('renders correctly', () => {
@@ -227,9 +206,7 @@ it('matches snapshot', () => {
 });
 ```
 
----
-
-## ⏲️ Timers
+## Timers
 
 ```js
 jest.useFakeTimers();
@@ -240,20 +217,16 @@ it('delays call', () => {
 });
 ```
 
-📖 See: [Timer Mocks](https://jestjs.io/docs/timer-mocks)
+### Mock Functions
 
----
-
-## 🧪 Mock Functions
-
-### Creating Mocks
+#### Creating Mocks
 
 ```js
 const fn = jest.fn();
 const squared = jest.fn((n) => n * n);
 ```
 
-### Assertions
+#### Assertions
 
 ```js
 expect(fn).toHaveBeenCalled();
@@ -261,14 +234,14 @@ expect(fn).toHaveBeenCalledTimes(2);
 expect(fn).toHaveBeenCalledWith(arg1, arg2);
 ```
 
-### Flexible Matchers
+#### Flexible Matchers
 
 ```js
 expect(fn).toHaveBeenCalledWith(expect.any(String));
 expect(fn).toHaveBeenCalledWith(expect.arrayContaining([1, 2]));
 ```
 
-### Instances
+#### Instances
 
 ```js
 const MyClass = jest.fn();
@@ -277,21 +250,21 @@ const b = new MyClass();
 MyClass.mock.instances; // [a, b]
 ```
 
-### Call Data
+#### Call Data
 
 ```js
 fn.mock.calls.length;
 fn.mock.calls[0][0];
 ```
 
-### Return Values
+#### Return Values
 
 ```js
 jest.fn().mockReturnValue('hello');
 jest.fn().mockReturnValueOnce('hi');
 ```
 
-### Mock Implementations
+#### Mock Implementations
 
 ```js
 const fn = jest
@@ -300,6 +273,8 @@ const fn = jest
   .mockImplementationOnce(() => 2);
 ```
 
----
+## Also See
 
-This comprehensive guide helps you get started with Jest testing or use it like a pro. It pairs perfectly with the React Testing Library for a user-centric testing workflow.
+- [Getting Started](https://jestjs.io/docs/getting-started)
+- [Jest Async Testing](https://jestjs.io/docs/asynchronous)
+- [Timer Mocks](https://jestjs.io/docs/timer-mocks)
