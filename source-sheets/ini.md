@@ -3,7 +3,7 @@ title: INI
 intro: This is a quick reference cheat sheet for understanding and writing INI-format configuration files.
 ---
 
-## Getting Started
+## INI -Getting Started
 
 ### Introduction
 
@@ -116,22 +116,22 @@ foo = bar
 
 ### Escape character
 
-| sequence | meaning                                                                 |
-| :------- | :---------------------------------------------------------------------- |
-| `\\`     | \ (single backslash, escape escape character)                           |
-| `\'`     | apostrophe                                     |
-| `\"`     | double quotes                                                           |
-| `\0`     | null character                                 |
-| `\a`     | ringtone/alert/sound                                                  |
-| `\b`     | Backspace (Bell character for some applications)                        |
-| `\t`     | tab character                                                           |
-| `\r`     | carriage return                                                         |
-| `\n`     | newline                                                                 |
-| `\;`     | semicolon                                                               |
-| `\#`     | number sign                                                             |
-| `\=`     | equal sign                                                              |
-| `\:`     | colon                                                                   |
-| `\x????` | Unicode character for the hexadecimal code point corresponding to ????  |
+| sequence | meaning |
+| :--- | :--- |
+| `\\` | \ (single backslash, escape escape character) |
+| `\'` | apostrophe |
+| `\"` | double quotes |
+| `\0` | null character |
+| `\a` | ringtone/alert/sound |
+| `\b` | Backspace (Bell character for some applications) |
+| `\t` | tab character |
+| `\r` | carriage return |
+| `\n` | newline |
+| `\;` | semicolon |
+| `\#` | number sign |
+| `\=` | equal sign |
+| `\:` | colon |
+| `\x????` | Unicode character for the hexadecimal code point corresponding to ???? |
 
 ### Array
 
