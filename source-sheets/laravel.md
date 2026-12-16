@@ -1,16 +1,15 @@
 ---
 title: Laravel
-intro: Laravel is an expressive and progressive web application framework for PHP. 
-  This cheat sheet provides a reference for common commands and features for Laravel 8.
+intro: A reference for common commands and features for Laravel 8.
 tags:
   - web
   - framework
   - php
 ---
 
-## Getting Started
+## Laravel -Getting Started
 
-### Requirements
+### Requirements and Installation
 
 - PHP version >= 7.3
 - BCMath PHP Extension
@@ -25,11 +24,11 @@ tags:
 
 Ensure your web server directs all requests to your application's `public/index.php` file.
 
-### Windows
+#### Windows
 
-- Install: [Docker Desktop](https://www.docker.com/products/docker-desktop)
+- Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
-- Install & enable: [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install)
+- Install & enable [WSL2](https://docs.microsoft.com/en-us/windows/wsl/install)
 
 - Ensure Docker Desktop is [configured to use WSL2](https://docs.docker.com/desktop/windows/wsl/)
 
@@ -43,11 +42,11 @@ Ensure your web server directs all requests to your application's `public/index.
 
 Access application via `http://localhost`
 
-### Mac
+#### Mac
 
-#### Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
+- Install [Docker Desktop](https://www.docker.com/products/docker-desktop)
 
-#### In terminal
+- Run in terminal:
 
 ```shell
   curl -s https://laravel.build/example-app | bash
@@ -57,7 +56,7 @@ Access application via `http://localhost`
 
 Access application via `http://localhost`
 
-### Linux
+#### Linux
 
 ```shell
 curl -s https://laravel.build/example-app | bash
@@ -75,9 +74,9 @@ php artisan serve
 
 Access application via `http://localhost`
 
-## Configuration
+### Configuration
 
-### .env
+#### .env
 
 Retrieve values from `.env` file
 
@@ -112,7 +111,7 @@ Set configuration values at runtime:
 config(['app.timezone' => 'America/Chicago']);
 ```
 
-### Debug Mode
+#### Debug Mode
 
 Turn on (local dev):
 
@@ -132,7 +131,7 @@ APP_DEBUG=false
 // ...
 ```
 
-### Maintenance Mode
+#### Maintenance Mode
 
 Temporarily disable application (503 status code)
 
@@ -140,7 +139,7 @@ Temporarily disable application (503 status code)
 php artisan down
 ```
 
-#### Disable maintenance mode
+##### Disable maintenance mode
 
 ```bash
 php artisan up
@@ -155,9 +154,9 @@ php artisan down --secret="1630542a-246b-4b66-afa1-dd72a4c43515"
 Visit your application URL `https://example.com/1630542a-246b-4b66-afa1-dd72a4c43515` to set a cookie and bypass the
 maintenance screen
 
-## Routing
+### Routing
 
-### Router HTTP Methods
+#### Router HTTP Methods
 
 ```php
 Route::get($uri, $callback);
@@ -180,7 +179,7 @@ Route::any('/', function () {
 });
 ```
 
-### Basic Definition
+#### Basic Definition
 
 ```php
 use Illuminate\Support\Facades\Route;
@@ -197,7 +196,7 @@ Route::get(
 );
 ```
 
-### Dependency Injection
+#### Dependency Injection
 
 ```php
 use Illuminate\Http\Request;
@@ -209,7 +208,7 @@ Route::get('/users', function (Request $request) {
 
 Type hint concrete dependencies for auto-injection
 
-### View Routes
+#### View Routes
 
 ```php
 // Argument 1: URI, Argument 2: view name
@@ -221,9 +220,9 @@ Route::view('/welcome', 'welcome', ['name' => 'Taylor']);
 
 Route only needs to return a view.
 
-### Route Model Binding
+#### Route Model Binding
 
-#### Implicit binding
+##### Implicit binding
 
 With closure
 
@@ -288,11 +287,11 @@ Route::get('/users/{user}/posts/{post:slug}', function (User $user, Post $post) 
 
 Convenient way to automatically inject the model instances directly into your routes
 
-### Route Parameters
+#### Route Parameters
 
 Capture segments of the URI within your route
 
-#### Required parameters
+##### Required parameters
 
 ```php
 Route::get('/user/{id}', function ($id) {
@@ -310,7 +309,7 @@ Route::get('/user/{id}', function (Request $request, $id) {
 });
 ```
 
-#### Optional Parameters
+##### Optional Parameters
 
 ```php
 Route::get('/user/{name?}', function ($name = null) {
@@ -322,7 +321,7 @@ Route::get('/user/{name?}', function ($name = 'John') {
 });
 ```
 
-### Redirect Routes
+#### Redirect Routes
 
 HTTP `302` status
 
@@ -342,7 +341,7 @@ Permanent `301` redirect
 Route::permanentRedirect('/here', '/there');
 ```
 
-### Regular Expression Constraints
+#### Regular Expression Constraints
 
 ```php
 Route::get('/user/{name}', function ($name) {
@@ -358,7 +357,7 @@ Route::get('/user/{id}/{name}', function ($id, $name) {
 })->where(['id' => '[0-9]+', 'name' => '[a-z]+']);
 ```
 
-### Named Routes
+#### Named Routes
 
 Route names should always be unique
 
@@ -368,7 +367,7 @@ Route::get('/user/profile', function () {
 })->name('profile');
 ```
 
-### Fallback Routes
+#### Fallback Routes
 
 ```php
 Route::fallback(function () {
@@ -378,9 +377,9 @@ Route::fallback(function () {
 
 Executed when no other routes match
 
-### Route Groups
+#### Route Groups
 
-#### Middleware
+##### Middleware
 
 ```php
 Route::middleware(['first', 'second'])->group(function () {
@@ -394,7 +393,7 @@ Route::middleware(['first', 'second'])->group(function () {
 });
 ```
 
-#### URI Prefixes
+##### URI Prefixes
 
 ```php
 Route::prefix('admin')->group(function () {
@@ -404,7 +403,7 @@ Route::prefix('admin')->group(function () {
 });
 ```
 
-#### Name Prefix
+##### Name Prefix
 
 ```php
 Route::name('admin.')->group(function () {
@@ -416,7 +415,7 @@ Route::name('admin.')->group(function () {
 
 Share attributes across routes
 
-### Accessing current route
+#### Accessing current route
 
 ```php
 use Illuminate\Support\Facades\Route;
@@ -431,11 +430,11 @@ $name = Route::currentRouteName();
 $action = Route::currentRouteAction();
 ```
 
-## Helpers
+### Helpers
 
-### routes
+#### routes
 
-#### Named route
+##### Named route
 
 ```php
 $url = route('profile');
@@ -461,14 +460,14 @@ $url = route('profile', ['id' => 1, 'photos'=>'yes']);
 // /user/1/profile?photos=yes
 ```
 
-#### Redirects
+##### Redirects
 
 ```php
 // Generating Redirects...
 return redirect()->route('profile');
 ```
 
-#### Eloquent Models
+##### Eloquent Models
 
 ```php
 echo route('post.show', ['post' => $post]);
@@ -476,7 +475,7 @@ echo route('post.show', ['post' => $post]);
 
 The route helper will automatically extract the model's route key.
 
-### URL Generation
+#### URL Generation
 
 Generate arbitrary URLs for your application that will automatically use the scheme (HTTP or HTTPS) and host from the
 current request
@@ -489,7 +488,7 @@ echo url("/posts/{$post->id}");
 // http://example.com/posts/1
 ```
 
-#### Current URL
+##### Current URL
 
 ```php
 // Get the current URL without the query string...
@@ -502,7 +501,7 @@ echo url()->full();
 echo url()->previous();
 ```
 
-### Named Route URL
+#### Named Route URL
 
 ```php
 $url = route('profile');
@@ -510,7 +509,7 @@ $url = route('profile');
 
 See [Named Route](#named-route)
 
-### Error Handling
+#### Error Handling
 
 ```php
 public function isValid($value)
@@ -527,7 +526,7 @@ public function isValid($value)
 
 Report an exception but continue handling the current request
 
-### HTTP Exceptions
+#### HTTP Exceptions
 
 ```php
 // page not found
@@ -545,9 +544,9 @@ abort(500);
 
 Generate an HTTP exception response using status code
 
-## Controllers
+### Controllers
 
-### Basic
+#### Basic
 
 ```php
 namespace App\Http\Controllers;
@@ -574,11 +573,11 @@ use App\Http\Controllers\UserController;
 Route::get('/user/{id}', [UserController::class, 'show']);
 ```
 
-## Requests
+### Requests
 
-### CSRF Protection
+#### CSRF Protection
 
-Laravel automatically generates a CSRF "token" for each active user session.  
+Laravel automatically generates a CSRF "token" for each active user session.
 This token is used to verify that the authenticated user is the person actually making the requests.
 
 Get current session's token:
@@ -605,7 +604,7 @@ request.
 </form>
 ```
 
-### Accessing Request
+#### Accessing Request
 
 Get an instance of the current request by type-hinting the controller action or route closure
 
@@ -627,7 +626,7 @@ Route::get('/', function (Request $request) {
 
 [See Routing](#routing)
 
-### Path
+#### Path
 
 The request's path information
 
@@ -637,7 +636,7 @@ $uri = $request->path();
 // https://example.com/foo/bar --> foo/bar
 ```
 
-#### Match path to pattern
+##### Match path to pattern
 
 Verify that the incoming request path matches a given pattern
 
@@ -656,7 +655,7 @@ if ($request->routeIs('admin.*')) {
 }
 ```
 
-### URL
+#### URL
 
 Full URL for the incoming request
 
@@ -671,7 +670,7 @@ $urlWithQueryString = $request->fullUrl();
 $request->fullUrlWithQuery(['type' => 'phone']);
 ```
 
-### Request Method
+#### Request Method
 
 ```php
 $method = $request->method();
@@ -682,13 +681,13 @@ if ($request->isMethod('post')) {
 }
 ```
 
-### Client IP
+#### Client IP
 
 ```php
 $ipAddress = $request->ip();
 ```
 
-### Headers
+#### Headers
 
 ```php
 $value = $request->header('X-Header-Name');
@@ -704,7 +703,7 @@ if ($request->hasHeader('X-Header-Name')) {
 $token = $request->bearerToken();
 ```
 
-### Content Type
+#### Content Type
 
 Return an array containing all the content types accepted by the request
 
@@ -720,7 +719,7 @@ if ($request->accepts(['text/html', 'application/json'])) {
 }
 ```
 
-### Input
+#### Input
 
 Retrieve all the incoming request's input data as an array
 
@@ -777,25 +776,25 @@ Retrieve all the query string values as an associative array:
 $query = $request->query();
 ```
 
-#### Boolean Input Values
+##### Boolean Input Values
 
-Helpful for checkbox inputs or other booleans. Return `true` for `1`, `"1"`, `true`, `"true"`, `"on"`, and `"yes"`.  
+Helpful for checkbox inputs or other booleans. Return `true` for `1`, `"1"`, `true`, `"true"`, `"on"`, and `"yes"`.
 All other values will return `false`
 
 ```php
 $archived = $request->boolean('archived');
 ```
 
-### Dynamic Properties
+#### Dynamic Properties
 
-Access inputs via properties.  
+Access inputs via properties.
 If not found as an input, the route parameters will be checked.
 
 ```php
 $name = $request->name;
 ```
 
-### Retrieve Partial Input
+#### Retrieve Partial Input
 
 ```php
 $input = $request->only(['username', 'password']);
@@ -807,7 +806,7 @@ $input = $request->except(['credit_card']);
 $input = $request->except('credit_card');
 ```
 
-### Check Existence
+#### Check Existence
 
 Determine if value(s) present
 
@@ -832,7 +831,7 @@ if ($request->hasFile('image')) {
 }
 ```
 
-### Old Input
+#### Old Input
 
 Retrieve input from the previous request
 
@@ -846,7 +845,7 @@ Or use the `old()` helper
 <input type="text" name="username" value="{{ old('username') }}">
 ```
 
-### Uploaded Files
+#### Uploaded Files
 
 Retrieve uploaded file from request
 
@@ -885,9 +884,9 @@ $path = $request->photo->storeAs('images', 'filename.jpg', 's3');
 
 See More: [Laravel File Storage](https://laravel.com/docs/8.x/filesystem)
 
-## Views
+### Views
 
-### Intro
+#### Intro
 
 - [Laravel Docs - Views](https://laravel.com/docs/8.x/views)
 
@@ -903,15 +902,15 @@ See More: [Laravel File Storage](https://laravel.com/docs/8.x/filesystem)
 
 Create a view by placing a file with the `.blade.php` extension in the `resources/views` directory.
 
-### Pass Data to Views
+#### Pass Data to Views
 
-#### As an array
+##### As an array
 
 ```php
 return view('greetings', ['name' => 'Victoria']);
 ```
 
-#### Using with()
+##### Using with()
 
 ```php
 return view('greeting')
@@ -931,7 +930,7 @@ Access each value using the data's keys
 </html>
 ```
 
-### view helper
+#### view helper
 
 Return a view from a route with the `view()` helper
 
@@ -943,22 +942,22 @@ Route::get('/', function () {
 
 See: [View Routes](#view-routes) and [Helpers](#helpers)
 
-### Subdirectories
+#### Subdirectories
 
 ```php
 // resources/views/admin.profile.blade.php
 return view('admin.profile');
 ```
 
-## Blade Templates
+### Blade Templates
 
-### Intro
+#### Intro
 
 - [Laravel Docs - Blade Templates](https://laravel.com/docs/8.x/blade)
 
 Blade is the templating engine included in Laravel that also allows you to use plain PHP.
 
-### Views
+#### Views
 
 Blade views are returned using the `view()` helper
 
@@ -970,15 +969,15 @@ Route::get('/', function () {
 
 See: [Views](#view-helper)
 
-### Comments
+#### Comments
 
 ```html
 {{-- This comment will not be present in the rendered HTML --}}
 ```
 
-### Directives
+#### Directives
 
-#### if Statements
+##### if Statements
 
 ```php
 @if (count($records) === 1)
@@ -990,7 +989,7 @@ See: [Views](#view-helper)
 @endif
 ```
 
-#### isset & empty
+##### isset & empty
 
 ```php
 @isset($records)
@@ -1002,7 +1001,7 @@ See: [Views](#view-helper)
 @endempty
 ```
 
-#### Authentication
+##### Authentication
 
 ```php
 @auth
@@ -1014,7 +1013,7 @@ See: [Views](#view-helper)
 @endguest
 ```
 
-#### Loops
+##### Loops
 
 <!-- prettier-ignore -->
 ```html
@@ -1055,7 +1054,7 @@ Loop Iteration:
 
 See more: [Laravel Loop Variable](https://laravel.com/docs/8.x/blade#the-loop-variable)
 
-### Displaying Data
+#### Displaying Data
 
 Blade's echo statements `{{ }}` are automatically sent through PHP's `htmlspecialchars` function to prevent XSS attacks.
 
@@ -1077,9 +1076,9 @@ Display data without escaping with `htmlspecialchars`
 Hello, {!! $name !!}.
 ```
 
-### Including Subviews
+#### Including Subviews
 
-Include a Blade view from within another view.  
+Include a Blade view from within another view.
 All variables that are available to the parent view are also available to the included view
 
 ```html
@@ -1093,7 +1092,7 @@ All variables that are available to the parent view are also available to the in
 </div>
 ```
 
-### Raw PHP
+#### Raw PHP
 
 Execute a block of plain PHP
 
@@ -1103,9 +1102,9 @@ Execute a block of plain PHP
 @endphp
 ```
 
-### Stacks
+#### Stacks
 
-Blade allows you to push to named stacks which can be rendered in another view or layout.  
+Blade allows you to push to named stacks which can be rendered in another view or layout.
 Useful for javascript libraries required by child views
 
 ```html
@@ -1139,13 +1138,13 @@ Prepend to the beginning of a stack
 @endprepend
 ```
 
-## Forms
+### Forms
 
-### Intro
+#### Intro
 
 - [Laravel Docs - Forms](https://laravel.com/docs/8.x/blade#forms)
 
-### CSRF Field
+#### CSRF Field
 
 Include a hidden CSRF token field to validate the request
 
@@ -1160,7 +1159,7 @@ Include a hidden CSRF token field to validate the request
 
 See: [CSRF Protection](#csrf-protection)
 
-### Method Field
+#### Method Field
 
 Since HTML forms can't make `PUT`, `PATCH`, or `DELETE` requests, you will need to add a hidden `_method` field to spoof
 these HTTP verbs:
@@ -1174,7 +1173,7 @@ these HTTP verbs:
 </form>
 ```
 
-### Validation Errors
+#### Validation Errors
 
 <!-- prettier-ignore -->
 ```html
@@ -1189,9 +1188,9 @@ these HTTP verbs:
 @enderror
 ```
 
-### Repopulating Forms
+#### Repopulating Forms
 
-When redirecting due to a validation error, request input is flashed to the session.  
+When redirecting due to a validation error, request input is flashed to the session.
 Retrieve the input from the previous request with the `old` method
 
 ```php
@@ -1204,16 +1203,16 @@ Or the `old()` helper
 <input type="text" name="title" value="{{ old('title') }}" />
 ```
 
-## Validation
+### Validation
 
-### Intro
+#### Intro
 
 - [Laravel Docs - Validation](https://laravel.com/docs/8.x/validation)
 
-If validation fails, a redirect response to the previous URL will be generated.  
+If validation fails, a redirect response to the previous URL will be generated.
 If the incoming request is an XHR request, a JSON response with the validation error messages will be returned.
 
-### Logic
+#### Logic
 
 ```php
 // in routes/web.php
@@ -1233,7 +1232,7 @@ public function store(Request $request)
 }
 ```
 
-### Rules
+#### Rules
 
 Can also be passed as an array
 
@@ -1244,7 +1243,7 @@ $validatedData = $request->validate([
 ]);
 ```
 
-#### after:date
+##### after:date
 
 Field must be a value after a given date.
 
@@ -1260,59 +1259,59 @@ Instead of a date string, you may specify another field to compare against the d
 
 See [before:date](#beforedate)
 
-#### after_or_equal:date
+##### after_or_equal:date
 
-Field must be a value after or equal to the given date.  
+Field must be a value after or equal to the given date.
 See [after:date](#afterdate)
 
-#### before:date
+##### before:date
 
-Field must be a value preceding the given date.  
-The name of another field may be supplied as the value of `date`.  
+Field must be a value preceding the given date.
+The name of another field may be supplied as the value of `date`.
 See [after:date](#afterdate)
 
-#### alpha_num
+##### alpha_num
 
 Field must be entirely alpha-numeric characters
 
-#### boolean
+##### boolean
 
-Field must be able to be cast as a `boolean`.  
+Field must be able to be cast as a `boolean`.
 Accepted input are `true`, `false`, `1`, `0`, `"1"`, and `"0"`
 
-#### confirmed
+##### confirmed
 
-Field must have a matching field of `{field}_confirmation`.  
+Field must have a matching field of `{field}_confirmation`.
 For example, if the field is password, a matching `password_confirmation` field must be present
 
-#### current_password
+##### current_password
 
 Field must match the authenticated user's password.
 
-#### date
+##### date
 
 Field must be a valid, non-relative date according to the `strtotime` PHP function.
 
-#### email
+##### email
 
 Field must be formatted as an email address.
 
-#### file
+##### file
 
-Field must be a successfully uploaded file.  
+Field must be a successfully uploaded file.
 See: [Uploaded Files](#uploaded-files)
 
-#### max:value
+##### max:value
 
-Field must be less than or equal to a maximum value.  
+Field must be less than or equal to a maximum value.
 Strings, numerics, arrays, and files are evaluated like the [size](#sizevalue) rule.
 
-#### min:value
+##### min:value
 
-Field must have a minimum value.  
+Field must have a minimum value.
 Strings, numerics, arrays, and files are evaluated like the [size](#sizevalue) rule.
 
-#### mimetypes:text/plain
+##### mimetypes:text/plain
 
 File must match one of the given MIME types:
 
@@ -1323,7 +1322,7 @@ File must match one of the given MIME types:
 File's contents will be read and the framework will attempt to guess the MIME type, regardless of the client's provided
 MIME type.
 
-#### mimes:foo,bar
+##### mimes:foo,bar
 
 Field must have a MIME type corresponding to one of the listed extensions.
 
@@ -1336,33 +1335,33 @@ MIME type.
 
 [Full listing of MIME types & extensions](https://svn.apache.org/repos/asf/httpd/httpd/trunk/docs/conf/mime.types)
 
-#### nullable
+##### nullable
 
 Field may be null.
 
-#### numeric
+##### numeric
 
 Field must be numeric.
 
-#### password
+##### password
 
 Field must match the authenticated user's password.
 
-#### prohibited
+##### prohibited
 
 Field must be empty or not present.
 
-#### prohibited_if:anotherfield,value
+##### prohibited_if:anotherfield,value
 
 Field must be empty or not present if the _anotherfield_ field is equal to any value.
 
-#### prohibited_unless:anotherfield,value
+##### prohibited_unless:anotherfield,value
 
 Field must be empty or not present unless the _anotherfield_ field is equal to any value.
 
-#### required
+##### required
 
-Field must be present in the input data and not empty.  
+Field must be present in the input data and not empty.
 A field is considered "empty" if one of the following conditions are true:
 
 - The value is `null`.
@@ -1370,11 +1369,11 @@ A field is considered "empty" if one of the following conditions are true:
 - The value is an empty array or empty `Countable` object.
 - The value is an uploaded file with no path.
 
-#### required_with:foo,bar
+##### required_with:foo,bar
 
 Field must be present and not empty, only if any of the other specified fields are present and not empty
 
-#### size:value
+##### size:value
 
 Field must have a size matching the given value.
 
@@ -1394,17 +1393,17 @@ Field must have a size matching the given value.
 'image' => 'file|size:512';
 ```
 
-#### unique:table,column
+##### unique:table,column
 
 Field must not exist within the given database table
 
-#### url
+##### url
 
 Field must be a valid URL
 
 [See all available rules](https://laravel.com/docs/8.x/validation#available-validation-rules)
 
-### Validate Passwords
+#### Validate Passwords
 
 Ensure passwords have an adequate level of complexity
 
@@ -1453,7 +1452,7 @@ Password::min(8)
     ->uncompromised()
 ```
 
-### Display Validation Errors
+#### Display Validation Errors
 
 ```php
 <!-- /resources/views/post/create.blade.php -->
@@ -1475,7 +1474,7 @@ Password::min(8)
 
 See: [Validation Errors](#validation-errors)
 
-### Optional Fields
+#### Optional Fields
 
 You will often need to mark your "optional" request fields as `nullable` if you do not want the validator to consider
 `null` values as invalid
@@ -1489,7 +1488,7 @@ $request->validate([
 ]);
 ```
 
-### Validated Input
+#### Validated Input
 
 Retrieve the request data that underwent validation
 
@@ -1507,7 +1506,7 @@ $validated = $request->safe()->except(['name', 'email']);
 $validated = $request->safe()->all();
 ```
 
-#### Iterate
+##### Iterate
 
 ```php
 foreach ($request->safe() as $key => $value) {
@@ -1515,7 +1514,7 @@ foreach ($request->safe() as $key => $value) {
 }
 ```
 
-#### Access as an array
+##### Access as an array
 
 ```php
 $validated = $request->safe();
@@ -1523,9 +1522,9 @@ $validated = $request->safe();
 $email = $validated['email'];
 ```
 
-## Session
+### Session
 
-### Intro
+#### Intro
 
 - [Laravel Docs - Session](https://laravel.com/docs/8.x/session)
 
@@ -1534,10 +1533,10 @@ support is included.
 
 #### Configuration
 
-Session configuration is in `config/session.php`.  
+Session configuration is in `config/session.php`.
 By default, Laravel is configured to use the file session driver
 
-### Check Isset / Exists
+#### Check Isset / Exists
 
 Returns `true` if the item is present and is not `null`:
 
@@ -1563,9 +1562,9 @@ if ($request->session()->missing('users')) {
 }
 ```
 
-### Retrieving Data
+#### Retrieving Data
 
-#### Via Request
+##### Via Request
 
 ```php
 // ...
@@ -1591,7 +1590,7 @@ $value = $request->session()->get('key', function () {
 });
 ```
 
-#### Via session helper
+##### Via session helper
 
 ```php
 Route::get('/home', function () {
@@ -1606,13 +1605,13 @@ Route::get('/home', function () {
 });
 ```
 
-#### All Session Data
+##### All Session Data
 
 ```php
 $data = $request->session()->all();
 ```
 
-#### Retrieve and Delete
+##### Retrieve and Delete
 
 Retrieve and delete an item from the session
 
@@ -1620,7 +1619,7 @@ Retrieve and delete an item from the session
 $value = $request->session()->pull('key', 'default');
 ```
 
-### Store Data
+#### Store Data
 
 Via a request instance
 
@@ -1641,15 +1640,15 @@ Push a new value onto a session value that is an array
 $request->session()->push('user.teams', 'developers');
 ```
 
-## Logging
+### Logging
 
-### Configuration
+#### Configuration
 
-Configuration options for logging behavior is in `config/logging.php`.  
+Configuration options for logging behavior is in `config/logging.php`.
 By default, Laravel will use the stack channel when logging messages, which aggregates multiple log channels into a
 single channel.
 
-### Levels
+#### Levels
 
 All the log levels defined in the [RFC 5424 specification](https://tools.ietf.org/html/rfc5424) are available:
 
@@ -1662,7 +1661,7 @@ All the log levels defined in the [RFC 5424 specification](https://tools.ietf.or
 - info
 - debug
 
-### Log Facade
+#### Log Facade
 
 ```php
 use Illuminate\Support\Facades\Log;
@@ -1677,7 +1676,7 @@ Log::info($message);
 Log::debug($message);
 ```
 
-### Contextual Info
+#### Contextual Info
 
 ```php
 use Illuminate\Support\Facades\Log;
@@ -1685,25 +1684,25 @@ use Illuminate\Support\Facades\Log;
 Log::info('User failed to login.', ['id' => $user->id]);
 ```
 
-## Deployment
+### Deployment
 
-### Intro
+#### Intro
 
 - [Laravel Docs - Deployment](https://laravel.com/docs/8.x/deployment)
 
 Ensure your web server directs all requests to your application's `public/index.php` file
 
-### Optimization
+#### Optimization
 
-#### Composer's autoloader map
+##### Composer's autoloader map
 
 ```bash
 composer install --optimize-autoloader --no-dev
 ```
 
-#### Configuration Loading
+##### Configuration Loading
 
-Be sure that you are only calling the `env` function from within your configuration files.  
+Be sure that you are only calling the `env` function from within your configuration files.
 Once the configuration has been cached, the `.env` file will not be loaded and all calls to the `env` function for
 `.env` variables will return `null`
 
@@ -1711,24 +1710,23 @@ Once the configuration has been cached, the `.env` file will not be loaded and a
 php artisan config:cache
 ```
 
-#### Route Loading
+##### Route Loading
 
 ```bash
 php artisan route:cache
 ```
 
-#### View Loading
+##### View Loading
 
 ```bash
 php artisan view:cache
 ```
 
-### Debug Mode
+#### Debug Mode
 
-The debug option in your `config/app.php` determines how much information about an error is actually displayed to the
-user.  
+The debug option in your `config/app.php` determines how much information about an error is actually displayed to the user.
 By default, this option is set to the value of the `APP_DEBUG` environment variable in your `.env` file. In your
-production environment, this value should always be `false`.  
+production environment, this value should always be `false`.
 If the `APP_DEBUG` variable is set to `true` in production, you risk exposing sensitive configuration values to end
 users.
 

@@ -1,26 +1,26 @@
 ---
 title: Lsof
-intro: This quick reference cheat sheet provides various for using lsof command.
+intro: Various examples for using lsof command.
 tags:
   - port
   - processes
   - utility
 ---
 
-## Getting Started
+## Lsof -Getting Started
 
 ### Introduction
 
-**lsof** meaning `L`i`S`t `O`pen `F`iles is used to find out which files are open by which process
+**lsof** meaning **l**i**s**t **o**pen **f**iles is used to find out which files are open by which process.
 
-```shell script
+```shell
 lsof
 sudo lsof -u root
 ```
 
 ### Port-specific
 
-```shell script
+```shell
 lsof -i :8080
 lsof -i :80 -i :22
 lsof -i TCP:22
@@ -31,7 +31,7 @@ lsof -i @192.168.1.5
 
 ### Process-specific
 
-```shell script
+```shell
 lsof -c mysql
 lsof -c java
 lsof -c ssh
@@ -41,7 +41,7 @@ lsof -c ssh -c httpd
 
 ### User-specific
 
-```shell script
+```shell
 lsof -u www-data
 lsof -u www-data -u ubuntu
 lsof -i -u ^root # Except certain user
@@ -49,34 +49,34 @@ lsof -i -u ^root # Except certain user
 
 ### Network-specific
 
-```shell script
+```shell
 lsof -i 4   # IPv4 only
 lsof -i 6   # IPv6 only
 ```
 
 ### PID-specific
 
-```shell script
+```shell
 lsof -p 1753
 lsof -p ^3  # Except certain pids
 ```
 
 ### Filename-specific
 
-```shell script
+```shell
 lsof /var/log/messages
 lsof /etc/passwd
 ```
 
 ### Directory-specific
 
-```shell script
+```shell
 lsof +D /var/log # Within a directory
 ```
 
 ### Kill
 
-```shell script
+```shell
 kill -9 `lsof -t -u apache`
 kill -9 $(lsof -t -i :8080)
 ```

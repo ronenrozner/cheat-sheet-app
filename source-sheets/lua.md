@@ -1,23 +1,16 @@
 ---
 title: Lua
-intro: The [Lua](https://www.lua.org/) cheat sheet is a one-page reference sheet for the Lua 5.4 programming language.
+intro: A reference sheet for the Lua 5.4 programming language.
 tags:
   - script
   - interpret
 ---
 
-## Getting Started
-
-### Introduction
-
-- [Lua](https://www.lua.org/) _(lua.org)_
-- [Lua Document](https://www.lua.org/docs.html) _(lua.org/docs.html)_
-- [Learn X in Y minutes](https://learnxinyminutes.com/docs/lua/) _(learnxinyminutes.com)_
+## Lua -Getting Started
 
 ### Hello World
 
 ```lua
-
 print("Hello, World!") -- Hello, World!
 
 -- You can omit parentheses if the argument is one string or table literal
@@ -26,16 +19,11 @@ print "Hello, World!"  -- Hello, World!
 print [[multi-line
  Hello
  World]]
-
-
 ```
-
-The famous "Hello World" program in Lua
 
 ### Variables
 
 ```lua
-
 local age = 18 -- local variable
 boys, girls = 2, 3 -- global variables
 
@@ -47,27 +35,24 @@ x, y, z = 1, 2, 3, 4
 foo = anUnknownVariable  -- Now foo = nil.
 
 -- Variables are global by default unless declared with local.
-
 ```
 
 Lua is a dynamically typed language and hence only the values will have types not the variables.
 
 ### Data Types
 
-| Value Type | Description                                    |
-| ---------- | ---------------------------------------------- |
-| `number`   | Represent (double-precision) numbers           |
-| `string`   | Represents text                                |
-| `nil`      | Differentiates between values with data or not |
-| `boolean`  | true or false value                            |
-| `function` | Represents a sub routine                       |
-| `userdata` | Represents arbitrary C data                    |
-| `thread`   | Represents independent threads of execution    |
-| `table`    | key-value pair, or array.                      |
+| Type | Description |
+| :--- | :--- |
+| `number` | Represent (double-precision) numbers |
+| `string` | Represents text |
+| `nil` | Differentiates between values with data or not |
+| `boolean` | true or false value |
+| `function` | Represents a sub routine |
+| `userdata` | Represents arbitrary C data |
+| `thread` | Represents independent threads of execution |
+| `table` | key-value pair, or array. |
 
-See: [Data Type APIs](#data-type-apis)
-
-### IO
+### I/O
 
 ```lua
 -- Writes data to the standard output or a file.
@@ -91,9 +76,9 @@ age = io.read()
 --]]
 ```
 
-## Operators
+### Operators
 
-### Arithmetic
+#### Arithmetic
 
 ```lua
 -- add
@@ -122,7 +107,7 @@ a = 12
 result = -a -- => -12
 ```
 
-### Relational
+#### Relational
 
 ```lua
 a = 10
@@ -147,7 +132,7 @@ print(a >= b) -- false
 print(a <= b) -- true
 ```
 
-### Logical
+#### Logical
 
 ```lua
 -- and
@@ -162,14 +147,13 @@ true or false  --> true
 
   -- not
 not true       --> false
-
 ```
 
 Only nil and false are falsy; 0 and '' are true!
 
-## Conditionals
+### Conditionals
 
-### if-else
+#### if-else
 
 ```lua
 num = 15
@@ -184,10 +168,9 @@ end
 -- making a ternary operator
 -- This is similar to the a?b:c operator in C/js:
 ans = aBoolValue and 'yes' or 'no'  --> 'no'
-
 ```
 
-## Loops
+### Loops
 
 ### While loop
 
@@ -199,7 +182,7 @@ while i <= 5 do
 end
 ```
 
-### For loop
+#### For loop
 
 ```lua
 -- Numeric for loop (start, end, step)
@@ -214,7 +197,7 @@ for k, v in ipairs(t) do
 end
 ```
 
-### Repeat-until loop
+#### Repeat-until loop
 
 ```lua
 i = 1
@@ -224,7 +207,7 @@ repeat
 until i > 5
 ```
 
-### Breaking out
+#### Breaking out
 
 ```lua
 while x do
@@ -234,7 +217,7 @@ while x do
 end
 ```
 
-### Continue
+#### Continue
 
 ```lua
 -- prints even numbers in [|1,10|]
@@ -247,9 +230,9 @@ for i=1,10 do
 end
 ```
 
-## Functions
+### Functions
 
-### Creating fns
+#### Creating Functions
 
 ```lua
 function myFunction()
@@ -265,38 +248,31 @@ function operate(a, b, func)
     return func(a, b)
 end
 
-
-
 -- anonymous function
 function (parameters)
     -- body of the function
 end
 
-
 local greet = function(name)
     return "Hello, " .. name
 end
-
 
 -- Not exported in the module
 local function myPrivateFunction()
 end
 
-
 -- Splats
 function doAction(action, ...)
   print("Doing '"..action.."' to", ...)
 end
-
 ```
 
-### Invoking fns
+#### Invoking Functions
 
 ```lua
 myFunction()
 
 print(greet("Lua")) -- Output: Hello, Lua
-
 
 -- function as arg
 local result = operate(5, 3, function(x, y)
@@ -304,7 +280,6 @@ local result = operate(5, 3, function(x, y)
 end)
 
 print(result) -- Output: 8
-
 
 doAction('write', "Shirley", "Abed")
 --> Doing 'write' to Shirley Abed
@@ -325,11 +300,11 @@ f{x=10, y=20}           -->     f({x=10, y=20})
 type{}                  -->     type({})
 ```
 
-## Data Type APIs
+### Data Type APIs
 
-### Global functions
+#### Global functions
 
-Assert
+##### Assert
 
 ```lua
 local my_table = {}
@@ -340,7 +315,7 @@ local a = nil
 assert(a, "a is nil")
 ```
 
-Type
+##### Type
 
 ```lua
 local my_var = 10
@@ -353,7 +328,7 @@ local my_func = function() end
 print(type(my_func)) -- "function"
 ```
 
-Dofile & Loadfile
+##### Dofile & Loadfile
 
 ```lua
 -- Using dofile
@@ -369,7 +344,7 @@ else
 end
 ```
 
-Pairs
+##### Pairs
 
 ```lua
 local my_table = {10, "hello", 20, name = "Lua"}
@@ -385,7 +360,7 @@ for key, value in ipairs(my_table) do
 end
 ```
 
-To number
+##### To number
 
 ```lua
 local num1 = tonumber("34")
@@ -401,19 +376,19 @@ local hex_num = tonumber("8f", 16)
 print(hex_num) -- 143 (8 * 16 + 15)
 ```
 
-### Strings
+#### Strings
 
 ```lua
 s = "Hello"
 ```
 
-Concatenation
+##### Concatenation
 
 ```lua
 s .. " there" -- => Hello there
 ```
 
-Commonly used methods
+##### Commonly used methods
 
 ```lua
 s:upper() -- => HELLO
@@ -423,20 +398,20 @@ s:find("o") -- => 5
 s:reverse() -- => olleH
 ```
 
-Sub
+##### Sub
 
 ```lua
 local s = "programming"
 s:sub(3, 7) -- (extracts substring) => "ogram"
 ```
 
-Gsub
+##### Gsub
 
 ```lua
 s:gsub() --> (substitutes all matches)
 ```
 
-Char
+##### Char
 
 ```lua
 s = "ha"
@@ -445,7 +420,7 @@ local s_char = string.char(72, 101, 108, 108, 111)
 print(s_char) -- "Hello"
 ```
 
-Format
+##### Format
 
 ```lua
 local name = "Alice"
@@ -454,7 +429,7 @@ local formatted = string.format("My name is %s and I am %d years old.", name, ag
 print(formatted) -- "My name is Alice and I am 30 years old."
 ```
 
-Others
+##### Others
 
 ```lua
 s:match()
@@ -463,9 +438,9 @@ s:dump()
 s:byte()
 ```
 
-### placeholder
+#### placeholder
 
-### Math
+#### Math
 
 ```lua
 math.abs(-5) -- => 5
@@ -606,7 +581,7 @@ math.tan(x)` -- => tangent of x
 
 ```
 
-### Table basics
+#### Table basics
 
 ```lua
 -- Array-like table (one-indexed)
@@ -627,7 +602,7 @@ print(mixed.key) -- "value"
 print(#colors) -- 3
 ```
 
-### Tables
+#### Tables
 
 ```lua
 local my_table = {10, 20}
@@ -657,20 +632,15 @@ local fruit_string = table.concat(fruit, ", ")
 print(fruit_string) -- apple, banana, cherry
 ```
 
-## Misc
+### Misc
 
-### Classes
+#### Classes
 
-Classes aren't built in; there are different ways to make them using tables and metatables.
+Classes aren't built in to Lua.
 
-```lua
-
-```
-
-Short explanation; what we are trying to do is basically making a table that can hold data and functions
+Create a table that can hold data and functions:
 
 ```lua
-
 Dog = {}
 
 function Dog:new()
@@ -685,10 +655,9 @@ end
 
 mrDog = Dog:new()
 mrDog:makeSound()  -- 'I say woof'
-
 ```
 
-Inheritance
+##### Inheritance
 
 ```lua
 LoudDog = Dog:new()
@@ -702,7 +671,7 @@ seymour = LoudDog:new()
 seymour:makeSound()  -- 'woof woof woof'
 ```
 
-Another example
+Another example:
 
 ```lua
 Account = {}
@@ -729,9 +698,9 @@ a = Account:new(9000)
 a:withdraw(200)    -- method call
 ```
 
-### Meta-tables
+#### Meta-tables
 
-A metatable is simply a table with functions in it.
+A metatable is a table with functions in it.
 
 ```lua
 mt = {}
@@ -746,7 +715,6 @@ mt.__newindex = function(k, v) ... end    -- Setters (a[k] = v)
 Metatables allow you to override behavior of another table.
 
 ```lua
-
 mytable = {}
 setmetatable(mytable, mt)
 
@@ -769,3 +737,9 @@ if file then
   io.close(file)
 end
 ```
+
+## See Also
+
+- [Lua](https://www.lua.org/)
+- [Lua Documents](https://www.lua.org/docs.html)
+- [Learn X in Y minutes](https://learnxinyminutes.com/docs/lua/)
