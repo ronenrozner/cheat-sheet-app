@@ -173,20 +173,20 @@ Alignment markers are optional. Use `:---`, `:---:`, and `---:` for left, center
 
 Prefix Markdown punctuation with a backslash when it should appear as plain text.
 
-| Character            | Escape        |
-| -------------------- | ------------- |
-| Backslash `\`        | `\\`          |
-| Backtick `` ` ``     | `\``          |
-| Asterisk `*`         | `\*`          |
-| Underscore `_`       | `\_`          |
-| Braces `{}`          | `\{` and `\}` |
-| Brackets `[]`        | `\[` and `\]` |
-| Parentheses `()`     | `\(` and `\)` |
-| Hash `#`             | `\#`          |
-| Plus `+`             | `\+`          |
-| Hyphen `-`           | `\-`          |
-| Period `.`           | `\.`          |
-| Exclamation mark `!` | `\!`          |
+| Character | Escape |
+| :--- | :--- |
+| Backslash `\` | `\\` |
+| Backtick `` ` `` | `\`` |
+| Asterisk `*` | `\*` |
+| Underscore `_` | `\_` |
+| Braces `{}` | `\{` and `\}` |
+| Brackets `[]` | `\[` and `\]` |
+| Parentheses `()` | `\(` and `\)` |
+| Hash `#` | `\#` |
+| Plus `+` | `\+` |
+| Hyphen `-` | `\-` |
+| Period `.` | `\.` |
+| Exclamation mark `!` | `\!` |
 
 ### HTML
 

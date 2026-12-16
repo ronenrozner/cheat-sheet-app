@@ -1,13 +1,13 @@
 ---
-title: Finder
-intro: Keyboard shortcuts used in macOS Finder.
+title: MacOS Finder
+intro: Keyboard shortcuts used in MacOS Finder.
 tags:
   - macos
   - mac
   - finder
 ---
 
-## macOS Finder Keyboard Shortcuts
+## MacOS Finder Keyboard Shortcuts
 
 | Shortcut | Action |
 | --- | --- |

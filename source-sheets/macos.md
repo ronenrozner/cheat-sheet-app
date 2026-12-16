@@ -1,13 +1,13 @@
 ---
-title: Mac
-intro: Keyboard shortcuts used in Mac.
+title: MacOS
+intro: Keyboard shortcuts used in MacOS.
 tags:
   - apple
   - mac
   - macos
 ---
 
-## Mac Keyboard Shortcuts
+## MacOS Keyboard Shortcuts
 
 ### Common Shortcuts
 
