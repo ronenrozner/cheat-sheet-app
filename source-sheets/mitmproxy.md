@@ -1,6 +1,6 @@
 ---
 title: Mitmproxy
-intro: [mitmproxy](https://mitmproxy.org/) is a free and open source interactive HTTPS proxy. This is a quick reference cheat sheet to the mitmproxy.
+intro: A quick reference to Mitmproxy - a free and open source interactive HTTPS proxy.
 tags:
   - capture
   - traffic
@@ -8,20 +8,20 @@ tags:
   - utility
 ---
 
-## Getting Started
+## Mitmproxy Getting Started
 
 ### Usage
 
-| Option | Example                                              | Description                               |
-| ------ | ---------------------------------------------------- | ----------------------------------------- |
-| `-p`   | mitmproxy -p 8001                                    | Start proxy on port 8001                  |
-| `-m`   | mitmproxy -p 8001 -m reverse:<http://127.0.0.1:4000> | Reverse proxy on port 8001 to port 4000   |
-| `-w`   | mitmproxy -p 8001 -w traffic.mitm                    | Stream flows to file as they arrive       |
-| `-r`   | mitmproxy -r traffic.mitm                            | Read flows from file                      |
-| `-C`   | mitmproxy -C traffic.mitm                            | Replay client requests from a saved file  |
-| `-S`   | mitmproxy -S traffic.mitm                            | Replay server responses from a saved file |
-| `-s`   | mitmproxy -s myScript.py                             | Execute a script                          |
-| `-h`   | mitmproxy -h                                         | mitmproxy quick help                      |
+| Option | Example | Description |
+| :--- | :--- | :--- |
+| `-p` | mitmproxy -p 8001 | Start proxy on port 8001 |
+| `-m` | mitmproxy -p 8001 -m reverse:<http://127.0.0.1:4000> | Reverse proxy on port 8001 to port 4000 |
+| `-w` | mitmproxy -p 8001 -w traffic.mitm | Stream flows to file as they arrive |
+| `-r` | mitmproxy -r traffic.mitm | Read flows from file |
+| `-C` | mitmproxy -C traffic.mitm | Replay client requests from a saved file |
+| `-S` | mitmproxy -S traffic.mitm | Replay server responses from a saved file |
+| `-s` | mitmproxy -s myScript.py | Execute a script |
+| `-h` | mitmproxy -h | mitmproxy quick help |
 
 ### Movement
 
@@ -35,49 +35,37 @@ h ◀ ─── + ─── ▶ l           ││ page
         j             Ctrl f / Space
 ```
 
----
-
-| -                    | -                     |
-| -------------------- | --------------------- |
-| `h`, `j`, `k` ,`l`   | Left, Down, Up, Right |
-| `Ctrl` `b`           | Page up               |
-| `Space` / `Ctrl` `f` | Page down             |
-| `g` / `G`            | Go to beginning / end |
-| `Arrows`             | Up, Down, Left, Right |
+| | |
+| :--- | :--- |
+| `h`, `j`, `k` ,`l` | Left, Down, Up, Right |
+| `Ctrl+b` | Page up |
+| `Space` / `Ctrl+f` | Page down |
+| `g` / `G` | Go to beginning / end |
+| `Arrows` | Up, Down, Left, Right |
 
 ### Copy to Clipboard
-
-Command Syntax:
 
 ```mitproxy
 :export.clip format flow
 ```
 
----
+Examples:
 
-Example:
-
-| Description                    | Command Example                    |
-| ------------------------------ | ---------------------------------- |
-| 1. Copy as a curl command      | `:export.clip curl @focus`         |
-| 2. Copy as a httpie            | `:export.clip httpie @focus`       |
-| 2. Copy as a raw               | `:export.clip raw @focus`          |
-| 2. Copy as a raw HTTP request  | `:export.clip raw_request @focus`  |
-| 2. Copy as a raw HTTP response | `:export.clip raw_response @focus` |
-
-Export a flow to the system clipboard.
+| Description | Command Example |
+| :--- | :--- |
+| Copy as a curl command | `:export.clip curl @focus` |
+| Copy as a httpie | `:export.clip httpie @focus` |
+| Copy as a raw | `:export.clip raw @focus` |
+| Copy as a raw HTTP request | `:export.clip raw_request @focus` |
+| Copy as a raw HTTP response | `:export.clip raw_response @focus` |
 
 ### Save to File
-
-Command Syntax:
 
 ```mitproxy
 :export.file format flow path
 ```
 
----
-
-Example:
+Examples:
 
 | Description                  | Command Example                                    |
 | ---------------------------- | -------------------------------------------------- |
@@ -87,127 +75,125 @@ Example:
 | 2. Export to /tmp/a.request  | `:export.file raw_request @focus /tmp/a.request`   |
 | 2. Export to /tmp/a.response | `:export.file raw_response @focus /tmp/a.response` |
 
-Export a flow to the system clipboard.
-
 ### Common Keybindings
 
-| -       | -                |
-| ------- | ---------------- |
-| `q`     | Back / Exit      |
-| `z`     | Clear flow list  |
-| `:`     | Command prompt   |
-| `E`     | View event log   |
-| `O`     | View options     |
-| `r`     | Replay this flow |
-| `Tab`   | Next             |
-| `Enter` | Select           |
+| | |
+| :--- | :--- |
+| `q` | Back / Exit |
+| `z` | Clear flow list |
+| `:` | Command prompt |
+| `E` | View event log |
+| `O` | View options |
+| `r` | Replay this flow |
+| `Tab` | Next |
+| `Enter` | Select |
 
 ### Global Keybindings
 
-| -              | -                         |
-| -------------- | ------------------------- |
-| `-`            | Cycle to next layout      |
-| `?`            | View help                 |
-| `B`            | Start an attached browser |
-| `C`            | View commands             |
-| `I`            | Toggle intercept          |
-| `K`            | View key bindings         |
-| `P`            | View flow details         |
-| `Q`            | Exit immediately          |
-| `W`            | Stream to file            |
-| `i`            | Set intercept             |
-| `Ctrl` `right` | Focus next layout pane    |
-| `Shift` `tab`  | Focus next layout pane    |
+| | |
+| :--- | :--- |
+| `-` | Cycle to next layout |
+| `?` | View help |
+| `B` | Start an attached browser |
+| `C` | View commands |
+| `I` | Toggle intercept |
+| `K` | View key bindings |
+| `P` | View flow details |
+| `Q` | Exit immediately |
+| `W` | Stream to file |
+| `i` | Set intercept |
+| `Ctrl+Right` | Focus next layout pane |
+| `Shift+Tab` | Focus next layout pane |
 
 ### Flow (View)
 
-| -               | -                            |
-| --------------- | ---------------------------- |
-| `A`             | Resume all intercepted flows |
-| `D`             | Duplicate flow               |
-| `F`             | Set focus follow             |
-| `L`             | Load flows from file         |
-| `M`             | Toggle viewing marked flows  |
-| `S`             | Start server replay          |
-| `U`             | Un-set all marks             |
-| `V`             | Revert changes to this flow  |
-| `X`             | Kill this flow               |
-| `Z`             | Purge all flows not showing  |
-| `a`             | Resume this intercepted flow |
-| `b`             | Save response body to file   |
-| `d`             | Delete flow from view        |
-| `e`             | Export this flow to file     |
-| `f`             | Set view filter              |
-| `m`             | Toggle mark on this flow     |
-| `n`             | Create a new flow            |
-| `o`             | Set flow list order          |
-| `r`             | Replay this flow             |
-| `v`             | Reverse flow list order      |
-| `w`             | Save listed flows to file    |
-| `\|`            | Run a script on this flow    |
-| `Ctrl` `l`      | Send cuts to clipboard       |
+| | |
+| :--- | :--- |
+| `A` | Resume all intercepted flows |
+| `D` | Duplicate flow |
+| `F` | Set focus follow |
+| `L` | Load flows from file |
+| `M` | Toggle viewing marked flows |
+| `S` | Start server replay |
+| `U` | Un-set all marks |
+| `V` | Revert changes to this flow |
+| `X` | Kill this flow |
+| `Z` | Purge all flows not showing |
+| `a` | Resume this intercepted flow |
+| `b` | Save response body to file |
+| `d` | Delete flow from view |
+| `e` | Export this flow to file |
+| `f` | Set view filter |
+| `m` | Toggle mark on this flow |
+| `n` | Create a new flow |
+| `o` | Set flow list order |
+| `r` | Replay this flow |
+| `v` | Reverse flow list order |
+| `w` | Save listed flows to file |
+| `\|` | Run a script on this flow |
+| `Ctrl` `l` | Send cuts to clipboard |
 
-## Mitmproxy Filter
+### Mitmproxy Filter
 
-### Filter
+#### Filter
 
-| -   | -                                     |
-| --- | ------------------------------------- |
-| `f` | Set view filter _(on flow view page)_ |
+| | |
+| :--- | :--- |
+| `f` | Set view filter |
 
 ---
 
 The regex are Python-style, it can be specified as quoted strings
 
-### Operators
+#### Operators
 
-| -       | -         |
-| ------- | --------- |
-| `!`     | unary not |
-| `&`     | and       |
-| `\|`    | or        |
-| `(...)` | grouping  |
+| | |
+| :--- | :--- |
+| `!` | unary not |
+| `&` | and |
+| `\|` | or |
+| `(...)` | grouping |
 
-### Expressions
+#### Expressions
 
-| -              | -                                                          |
-| -------------- | ---------------------------------------------------------- |
-| `~a`           | Match asset in response: CSS, Javascript, Flash, images.   |
-| `~b` `regex`   | Body                                                       |
-| `~bq` `regex`  | Request body                                               |
-| `~bs` `regex`  | Response body                                              |
-| `~c` `int`     | HTTP response code                                         |
-| `~d` `regex`   | Domain                                                     |
-| `~dst` `regex` | Match destination address                                  |
-| `~e`           | Match error                                                |
-| `~h` `regex`   | Header                                                     |
-| `~hq` `regex`  | Request header                                             |
-| `~hs` `regex`  | Response header                                            |
-| `~http`        | Match HTTP flows                                           |
-| `~m` `regex`   | Method                                                     |
-| `~marked`      | Match marked flows                                         |
-| `~q`           | Match request with no response                             |
-| `~s`           | Match response                                             |
-| `~src` `regex` | Match source address                                       |
-| `~t` `regex`   | Content-type header                                        |
-| `~tcp`         | Match TCP flows                                            |
-| `~tq` `regex`  | Request Content-Type header                                |
-| `~ts` `regex`  | Response Content-Type header                               |
-| `~u` `regex`   | URL                                                        |
-| `~websocket`   | Match WebSocket flows (and HTTP-WebSocket handshake flows) |
+| | |
+| :--- | :--- |
+| `~a` | Match asset in response: CSS, Javascript, Flash, images. |
+| `~b` `regex` | Body |
+| `~bq` `regex` | Request body |
+| `~bs` `regex` | Response body |
+| `~c` `int` | HTTP response code |
+| `~d` `regex` | Domain |
+| `~dst` `regex` | Match destination address |
+| `~e` | Match error |
+| `~h` `regex` | Header |
+| `~hq` `regex` | Request header |
+| `~hs` `regex` | Response header |
+| `~http` | Match HTTP flows |
+| `~m` `regex` | Method |
+| `~marked` | Match marked flows |
+| `~q` | Match request with no response |
+| `~s` | Match response |
+| `~src` `regex` | Match source address |
+| `~t` `regex` | Content-type header |
+| `~tcp` | Match TCP flows |
+| `~tq` `regex` | Request Content-Type header |
+| `~ts` `regex` | Response Content-Type header |
+| `~u` `regex` | URL |
+| `~websocket` | Match WebSocket flows (and HTTP-WebSocket handshake flows) |
 
-### Flow selectors
+#### Flow selectors
 
 Expressions
 
-| -           | -                          |
-| ----------- | -------------------------- |
-| `@all`      | All flows                  |
-| `@focus`    | The currently focused flow |
-| `@shown`    | All flows currently shown  |
-| `@hidden`   | All flows currently hidden |
-| `@marked`   | All marked flows           |
-| `@unmarked` | All unmarked flows         |
+| | |
+| :--- | :--- |
+| `@all` | All flows |
+| `@focus` | The currently focused flow |
+| `@shown` | All flows currently shown |
+| `@hidden` | All flows currently hidden |
+| `@marked` | All marked flows |
+| `@unmarked` | All unmarked flows |
 
 mitmproxy has a set of convenient flow selectors that operate on the current view
 
@@ -237,9 +223,9 @@ Replace entire GET string in a request (quotes required to make it work):
 ":~q ~m GET:.*:/replacement.html"
 ```
 
-## Mitmproxy Scripts
+### Mitmproxy Scripts
 
-### Custom response
+#### Custom response
 
 ```python
 from mitmproxy import http
@@ -256,7 +242,7 @@ def request(flow: http.HTTPFlow) -> None:
 
 Send a reply from the proxy without sending any data to the remote server
 
-### Add header
+#### Add header
 
 ```python
 class AddHeader:
@@ -277,5 +263,6 @@ Add an HTTP header to each response
 
 ## Also see
 
-- [mitmproxy addons](https://github.com/mitmproxy/mitmproxy/tree/master/examples/addons) _(github.com)_
-- [mitmproxy docs](https://docs.mitmproxy.org/) _(mitmproxy.org)_
+- [mitmproxy](https://mitmproxy.org/)
+- [mitmproxy addons](https://github.com/mitmproxy/mitmproxy/tree/master/examples/addons)
+- [mitmproxy docs](https://docs.mitmproxy.org/)
